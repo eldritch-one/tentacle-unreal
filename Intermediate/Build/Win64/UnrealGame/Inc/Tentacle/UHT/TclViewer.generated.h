@@ -1,0 +1,146 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Base/TclViewer.h"
+
+#ifdef TENTACLE_TclViewer_generated_h
+#error "TclViewer.generated.h already included, missing '#pragma once' in TclViewer.h"
+#endif
+#define TENTACLE_TclViewer_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ReflectedTypeAccessors.h"
+#include "Templates/IsUEnumClass.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+class UTclKickBadge;
+class UTclViewerData;
+enum class ETclFindPropertyResult : uint8;
+enum class ETclSetPropertyResult : uint8;
+enum class ETclViewerPropertyType : uint8;
+struct FLinearColor;
+
+// ********** Begin ScriptStruct FTclViewerPropertyEntry *******************************************
+struct Z_Construct_UScriptStruct_FTclViewerPropertyEntry_Statics;
+TENTACLE_API UScriptStruct* Z_Construct_UScriptStruct_FTclViewerPropertyEntry(ETypeConstructPhase);
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_29_GENERATED_BODY \
+	friend struct ::Z_Construct_UScriptStruct_FTclViewerPropertyEntry_Statics; \
+	UE_NODEBUG static UScriptStruct* StaticStruct() { return Z_Construct_UScriptStruct_FTclViewerPropertyEntry(ETypeConstructPhase::Inner); }
+
+
+struct FTclViewerPropertyEntry;
+// ********** End ScriptStruct FTclViewerPropertyEntry *********************************************
+
+// ********** Begin Class UTclViewer ***************************************************************
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execUpdateData); \
+	DECLARE_FUNCTION(execToggleProperty_Bool); \
+	DECLARE_FUNCTION(execAddToProperty_Int); \
+	DECLARE_FUNCTION(execAddToProperty_Float); \
+	DECLARE_FUNCTION(execSetProperty_String); \
+	DECLARE_FUNCTION(execSetProperty_Bool); \
+	DECLARE_FUNCTION(execSetProperty_Int); \
+	DECLARE_FUNCTION(execSetProperty_Float); \
+	DECLARE_FUNCTION(execGetProperty_String); \
+	DECLARE_FUNCTION(execGetProperty_Bool); \
+	DECLARE_FUNCTION(execGetProperty_Int); \
+	DECLARE_FUNCTION(execGetProperty_Float); \
+	DECLARE_FUNCTION(execGetPropertyType); \
+	DECLARE_FUNCTION(execGetUserName_Kick); \
+	DECLARE_FUNCTION(execGetProfilePicture_Kick); \
+	DECLARE_FUNCTION(execIsVerified_Kick); \
+	DECLARE_FUNCTION(execIsAnonymous_Kick); \
+	DECLARE_FUNCTION(execGetId_Kick); \
+	DECLARE_FUNCTION(execGetColor_Kick); \
+	DECLARE_FUNCTION(execGetChannelSlug_Kick); \
+	DECLARE_FUNCTION(execGetBadges_Kick); \
+	DECLARE_FUNCTION(execHasKickData); \
+	DECLARE_FUNCTION(execGetUserName_Twitch); \
+	DECLARE_FUNCTION(execGetType_Twitch); \
+	DECLARE_FUNCTION(execGetProfileImageUrl_Twitch); \
+	DECLARE_FUNCTION(execGetOfflineImageUrl_Twitch); \
+	DECLARE_FUNCTION(execIsKnownBot_Twitch); \
+	DECLARE_FUNCTION(execGetId_Twitch); \
+	DECLARE_FUNCTION(execGetDisplayName_Twitch); \
+	DECLARE_FUNCTION(execGetDescription_Twitch); \
+	DECLARE_FUNCTION(execGetColor_Twitch); \
+	DECLARE_FUNCTION(execGetBroadcasterType_Twitch); \
+	DECLARE_FUNCTION(execHasTwitchData); \
+	DECLARE_FUNCTION(execGetColor); \
+	DECLARE_FUNCTION(execGetDisplayName); \
+	DECLARE_FUNCTION(execGetUserName); \
+	DECLARE_FUNCTION(execGetUpdatedAt); \
+	DECLARE_FUNCTION(execGetCreatedAt); \
+	DECLARE_FUNCTION(execGetViewerId);
+
+
+struct Z_Construct_UClass_UTclViewer_Statics;
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewer(ETypeConstructPhase);
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_INCLASS_NO_PURE_DECLS \
+private: \
+	friend struct ::Z_Construct_UClass_UTclViewer_Statics; \
+	friend TENTACLE_API UClass* ::Z_Construct_UClass_UTclViewer(ETypeConstructPhase); \
+public: \
+	DECLARE_CLASS2(UTclViewer, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclViewer) \
+	DECLARE_SERIALIZER(UTclViewer)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclViewer(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclViewer(UTclViewer&&) = delete; \
+	UTclViewer(const UTclViewer&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclViewer); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclViewer); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclViewer) \
+	NO_API virtual ~UTclViewer();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_90_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_93_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclViewer;
+
+// ********** End Class UTclViewer *****************************************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h
+
+// ********** Begin Enum ETclFindPropertyResult ****************************************************
+#define FOREACH_ENUM_ETCLFINDPROPERTYRESULT(op) \
+	op(ETclFindPropertyResult::Found) \
+	op(ETclFindPropertyResult::CollectionNotFound) \
+	op(ETclFindPropertyResult::PropertyNotFound) 
+
+enum class ETclFindPropertyResult : uint8;
+template<> struct TIsUEnumClass<ETclFindPropertyResult> { enum { Value = true }; };
+template<> UE_NODEBUG TENTACLE_NON_ATTRIBUTED_API UEnum* StaticEnum<ETclFindPropertyResult>();
+// ********** End Enum ETclFindPropertyResult ******************************************************
+
+// ********** Begin Enum ETclSetPropertyResult *****************************************************
+#define FOREACH_ENUM_ETCLSETPROPERTYRESULT(op) \
+	op(ETclSetPropertyResult::Success) \
+	op(ETclSetPropertyResult::CollectionNotFound) \
+	op(ETclSetPropertyResult::PropertyNotFound) 
+
+enum class ETclSetPropertyResult : uint8;
+template<> struct TIsUEnumClass<ETclSetPropertyResult> { enum { Value = true }; };
+template<> UE_NODEBUG TENTACLE_NON_ATTRIBUTED_API UEnum* StaticEnum<ETclSetPropertyResult>();
+// ********** End Enum ETclSetPropertyResult *******************************************************
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

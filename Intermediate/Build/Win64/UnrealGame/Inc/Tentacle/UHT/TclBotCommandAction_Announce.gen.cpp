@@ -1,0 +1,153 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclBotCommandAction_Announce.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compiled with !UE_WITH_CONSTINIT_UOBJECT");
+void EmptyLinkFunctionForGeneratedCodeTclBotCommandAction_Announce() {}
+
+// ********** Begin Cross Module References ********************************************************
+// ********** End Cross Module References **********************************************************
+
+// ********** Begin Same Module References *********************************************************
+UPackage* Z_Construct_UPackage__Script_Tentacle(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTclBotCommandAction(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTclBotCommandAction_Announce(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTclBotCommandAction_Announce(ETypeConstructPhase);
+// ********** End Same Module References ***********************************************************
+#define UHT_STRUCT_BASE(INIT) UE::CodeGen::ConstInit::TCompiledInObjectPtr<const FStructBaseChain>(UE::Private::AsStructBaseChain(INIT))
+
+// ********** Begin Class UTclBotCommandAction_Announce ********************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UClass_UTclBotCommandAction_Announce_Statics
+struct UHT_STATICS
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Posts an announcement in chat. */" },
+		{ "DisplayName", "BotCommandAction_Announce" },
+		{ "IncludePath", "Sdk/TclBotCommandAction_Announce.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Announce.h" },
+		{ "ToolTip", "Posts an announcement in chat." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Announce.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Color_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Announce.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Class UTclBotCommandAction_Announce constinit property declarations ************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Color;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Class UTclBotCommandAction_Announce constinit property declarations **************
+	static FTypeConstructFunc* DependentSingletons[];
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclBotCommandAction_Announce>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+}; // struct UHT_STATICS
+
+// ********** Begin Class UTclBotCommandAction_Announce Property Definitions ***********************
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommandAction_Announce, Message), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Message_MetaData), NewProp_Message_MetaData) };
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_Color = { "Color", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommandAction_Announce, Color), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Color_MetaData), NewProp_Color_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Message,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Color,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Class UTclBotCommandAction_Announce Property Definitions *************************
+FTypeConstructFunc* UHT_STATICS::DependentSingletons[] = {
+	(FTypeConstructFunc*)Z_Construct_UClass_UTclBotCommandAction,
+	(FTypeConstructFunc*)Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams UHT_STATICS::ClassParams = {
+	&Z_Construct_UClass_UTclBotCommandAction_Announce,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	UHT_STATICS::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	UE_ARRAY_COUNT(UHT_STATICS::PropPointers),
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)
+};
+FClassRegistrationInfo Z_Registration_Info_UClass_UTclBotCommandAction_Announce;
+UClass* Z_Construct_UClass_UTclBotCommandAction_Announce(ETypeConstructPhase Phase)
+{
+	if (Phase == ETypeConstructPhase::Inner)
+	{
+		using TClass = UTclBotCommandAction_Announce;
+		if (!Z_Registration_Info_UClass_UTclBotCommandAction_Announce.InnerSingleton)
+		{
+			GetPrivateStaticClassBody(
+				TClass::StaticPackage(),
+				TEXT("TclBotCommandAction_Announce"),
+				Z_Registration_Info_UClass_UTclBotCommandAction_Announce.InnerSingleton,
+				nullptr,
+				DataSizeOf<TClass>(),
+				alignof(TClass),
+				TClass::StaticClassFlags,
+				TClass::StaticClassCastFlags(),
+				TClass::StaticConfigName(),
+				(UClass::ClassConstructorType)InternalConstructor<TClass>,
+				(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+				UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+				&TClass::Super::StaticClass,
+				&TClass::WithinClass::StaticClass
+			);
+		}
+		return Z_Registration_Info_UClass_UTclBotCommandAction_Announce.InnerSingleton;
+	}
+	if (!Z_Registration_Info_UClass_UTclBotCommandAction_Announce.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclBotCommandAction_Announce.OuterSingleton, UHT_STATICS::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclBotCommandAction_Announce.OuterSingleton;
+}
+#undef UHT_STATICS
+UTclBotCommandAction_Announce::UTclBotCommandAction_Announce(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR_NS(, UTclBotCommandAction_Announce);
+UTclBotCommandAction_Announce::~UTclBotCommandAction_Announce() {}
+// ********** End Class UTclBotCommandAction_Announce **********************************************
+
+// ********** Begin Registration *******************************************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h__Script_Tentacle_Statics
+struct UHT_STATICS
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclBotCommandAction_Announce, TEXT("UTclBotCommandAction_Announce"), &Z_Registration_Info_UClass_UTclBotCommandAction_Announce, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Announce), 1263551929U) },
+	};
+}; // UHT_STATICS 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h__Script_Tentacle_7b654ca03e5b451f92cf1dd5444579be8fee41ce{
+	TEXT("/Script/Tentacle"),
+	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
+	nullptr, 0,
+	nullptr, 0,
+	nullptr, 0,
+};
+#undef UHT_STATICS
+// ********** End Registration *********************************************************************
+#undef UHT_STRUCT_BASE
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

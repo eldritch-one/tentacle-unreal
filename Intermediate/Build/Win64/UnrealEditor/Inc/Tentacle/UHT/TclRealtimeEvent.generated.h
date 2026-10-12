@@ -1,0 +1,62 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclRealtimeEvent.h"
+
+#ifdef TENTACLE_TclRealtimeEvent_generated_h
+#error "TclRealtimeEvent.generated.h already included, missing '#pragma once' in TclRealtimeEvent.h"
+#endif
+#define TENTACLE_TclRealtimeEvent_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ReflectedTypeAccessors.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+// ********** Begin Class UTclRealtimeEvent ********************************************************
+struct Z_Construct_UClass_UTclRealtimeEvent_Statics;
+TENTACLE_API UClass* Z_Construct_UClass_UTclRealtimeEvent(ETypeConstructPhase);
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_15_INCLASS_NO_PURE_DECLS \
+private: \
+	friend struct ::Z_Construct_UClass_UTclRealtimeEvent_Statics; \
+	friend TENTACLE_API UClass* ::Z_Construct_UClass_UTclRealtimeEvent(ETypeConstructPhase); \
+public: \
+	DECLARE_CLASS2(UTclRealtimeEvent, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclRealtimeEvent) \
+	DECLARE_SERIALIZER(UTclRealtimeEvent)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_15_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclRealtimeEvent(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclRealtimeEvent(UTclRealtimeEvent&&) = delete; \
+	UTclRealtimeEvent(const UTclRealtimeEvent&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclRealtimeEvent); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclRealtimeEvent); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclRealtimeEvent) \
+	NO_API virtual ~UTclRealtimeEvent();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_12_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_15_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_15_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclRealtimeEvent;
+
+// ********** End Class UTclRealtimeEvent **********************************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
