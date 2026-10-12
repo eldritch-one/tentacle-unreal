@@ -1,0 +1,180 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclCustomEventDefinition.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
+
+// Begin Cross Module References
+COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEventDefinition();
+TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEventDefinition_NoRegister();
+TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclCustomEventConditionsMode();
+UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+
+// Begin Class UTclCustomEventDefinition
+void UTclCustomEventDefinition::StaticRegisterNativesUTclCustomEventDefinition()
+{
+}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclCustomEventDefinition);
+UClass* Z_Construct_UClass_UTclCustomEventDefinition_NoRegister()
+{
+	return UTclCustomEventDefinition::StaticClass();
+}
+struct Z_Construct_UClass_UTclCustomEventDefinition_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Custom event definition (the full configuration with triggers). */" },
+		{ "DisplayName", "CustomEventDefinition" },
+		{ "IncludePath", "Sdk/TclCustomEventDefinition.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+		{ "ToolTip", "Custom event definition (the full configuration with triggers)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Id_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Name_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bEnabled_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Triggers_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ConditionsMode_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CreatedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UpdatedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserId_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ChatCommands_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Id;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Name;
+	static void NewProp_bEnabled_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bEnabled;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Triggers_ValueProp;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Triggers_Key_KeyProp;
+	static const UECodeGen_Private::FMapPropertyParams NewProp_Triggers;
+	static const UECodeGen_Private::FBytePropertyParams NewProp_ConditionsMode_Underlying;
+	static const UECodeGen_Private::FEnumPropertyParams NewProp_ConditionsMode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CreatedAt;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UpdatedAt;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UserId;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ChatCommands_Inner;
+	static const UECodeGen_Private::FArrayPropertyParams NewProp_ChatCommands;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclCustomEventDefinition>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Id = { "Id", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, Id), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Id_MetaData), NewProp_Id_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Name = { "Name", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, Name), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Name_MetaData), NewProp_Name_MetaData) };
+void Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bEnabled_SetBit(void* Obj)
+{
+	((UTclCustomEventDefinition*)Obj)->bEnabled = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bEnabled = { "bEnabled", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(UTclCustomEventDefinition), &Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bEnabled_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bEnabled_MetaData), NewProp_bEnabled_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers_ValueProp = { "Triggers", nullptr, (EPropertyFlags)0x0000000000000001, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 1, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers_Key_KeyProp = { "Triggers_Key", nullptr, (EPropertyFlags)0x0000000000000001, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FMapPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers = { "Triggers", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Map, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, Triggers), EMapPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Triggers_MetaData), NewProp_Triggers_MetaData) };
+const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode = { "ConditionsMode", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, ConditionsMode), Z_Construct_UEnum_Tentacle_ETclCustomEventConditionsMode, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ConditionsMode_MetaData), NewProp_ConditionsMode_MetaData) }; // 3830004459
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_CreatedAt = { "CreatedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, CreatedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CreatedAt_MetaData), NewProp_CreatedAt_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UpdatedAt = { "UpdatedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, UpdatedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UpdatedAt_MetaData), NewProp_UpdatedAt_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UserId = { "UserId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, UserId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserId_MetaData), NewProp_UserId_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands_Inner = { "ChatCommands", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands = { "ChatCommands", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclCustomEventDefinition, ChatCommands), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ChatCommands_MetaData), NewProp_ChatCommands_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclCustomEventDefinition_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Id,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Name,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bEnabled,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers_ValueProp,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers_Key_KeyProp,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode_Underlying,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_CreatedAt,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UpdatedAt,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UserId,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands_Inner,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_UTclCustomEventDefinition_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_UObject,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::ClassParams = {
+	&UTclCustomEventDefinition::StaticClass,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	Z_Construct_UClass_UTclCustomEventDefinition_Statics::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::PropPointers),
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclCustomEventDefinition_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_UTclCustomEventDefinition()
+{
+	if (!Z_Registration_Info_UClass_UTclCustomEventDefinition.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclCustomEventDefinition.OuterSingleton, Z_Construct_UClass_UTclCustomEventDefinition_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclCustomEventDefinition.OuterSingleton;
+}
+template<> TENTACLE_API UClass* StaticClass<UTclCustomEventDefinition>()
+{
+	return UTclCustomEventDefinition::StaticClass();
+}
+UTclCustomEventDefinition::UTclCustomEventDefinition(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR(UTclCustomEventDefinition);
+UTclCustomEventDefinition::~UTclCustomEventDefinition() {}
+// End Class UTclCustomEventDefinition
+
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclCustomEventDefinition, UTclCustomEventDefinition::StaticClass, TEXT("UTclCustomEventDefinition"), &Z_Registration_Info_UClass_UTclCustomEventDefinition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclCustomEventDefinition), 984980243U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_3918371973(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// End Registration
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

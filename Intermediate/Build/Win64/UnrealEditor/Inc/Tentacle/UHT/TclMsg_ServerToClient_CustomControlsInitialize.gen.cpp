@@ -1,0 +1,93 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclMsg_ServerToClient_CustomControlsInitialize.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclMsg_ServerToClient_CustomControlsInitialize() {}
+
+// Begin Cross Module References
+TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient();
+TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize();
+TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_NoRegister();
+UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+
+// Begin Class UTclMsg_ServerToClient_CustomControlsInitialize
+void UTclMsg_ServerToClient_CustomControlsInitialize::StaticRegisterNativesUTclMsg_ServerToClient_CustomControlsInitialize()
+{
+}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclMsg_ServerToClient_CustomControlsInitialize);
+UClass* Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_NoRegister()
+{
+	return UTclMsg_ServerToClient_CustomControlsInitialize::StaticClass();
+}
+struct Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "DisplayName", "Msg_ServerToClient_CustomControlsInitialize" },
+		{ "IncludePath", "Sdk/TclMsg_ServerToClient_CustomControlsInitialize.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ServerToClient_CustomControlsInitialize.h" },
+	};
+#endif // WITH_METADATA
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclMsg_ServerToClient_CustomControlsInitialize>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+UObject* (*const Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_UTclMsg_ServerToClient,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::ClassParams = {
+	&UTclMsg_ServerToClient_CustomControlsInitialize::StaticClass,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	nullptr,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	0,
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize()
+{
+	if (!Z_Registration_Info_UClass_UTclMsg_ServerToClient_CustomControlsInitialize.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclMsg_ServerToClient_CustomControlsInitialize.OuterSingleton, Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclMsg_ServerToClient_CustomControlsInitialize.OuterSingleton;
+}
+template<> TENTACLE_API UClass* StaticClass<UTclMsg_ServerToClient_CustomControlsInitialize>()
+{
+	return UTclMsg_ServerToClient_CustomControlsInitialize::StaticClass();
+}
+UTclMsg_ServerToClient_CustomControlsInitialize::UTclMsg_ServerToClient_CustomControlsInitialize(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR(UTclMsg_ServerToClient_CustomControlsInitialize);
+UTclMsg_ServerToClient_CustomControlsInitialize::~UTclMsg_ServerToClient_CustomControlsInitialize() {}
+// End Class UTclMsg_ServerToClient_CustomControlsInitialize
+
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_CustomControlsInitialize_h_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclMsg_ServerToClient_CustomControlsInitialize, UTclMsg_ServerToClient_CustomControlsInitialize::StaticClass, TEXT("UTclMsg_ServerToClient_CustomControlsInitialize"), &Z_Registration_Info_UClass_UTclMsg_ServerToClient_CustomControlsInitialize, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ServerToClient_CustomControlsInitialize), 3284619462U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_CustomControlsInitialize_h_1837178788(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_CustomControlsInitialize_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_CustomControlsInitialize_h_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// End Registration
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

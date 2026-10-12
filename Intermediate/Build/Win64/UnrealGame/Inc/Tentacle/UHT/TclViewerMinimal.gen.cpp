@@ -1,0 +1,136 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclViewerMinimal.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclViewerMinimal() {}
+
+// Begin Cross Module References
+COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewerKick_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewerMinimal();
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewerMinimal_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewerTwitch_NoRegister();
+UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+
+// Begin Class UTclViewerMinimal
+void UTclViewerMinimal::StaticRegisterNativesUTclViewerMinimal()
+{
+}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclViewerMinimal);
+UClass* Z_Construct_UClass_UTclViewerMinimal_NoRegister()
+{
+	return UTclViewerMinimal::StaticClass();
+}
+struct Z_Construct_UClass_UTclViewerMinimal_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Minimal viewer data (basic fields + platform profiles). */" },
+		{ "DisplayName", "ViewerMinimal" },
+		{ "IncludePath", "Sdk/TclViewerMinimal.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+		{ "ToolTip", "Minimal viewer data (basic fields + platform profiles)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CreatedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Id_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Kick_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Twitch_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UpdatedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CreatedAt;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Id;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Kick;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Twitch;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UpdatedAt;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclViewerMinimal>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_CreatedAt = { "CreatedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, CreatedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CreatedAt_MetaData), NewProp_CreatedAt_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Id = { "Id", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Id), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Id_MetaData), NewProp_Id_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Kick = { "Kick", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Kick), Z_Construct_UClass_UTclViewerKick_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Kick_MetaData), NewProp_Kick_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Twitch = { "Twitch", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Twitch), Z_Construct_UClass_UTclViewerTwitch_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Twitch_MetaData), NewProp_Twitch_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_UpdatedAt = { "UpdatedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, UpdatedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UpdatedAt_MetaData), NewProp_UpdatedAt_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclViewerMinimal_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_CreatedAt,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Id,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Kick,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_Twitch,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerMinimal_Statics::NewProp_UpdatedAt,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerMinimal_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_UTclViewerMinimal_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_UObject,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerMinimal_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclViewerMinimal_Statics::ClassParams = {
+	&UTclViewerMinimal::StaticClass,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	Z_Construct_UClass_UTclViewerMinimal_Statics::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerMinimal_Statics::PropPointers),
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerMinimal_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclViewerMinimal_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_UTclViewerMinimal()
+{
+	if (!Z_Registration_Info_UClass_UTclViewerMinimal.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclViewerMinimal.OuterSingleton, Z_Construct_UClass_UTclViewerMinimal_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclViewerMinimal.OuterSingleton;
+}
+template<> TENTACLE_API UClass* StaticClass<UTclViewerMinimal>()
+{
+	return UTclViewerMinimal::StaticClass();
+}
+UTclViewerMinimal::UTclViewerMinimal(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR(UTclViewerMinimal);
+UTclViewerMinimal::~UTclViewerMinimal() {}
+// End Class UTclViewerMinimal
+
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclViewerMinimal, UTclViewerMinimal::StaticClass, TEXT("UTclViewerMinimal"), &Z_Registration_Info_UClass_UTclViewerMinimal, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerMinimal), 1679828557U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h_384033389(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// End Registration
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
