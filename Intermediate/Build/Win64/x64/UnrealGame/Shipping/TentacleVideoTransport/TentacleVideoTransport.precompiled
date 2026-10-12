@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"Module.TentacleVideoTransport.cpp.obj",
+		"SpoutContext.cpp.obj",
+		"SpoutReceiver.cpp.obj",
+		"SpoutSender.cpp.obj",
+		"TentacleSpoutReceiverComponent.cpp.obj",
+		"TentacleSpoutSenderComponent.cpp.obj",
+		"TentacleVideoTransport.cpp.obj"
+	]
+}
