@@ -1,0 +1,195 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Kick_ChannelSubscriptionNew() {}
+// Cross Module References
+	TENTACLE_API UClass* Z_Construct_UClass_UTclKickUser_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_Base();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_NoRegister();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	DEFINE_FUNCTION(UTclStreamEvent_Kick_ChannelSubscriptionNew::execGetAnywhereEvent)
+	{
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTclStreamEvent_Anywhere_Subscription**)Z_Param__Result=P_THIS->GetAnywhereEvent();
+		P_NATIVE_END;
+	}
+	void UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticRegisterNativesUTclStreamEvent_Kick_ChannelSubscriptionNew()
+	{
+		UClass* Class = UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticClass();
+		static const FNameNativePtrPair Funcs[] = {
+			{ "GetAnywhereEvent", &UTclStreamEvent_Kick_ChannelSubscriptionNew::execGetAnywhereEvent },
+		};
+		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
+	}
+	struct Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics
+	{
+		struct TclStreamEvent_Kick_ChannelSubscriptionNew_eventGetAnywhereEvent_Parms
+		{
+			UTclStreamEvent_Anywhere_Subscription* ReturnValue;
+		};
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclStreamEvent_Kick_ChannelSubscriptionNew_eventGetAnywhereEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Builds the cross-platform Anywhere view of this event from the retained Data payload. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+		{ "ToolTip", "Builds the cross-platform Anywhere view of this event from the retained Data payload." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew, nullptr, "GetAnywhereEvent", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::TclStreamEvent_Kick_ChannelSubscriptionNew_eventGetAnywhereEvent_Parms), Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamEvent_Kick_ChannelSubscriptionNew);
+	UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_NoRegister()
+	{
+		return UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+		static const FClassFunctionLinkInfo FuncInfo[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Broadcaster_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Broadcaster;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Subscriber_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Subscriber;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Duration_MetaData[];
+#endif
+		static const UECodeGen_Private::FIntPropertyParams NewProp_Duration;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ExpiresAt_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_ExpiresAt;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UTclStreamEvent_Kick_Base,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+	const FClassFunctionLinkInfo Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::FuncInfo[] = {
+		{ &Z_Construct_UFunction_UTclStreamEvent_Kick_ChannelSubscriptionNew_GetAnywhereEvent, "GetAnywhereEvent" }, // 3338834912
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Kick channel subscription new event. */" },
+		{ "DisplayName", "StreamEvent_Kick_ChannelSubscriptionNew" },
+		{ "IncludePath", "Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+		{ "ToolTip", "Kick channel subscription new event." },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Broadcaster_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Broadcaster = { "Broadcaster", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Kick_ChannelSubscriptionNew, Broadcaster), Z_Construct_UClass_UTclKickUser_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Broadcaster_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Broadcaster_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Subscriber_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Subscriber = { "Subscriber", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Kick_ChannelSubscriptionNew, Subscriber), Z_Construct_UClass_UTclKickUser_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Subscriber_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Subscriber_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Duration_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+	};
+#endif
+	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Duration = { "Duration", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Kick_ChannelSubscriptionNew, Duration), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Duration_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Duration_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_ExpiresAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_ExpiresAt = { "ExpiresAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Kick_ChannelSubscriptionNew, ExpiresAt), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_ExpiresAt_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_ExpiresAt_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Broadcaster,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Subscriber,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_Duration,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::NewProp_ExpiresAt,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamEvent_Kick_ChannelSubscriptionNew>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::ClassParams = {
+		&UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		FuncInfo,
+		Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		UE_ARRAY_COUNT(FuncInfo),
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew()
+	{
+		if (!Z_Registration_Info_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew.OuterSingleton, Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclStreamEvent_Kick_ChannelSubscriptionNew>()
+	{
+		return UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticClass();
+	}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Kick_ChannelSubscriptionNew);
+	UTclStreamEvent_Kick_ChannelSubscriptionNew::~UTclStreamEvent_Kick_ChannelSubscriptionNew() {}
+	struct Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Kick_ChannelSubscriptionNew_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Kick_ChannelSubscriptionNew_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew, UTclStreamEvent_Kick_ChannelSubscriptionNew::StaticClass, TEXT("UTclStreamEvent_Kick_ChannelSubscriptionNew"), &Z_Registration_Info_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Kick_ChannelSubscriptionNew), 1047671734U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Kick_ChannelSubscriptionNew_h_1200909418(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Kick_ChannelSubscriptionNew_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Kick_ChannelSubscriptionNew_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

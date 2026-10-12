@@ -1,0 +1,31 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclViewerPropertyType.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclViewerPropertyType_generated_h
+#error "TclViewerPropertyType.generated.h already included, missing '#pragma once' in TclViewerPropertyType.h"
+#endif
+#define TENTACLE_TclViewerPropertyType_generated_h
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h
+
+
+#define FOREACH_ENUM_ETCLVIEWERPROPERTYTYPE(op) \
+	op(ETclViewerPropertyType::String) \
+	op(ETclViewerPropertyType::Bool) \
+	op(ETclViewerPropertyType::Float) \
+	op(ETclViewerPropertyType::Int) 
+
+enum class ETclViewerPropertyType : uint8;
+template<> struct TIsUEnumClass<ETclViewerPropertyType> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclViewerPropertyType>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

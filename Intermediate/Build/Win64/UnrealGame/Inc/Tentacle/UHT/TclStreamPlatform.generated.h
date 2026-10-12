@@ -1,0 +1,29 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclStreamPlatform.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclStreamPlatform_generated_h
+#error "TclStreamPlatform.generated.h already included, missing '#pragma once' in TclStreamPlatform.h"
+#endif
+#define TENTACLE_TclStreamPlatform_generated_h
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h
+
+
+#define FOREACH_ENUM_ETCLSTREAMPLATFORM(op) \
+	op(ETclStreamPlatform::Twitch) \
+	op(ETclStreamPlatform::Kick) 
+
+enum class ETclStreamPlatform : uint8;
+template<> struct TIsUEnumClass<ETclStreamPlatform> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclStreamPlatform>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

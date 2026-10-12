@@ -1,0 +1,251 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclStreamEvent_Twitch_Subscription.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_Subscription() {}
+// Cross Module References
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Base();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_NoRegister();
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchSubscriptionTier();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	DEFINE_FUNCTION(UTclStreamEvent_Twitch_Subscription::execGetAnywhereEvent)
+	{
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTclStreamEvent_Anywhere_Subscription**)Z_Param__Result=P_THIS->GetAnywhereEvent();
+		P_NATIVE_END;
+	}
+	void UTclStreamEvent_Twitch_Subscription::StaticRegisterNativesUTclStreamEvent_Twitch_Subscription()
+	{
+		UClass* Class = UTclStreamEvent_Twitch_Subscription::StaticClass();
+		static const FNameNativePtrPair Funcs[] = {
+			{ "GetAnywhereEvent", &UTclStreamEvent_Twitch_Subscription::execGetAnywhereEvent },
+		};
+		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
+	}
+	struct Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics
+	{
+		struct TclStreamEvent_Twitch_Subscription_eventGetAnywhereEvent_Parms
+		{
+			UTclStreamEvent_Anywhere_Subscription* ReturnValue;
+		};
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclStreamEvent_Twitch_Subscription_eventGetAnywhereEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Builds the cross-platform Anywhere view of this event from the retained Data payload. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+		{ "ToolTip", "Builds the cross-platform Anywhere view of this event from the retained Data payload." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription, nullptr, "GetAnywhereEvent", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::TclStreamEvent_Twitch_Subscription_eventGetAnywhereEvent_Parms), Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamEvent_Twitch_Subscription);
+	UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_NoRegister()
+	{
+		return UTclStreamEvent_Twitch_Subscription::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+		static const FClassFunctionLinkInfo FuncInfo[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_UserId_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_UserId;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_UserLogin_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_UserLogin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_UserName_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_UserName;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserId_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserId;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserLogin_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserLogin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserName_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserName;
+		static const UECodeGen_Private::FBytePropertyParams NewProp_Tier_Underlying;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Tier_MetaData[];
+#endif
+		static const UECodeGen_Private::FEnumPropertyParams NewProp_Tier;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_bIsGift_MetaData[];
+#endif
+		static void NewProp_bIsGift_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_bIsGift;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UTclStreamEvent_Twitch_Base,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+	const FClassFunctionLinkInfo Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::FuncInfo[] = {
+		{ &Z_Construct_UFunction_UTclStreamEvent_Twitch_Subscription_GetAnywhereEvent, "GetAnywhereEvent" }, // 4048186335
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Twitch subscription event. */" },
+		{ "DisplayName", "StreamEvent_Twitch_Subscription" },
+		{ "IncludePath", "Sdk/TclStreamEvent_Twitch_Subscription.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+		{ "ToolTip", "Twitch subscription event." },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserId_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserId = { "UserId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, UserId), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserId_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserId_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserLogin_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserLogin = { "UserLogin", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, UserLogin), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserLogin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserLogin_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserName_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserName = { "UserName", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, UserName), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserName_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserName_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserId_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserId = { "BroadcasterUserId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, BroadcasterUserId), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserId_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserId_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserLogin_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserLogin = { "BroadcasterUserLogin", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, BroadcasterUserLogin), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserLogin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserLogin_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserName_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserName = { "BroadcasterUserName", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, BroadcasterUserName), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserName_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserName_MetaData)) };
+	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier = { "Tier", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_Subscription, Tier), Z_Construct_UEnum_Tentacle_ETclTwitchSubscriptionTier, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier_MetaData)) }; // 1233940168
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_Subscription.h" },
+	};
+#endif
+	void Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift_SetBit(void* Obj)
+	{
+		((UTclStreamEvent_Twitch_Subscription*)Obj)->bIsGift = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift = { "bIsGift", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(UTclStreamEvent_Twitch_Subscription), &Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift_SetBit, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserId,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserLogin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_UserName,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserId,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserLogin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_BroadcasterUserName,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier_Underlying,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_Tier,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::NewProp_bIsGift,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamEvent_Twitch_Subscription>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::ClassParams = {
+		&UTclStreamEvent_Twitch_Subscription::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		FuncInfo,
+		Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		UE_ARRAY_COUNT(FuncInfo),
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription()
+	{
+		if (!Z_Registration_Info_UClass_UTclStreamEvent_Twitch_Subscription.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamEvent_Twitch_Subscription.OuterSingleton, Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclStreamEvent_Twitch_Subscription.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclStreamEvent_Twitch_Subscription>()
+	{
+		return UTclStreamEvent_Twitch_Subscription::StaticClass();
+	}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Twitch_Subscription);
+	UTclStreamEvent_Twitch_Subscription::~UTclStreamEvent_Twitch_Subscription() {}
+	struct Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_Subscription_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_Subscription_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription, UTclStreamEvent_Twitch_Subscription::StaticClass, TEXT("UTclStreamEvent_Twitch_Subscription"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_Subscription, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_Subscription), 1460522189U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_Subscription_h_2296952892(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_Subscription_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_Subscription_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

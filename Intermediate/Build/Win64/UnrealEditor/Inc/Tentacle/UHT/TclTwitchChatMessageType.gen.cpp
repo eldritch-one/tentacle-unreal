@@ -1,0 +1,102 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Sdk/TclTwitchChatMessageType.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclTwitchChatMessageType() {}
+// Cross Module References
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	static FEnumRegistrationInfo Z_Registration_Info_UEnum_ETclTwitchChatMessageType;
+	static UEnum* ETclTwitchChatMessageType_StaticEnum()
+	{
+		if (!Z_Registration_Info_UEnum_ETclTwitchChatMessageType.OuterSingleton)
+		{
+			Z_Registration_Info_UEnum_ETclTwitchChatMessageType.OuterSingleton = GetStaticEnum(Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType, Z_Construct_UPackage__Script_Tentacle(), TEXT("ETclTwitchChatMessageType"));
+		}
+		return Z_Registration_Info_UEnum_ETclTwitchChatMessageType.OuterSingleton;
+	}
+	template<> TENTACLE_API UEnum* StaticEnum<ETclTwitchChatMessageType>()
+	{
+		return ETclTwitchChatMessageType_StaticEnum();
+	}
+	struct Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics
+	{
+		static const UECodeGen_Private::FEnumeratorParam Enumerators[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Enum_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FEnumParams EnumParams;
+	};
+	const UECodeGen_Private::FEnumeratorParam Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enumerators[] = {
+		{ "ETclTwitchChatMessageType::Text", (int64)ETclTwitchChatMessageType::Text },
+		{ "ETclTwitchChatMessageType::ChannelPointsHighlighted", (int64)ETclTwitchChatMessageType::ChannelPointsHighlighted },
+		{ "ETclTwitchChatMessageType::ChannelPointsSubOnly", (int64)ETclTwitchChatMessageType::ChannelPointsSubOnly },
+		{ "ETclTwitchChatMessageType::UserIntro", (int64)ETclTwitchChatMessageType::UserIntro },
+		{ "ETclTwitchChatMessageType::PowerUpsMessageEffect", (int64)ETclTwitchChatMessageType::PowerUpsMessageEffect },
+		{ "ETclTwitchChatMessageType::PowerUpsGigantifiedEmote", (int64)ETclTwitchChatMessageType::PowerUpsGigantifiedEmote },
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enum_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "ChannelPointsHighlighted.Comment", "/** \"channel_points_highlighted\" */" },
+		{ "ChannelPointsHighlighted.Name", "ETclTwitchChatMessageType::ChannelPointsHighlighted" },
+		{ "ChannelPointsHighlighted.ToolTip", "\"channel_points_highlighted\"" },
+		{ "ChannelPointsSubOnly.Comment", "/** \"channel_points_sub_only\" */" },
+		{ "ChannelPointsSubOnly.Name", "ETclTwitchChatMessageType::ChannelPointsSubOnly" },
+		{ "ChannelPointsSubOnly.ToolTip", "\"channel_points_sub_only\"" },
+		{ "Comment", "/** Twitch chat message kind discriminant (controls UI affordances). */" },
+		{ "DisplayName", "TwitchChatMessageType" },
+		{ "ModuleRelativePath", "Public/Sdk/TclTwitchChatMessageType.h" },
+		{ "PowerUpsGigantifiedEmote.Comment", "/** \"power_ups_gigantified_emote\" */" },
+		{ "PowerUpsGigantifiedEmote.Name", "ETclTwitchChatMessageType::PowerUpsGigantifiedEmote" },
+		{ "PowerUpsGigantifiedEmote.ToolTip", "\"power_ups_gigantified_emote\"" },
+		{ "PowerUpsMessageEffect.Comment", "/** \"power_ups_message_effect\" */" },
+		{ "PowerUpsMessageEffect.Name", "ETclTwitchChatMessageType::PowerUpsMessageEffect" },
+		{ "PowerUpsMessageEffect.ToolTip", "\"power_ups_message_effect\"" },
+		{ "Text.Comment", "/** \"text\" */" },
+		{ "Text.Name", "ETclTwitchChatMessageType::Text" },
+		{ "Text.ToolTip", "\"text\"" },
+		{ "ToolTip", "Twitch chat message kind discriminant (controls UI affordances)." },
+		{ "UserIntro.Comment", "/** \"user_intro\" */" },
+		{ "UserIntro.Name", "ETclTwitchChatMessageType::UserIntro" },
+		{ "UserIntro.ToolTip", "\"user_intro\"" },
+	};
+#endif
+	const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::EnumParams = {
+		(UObject*(*)())Z_Construct_UPackage__Script_Tentacle,
+		nullptr,
+		"ETclTwitchChatMessageType",
+		"ETclTwitchChatMessageType",
+		Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enumerators,
+		UE_ARRAY_COUNT(Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enumerators),
+		RF_Public|RF_Transient|RF_MarkAsNative,
+		EEnumFlags::None,
+		(uint8)UEnum::ECppForm::EnumClass,
+		METADATA_PARAMS(Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enum_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::Enum_MetaDataParams))
+	};
+	UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType()
+	{
+		if (!Z_Registration_Info_UEnum_ETclTwitchChatMessageType.InnerSingleton)
+		{
+			UECodeGen_Private::ConstructUEnum(Z_Registration_Info_UEnum_ETclTwitchChatMessageType.InnerSingleton, Z_Construct_UEnum_Tentacle_ETclTwitchChatMessageType_Statics::EnumParams);
+		}
+		return Z_Registration_Info_UEnum_ETclTwitchChatMessageType.InnerSingleton;
+	}
+	struct Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageType_h_Statics
+	{
+		static const FEnumRegisterCompiledInInfo EnumInfo[];
+	};
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageType_h_Statics::EnumInfo[] = {
+		{ ETclTwitchChatMessageType_StaticEnum, TEXT("ETclTwitchChatMessageType"), &Z_Registration_Info_UEnum_ETclTwitchChatMessageType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3017249741U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageType_h_4186128322(TEXT("/Script/Tentacle"),
+		nullptr, 0,
+		nullptr, 0,
+		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageType_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageType_h_Statics::EnumInfo));
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

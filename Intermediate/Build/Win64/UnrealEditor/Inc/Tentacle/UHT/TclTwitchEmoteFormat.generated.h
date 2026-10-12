@@ -1,0 +1,29 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclTwitchEmoteFormat.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclTwitchEmoteFormat_generated_h
+#error "TclTwitchEmoteFormat.generated.h already included, missing '#pragma once' in TclTwitchEmoteFormat.h"
+#endif
+#define TENTACLE_TclTwitchEmoteFormat_generated_h
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchEmoteFormat_h
+
+
+#define FOREACH_ENUM_ETCLTWITCHEMOTEFORMAT(op) \
+	op(ETclTwitchEmoteFormat::Static) \
+	op(ETclTwitchEmoteFormat::Animated) 
+
+enum class ETclTwitchEmoteFormat : uint8;
+template<> struct TIsUEnumClass<ETclTwitchEmoteFormat> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclTwitchEmoteFormat>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

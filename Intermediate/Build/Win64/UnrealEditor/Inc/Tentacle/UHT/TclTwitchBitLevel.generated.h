@@ -1,0 +1,40 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Enums/TclTwitchBitLevel.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclTwitchBitLevel_generated_h
+#error "TclTwitchBitLevel.generated.h already included, missing '#pragma once' in TclTwitchBitLevel.h"
+#endif
+#define TENTACLE_TclTwitchBitLevel_generated_h
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclTwitchBitLevel_h_24_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FTclTwitchBitLevel_Statics; \
+	static class UScriptStruct* StaticStruct(); \
+	typedef FTableRowBase Super;
+
+
+template<> TENTACLE_API UScriptStruct* StaticStruct<struct FTclTwitchBitLevel>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclTwitchBitLevel_h
+
+
+#define FOREACH_ENUM_ETCLTWITCHBITLEVELTYPE(op) \
+	op(ETclTwitchBitLevelType::One) \
+	op(ETclTwitchBitLevelType::OneHundred) \
+	op(ETclTwitchBitLevelType::OneThousand) \
+	op(ETclTwitchBitLevelType::FiveThousand) \
+	op(ETclTwitchBitLevelType::TenThousand) 
+
+enum class ETclTwitchBitLevelType : uint8;
+template<> struct TIsUEnumClass<ETclTwitchBitLevelType> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclTwitchBitLevelType>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
