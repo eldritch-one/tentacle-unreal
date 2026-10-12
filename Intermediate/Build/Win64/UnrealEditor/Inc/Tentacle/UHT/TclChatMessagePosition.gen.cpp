@@ -1,0 +1,119 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclChatMessagePosition.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclChatMessagePosition() {}
+// Cross Module References
+	COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclChatMessagePosition();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclChatMessagePosition_NoRegister();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	void UTclChatMessagePosition::StaticRegisterNativesUTclChatMessagePosition()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclChatMessagePosition);
+	UClass* Z_Construct_UClass_UTclChatMessagePosition_NoRegister()
+	{
+		return UTclChatMessagePosition::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclChatMessagePosition_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Start_MetaData[];
+#endif
+		static const UECodeGen_Private::FIntPropertyParams NewProp_Start;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_End_MetaData[];
+#endif
+		static const UECodeGen_Private::FIntPropertyParams NewProp_End;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclChatMessagePosition_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UObject,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclChatMessagePosition_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Position range within a chat message (for emotes/emojis). */" },
+		{ "DisplayName", "ChatMessagePosition" },
+		{ "IncludePath", "Sdk/TclChatMessagePosition.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclChatMessagePosition.h" },
+		{ "ToolTip", "Position range within a chat message (for emotes/emojis)." },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_Start_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclChatMessagePosition.h" },
+	};
+#endif
+	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_Start = { "Start", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclChatMessagePosition, Start), METADATA_PARAMS(Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_Start_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_Start_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_End_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclChatMessagePosition.h" },
+	};
+#endif
+	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_End = { "End", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclChatMessagePosition, End), METADATA_PARAMS(Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_End_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_End_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclChatMessagePosition_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_Start,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclChatMessagePosition_Statics::NewProp_End,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclChatMessagePosition_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclChatMessagePosition>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclChatMessagePosition_Statics::ClassParams = {
+		&UTclChatMessagePosition::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclChatMessagePosition_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclChatMessagePosition_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclChatMessagePosition_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclChatMessagePosition_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclChatMessagePosition()
+	{
+		if (!Z_Registration_Info_UClass_UTclChatMessagePosition.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclChatMessagePosition.OuterSingleton, Z_Construct_UClass_UTclChatMessagePosition_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclChatMessagePosition.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclChatMessagePosition>()
+	{
+		return UTclChatMessagePosition::StaticClass();
+	}
+	UTclChatMessagePosition::UTclChatMessagePosition(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclChatMessagePosition);
+	UTclChatMessagePosition::~UTclChatMessagePosition() {}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessagePosition_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessagePosition_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclChatMessagePosition, UTclChatMessagePosition::StaticClass, TEXT("UTclChatMessagePosition"), &Z_Registration_Info_UClass_UTclChatMessagePosition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessagePosition), 4285165720U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessagePosition_h_1920665502(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessagePosition_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessagePosition_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

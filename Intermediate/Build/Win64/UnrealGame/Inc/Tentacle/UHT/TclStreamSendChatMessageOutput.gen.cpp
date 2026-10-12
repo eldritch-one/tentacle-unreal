@@ -1,0 +1,114 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclStreamSendChatMessageOutput.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclStreamSendChatMessageOutput() {}
+// Cross Module References
+	COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamSendChatMessageOutput();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamSendChatMessageOutput_NoRegister();
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclStreamPlatform();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	void UTclStreamSendChatMessageOutput::StaticRegisterNativesUTclStreamSendChatMessageOutput()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamSendChatMessageOutput);
+	UClass* Z_Construct_UClass_UTclStreamSendChatMessageOutput_NoRegister()
+	{
+		return UTclStreamSendChatMessageOutput::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FBytePropertyParams NewProp_SentTo_Inner_Underlying;
+		static const UECodeGen_Private::FEnumPropertyParams NewProp_SentTo_Inner;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_SentTo_MetaData[];
+#endif
+		static const UECodeGen_Private::FArrayPropertyParams NewProp_SentTo;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UObject,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Result of sending a chat message: the platforms the message reached. */" },
+		{ "DisplayName", "StreamSendChatMessageOutput" },
+		{ "IncludePath", "Sdk/TclStreamSendChatMessageOutput.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamSendChatMessageOutput.h" },
+		{ "ToolTip", "Result of sending a chat message: the platforms the message reached." },
+	};
+#endif
+	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_Inner = { "SentTo", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamSendChatMessageOutput.h" },
+	};
+#endif
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo = { "SentTo", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamSendChatMessageOutput, SentTo), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_MetaData)) }; // 2249568314
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_Inner_Underlying,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo_Inner,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::NewProp_SentTo,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamSendChatMessageOutput>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::ClassParams = {
+		&UTclStreamSendChatMessageOutput::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclStreamSendChatMessageOutput()
+	{
+		if (!Z_Registration_Info_UClass_UTclStreamSendChatMessageOutput.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamSendChatMessageOutput.OuterSingleton, Z_Construct_UClass_UTclStreamSendChatMessageOutput_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclStreamSendChatMessageOutput.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclStreamSendChatMessageOutput>()
+	{
+		return UTclStreamSendChatMessageOutput::StaticClass();
+	}
+	UTclStreamSendChatMessageOutput::UTclStreamSendChatMessageOutput(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamSendChatMessageOutput);
+	UTclStreamSendChatMessageOutput::~UTclStreamSendChatMessageOutput() {}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamSendChatMessageOutput_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamSendChatMessageOutput_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamSendChatMessageOutput, UTclStreamSendChatMessageOutput::StaticClass, TEXT("UTclStreamSendChatMessageOutput"), &Z_Registration_Info_UClass_UTclStreamSendChatMessageOutput, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamSendChatMessageOutput), 3803025139U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamSendChatMessageOutput_h_4143994562(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamSendChatMessageOutput_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamSendChatMessageOutput_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

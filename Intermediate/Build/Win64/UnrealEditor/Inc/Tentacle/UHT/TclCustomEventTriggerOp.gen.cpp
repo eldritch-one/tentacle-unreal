@@ -1,0 +1,116 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclCustomEventTriggerOp.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclCustomEventTriggerOp() {}
+// Cross Module References
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	static FEnumRegistrationInfo Z_Registration_Info_UEnum_ETclCustomEventTriggerOp;
+	static UEnum* ETclCustomEventTriggerOp_StaticEnum()
+	{
+		if (!Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.OuterSingleton)
+		{
+			Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.OuterSingleton = GetStaticEnum(Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp, (UObject*)Z_Construct_UPackage__Script_Tentacle(), TEXT("ETclCustomEventTriggerOp"));
+		}
+		return Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.OuterSingleton;
+	}
+	template<> TENTACLE_API UEnum* StaticEnum<ETclCustomEventTriggerOp>()
+	{
+		return ETclCustomEventTriggerOp_StaticEnum();
+	}
+	struct Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics
+	{
+		static const UECodeGen_Private::FEnumeratorParam Enumerators[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Enum_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FEnumParams EnumParams;
+	};
+	const UECodeGen_Private::FEnumeratorParam Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enumerators[] = {
+		{ "ETclCustomEventTriggerOp::IsTrue", (int64)ETclCustomEventTriggerOp::IsTrue },
+		{ "ETclCustomEventTriggerOp::IsFalse", (int64)ETclCustomEventTriggerOp::IsFalse },
+		{ "ETclCustomEventTriggerOp::Equal", (int64)ETclCustomEventTriggerOp::Equal },
+		{ "ETclCustomEventTriggerOp::NotEqual", (int64)ETclCustomEventTriggerOp::NotEqual },
+		{ "ETclCustomEventTriggerOp::Contains", (int64)ETclCustomEventTriggerOp::Contains },
+		{ "ETclCustomEventTriggerOp::StartsWith", (int64)ETclCustomEventTriggerOp::StartsWith },
+		{ "ETclCustomEventTriggerOp::EndsWith", (int64)ETclCustomEventTriggerOp::EndsWith },
+		{ "ETclCustomEventTriggerOp::GreaterThan", (int64)ETclCustomEventTriggerOp::GreaterThan },
+		{ "ETclCustomEventTriggerOp::LessThan", (int64)ETclCustomEventTriggerOp::LessThan },
+		{ "ETclCustomEventTriggerOp::GreaterThanOrEqual", (int64)ETclCustomEventTriggerOp::GreaterThanOrEqual },
+		{ "ETclCustomEventTriggerOp::LessThanOrEqual", (int64)ETclCustomEventTriggerOp::LessThanOrEqual },
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enum_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Custom event trigger operator (union of all operator types). */" },
+		{ "Contains.Comment", "/** \"contains\" */" },
+		{ "Contains.Name", "ETclCustomEventTriggerOp::Contains" },
+		{ "Contains.ToolTip", "\"contains\"" },
+		{ "DisplayName", "CustomEventTriggerOp" },
+		{ "EndsWith.Comment", "/** \"endsWith\" */" },
+		{ "EndsWith.Name", "ETclCustomEventTriggerOp::EndsWith" },
+		{ "EndsWith.ToolTip", "\"endsWith\"" },
+		{ "Equal.Comment", "/** \"=\" */" },
+		{ "Equal.Name", "ETclCustomEventTriggerOp::Equal" },
+		{ "GreaterThan.Comment", "/** \">\" */" },
+		{ "GreaterThan.Name", "ETclCustomEventTriggerOp::GreaterThan" },
+		{ "GreaterThanOrEqual.Comment", "/** \">=\" */" },
+		{ "GreaterThanOrEqual.Name", "ETclCustomEventTriggerOp::GreaterThanOrEqual" },
+		{ "IsFalse.Comment", "/** \"false\" */" },
+		{ "IsFalse.Name", "ETclCustomEventTriggerOp::IsFalse" },
+		{ "IsFalse.ToolTip", "\"false\"" },
+		{ "IsTrue.Comment", "/** \"true\" */" },
+		{ "IsTrue.Name", "ETclCustomEventTriggerOp::IsTrue" },
+		{ "IsTrue.ToolTip", "\"true\"" },
+		{ "LessThan.Comment", "/** \"<\" */" },
+		{ "LessThan.Name", "ETclCustomEventTriggerOp::LessThan" },
+		{ "LessThanOrEqual.Comment", "/** \"<=\" */" },
+		{ "LessThanOrEqual.Name", "ETclCustomEventTriggerOp::LessThanOrEqual" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventTriggerOp.h" },
+		{ "NotEqual.Comment", "/** \"!=\" */" },
+		{ "NotEqual.Name", "ETclCustomEventTriggerOp::NotEqual" },
+		{ "StartsWith.Comment", "/** \"startsWith\" */" },
+		{ "StartsWith.Name", "ETclCustomEventTriggerOp::StartsWith" },
+		{ "StartsWith.ToolTip", "\"startsWith\"" },
+		{ "ToolTip", "Custom event trigger operator (union of all operator types)." },
+	};
+#endif
+	const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::EnumParams = {
+		(UObject*(*)())Z_Construct_UPackage__Script_Tentacle,
+		nullptr,
+		"ETclCustomEventTriggerOp",
+		"ETclCustomEventTriggerOp",
+		Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enumerators,
+		UE_ARRAY_COUNT(Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enumerators),
+		RF_Public|RF_Transient|RF_MarkAsNative,
+		EEnumFlags::None,
+		(uint8)UEnum::ECppForm::EnumClass,
+		METADATA_PARAMS(Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enum_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::Enum_MetaDataParams))
+	};
+	UEnum* Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp()
+	{
+		if (!Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.InnerSingleton)
+		{
+			UECodeGen_Private::ConstructUEnum(Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.InnerSingleton, Z_Construct_UEnum_Tentacle_ETclCustomEventTriggerOp_Statics::EnumParams);
+		}
+		return Z_Registration_Info_UEnum_ETclCustomEventTriggerOp.InnerSingleton;
+	}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTriggerOp_h_Statics
+	{
+		static const FEnumRegisterCompiledInInfo EnumInfo[];
+	};
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTriggerOp_h_Statics::EnumInfo[] = {
+		{ ETclCustomEventTriggerOp_StaticEnum, TEXT("ETclCustomEventTriggerOp"), &Z_Registration_Info_UEnum_ETclCustomEventTriggerOp, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 809503508U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTriggerOp_h_3523497309(TEXT("/Script/Tentacle"),
+		nullptr, 0,
+		nullptr, 0,
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTriggerOp_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTriggerOp_h_Statics::EnumInfo));
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

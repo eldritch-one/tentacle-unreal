@@ -1,0 +1,119 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclCustomEventTrigger_Kick_Event.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclCustomEventTrigger_Kick_Event() {}
+// Cross Module References
+	TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEventTriggerBase();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	void UTclCustomEventTrigger_Kick_Event::StaticRegisterNativesUTclCustomEventTrigger_Kick_Event()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclCustomEventTrigger_Kick_Event);
+	UClass* Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_NoRegister()
+	{
+		return UTclCustomEventTrigger_Kick_Event::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Platform_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_Platform;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UTclCustomEventTriggerBase,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Kick event trigger (non-chat events). */" },
+		{ "DisplayName", "CustomEventTrigger_Kick_Event" },
+		{ "IncludePath", "Sdk/TclCustomEventTrigger_Kick_Event.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventTrigger_Kick_Event.h" },
+		{ "ToolTip", "Kick event trigger (non-chat events)." },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Platform_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventTrigger_Kick_Event.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclCustomEventTrigger_Kick_Event, Platform), METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Platform_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Platform_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Event_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventTrigger_Kick_Event.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclCustomEventTrigger_Kick_Event, Event), METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Platform,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::NewProp_Event,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclCustomEventTrigger_Kick_Event>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::ClassParams = {
+		&UTclCustomEventTrigger_Kick_Event::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event()
+	{
+		if (!Z_Registration_Info_UClass_UTclCustomEventTrigger_Kick_Event.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclCustomEventTrigger_Kick_Event.OuterSingleton, Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclCustomEventTrigger_Kick_Event.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclCustomEventTrigger_Kick_Event>()
+	{
+		return UTclCustomEventTrigger_Kick_Event::StaticClass();
+	}
+	UTclCustomEventTrigger_Kick_Event::UTclCustomEventTrigger_Kick_Event(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclCustomEventTrigger_Kick_Event);
+	UTclCustomEventTrigger_Kick_Event::~UTclCustomEventTrigger_Kick_Event() {}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTrigger_Kick_Event_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTrigger_Kick_Event_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclCustomEventTrigger_Kick_Event, UTclCustomEventTrigger_Kick_Event::StaticClass, TEXT("UTclCustomEventTrigger_Kick_Event"), &Z_Registration_Info_UClass_UTclCustomEventTrigger_Kick_Event, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclCustomEventTrigger_Kick_Event), 3350494231U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTrigger_Kick_Event_h_848759448(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTrigger_Kick_Event_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventTrigger_Kick_Event_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

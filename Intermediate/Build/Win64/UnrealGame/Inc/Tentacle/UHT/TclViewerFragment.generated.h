@@ -1,0 +1,29 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Entities/TclViewerFragment.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclViewerFragment_generated_h
+#error "TclViewerFragment.generated.h already included, missing '#pragma once' in TclViewerFragment.h"
+#endif
+#define TENTACLE_TclViewerFragment_generated_h
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Entities_TclViewerFragment_h_14_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FTclViewerFragment_Statics; \
+	static class UScriptStruct* StaticStruct(); \
+	typedef FMassFragment Super;
+
+
+template<> TENTACLE_API UScriptStruct* StaticStruct<struct FTclViewerFragment>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Entities_TclViewerFragment_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
