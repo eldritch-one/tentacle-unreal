@@ -1,0 +1,223 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclStreamEvent_Twitch_HypeTrainEnd.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_HypeTrainEnd() {}
+
+// ********** Begin Cross Module References ********************************************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Base();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchHypeTrainContribution_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchHypeTrainSharedParticipant_NoRegister();
+TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchHypeTrainType();
+UPackage* Z_Construct_UPackage__Script_Tentacle();
+// ********** End Cross Module References **********************************************************
+
+// ********** Begin Class UTclStreamEvent_Twitch_HypeTrainEnd **************************************
+void UTclStreamEvent_Twitch_HypeTrainEnd::StaticRegisterNativesUTclStreamEvent_Twitch_HypeTrainEnd()
+{
+}
+FClassRegistrationInfo Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd;
+UClass* UTclStreamEvent_Twitch_HypeTrainEnd::GetPrivateStaticClass()
+{
+	using TClass = UTclStreamEvent_Twitch_HypeTrainEnd;
+	if (!Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.InnerSingleton)
+	{
+		GetPrivateStaticClassBody(
+			StaticPackage(),
+			TEXT("TclStreamEvent_Twitch_HypeTrainEnd"),
+			Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.InnerSingleton,
+			StaticRegisterNativesUTclStreamEvent_Twitch_HypeTrainEnd,
+			sizeof(TClass),
+			alignof(TClass),
+			TClass::StaticClassFlags,
+			TClass::StaticClassCastFlags(),
+			TClass::StaticConfigName(),
+			(UClass::ClassConstructorType)InternalConstructor<TClass>,
+			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+			&TClass::Super::StaticClass,
+			&TClass::WithinClass::StaticClass
+		);
+	}
+	return Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.InnerSingleton;
+}
+UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_NoRegister()
+{
+	return UTclStreamEvent_Twitch_HypeTrainEnd::GetPrivateStaticClass();
+}
+struct Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** Twitch Hype Train end event. */" },
+		{ "DisplayName", "StreamEvent_Twitch_HypeTrainEnd" },
+		{ "IncludePath", "Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+		{ "ToolTip", "Twitch Hype Train end event." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserId_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserLogin_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterUserName_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_NativeType_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Level_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Total_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_TopContributions_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bIsSharedTrain_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_SharedTrainParticipants_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_StartedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_EndedAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CooldownEndsAt_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_HypeTrainEnd.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserId;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserLogin;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_BroadcasterUserName;
+	static const UECodeGen_Private::FBytePropertyParams NewProp_NativeType_Underlying;
+	static const UECodeGen_Private::FEnumPropertyParams NewProp_NativeType;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_Level;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_Total;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_TopContributions_Inner;
+	static const UECodeGen_Private::FArrayPropertyParams NewProp_TopContributions;
+	static void NewProp_bIsSharedTrain_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bIsSharedTrain;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_SharedTrainParticipants_Inner;
+	static const UECodeGen_Private::FArrayPropertyParams NewProp_SharedTrainParticipants;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_StartedAt;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_EndedAt;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CooldownEndsAt;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamEvent_Twitch_HypeTrainEnd>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserId = { "BroadcasterUserId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, BroadcasterUserId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BroadcasterUserId_MetaData), NewProp_BroadcasterUserId_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserLogin = { "BroadcasterUserLogin", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, BroadcasterUserLogin), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BroadcasterUserLogin_MetaData), NewProp_BroadcasterUserLogin_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserName = { "BroadcasterUserName", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, BroadcasterUserName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BroadcasterUserName_MetaData), NewProp_BroadcasterUserName_MetaData) };
+const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_NativeType_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_NativeType = { "NativeType", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, NativeType), Z_Construct_UEnum_Tentacle_ETclTwitchHypeTrainType, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_NativeType_MetaData), NewProp_NativeType_MetaData) }; // 3038947042
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_Level = { "Level", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, Level), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Level_MetaData), NewProp_Level_MetaData) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_Total = { "Total", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, Total), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Total_MetaData), NewProp_Total_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_TopContributions_Inner = { "TopContributions", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_UTclTwitchHypeTrainContribution_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_TopContributions = { "TopContributions", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, TopContributions), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_TopContributions_MetaData), NewProp_TopContributions_MetaData) };
+void Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_bIsSharedTrain_SetBit(void* Obj)
+{
+	((UTclStreamEvent_Twitch_HypeTrainEnd*)Obj)->bIsSharedTrain = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_bIsSharedTrain = { "bIsSharedTrain", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(UTclStreamEvent_Twitch_HypeTrainEnd), &Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_bIsSharedTrain_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bIsSharedTrain_MetaData), NewProp_bIsSharedTrain_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_SharedTrainParticipants_Inner = { "SharedTrainParticipants", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_UTclTwitchHypeTrainSharedParticipant_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_SharedTrainParticipants = { "SharedTrainParticipants", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, SharedTrainParticipants), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SharedTrainParticipants_MetaData), NewProp_SharedTrainParticipants_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_StartedAt = { "StartedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, StartedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_StartedAt_MetaData), NewProp_StartedAt_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_EndedAt = { "EndedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, EndedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_EndedAt_MetaData), NewProp_EndedAt_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_CooldownEndsAt = { "CooldownEndsAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_HypeTrainEnd, CooldownEndsAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CooldownEndsAt_MetaData), NewProp_CooldownEndsAt_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserId,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserLogin,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_BroadcasterUserName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_NativeType_Underlying,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_NativeType,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_Level,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_Total,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_TopContributions_Inner,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_TopContributions,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_bIsSharedTrain,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_SharedTrainParticipants_Inner,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_SharedTrainParticipants,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_StartedAt,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_EndedAt,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::NewProp_CooldownEndsAt,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_UTclStreamEvent_Twitch_Base,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::ClassParams = {
+	&UTclStreamEvent_Twitch_HypeTrainEnd::StaticClass,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::PropPointers),
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd()
+{
+	if (!Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.OuterSingleton, Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd.OuterSingleton;
+}
+UTclStreamEvent_Twitch_HypeTrainEnd::UTclStreamEvent_Twitch_HypeTrainEnd(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Twitch_HypeTrainEnd);
+UTclStreamEvent_Twitch_HypeTrainEnd::~UTclStreamEvent_Twitch_HypeTrainEnd() {}
+// ********** End Class UTclStreamEvent_Twitch_HypeTrainEnd ****************************************
+
+// ********** Begin Registration *******************************************************************
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_HypeTrainEnd_h__Script_Tentacle_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd, UTclStreamEvent_Twitch_HypeTrainEnd::StaticClass, TEXT("UTclStreamEvent_Twitch_HypeTrainEnd"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_HypeTrainEnd, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_HypeTrainEnd), 2498350719U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_HypeTrainEnd_h__Script_Tentacle_3083862083(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_HypeTrainEnd_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_HypeTrainEnd_h__Script_Tentacle_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// ********** End Registration *********************************************************************
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

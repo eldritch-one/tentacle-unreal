@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\Module.TentacleVideoTransport.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\SpoutContext.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\SpoutReceiver.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\SpoutSender.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\TentacleSpoutReceiverComponent.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\TentacleSpoutSenderComponent.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Development\\TentacleVideoTransport\\TentacleVideoTransport.cpp.obj"
+	]
+}

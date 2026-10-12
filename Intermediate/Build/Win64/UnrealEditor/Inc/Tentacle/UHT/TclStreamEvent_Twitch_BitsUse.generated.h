@@ -1,0 +1,182 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclStreamEvent_Twitch_BitsUse.h"
+
+#ifdef TENTACLE_TclStreamEvent_Twitch_BitsUse_generated_h
+#error "TclStreamEvent_Twitch_BitsUse.generated.h already included, missing '#pragma once' in TclStreamEvent_Twitch_BitsUse.h"
+#endif
+#define TENTACLE_TclStreamEvent_Twitch_BitsUse_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+// ********** Begin Class UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote ****************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote_NoRegister();
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_14_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Power_Up_Emote(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote_Statics; \
+	static UClass* GetPrivateStaticClass(); \
+	friend TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote_NoRegister(); \
+public: \
+	DECLARE_CLASS2(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote_NoRegister) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_14_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote&&) = delete; \
+	UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote(const UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_11_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_14_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_14_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_14_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote;
+
+// ********** End Class UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote ******************************
+
+// ********** Begin Class UTclStreamEvent_Twitch_BitsUse_Power_Up **********************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_NoRegister();
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_32_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Power_Up(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Statics; \
+	static UClass* GetPrivateStaticClass(); \
+	friend TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_NoRegister(); \
+public: \
+	DECLARE_CLASS2(UTclStreamEvent_Twitch_BitsUse_Power_Up, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_NoRegister) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Power_Up)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_32_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Power_Up(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclStreamEvent_Twitch_BitsUse_Power_Up(UTclStreamEvent_Twitch_BitsUse_Power_Up&&) = delete; \
+	UTclStreamEvent_Twitch_BitsUse_Power_Up(const UTclStreamEvent_Twitch_BitsUse_Power_Up&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Power_Up); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Power_Up); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Power_Up) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Power_Up();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_29_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_32_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_32_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_32_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclStreamEvent_Twitch_BitsUse_Power_Up;
+
+// ********** End Class UTclStreamEvent_Twitch_BitsUse_Power_Up ************************************
+
+// ********** Begin Class UTclStreamEvent_Twitch_BitsUse_Message ***********************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_NoRegister();
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_Statics; \
+	static UClass* GetPrivateStaticClass(); \
+	friend TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_NoRegister(); \
+public: \
+	DECLARE_CLASS2(UTclStreamEvent_Twitch_BitsUse_Message, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_NoRegister) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Message)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclStreamEvent_Twitch_BitsUse_Message(UTclStreamEvent_Twitch_BitsUse_Message&&) = delete; \
+	UTclStreamEvent_Twitch_BitsUse_Message(const UTclStreamEvent_Twitch_BitsUse_Message&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Message); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Message); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Message) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Message();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_50_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclStreamEvent_Twitch_BitsUse_Message;
+
+// ********** End Class UTclStreamEvent_Twitch_BitsUse_Message *************************************
+
+// ********** Begin Class UTclStreamEvent_Twitch_BitsUse *******************************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister();
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics; \
+	static UClass* GetPrivateStaticClass(); \
+	friend TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister(); \
+public: \
+	DECLARE_CLASS2(UTclStreamEvent_Twitch_BitsUse, UTclStreamEvent_Twitch_Base, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclStreamEvent_Twitch_BitsUse(UTclStreamEvent_Twitch_BitsUse&&) = delete; \
+	UTclStreamEvent_Twitch_BitsUse(const UTclStreamEvent_Twitch_BitsUse&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_69_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclStreamEvent_Twitch_BitsUse;
+
+// ********** End Class UTclStreamEvent_Twitch_BitsUse *********************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
