@@ -3,7 +3,7 @@
 The Tentacle plugin, one history for each Unreal Engine version it is built for. This branch holds only this README.
 
 - `ue5.8` and the other `ue<engine>` branches: the newest stable version for that engine
-- `v<version>-ue<engine>` tags: one for each version and engine, never moved; the newest stable version is 1.1.0 (`v1.1.0-ue5.8`)
+- `v<version>-ue<engine>` tags: one for each version and engine, never moved; the newest stable version is 1.2.0 (`v1.2.0-ue5.8`)
 - `all-releases-ue<engine>`: every version for that engine, in the order they were published
 
 Here with the newest stable version for Unreal Engine 5.8; for another engine, put its version in place of 5.8 in the tag.
@@ -14,8 +14,8 @@ As a shallow submodule in your project's `Plugins/Tentacle`, from the project's 
 git submodule add --depth 1 https://github.com/eldritch-one/tentacle-unreal.git Plugins/Tentacle
 git config -f .gitmodules submodule.Plugins/Tentacle.shallow true
 git config -f .gitmodules submodule.Plugins/Tentacle.ignore dirty
-git -C Plugins/Tentacle fetch --depth 1 origin tag v1.1.0-ue5.8
-git -C Plugins/Tentacle checkout v1.1.0-ue5.8
+git -C Plugins/Tentacle fetch --depth 1 origin tag v1.2.0-ue5.8
+git -C Plugins/Tentacle checkout v1.2.0-ue5.8
 git add .gitmodules Plugins/Tentacle
 ```
 
