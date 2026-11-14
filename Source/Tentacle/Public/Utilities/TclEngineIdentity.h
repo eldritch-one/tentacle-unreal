@@ -9,8 +9,8 @@ class FJsonObject;
  * Who this process is, as told to Tentacle in the opening handshake.
  *
  * Tentacle hosts the engine socket and several sessions are live at once - an
- * editor PIE session next to a packaged build, an Unreal game next to a Unity
- * one - so every connection has to say what it is. Custom controls are scoped
+ * editor PIE session next to a packaged build, games made in different engines
+ * side by side - so every connection has to say what it is. Custom controls are scoped
  * to the session that registered them, which is why InstanceId must differ
  * between two processes running the same project: without that the app cannot
  * tell their controls apart.
@@ -40,6 +40,13 @@ struct TENTACLE_API FTclEngineIdentity
 
 	/** Human-readable name shown in Tentacle's session list. */
 	FString Label;
+
+	/**
+	 * The connection password the user set in Tentacle's Settings > System, sent
+	 * as it is, never trimmed or truncated. Empty sends none, which is all
+	 * Tentacle asks for until its user sets one.
+	 */
+	FString Password;
 
 	/**
 	 * Whether this identity carries what the server requires. The server closes

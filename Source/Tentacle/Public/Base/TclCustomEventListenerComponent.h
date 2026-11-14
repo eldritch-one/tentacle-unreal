@@ -37,4 +37,7 @@ protected:
 private:
 	UFUNCTION()
 	void HandleCustomEvent(const UTclCustomEvent* Event, UTclViewer* Viewer);
+
+	/** The Tentacle actor bound to at BeginPlay, which EndPlay unbinds from. */
+	TWeakObjectPtr<class ATentacle> BoundTentacle;
 };

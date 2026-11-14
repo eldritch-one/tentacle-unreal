@@ -23,9 +23,25 @@ FTclSidecarEndpoints::DefaultDataDirectory()
 	if (Home.IsEmpty())
 		return FString();
 	return FPaths::Combine(Home, TEXT("Library"), TEXT("Application Support"), TEXT("Tentacle"));
+#elif PLATFORM_LINUX
+	return LinuxDataDirectory(
+		FPlatformMisc::GetEnvironmentVariable(TEXT("XDG_DATA_HOME")),
+		FPlatformMisc::GetEnvironmentVariable(TEXT("HOME")));
 #else
 	return FString();
 #endif
+}
+
+FString
+FTclSidecarEndpoints::LinuxDataDirectory(const FString& XdgDataHome, const FString& Home)
+{
+	// The XDG Base Directory spec ignores a relative XDG_DATA_HOME, and so does
+	// the app (Tauri's data_dir), so only an absolute one moves the folder.
+	if (XdgDataHome.StartsWith(TEXT("/")))
+		return FPaths::Combine(XdgDataHome, TEXT("Tentacle"));
+	if (Home.IsEmpty())
+		return FString();
+	return FPaths::Combine(Home, TEXT(".local"), TEXT("share"), TEXT("Tentacle"));
 }
 
 FTclSidecarEndpoints

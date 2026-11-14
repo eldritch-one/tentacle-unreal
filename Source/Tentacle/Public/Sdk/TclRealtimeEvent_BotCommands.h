@@ -9,8 +9,7 @@
 #include "TclRealtimeEvent_BotCommands.generated.h"
 
 /** Realtime bot commands: every command the streamer configured, sent as the
-connection opens and again whenever a command or the bot's settings change.
-`client.bot` keeps the latest one. */
+connection opens and again whenever a command or the bot's settings change. */
 UCLASS(BlueprintType, meta=(DisplayName="RealtimeEvent_BotCommands"))
 class TENTACLE_API UTclRealtimeEvent_BotCommands : public UTclRealtimeEvent
 {

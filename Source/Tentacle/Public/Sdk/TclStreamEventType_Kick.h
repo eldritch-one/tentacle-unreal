@@ -7,11 +7,10 @@
 #include "CoreMinimal.h"
 #include "TclStreamEventType_Kick.generated.h"
 
-/** Kick event type (webhook event names).
+/** Kick event type, named as Kick names its webhook events.
 
-`kicks.gifted` was dropped when Tentacle migrated from Kick webhooks to the
-unofficial Pusher WebSocket (no Pusher equivalent exists). It will return
-once Kick ships their official WebSocket. */
+Gifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed
+does not carry them. */
 UENUM(BlueprintType, meta=(DisplayName="StreamEventType_Kick"))
 enum class ETclStreamEventType_Kick : uint8
 {

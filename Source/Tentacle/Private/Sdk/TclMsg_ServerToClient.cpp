@@ -10,7 +10,14 @@
 #include "TclMsg_ServerToClient_CustomEventsEvent.h"
 #include "TclMsg_ServerToClient_StreamChatJoin.h"
 #include "TclMsg_ServerToClient_StreamEvent.h"
+#include "TclMsg_ServerToClient_TimersDefinitions.h"
+#include "TclMsg_ServerToClient_TimersFired.h"
 #include "TclMsg_ServerToClient_ViewerActionAction.h"
+#include "TclMsg_ServerToClient_ConnectionsStatus.h"
+#include "TclMsg_ServerToClient_ConnectionsPrompt.h"
+#include "TclMsg_ServerToClient_ConnectionsResult.h"
+#include "TclMsg_ServerToClient_ConnectionsPermissionNeeded.h"
+#include "TclMsg_ServerToClient_RpcResponse.h"
 #include "TclJsonInternal.h"
 
 UTclMsg_ServerToClient* UTclMsg_ServerToClient::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -56,9 +63,37 @@ UTclMsg_ServerToClient* UTclMsg_ServerToClient::Parse(UObject* Outer, const TSha
 	{
 		return UTclMsg_ServerToClient_StreamEvent::ParseFromJson(Outer, JsonObject);
 	}
+	else if (Discriminant == TEXT("Timers_Definitions"))
+	{
+		return UTclMsg_ServerToClient_TimersDefinitions::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Timers_Fired"))
+	{
+		return UTclMsg_ServerToClient_TimersFired::ParseFromJson(Outer, JsonObject);
+	}
 	else if (Discriminant == TEXT("ViewerAction_Action"))
 	{
 		return UTclMsg_ServerToClient_ViewerActionAction::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_Status"))
+	{
+		return UTclMsg_ServerToClient_ConnectionsStatus::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_Prompt"))
+	{
+		return UTclMsg_ServerToClient_ConnectionsPrompt::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_Result"))
+	{
+		return UTclMsg_ServerToClient_ConnectionsResult::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_PermissionNeeded"))
+	{
+		return UTclMsg_ServerToClient_ConnectionsPermissionNeeded::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Rpc_Response"))
+	{
+		return UTclMsg_ServerToClient_RpcResponse::ParseFromJson(Outer, JsonObject);
 	}
 
 	// Unknown discriminant — return base class with warning

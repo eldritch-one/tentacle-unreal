@@ -62,7 +62,9 @@ void EmptyLinkFunctionForGeneratedCodeTclKickBadge() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclKickBadge_Statics::NewProp_Text_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Display label, e.g. \"Subscriber\". Optional: Kick's realtime (Pusher)\n\x09 * transport delivers some badges as just a `type` (e.g. moderator) with no\n\x09 * `text`, whereas webhook payloads include it.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclKickBadge.h" },
+		{ "ToolTip", "Display label, e.g. \"Subscriber\". Optional: Kick's realtime (Pusher)\ntransport delivers some badges as just a `type` (e.g. moderator) with no\n`text`, whereas webhook payloads include it." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclKickBadge_Statics::NewProp_Text = { "Text", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclKickBadge, Text), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclKickBadge_Statics::NewProp_Text_MetaData), Z_Construct_UClass_UTclKickBadge_Statics::NewProp_Text_MetaData) };
@@ -119,15 +121,15 @@ void EmptyLinkFunctionForGeneratedCodeTclKickBadge() {}
 	UTclKickBadge::UTclKickBadge(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclKickBadge);
 	UTclKickBadge::~UTclKickBadge() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclKickBadge, UTclKickBadge::StaticClass, TEXT("UTclKickBadge"), &Z_Registration_Info_UClass_UTclKickBadge, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickBadge), 382445159U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclKickBadge, UTclKickBadge::StaticClass, TEXT("UTclKickBadge"), &Z_Registration_Info_UClass_UTclKickBadge, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickBadge), 557702785U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_555283501(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_646244455(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

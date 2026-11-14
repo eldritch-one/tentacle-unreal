@@ -12,19 +12,33 @@ public class TentacleVideoTransport : ModuleRules
 		string spoutLibPath = Path.Combine(thirdPartyPath, "Library/Spout");
 		string spoutDllPath = Path.Combine(thirdPartyPath, "Bin/Spout");
 		string spoutIncludePath = Path.Combine(thirdPartyPath, "Include/Spout");
-		
-		PublicIncludePaths.Add(spoutIncludePath);
 
-		LoadLibs(spoutLibPath, new string[]
-		{
-			"SpoutDX.lib"
-		});
+		// Spout is a Windows (DirectX) library, so only a Windows target gets it.
+		// The module still builds everywhere else, so the Tentacle module can
+		// depend on it on every platform, but there its Spout components do
+		// nothing (TENTACLE_WITH_SPOUT is 0).
+		bool bWithSpout = Target.Platform == UnrealTargetPlatform.Win64;
+		PublicDefinitions.Add("TENTACLE_WITH_SPOUT=" + (bWithSpout ? "1" : "0"));
 
-		LoadDlls(spoutDllPath, new string[]
+		if (bWithSpout)
 		{
-			"SpoutDX.dll"
-		});
-		
+			PublicIncludePaths.Add(spoutIncludePath);
+
+			LoadLibs(spoutLibPath, new string[]
+			{
+				"SpoutDX.lib"
+			});
+
+			LoadDlls(spoutDllPath, new string[]
+			{
+				"SpoutDX.dll"
+			});
+
+			// Spout's BSD 2-Clause license requires its notice to go with every copy of
+			// its binaries, so a packaged game carries it beside SpoutDX.dll.
+			RuntimeDependencies.Add("$(TargetOutputDir)/Spout-LICENSE.txt", Path.Combine(thirdPartyPath, "Spout-LICENSE.txt"), StagedFileType.NonUFS);
+		}
+
 		// Add public module dependencies.
 		PublicDependencyModuleNames.AddRange(new string[]
 		{

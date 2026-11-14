@@ -2,28 +2,51 @@
 
 #include "Base/Tentacle.h"
 #include "Base/Tentacle_Stream.h"
+#include "Base/Tentacle_Twitch.h"
+#include "Base/Tentacle_Kick.h"
 #include "Base/Tentacle_Obs.h"
 #include "Base/Tentacle_ViewerProperties.h"
 #include "Base/Tentacle_CustomEvents.h"
 #include "Base/Tentacle_CustomControls.h"
 #include "Base/Tentacle_Viewers.h"
 #include "Base/Tentacle_Bot.h"
+#include "Base/Tentacle_Timers.h"
+#include "Base/Tentacle_Connections.h"
+#include "Base/TentacleProjectSettings.h"
+#include "Embedded/TclConnectionProcedures.h"
+#include "Embedded/TclEmbeddedCore.h"
+#include "Misc/CommandLine.h"
 #include "TclSettings.h"
 #include "Sdk/TclHttpClient.h"
 #include "Sdk/TclViewerData.h"
 #include "Sdk/TclMsg_ServerToClient.h"
 #include "Sdk/TclMsg_ServerToClient_BotCommands.h"
+#include "Sdk/TclMsg_ServerToClient_ConnectionsPermissionNeeded.h"
+#include "Sdk/TclMsg_ServerToClient_ConnectionsPrompt.h"
+#include "Sdk/TclMsg_ServerToClient_ConnectionsResult.h"
+#include "Sdk/TclMsg_ServerToClient_ConnectionsStatus.h"
+#include "Sdk/TclMsg_ServerToClient_RpcResponse.h"
 #include "Sdk/TclMsg_ServerToClient_CustomControlsInitialize.h"
 #include "Sdk/TclMsg_ServerToClient_CustomControlsControlEvent.h"
 #include "Sdk/TclMsg_ServerToClient_CustomEventsDefinitions.h"
 #include "Sdk/TclMsg_ServerToClient_CustomEventsEvent.h"
 #include "Sdk/TclMsg_ServerToClient_StreamChatJoin.h"
 #include "Sdk/TclMsg_ServerToClient_StreamEvent.h"
+#include "Sdk/TclMsg_ServerToClient_TimersDefinitions.h"
+#include "Sdk/TclMsg_ServerToClient_TimersFired.h"
 #include "Utilities/TclCommon.h"
+#include "Utilities/TclConfigFiles.h"
+#include "Utilities/TclCoreInBuilds.h"
 #include "Dom/JsonObject.h"
+#if WITH_EDITOR
+#include "UObject/ObjectSaveContext.h"
+#endif
+#include "HAL/FileManager.h"
 #include "Interfaces/IPluginManager.h"
 #include "Misc/App.h"
 #include "Misc/EngineVersion.h"
+#include "Misc/FileHelper.h"
+#include "Misc/Paths.h"
 // TCondensedJsonPrintPolicy lives here, and JsonWriter.h does not pull it in on
 // any engine version. Without this the file only compiles where something else
 // in the PCH graph happens to include it - which is why UE 5.4+ built fine and
@@ -54,13 +77,17 @@ ATentacle::ATentacle()
 {
 	PrimaryActorTick.bCanEverTick = true;
 
+	Twitch = CreateDefaultSubobject<UTentacle_Twitch>(TEXT("Twitch"));
+	Kick = CreateDefaultSubobject<UTentacle_Kick>(TEXT("Kick"));
 	Stream = CreateDefaultSubobject<UTentacle_Stream>(TEXT("Stream"));
-	Obs = CreateDefaultSubobject<UTentacle_Obs>(TEXT("Obs"));
+	Obs =CreateDefaultSubobject<UTentacle_Obs>(TEXT("Obs"));
 	ViewerProperties = CreateDefaultSubobject<UTentacle_ViewerProperties>(TEXT("ViewerProperties"));
 	CustomEvents = CreateDefaultSubobject<UTentacle_CustomEvents>(TEXT("CustomEvents"));
 	CustomControls = CreateDefaultSubobject<UTentacle_CustomControls>(TEXT("CustomControls"));
 	Viewers = CreateDefaultSubobject<UTentacle_Viewers>(TEXT("Viewers"));
 	Bot = CreateDefaultSubobject<UTentacle_Bot>(TEXT("Bot"));
+	Timers = CreateDefaultSubobject<UTentacle_Timers>(TEXT("Timers"));
+	Connections = CreateDefaultSubobject<UTentacle_Connections>(TEXT("Connections"));
 }
 
 void
@@ -75,13 +102,23 @@ ATentacle::BeginPlay()
 	// publishes the ports it actually bound in a discovery file, which wins over
 	// the defaults so a fallback port on the app side still connects.
 	Endpoints = FTclSidecarEndpoints::Resolve(DataDirectoryOverride);
-	tclInfoF("Tentacle: sidecar at %s / %s (%s)",
-		*Endpoints.HttpBaseUrl, *Endpoints.EngineSocketUrl,
-		Endpoints.bFromDiscoveryFile ? TEXT("from sidecar.json") : TEXT("defaults"));
+	if (IsEmbedded())
+	{
+		tclInfo("Tentacle: embedded in the game");
+	}
+	else
+	{
+		tclInfoF("Tentacle: sidecar at %s / %s (%s)",
+			*Endpoints.HttpBaseUrl, *Endpoints.EngineSocketUrl,
+			Endpoints.bFromDiscoveryFile ? TEXT("from sidecar.json") : TEXT("defaults"));
+	}
 
-	// Init HTTP client. No access token: Tentacle trusts loopback callers.
+	// Init HTTP client. No access token: Tentacle trusts loopback callers, and
+	// asks them for its connection password only once its user sets one.
 	HttpClient = NewObject<UTentacleHttpClient>(this);
 	HttpClient->Configure(Endpoints.HttpBaseUrl, TEXT(""));
+	HttpClient->SetConnectionPassword(ConnectionPassword);
+	RouteProcedures(IsEmbedded());
 
 	// Initialize subsystems
 	InitializeSubsystems();
@@ -103,6 +140,14 @@ ATentacle::Connect()
 {
 	if (Connection.IsValid())
 		return;
+
+	// A callback that runs as the actor ends (a failed procedure's completion,
+	// say) would otherwise open a session nothing ticks or closes any more.
+	if (bEndedPlay)
+	{
+		tclWarn("Tentacle: not connecting; this Tentacle actor has ended play");
+		return;
+	}
 
 	StartEngineConnection();
 }
@@ -135,13 +180,90 @@ ATentacle::Tick(float DeltaTime)
 void
 ATentacle::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
+	bEndedPlay = true;
+	bIsReady = false;
+
 	if (Connection.IsValid())
 		Connection->Stop();
 
 	Connection.Reset();
+	Connections->DropHeldDisconnects(TEXT("Tentacle closed before a session opened"));
+
+	if (Procedures.IsValid())
+	{
+		Procedures->FailAll(TEXT("Tentacle stopped"));
+		Procedures.Reset();
+	}
 
 	Super::EndPlay(EndPlayReason);
 }
+
+void
+ATentacle::BeginDestroy()
+{
+	// An actor can be destroyed without EndPlay (its world torn down, then
+	// garbage collected). Its connection would then stop in the destructor,
+	// after the members its callbacks use, and report the closed session into
+	// a half-destroyed actor. Stopped here instead, with nothing bound to call
+	// back: nothing in the game should hear from an actor being destroyed.
+	if (Connection.IsValid())
+	{
+		Connection->OnMessageReceived.Unbind();
+		Connection->OnSessionOpened.Unbind();
+		Connection->OnSessionClosed.Unbind();
+		Connection->Stop();
+		Connection.Reset();
+	}
+	Procedures.Reset();
+
+	Super::BeginDestroy();
+}
+
+#if WITH_EDITOR
+void
+ATentacle::PreSave(FObjectPreSaveContext ObjectSaveContext)
+{
+	Super::PreSave(ObjectSaveContext);
+
+	// Tentacle.Build.cs decides whether a packaged game carries the core before
+	// anything is cooked, from what the editor recorded, so a cook that would ship
+	// an Embedded Tentacle the editor never saw fails here instead of the game
+	// failing for its players. A Blueprint's defaults are cooked too, which
+	// covers a Tentacle spawned from one at run time.
+	const FString Problem = TclCoreInBuilds::CookProblem(
+		GetPathName(), BuildMode, GetDefault<UTentacleProjectSettings>()->PackagesCore());
+	if (ObjectSaveContext.IsCooking() && !Problem.IsEmpty())
+		tclErrorF("%s", *Problem);
+}
+
+void
+ATentacle::PostLoad()
+{
+	Super::PostLoad();
+	TclCoreInBuilds::NoteChanged(*this);
+}
+
+void
+ATentacle::PostEditChangeProperty(FPropertyChangedEvent& PropertyChangedEvent)
+{
+	Super::PostEditChangeProperty(PropertyChangedEvent);
+	TclCoreInBuilds::NoteChanged(*this);
+}
+
+void
+ATentacle::PostEditImport()
+{
+	Super::PostEditImport();
+	TclCoreInBuilds::NoteChanged(*this);
+}
+
+void
+ATentacle::PostEditUndo()
+{
+	Super::PostEditUndo();
+	TclCoreInBuilds::NoteChanged(*this);
+}
+#endif
 
 void
 ATentacle::InitializeSubsystems()
@@ -156,8 +278,70 @@ ATentacle::PostInitializeSubsystems()
 }
 
 void
+ATentacle::RouteProcedures(bool bEmbedded)
+{
+	if (Procedures.IsValid())
+	{
+		Procedures->FailAll(TEXT("Tentacle changed where it connects"));
+		Procedures.Reset();
+	}
+
+	if (HttpClient == nullptr)
+		return;
+
+	if (!bEmbedded)
+	{
+		HttpClient->SetProcedureTransport(nullptr);
+		return;
+	}
+
+	// The embedded core has no HTTP server: its procedures travel over the
+	// connection, so everything that calls the HTTP client works unchanged.
+	Procedures = MakeShared<FTclConnectionProcedures>([this](const FString& Frame)
+	{
+		return Connection.IsValid() && Connection->Send(Frame);
+	});
+	HttpClient->SetProcedureTransport(
+		[WeakProcedures = TWeakPtr<FTclConnectionProcedures>(Procedures)](
+			const FString& Procedure, bool bIsQuery, const FString& InputJson,
+			const UTentacleHttpClient::FOnSuccess& OnSuccess, const UTentacleHttpClient::FOnError& OnError)
+		{
+			if (const TSharedPtr<FTclConnectionProcedures> Carrier = WeakProcedures.Pin())
+				Carrier->Call(Procedure, bIsQuery, InputJson, OnSuccess, OnError);
+			else
+				OnError.ExecuteIfBound(0, TEXT("Tentacle is not connected"));
+		});
+}
+
+void
 ATentacle::StartEngineConnection()
 {
+	// The modes are read here rather than once at BeginPlay, so a game that
+	// changes one before calling Connect moves the session and the procedures
+	// together.
+	const bool bEmbedded = IsEmbedded();
+	RouteProcedures(bEmbedded);
+
+	if (!bEmbedded)
+	{
+		// Read again rather than kept from BeginPlay: a game that switched here
+		// from Embedded mode, or reconnects later, finds an app that started, or
+		// moved to another port, since.
+		Endpoints = FTclSidecarEndpoints::Resolve(DataDirectoryOverride);
+		if (HttpClient != nullptr)
+			HttpClient->Configure(Endpoints.HttpBaseUrl, TEXT(""));
+
+		// A game that switched here from Embedded mode leaves no core running
+		// beside the app, keeping the player's platforms connected twice.
+		FTclEmbeddedCore::ShutdownIfUnused();
+		Connections->DropHeldDisconnects(TEXT("the game moved to Paired mode before a session opened"));
+	}
+
+	// Read here too, so a password the game sets before calling Connect is the
+	// one its calls send.
+	if (HttpClient != nullptr)
+		HttpClient->SetConnectionPassword(ConnectionPassword);
+
 	Connection = MakeShared<FTclEngineConnection>();
 
 	// The actor owns the connection and stops it in EndPlay, so `this` outlives
@@ -167,19 +351,55 @@ ATentacle::StartEngineConnection()
 		HandleWebSocketMessage(Msg);
 	});
 
-	Connection->OnSessionOpened.BindLambda([this](const FString& NewSessionId)
+	Connection->OnSessionOpened.BindLambda([this, bEmbedded](const FString& NewSessionId)
 	{
 		SessionId = NewSessionId;
 		SetConnectionStatus(ETclConnectionStatus::Connected);
+
+		// After the status change above, whose handlers may still Connect a
+		// platform and so cancel its Disconnect. A session with the app, finishing
+		// after the game moved to Embedded mode, is not where they are going.
+		if (bEmbedded)
+			Connections->SendHeldDisconnects();
+
+		// The registry may have changed while no session was open, or never
+		// loaded: a game started before Tentacle, or the embedded core, whose
+		// procedures only travel once a session is open.
+		ViewerProperties->ReloadRegistry(nullptr);
 	});
 
 	Connection->OnSessionClosed.BindLambda([this]()
 	{
 		SessionId.Empty();
 		SetConnectionStatus(ETclConnectionStatus::Disconnected);
+
+		if (Procedures.IsValid())
+			Procedures->FailAll(TEXT("the session with Tentacle closed"));
 	});
 
-	Connection->Start(Endpoints.EngineSocketUrl, BuildIdentity());
+	if (bEmbedded)
+		Connection->StartEmbedded(BuildEmbeddedOptions(), BuildIdentity());
+	else
+		Connection->Start(Endpoints.EngineSocketUrl, BuildIdentity());
+}
+
+FTclEmbeddedOptions
+ATentacle::BuildEmbeddedOptions() const
+{
+	FTclEmbeddedOptions Options;
+	Options.DataDirectory = FPaths::ConvertRelativePathToFull(EmbeddedDataDirectory.IsEmpty()
+		? FPaths::Combine(FPaths::ProjectSavedDir(), TEXT("Tentacle"))
+		: EmbeddedDataDirectory);
+	IFileManager::Get().MakeDirectory(*Options.DataDirectory, true);
+
+	Options.TwitchClientId = TwitchClientId;
+	Options.KickClientId = KickClientId;
+	Options.KickSignInServerUrl = KickSignInServerUrl;
+	Options.ConfigFiles = FTclConfigFiles::Read(FTclConfigFiles::Resolve(ConfigDirectory));
+	Options.bCustomPermissions = bCustomPermissions;
+	Options.TwitchPermissions = TwitchPermissions;
+	Options.KickPermissions = KickPermissions;
+	return Options;
 }
 
 FTclEngineIdentity
@@ -200,7 +420,19 @@ ATentacle::BuildIdentity() const
 		? FString(FApp::GetProjectName()) + (GIsEditor ? TEXT(" (Editor)") : TEXT(""))
 		: SessionLabel;
 
+	Identity.Password = ConnectionPassword;
+
 	return Identity;
+}
+
+bool
+ATentacle::IsEmbedded() const
+{
+	// The command line does not change while the game runs, so it is read once:
+	// the sign-in widgets ask this every tick, and a value it does not take is
+	// warned about once.
+	static const TOptional<bool> CommandLineChoice = TclTentacleMode::CommandLineChoice(FCommandLine::Get());
+	return TclTentacleMode::ResolvesToEmbedded(EditorMode, BuildMode, GIsEditor, CommandLineChoice);
 }
 
 bool
@@ -251,6 +483,10 @@ ATentacle::HandleMsg(const TSharedPtr<FJsonObject>& MsgJson)
 		return;
 	}
 
+	// Before parsing: a platform this version predates would read as Twitch.
+	if (MsgType.StartsWith(TEXT("Connections_")) && !Connections->IsForKnownPlatform(MsgJson))
+		return;
+
 	auto* Msg = UTclMsg_ServerToClient::Parse(this, MsgJson);
 	if (!Msg)
 	{
@@ -258,7 +494,30 @@ ATentacle::HandleMsg(const TSharedPtr<FJsonObject>& MsgJson)
 		return;
 	}
 
-	if (auto* ControlEvent = Cast<UTclMsg_ServerToClient_CustomControlsControlEvent>(Msg))
+	if (auto* RpcResponse = Cast<UTclMsg_ServerToClient_RpcResponse>(Msg))
+	{
+		// Only Embedded mode makes calls over the connection; anything else
+		// answering one is ignored.
+		if (Procedures.IsValid())
+			Procedures->HandleResponse(RpcResponse->Id, RpcResponse->Status, RpcResponse->Body);
+	}
+	else if (auto* ConnectionsStatus = Cast<UTclMsg_ServerToClient_ConnectionsStatus>(Msg))
+	{
+		Connections->HandleMsg_Status(ConnectionsStatus);
+	}
+	else if (auto* ConnectionsPrompt = Cast<UTclMsg_ServerToClient_ConnectionsPrompt>(Msg))
+	{
+		Connections->HandleMsg_Prompt(ConnectionsPrompt);
+	}
+	else if (auto* ConnectionsResult = Cast<UTclMsg_ServerToClient_ConnectionsResult>(Msg))
+	{
+		Connections->HandleMsg_Result(ConnectionsResult);
+	}
+	else if (auto* PermissionNeeded = Cast<UTclMsg_ServerToClient_ConnectionsPermissionNeeded>(Msg))
+	{
+		Connections->HandleMsg_PermissionNeeded(PermissionNeeded);
+	}
+	else if (auto* ControlEvent = Cast<UTclMsg_ServerToClient_CustomControlsControlEvent>(Msg))
 	{
 		CustomControls->HandleMsg_ControlEvent(ControlEvent);
 	}
@@ -278,18 +537,201 @@ ATentacle::HandleMsg(const TSharedPtr<FJsonObject>& MsgJson)
 	{
 		Bot->HandleMsg_Commands(BotCommands, TclSnapshotKey(MsgJson));
 	}
+	else if (auto* TimerFired = Cast<UTclMsg_ServerToClient_TimersFired>(Msg))
+	{
+		Timers->HandleMsg_Fired(TimerFired);
+	}
+	else if (auto* TimerDefinitions = Cast<UTclMsg_ServerToClient_TimersDefinitions>(Msg))
+	{
+		Timers->HandleMsg_Definitions(TimerDefinitions, TclSnapshotKey(MsgJson));
+	}
 	else if (auto* ChatJoin = Cast<UTclMsg_ServerToClient_StreamChatJoin>(Msg))
 	{
-		Stream->HandleMsg_ChatJoin(ChatJoin);
+		HandleChatJoin(ChatJoin);
 	}
 	else if (auto* StreamEvent = Cast<UTclMsg_ServerToClient_StreamEvent>(Msg))
 	{
-		Stream->HandleMsg_Event(StreamEvent);
+		HandleStreamEvent(StreamEvent);
 	}
 	else
 	{
 		tclDebugF("Tentacle: Unhandled message type '%s'", *MsgType);
 	}
+}
+
+// --- Stream ---
+
+void
+ATentacle::HandleStreamEvent(UTclMsg_ServerToClient_StreamEvent* Msg)
+{
+	tclSoftAssert(Msg && Msg->Event);
+
+	UTclStreamEventBase* Event = Msg->Event;
+
+	// A duplicate never reaches a handler, on any surface.
+	if (!StreamEventDedup.TryAdd(Event->Id))
+		return;
+
+	// Upserted first, so every surface hands over the same cached viewer.
+	UTclViewer* Viewer = Msg->Viewer ? UpsertViewer(Msg->Viewer) : nullptr;
+
+	OnStreamEvent.Broadcast(Event, Viewer);
+
+	// The platform component fires the kind's own delegate and this actor's
+	// cross-platform view after it.
+	if (auto* TwitchEvent = Cast<UTclStreamEvent_Twitch_Base>(Event))
+	{
+		if (Twitch)
+			Twitch->DispatchEvent(TwitchEvent, Viewer);
+	}
+	else if (auto* KickEvent = Cast<UTclStreamEvent_Kick_Base>(Event))
+	{
+		if (Kick)
+			Kick->DispatchEvent(KickEvent, Viewer);
+	}
+
+	// The deprecated Stream component fires last, in its original order.
+	if (Stream)
+		Stream->DispatchDeprecatedEvent(Event, Viewer);
+}
+
+void
+ATentacle::HandleChatJoin(UTclMsg_ServerToClient_StreamChatJoin* Msg)
+{
+	tclSoftAssert(Msg);
+
+	UTclViewer* Viewer = Msg->Viewer ? UpsertViewer(Msg->Viewer) : nullptr;
+
+	// A join is Tentacle's own event, not a platform's, so it fires here alone;
+	// the viewer's data says which platform they joined on.
+	if (Msg->Viewer)
+		OnChatJoin.Broadcast(Viewer);
+
+	if (Stream)
+		Stream->DispatchDeprecatedChatJoin(Msg->Viewer, Viewer);
+}
+
+void
+ATentacle::DispatchChatMessage(UTclStreamEvent_Anywhere_ChatMessage* ChatMsg, UTclViewer* Viewer)
+{
+	tclSoftAssert(ChatMsg);
+
+	if (!ChatMsg->Command.IsEmpty())
+		OnChatCommand.Broadcast(ChatMsg, Viewer);
+	else
+		OnChatMessage.Broadcast(ChatMsg, Viewer);
+
+	if (!ChatMsg->Emojis.IsEmpty())
+		OnChatMessageWithEmojis.Broadcast(ChatMsg, Viewer);
+
+	if (!ChatMsg->Emotes.IsEmpty())
+		OnChatMessageWithEmotes.Broadcast(ChatMsg, Viewer);
+}
+
+// --- Chat send ---
+
+namespace
+{
+	/**
+	 * The wire value for a send target, or an empty string when every connected
+	 * platform is targeted (the field is then omitted from the message).
+	 */
+	FString
+	ChatSendTargetToWire(ETclChatSendTarget Target)
+	{
+		switch (Target)
+		{
+		case ETclChatSendTarget::Twitch: return TEXT("twitch");
+		case ETclChatSendTarget::Kick:   return TEXT("kick");
+		default:                         return FString();
+		}
+	}
+}
+
+int32
+ATentacle::GetChatMessageMaxLength()
+{
+	return ChatMessageMaxLength;
+}
+
+void
+ATentacle::SendChatMessage(const FString& Message, bool bIsBot)
+{
+	SendChatMessageToTarget(Message, ETclChatSendTarget::AllConnected, bIsBot);
+}
+
+void
+ATentacle::SendChatMessageToViewer(UTclViewer* Viewer, const FString& Message, bool bIsBot)
+{
+	SendChatMessageToViewerOnTarget(Viewer, Message, ETclChatSendTarget::AllConnected, bIsBot);
+}
+
+void
+ATentacle::SendChatMessageToTarget(const FString& Message, ETclChatSendTarget Target, bool bIsBot)
+{
+	SendChatMessageInternal(Message, Target, bIsBot, FString());
+}
+
+void
+ATentacle::SendChatMessageToViewerOnTarget(UTclViewer* Viewer, const FString& Message, ETclChatSendTarget Target, bool bIsBot)
+{
+	if (Viewer == nullptr)
+	{
+		tclWarn("Tentacle: Send Chat Message To Viewer needs a viewer; nothing sent.");
+		return;
+	}
+
+	SendChatMessageInternal(Message, Target, bIsBot, Viewer->GetViewerId());
+}
+
+FString
+ATentacle::BuildChatMessagePayload(const FString& Message, ETclChatSendTarget Target, bool bIsBot, const FString& ViewerId)
+{
+	const TSharedRef<FJsonObject> DataObj = MakeShared<FJsonObject>();
+	DataObj->SetStringField(TEXT("message"), Message);
+	DataObj->SetBoolField(TEXT("isBot"), bIsBot);
+
+	// Absent fields carry meaning on the wire: no platform means every connected
+	// platform, and no viewerId means the message mentions nobody.
+	const FString Platform = ChatSendTargetToWire(Target);
+	if (!Platform.IsEmpty())
+	{
+		DataObj->SetStringField(TEXT("platform"), Platform);
+	}
+	if (!ViewerId.IsEmpty())
+	{
+		DataObj->SetStringField(TEXT("viewerId"), ViewerId);
+	}
+
+	const TSharedRef<FJsonObject> MsgObj = MakeShared<FJsonObject>();
+	MsgObj->SetStringField(TEXT("type"), TEXT("Stream_SendChatMessage"));
+	MsgObj->SetObjectField(TEXT("data"), DataObj);
+
+	FString JsonString;
+	const auto Writer = TJsonWriterFactory<TCHAR, TCondensedJsonPrintPolicy<TCHAR>>::Create(&JsonString);
+	FJsonSerializer::Serialize(MsgObj, Writer);
+
+	return JsonString;
+}
+
+void
+ATentacle::SendChatMessageInternal(const FString& Message, ETclChatSendTarget Target, bool bIsBot, const FString& ViewerId)
+{
+	// Validate here rather than letting Tentacle reject the message: a warning
+	// in the Unreal log is visible to whoever wrote the Blueprint, a rejection
+	// on the far side of the socket is not.
+	if (Message.IsEmpty())
+	{
+		tclWarn("Tentacle: Send Chat Message needs a message; nothing sent.");
+		return;
+	}
+	if (Message.Len() > ChatMessageMaxLength)
+	{
+		tclWarnF("Tentacle: Send Chat Message is %d characters, over the %d limit; nothing sent.", Message.Len(), ChatMessageMaxLength);
+		return;
+	}
+
+	SendMsg(BuildChatMessagePayload(Message, Target, bIsBot, ViewerId));
 }
 
 void

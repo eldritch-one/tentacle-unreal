@@ -25,10 +25,28 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclStreamEventBase* Payload = nullptr;
 
+	/**
+	 * The viewer the event is about, already resolved, so a client needs no
+	 * lookup of its own. Absent when the event names no viewer (a channel update)
+	 * or the lookup found none.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclViewerData* Viewer = nullptr;
 
+	/**
+	 * The custom events this stream event fired, if any, whether or not they
+	 * suppress it. Absent when it fired none.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TArray<FString> TriggeredCustomEventNames;
+
+	/**
+	 * True when one of the custom events this stream event fired is set to
+	 * suppress it. Tentacle decides this once for every client, so a client
+	 * applies the same suppression instead of re-running the trigger rules.
+	 * Absent when the event is not suppressed.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	bool bSuppressed = false;
 
 };

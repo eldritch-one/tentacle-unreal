@@ -300,12 +300,46 @@ using namespace TentacleJsonUtils;
 namespace
 {
 	/**
+	 * Convert a string to ETclKickChatMessageType, if it is one of its values.
+	 */
+	bool TryStringToETclKickChatMessageType(const FString& Str, ETclKickChatMessageType& Out)
+	{
+		if (Str == TEXT("user")) { Out = ETclKickChatMessageType::User; return true; }
+		if (Str == TEXT("bot")) { Out = ETclKickChatMessageType::Bot; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclKickChatMessageType.
+	 */
+	ETclKickChatMessageType StringToETclKickChatMessageType(const FString& Str)
+	{
+		ETclKickChatMessageType Value;
+		if (TryStringToETclKickChatMessageType(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclKickChatMessageType value: \"%s\""), *Str);
+		return static_cast<ETclKickChatMessageType>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclOrderDirection, if it is one of its values.
+	 */
+	bool TryStringToETclOrderDirection(const FString& Str, ETclOrderDirection& Out)
+	{
+		if (Str == TEXT("asc")) { Out = ETclOrderDirection::Asc; return true; }
+		if (Str == TEXT("desc")) { Out = ETclOrderDirection::Desc; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclOrderDirection.
 	 */
 	ETclOrderDirection StringToETclOrderDirection(const FString& Str)
 	{
-		if (Str == TEXT("asc")) return ETclOrderDirection::Asc;
-		if (Str == TEXT("desc")) return ETclOrderDirection::Desc;
+		ETclOrderDirection Value;
+		if (TryStringToETclOrderDirection(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclOrderDirection value: \"%s\""), *Str);
 		return static_cast<ETclOrderDirection>(0);
 	}
@@ -314,12 +348,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamPlatform, if it is one of its values.
+	 */
+	bool TryStringToETclStreamPlatform(const FString& Str, ETclStreamPlatform& Out)
+	{
+		if (Str == TEXT("twitch")) { Out = ETclStreamPlatform::Twitch; return true; }
+		if (Str == TEXT("kick")) { Out = ETclStreamPlatform::Kick; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamPlatform.
 	 */
 	ETclStreamPlatform StringToETclStreamPlatform(const FString& Str)
 	{
-		if (Str == TEXT("twitch")) return ETclStreamPlatform::Twitch;
-		if (Str == TEXT("kick")) return ETclStreamPlatform::Kick;
+		ETclStreamPlatform Value;
+		if (TryStringToETclStreamPlatform(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamPlatform value: \"%s\""), *Str);
 		return static_cast<ETclStreamPlatform>(0);
 	}
@@ -328,14 +372,24 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclViewerPropertyType, if it is one of its values.
+	 */
+	bool TryStringToETclViewerPropertyType(const FString& Str, ETclViewerPropertyType& Out)
+	{
+		if (Str == TEXT("string")) { Out = ETclViewerPropertyType::String; return true; }
+		if (Str == TEXT("bool")) { Out = ETclViewerPropertyType::Bool; return true; }
+		if (Str == TEXT("float")) { Out = ETclViewerPropertyType::Float; return true; }
+		if (Str == TEXT("int")) { Out = ETclViewerPropertyType::Int; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclViewerPropertyType.
 	 */
 	ETclViewerPropertyType StringToETclViewerPropertyType(const FString& Str)
 	{
-		if (Str == TEXT("string")) return ETclViewerPropertyType::String;
-		if (Str == TEXT("bool")) return ETclViewerPropertyType::Bool;
-		if (Str == TEXT("float")) return ETclViewerPropertyType::Float;
-		if (Str == TEXT("int")) return ETclViewerPropertyType::Int;
+		ETclViewerPropertyType Value;
+		if (TryStringToETclViewerPropertyType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclViewerPropertyType value: \"%s\""), *Str);
 		return static_cast<ETclViewerPropertyType>(0);
 	}
@@ -344,12 +398,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclViewerActivityType, if it is one of its values.
+	 */
+	bool TryStringToETclViewerActivityType(const FString& Str, ETclViewerActivityType& Out)
+	{
+		if (Str == TEXT("joined")) { Out = ETclViewerActivityType::Joined; return true; }
+		if (Str == TEXT("left")) { Out = ETclViewerActivityType::Left; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclViewerActivityType.
 	 */
 	ETclViewerActivityType StringToETclViewerActivityType(const FString& Str)
 	{
-		if (Str == TEXT("joined")) return ETclViewerActivityType::Joined;
-		if (Str == TEXT("left")) return ETclViewerActivityType::Left;
+		ETclViewerActivityType Value;
+		if (TryStringToETclViewerActivityType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclViewerActivityType value: \"%s\""), *Str);
 		return static_cast<ETclViewerActivityType>(0);
 	}
@@ -358,16 +422,26 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclEmojiSkinTone, if it is one of its values.
+	 */
+	bool TryStringToETclEmojiSkinTone(const FString& Str, ETclEmojiSkinTone& Out)
+	{
+		if (Str == TEXT("default")) { Out = ETclEmojiSkinTone::Default; return true; }
+		if (Str == TEXT("light")) { Out = ETclEmojiSkinTone::Light; return true; }
+		if (Str == TEXT("medium_light")) { Out = ETclEmojiSkinTone::MediumLight; return true; }
+		if (Str == TEXT("medium")) { Out = ETclEmojiSkinTone::Medium; return true; }
+		if (Str == TEXT("medium_dark")) { Out = ETclEmojiSkinTone::MediumDark; return true; }
+		if (Str == TEXT("dark")) { Out = ETclEmojiSkinTone::Dark; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclEmojiSkinTone.
 	 */
 	ETclEmojiSkinTone StringToETclEmojiSkinTone(const FString& Str)
 	{
-		if (Str == TEXT("default")) return ETclEmojiSkinTone::Default;
-		if (Str == TEXT("light")) return ETclEmojiSkinTone::Light;
-		if (Str == TEXT("medium_light")) return ETclEmojiSkinTone::MediumLight;
-		if (Str == TEXT("medium")) return ETclEmojiSkinTone::Medium;
-		if (Str == TEXT("medium_dark")) return ETclEmojiSkinTone::MediumDark;
-		if (Str == TEXT("dark")) return ETclEmojiSkinTone::Dark;
+		ETclEmojiSkinTone Value;
+		if (TryStringToETclEmojiSkinTone(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclEmojiSkinTone value: \"%s\""), *Str);
 		return static_cast<ETclEmojiSkinTone>(0);
 	}
@@ -376,13 +450,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclEmojiImageSet, if it is one of its values.
+	 */
+	bool TryStringToETclEmojiImageSet(const FString& Str, ETclEmojiImageSet& Out)
+	{
+		if (Str == TEXT("noto")) { Out = ETclEmojiImageSet::Noto; return true; }
+		if (Str == TEXT("twemoji")) { Out = ETclEmojiImageSet::Twemoji; return true; }
+		if (Str == TEXT("open_moji")) { Out = ETclEmojiImageSet::OpenMoji; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclEmojiImageSet.
 	 */
 	ETclEmojiImageSet StringToETclEmojiImageSet(const FString& Str)
 	{
-		if (Str == TEXT("noto")) return ETclEmojiImageSet::Noto;
-		if (Str == TEXT("twemoji")) return ETclEmojiImageSet::Twemoji;
-		if (Str == TEXT("open_moji")) return ETclEmojiImageSet::OpenMoji;
+		ETclEmojiImageSet Value;
+		if (TryStringToETclEmojiImageSet(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclEmojiImageSet value: \"%s\""), *Str);
 		return static_cast<ETclEmojiImageSet>(0);
 	}
@@ -391,13 +475,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchBroadcasterType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchBroadcasterType(const FString& Str, ETclTwitchBroadcasterType& Out)
+	{
+		if (Str == TEXT("")) { Out = ETclTwitchBroadcasterType::None; return true; }
+		if (Str == TEXT("partner")) { Out = ETclTwitchBroadcasterType::Partner; return true; }
+		if (Str == TEXT("affiliate")) { Out = ETclTwitchBroadcasterType::Affiliate; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchBroadcasterType.
 	 */
 	ETclTwitchBroadcasterType StringToETclTwitchBroadcasterType(const FString& Str)
 	{
-		if (Str == TEXT("")) return ETclTwitchBroadcasterType::None;
-		if (Str == TEXT("partner")) return ETclTwitchBroadcasterType::Partner;
-		if (Str == TEXT("affiliate")) return ETclTwitchBroadcasterType::Affiliate;
+		ETclTwitchBroadcasterType Value;
+		if (TryStringToETclTwitchBroadcasterType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchBroadcasterType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchBroadcasterType>(0);
 	}
@@ -406,12 +500,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchEmoteFormat, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchEmoteFormat(const FString& Str, ETclTwitchEmoteFormat& Out)
+	{
+		if (Str == TEXT("static")) { Out = ETclTwitchEmoteFormat::Static; return true; }
+		if (Str == TEXT("animated")) { Out = ETclTwitchEmoteFormat::Animated; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchEmoteFormat.
 	 */
 	ETclTwitchEmoteFormat StringToETclTwitchEmoteFormat(const FString& Str)
 	{
-		if (Str == TEXT("static")) return ETclTwitchEmoteFormat::Static;
-		if (Str == TEXT("animated")) return ETclTwitchEmoteFormat::Animated;
+		ETclTwitchEmoteFormat Value;
+		if (TryStringToETclTwitchEmoteFormat(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchEmoteFormat value: \"%s\""), *Str);
 		return static_cast<ETclTwitchEmoteFormat>(0);
 	}
@@ -420,13 +524,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchEmoteScale, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchEmoteScale(const FString& Str, ETclTwitchEmoteScale& Out)
+	{
+		if (Str == TEXT("1.0")) { Out = ETclTwitchEmoteScale::V_1_0; return true; }
+		if (Str == TEXT("2.0")) { Out = ETclTwitchEmoteScale::V_2_0; return true; }
+		if (Str == TEXT("3.0")) { Out = ETclTwitchEmoteScale::V_3_0; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchEmoteScale.
 	 */
 	ETclTwitchEmoteScale StringToETclTwitchEmoteScale(const FString& Str)
 	{
-		if (Str == TEXT("1.0")) return ETclTwitchEmoteScale::V_1_0;
-		if (Str == TEXT("2.0")) return ETclTwitchEmoteScale::V_2_0;
-		if (Str == TEXT("3.0")) return ETclTwitchEmoteScale::V_3_0;
+		ETclTwitchEmoteScale Value;
+		if (TryStringToETclTwitchEmoteScale(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchEmoteScale value: \"%s\""), *Str);
 		return static_cast<ETclTwitchEmoteScale>(0);
 	}
@@ -435,12 +549,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchEmoteThemeMode, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchEmoteThemeMode(const FString& Str, ETclTwitchEmoteThemeMode& Out)
+	{
+		if (Str == TEXT("light")) { Out = ETclTwitchEmoteThemeMode::Light; return true; }
+		if (Str == TEXT("dark")) { Out = ETclTwitchEmoteThemeMode::Dark; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchEmoteThemeMode.
 	 */
 	ETclTwitchEmoteThemeMode StringToETclTwitchEmoteThemeMode(const FString& Str)
 	{
-		if (Str == TEXT("light")) return ETclTwitchEmoteThemeMode::Light;
-		if (Str == TEXT("dark")) return ETclTwitchEmoteThemeMode::Dark;
+		ETclTwitchEmoteThemeMode Value;
+		if (TryStringToETclTwitchEmoteThemeMode(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchEmoteThemeMode value: \"%s\""), *Str);
 		return static_cast<ETclTwitchEmoteThemeMode>(0);
 	}
@@ -449,13 +573,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchEmoteType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchEmoteType(const FString& Str, ETclTwitchEmoteType& Out)
+	{
+		if (Str == TEXT("bitstier")) { Out = ETclTwitchEmoteType::Bitstier; return true; }
+		if (Str == TEXT("follower")) { Out = ETclTwitchEmoteType::Follower; return true; }
+		if (Str == TEXT("subscriptions")) { Out = ETclTwitchEmoteType::Subscriptions; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchEmoteType.
 	 */
 	ETclTwitchEmoteType StringToETclTwitchEmoteType(const FString& Str)
 	{
-		if (Str == TEXT("bitstier")) return ETclTwitchEmoteType::Bitstier;
-		if (Str == TEXT("follower")) return ETclTwitchEmoteType::Follower;
-		if (Str == TEXT("subscriptions")) return ETclTwitchEmoteType::Subscriptions;
+		ETclTwitchEmoteType Value;
+		if (TryStringToETclTwitchEmoteType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchEmoteType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchEmoteType>(0);
 	}
@@ -464,14 +598,24 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchRewardRedemptionStatus, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchRewardRedemptionStatus(const FString& Str, ETclTwitchRewardRedemptionStatus& Out)
+	{
+		if (Str == TEXT("unfulfilled")) { Out = ETclTwitchRewardRedemptionStatus::Unfulfilled; return true; }
+		if (Str == TEXT("unknown")) { Out = ETclTwitchRewardRedemptionStatus::Unknown; return true; }
+		if (Str == TEXT("fulfilled")) { Out = ETclTwitchRewardRedemptionStatus::Fulfilled; return true; }
+		if (Str == TEXT("canceled")) { Out = ETclTwitchRewardRedemptionStatus::Canceled; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchRewardRedemptionStatus.
 	 */
 	ETclTwitchRewardRedemptionStatus StringToETclTwitchRewardRedemptionStatus(const FString& Str)
 	{
-		if (Str == TEXT("unfulfilled")) return ETclTwitchRewardRedemptionStatus::Unfulfilled;
-		if (Str == TEXT("unknown")) return ETclTwitchRewardRedemptionStatus::Unknown;
-		if (Str == TEXT("fulfilled")) return ETclTwitchRewardRedemptionStatus::Fulfilled;
-		if (Str == TEXT("canceled")) return ETclTwitchRewardRedemptionStatus::Canceled;
+		ETclTwitchRewardRedemptionStatus Value;
+		if (TryStringToETclTwitchRewardRedemptionStatus(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchRewardRedemptionStatus value: \"%s\""), *Str);
 		return static_cast<ETclTwitchRewardRedemptionStatus>(0);
 	}
@@ -480,14 +624,24 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchSubscriptionTier, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchSubscriptionTier(const FString& Str, ETclTwitchSubscriptionTier& Out)
+	{
+		if (Str == TEXT("")) { Out = ETclTwitchSubscriptionTier::None; return true; }
+		if (Str == TEXT("1000")) { Out = ETclTwitchSubscriptionTier::V_1000; return true; }
+		if (Str == TEXT("2000")) { Out = ETclTwitchSubscriptionTier::V_2000; return true; }
+		if (Str == TEXT("3000")) { Out = ETclTwitchSubscriptionTier::V_3000; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchSubscriptionTier.
 	 */
 	ETclTwitchSubscriptionTier StringToETclTwitchSubscriptionTier(const FString& Str)
 	{
-		if (Str == TEXT("")) return ETclTwitchSubscriptionTier::None;
-		if (Str == TEXT("1000")) return ETclTwitchSubscriptionTier::V_1000;
-		if (Str == TEXT("2000")) return ETclTwitchSubscriptionTier::V_2000;
-		if (Str == TEXT("3000")) return ETclTwitchSubscriptionTier::V_3000;
+		ETclTwitchSubscriptionTier Value;
+		if (TryStringToETclTwitchSubscriptionTier(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchSubscriptionTier value: \"%s\""), *Str);
 		return static_cast<ETclTwitchSubscriptionTier>(0);
 	}
@@ -496,15 +650,25 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchUserType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchUserType(const FString& Str, ETclTwitchUserType& Out)
+	{
+		if (Str == TEXT("")) { Out = ETclTwitchUserType::None; return true; }
+		if (Str == TEXT("mod")) { Out = ETclTwitchUserType::Mod; return true; }
+		if (Str == TEXT("staff")) { Out = ETclTwitchUserType::Staff; return true; }
+		if (Str == TEXT("admin")) { Out = ETclTwitchUserType::Admin; return true; }
+		if (Str == TEXT("global_mod")) { Out = ETclTwitchUserType::GlobalMod; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchUserType.
 	 */
 	ETclTwitchUserType StringToETclTwitchUserType(const FString& Str)
 	{
-		if (Str == TEXT("")) return ETclTwitchUserType::None;
-		if (Str == TEXT("mod")) return ETclTwitchUserType::Mod;
-		if (Str == TEXT("staff")) return ETclTwitchUserType::Staff;
-		if (Str == TEXT("admin")) return ETclTwitchUserType::Admin;
-		if (Str == TEXT("global_mod")) return ETclTwitchUserType::GlobalMod;
+		ETclTwitchUserType Value;
+		if (TryStringToETclTwitchUserType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchUserType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchUserType>(0);
 	}
@@ -513,71 +677,82 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamEventType_Twitch, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType_Twitch(const FString& Str, ETclStreamEventType_Twitch& Out)
+	{
+		if (Str == TEXT("channel.ad_break.begin")) { Out = ETclStreamEventType_Twitch::ChannelAdBreakBegin; return true; }
+		if (Str == TEXT("channel.ban")) { Out = ETclStreamEventType_Twitch::ChannelBan; return true; }
+		if (Str == TEXT("channel.bits.use")) { Out = ETclStreamEventType_Twitch::ChannelBitsUse; return true; }
+		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsAutomaticRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.add")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.remove")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRemove; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.update")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardUpdate; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) { Out = ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRedemptionUpdate; return true; }
+		if (Str == TEXT("channel.charity_campaign.donate")) { Out = ETclStreamEventType_Twitch::ChannelCharityCampaignDonate; return true; }
+		if (Str == TEXT("channel.charity_campaign.progress")) { Out = ETclStreamEventType_Twitch::ChannelCharityCampaignProgress; return true; }
+		if (Str == TEXT("channel.charity_campaign.start")) { Out = ETclStreamEventType_Twitch::ChannelCharityCampaignStart; return true; }
+		if (Str == TEXT("channel.charity_campaign.stop")) { Out = ETclStreamEventType_Twitch::ChannelCharityCampaignStop; return true; }
+		if (Str == TEXT("channel.chat.clear")) { Out = ETclStreamEventType_Twitch::ChannelChatClear; return true; }
+		if (Str == TEXT("channel.chat.clear_user_messages")) { Out = ETclStreamEventType_Twitch::ChannelChatClearUserMessages; return true; }
+		if (Str == TEXT("channel.chat.message")) { Out = ETclStreamEventType_Twitch::ChannelChatMessage; return true; }
+		if (Str == TEXT("channel.chat.message_delete")) { Out = ETclStreamEventType_Twitch::ChannelChatMessageDelete; return true; }
+		if (Str == TEXT("channel.chat_settings.update")) { Out = ETclStreamEventType_Twitch::ChannelChatSettingsUpdate; return true; }
+		if (Str == TEXT("channel.cheer")) { Out = ETclStreamEventType_Twitch::ChannelCheer; return true; }
+		if (Str == TEXT("channel.follow")) { Out = ETclStreamEventType_Twitch::ChannelFollow; return true; }
+		if (Str == TEXT("channel.goal.begin")) { Out = ETclStreamEventType_Twitch::ChannelGoalBegin; return true; }
+		if (Str == TEXT("channel.goal.end")) { Out = ETclStreamEventType_Twitch::ChannelGoalEnd; return true; }
+		if (Str == TEXT("channel.goal.progress")) { Out = ETclStreamEventType_Twitch::ChannelGoalProgress; return true; }
+		if (Str == TEXT("channel.hype_train.begin")) { Out = ETclStreamEventType_Twitch::ChannelHypeTrainBegin; return true; }
+		if (Str == TEXT("channel.hype_train.end")) { Out = ETclStreamEventType_Twitch::ChannelHypeTrainEnd; return true; }
+		if (Str == TEXT("channel.hype_train.progress")) { Out = ETclStreamEventType_Twitch::ChannelHypeTrainProgress; return true; }
+		if (Str == TEXT("channel.moderator.add")) { Out = ETclStreamEventType_Twitch::ChannelModeratorAdd; return true; }
+		if (Str == TEXT("channel.moderator.remove")) { Out = ETclStreamEventType_Twitch::ChannelModeratorRemove; return true; }
+		if (Str == TEXT("channel.poll.begin")) { Out = ETclStreamEventType_Twitch::ChannelPollBegin; return true; }
+		if (Str == TEXT("channel.poll.end")) { Out = ETclStreamEventType_Twitch::ChannelPollEnd; return true; }
+		if (Str == TEXT("channel.poll.progress")) { Out = ETclStreamEventType_Twitch::ChannelPollProgress; return true; }
+		if (Str == TEXT("channel.prediction.begin")) { Out = ETclStreamEventType_Twitch::ChannelPredictionBegin; return true; }
+		if (Str == TEXT("channel.prediction.end")) { Out = ETclStreamEventType_Twitch::ChannelPredictionEnd; return true; }
+		if (Str == TEXT("channel.prediction.lock")) { Out = ETclStreamEventType_Twitch::ChannelPredictionLock; return true; }
+		if (Str == TEXT("channel.prediction.progress")) { Out = ETclStreamEventType_Twitch::ChannelPredictionProgress; return true; }
+		if (Str == TEXT("channel.raid")) { Out = ETclStreamEventType_Twitch::ChannelRaid; return true; }
+		if (Str == TEXT("channel.shared_chat.begin")) { Out = ETclStreamEventType_Twitch::ChannelSharedChatBegin; return true; }
+		if (Str == TEXT("channel.shared_chat.end")) { Out = ETclStreamEventType_Twitch::ChannelSharedChatEnd; return true; }
+		if (Str == TEXT("channel.shared_chat.update")) { Out = ETclStreamEventType_Twitch::ChannelSharedChatUpdate; return true; }
+		if (Str == TEXT("channel.shield_mode.begin")) { Out = ETclStreamEventType_Twitch::ChannelShieldModeBegin; return true; }
+		if (Str == TEXT("channel.shield_mode.end")) { Out = ETclStreamEventType_Twitch::ChannelShieldModeEnd; return true; }
+		if (Str == TEXT("channel.shoutout.create")) { Out = ETclStreamEventType_Twitch::ChannelShoutoutCreate; return true; }
+		if (Str == TEXT("channel.shoutout.receive")) { Out = ETclStreamEventType_Twitch::ChannelShoutoutReceive; return true; }
+		if (Str == TEXT("channel.subscribe")) { Out = ETclStreamEventType_Twitch::ChannelSubscribe; return true; }
+		if (Str == TEXT("channel.subscription.end")) { Out = ETclStreamEventType_Twitch::ChannelSubscriptionEnd; return true; }
+		if (Str == TEXT("channel.subscription.gift")) { Out = ETclStreamEventType_Twitch::ChannelSubscriptionGift; return true; }
+		if (Str == TEXT("channel.subscription.message")) { Out = ETclStreamEventType_Twitch::ChannelSubscriptionMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.message")) { Out = ETclStreamEventType_Twitch::ChannelSuspiciousUserMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.update")) { Out = ETclStreamEventType_Twitch::ChannelSuspiciousUserUpdate; return true; }
+		if (Str == TEXT("channel.unban")) { Out = ETclStreamEventType_Twitch::ChannelUnban; return true; }
+		if (Str == TEXT("channel.unban_request.create")) { Out = ETclStreamEventType_Twitch::ChannelUnbanRequestCreate; return true; }
+		if (Str == TEXT("channel.unban_request.resolve")) { Out = ETclStreamEventType_Twitch::ChannelUnbanRequestResolve; return true; }
+		if (Str == TEXT("channel.update")) { Out = ETclStreamEventType_Twitch::ChannelUpdate; return true; }
+		if (Str == TEXT("channel.vip.add")) { Out = ETclStreamEventType_Twitch::ChannelVipAdd; return true; }
+		if (Str == TEXT("channel.vip.remove")) { Out = ETclStreamEventType_Twitch::ChannelVipRemove; return true; }
+		if (Str == TEXT("channel.warning.acknowledge")) { Out = ETclStreamEventType_Twitch::ChannelWarningAcknowledge; return true; }
+		if (Str == TEXT("channel.warning.send")) { Out = ETclStreamEventType_Twitch::ChannelWarningSend; return true; }
+		if (Str == TEXT("stream.offline")) { Out = ETclStreamEventType_Twitch::StreamOffline; return true; }
+		if (Str == TEXT("stream.online")) { Out = ETclStreamEventType_Twitch::StreamOnline; return true; }
+		if (Str == TEXT("user.update")) { Out = ETclStreamEventType_Twitch::UserUpdate; return true; }
+		if (Str == TEXT("user.whisper.message")) { Out = ETclStreamEventType_Twitch::UserWhisperMessage; return true; }
+		if (Str == TEXT("channel.custom_power_up_redemption.add")) { Out = ETclStreamEventType_Twitch::ChannelCustomPowerUpRedemptionAdd; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamEventType_Twitch.
 	 */
 	ETclStreamEventType_Twitch StringToETclStreamEventType_Twitch(const FString& Str)
 	{
-		if (Str == TEXT("channel.ad_break.begin")) return ETclStreamEventType_Twitch::ChannelAdBreakBegin;
-		if (Str == TEXT("channel.ban")) return ETclStreamEventType_Twitch::ChannelBan;
-		if (Str == TEXT("channel.bits.use")) return ETclStreamEventType_Twitch::ChannelBitsUse;
-		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) return ETclStreamEventType_Twitch::ChannelChannelPointsAutomaticRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.add")) return ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.remove")) return ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRemove;
-		if (Str == TEXT("channel.channel_points_custom_reward.update")) return ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardUpdate;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) return ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) return ETclStreamEventType_Twitch::ChannelChannelPointsCustomRewardRedemptionUpdate;
-		if (Str == TEXT("channel.charity_campaign.donate")) return ETclStreamEventType_Twitch::ChannelCharityCampaignDonate;
-		if (Str == TEXT("channel.charity_campaign.progress")) return ETclStreamEventType_Twitch::ChannelCharityCampaignProgress;
-		if (Str == TEXT("channel.charity_campaign.start")) return ETclStreamEventType_Twitch::ChannelCharityCampaignStart;
-		if (Str == TEXT("channel.charity_campaign.stop")) return ETclStreamEventType_Twitch::ChannelCharityCampaignStop;
-		if (Str == TEXT("channel.chat.clear")) return ETclStreamEventType_Twitch::ChannelChatClear;
-		if (Str == TEXT("channel.chat.clear_user_messages")) return ETclStreamEventType_Twitch::ChannelChatClearUserMessages;
-		if (Str == TEXT("channel.chat.message")) return ETclStreamEventType_Twitch::ChannelChatMessage;
-		if (Str == TEXT("channel.chat.message_delete")) return ETclStreamEventType_Twitch::ChannelChatMessageDelete;
-		if (Str == TEXT("channel.chat_settings.update")) return ETclStreamEventType_Twitch::ChannelChatSettingsUpdate;
-		if (Str == TEXT("channel.cheer")) return ETclStreamEventType_Twitch::ChannelCheer;
-		if (Str == TEXT("channel.follow")) return ETclStreamEventType_Twitch::ChannelFollow;
-		if (Str == TEXT("channel.goal.begin")) return ETclStreamEventType_Twitch::ChannelGoalBegin;
-		if (Str == TEXT("channel.goal.end")) return ETclStreamEventType_Twitch::ChannelGoalEnd;
-		if (Str == TEXT("channel.goal.progress")) return ETclStreamEventType_Twitch::ChannelGoalProgress;
-		if (Str == TEXT("channel.hype_train.begin")) return ETclStreamEventType_Twitch::ChannelHypeTrainBegin;
-		if (Str == TEXT("channel.hype_train.end")) return ETclStreamEventType_Twitch::ChannelHypeTrainEnd;
-		if (Str == TEXT("channel.hype_train.progress")) return ETclStreamEventType_Twitch::ChannelHypeTrainProgress;
-		if (Str == TEXT("channel.moderator.add")) return ETclStreamEventType_Twitch::ChannelModeratorAdd;
-		if (Str == TEXT("channel.moderator.remove")) return ETclStreamEventType_Twitch::ChannelModeratorRemove;
-		if (Str == TEXT("channel.poll.begin")) return ETclStreamEventType_Twitch::ChannelPollBegin;
-		if (Str == TEXT("channel.poll.end")) return ETclStreamEventType_Twitch::ChannelPollEnd;
-		if (Str == TEXT("channel.poll.progress")) return ETclStreamEventType_Twitch::ChannelPollProgress;
-		if (Str == TEXT("channel.prediction.begin")) return ETclStreamEventType_Twitch::ChannelPredictionBegin;
-		if (Str == TEXT("channel.prediction.end")) return ETclStreamEventType_Twitch::ChannelPredictionEnd;
-		if (Str == TEXT("channel.prediction.lock")) return ETclStreamEventType_Twitch::ChannelPredictionLock;
-		if (Str == TEXT("channel.prediction.progress")) return ETclStreamEventType_Twitch::ChannelPredictionProgress;
-		if (Str == TEXT("channel.raid")) return ETclStreamEventType_Twitch::ChannelRaid;
-		if (Str == TEXT("channel.shared_chat.begin")) return ETclStreamEventType_Twitch::ChannelSharedChatBegin;
-		if (Str == TEXT("channel.shared_chat.end")) return ETclStreamEventType_Twitch::ChannelSharedChatEnd;
-		if (Str == TEXT("channel.shared_chat.update")) return ETclStreamEventType_Twitch::ChannelSharedChatUpdate;
-		if (Str == TEXT("channel.shield_mode.begin")) return ETclStreamEventType_Twitch::ChannelShieldModeBegin;
-		if (Str == TEXT("channel.shield_mode.end")) return ETclStreamEventType_Twitch::ChannelShieldModeEnd;
-		if (Str == TEXT("channel.shoutout.create")) return ETclStreamEventType_Twitch::ChannelShoutoutCreate;
-		if (Str == TEXT("channel.shoutout.receive")) return ETclStreamEventType_Twitch::ChannelShoutoutReceive;
-		if (Str == TEXT("channel.subscribe")) return ETclStreamEventType_Twitch::ChannelSubscribe;
-		if (Str == TEXT("channel.subscription.end")) return ETclStreamEventType_Twitch::ChannelSubscriptionEnd;
-		if (Str == TEXT("channel.subscription.gift")) return ETclStreamEventType_Twitch::ChannelSubscriptionGift;
-		if (Str == TEXT("channel.subscription.message")) return ETclStreamEventType_Twitch::ChannelSubscriptionMessage;
-		if (Str == TEXT("channel.suspicious_user.message")) return ETclStreamEventType_Twitch::ChannelSuspiciousUserMessage;
-		if (Str == TEXT("channel.suspicious_user.update")) return ETclStreamEventType_Twitch::ChannelSuspiciousUserUpdate;
-		if (Str == TEXT("channel.unban")) return ETclStreamEventType_Twitch::ChannelUnban;
-		if (Str == TEXT("channel.unban_request.create")) return ETclStreamEventType_Twitch::ChannelUnbanRequestCreate;
-		if (Str == TEXT("channel.unban_request.resolve")) return ETclStreamEventType_Twitch::ChannelUnbanRequestResolve;
-		if (Str == TEXT("channel.update")) return ETclStreamEventType_Twitch::ChannelUpdate;
-		if (Str == TEXT("channel.vip.add")) return ETclStreamEventType_Twitch::ChannelVipAdd;
-		if (Str == TEXT("channel.vip.remove")) return ETclStreamEventType_Twitch::ChannelVipRemove;
-		if (Str == TEXT("channel.warning.acknowledge")) return ETclStreamEventType_Twitch::ChannelWarningAcknowledge;
-		if (Str == TEXT("channel.warning.send")) return ETclStreamEventType_Twitch::ChannelWarningSend;
-		if (Str == TEXT("stream.offline")) return ETclStreamEventType_Twitch::StreamOffline;
-		if (Str == TEXT("stream.online")) return ETclStreamEventType_Twitch::StreamOnline;
-		if (Str == TEXT("user.update")) return ETclStreamEventType_Twitch::UserUpdate;
-		if (Str == TEXT("user.whisper.message")) return ETclStreamEventType_Twitch::UserWhisperMessage;
+		ETclStreamEventType_Twitch Value;
+		if (TryStringToETclStreamEventType_Twitch(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType_Twitch value: \"%s\""), *Str);
 		return static_cast<ETclStreamEventType_Twitch>(0);
 	}
@@ -586,16 +761,26 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchChatMessageType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchChatMessageType(const FString& Str, ETclTwitchChatMessageType& Out)
+	{
+		if (Str == TEXT("text")) { Out = ETclTwitchChatMessageType::Text; return true; }
+		if (Str == TEXT("channel_points_highlighted")) { Out = ETclTwitchChatMessageType::ChannelPointsHighlighted; return true; }
+		if (Str == TEXT("channel_points_sub_only")) { Out = ETclTwitchChatMessageType::ChannelPointsSubOnly; return true; }
+		if (Str == TEXT("user_intro")) { Out = ETclTwitchChatMessageType::UserIntro; return true; }
+		if (Str == TEXT("power_ups_message_effect")) { Out = ETclTwitchChatMessageType::PowerUpsMessageEffect; return true; }
+		if (Str == TEXT("power_ups_gigantified_emote")) { Out = ETclTwitchChatMessageType::PowerUpsGigantifiedEmote; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchChatMessageType.
 	 */
 	ETclTwitchChatMessageType StringToETclTwitchChatMessageType(const FString& Str)
 	{
-		if (Str == TEXT("text")) return ETclTwitchChatMessageType::Text;
-		if (Str == TEXT("channel_points_highlighted")) return ETclTwitchChatMessageType::ChannelPointsHighlighted;
-		if (Str == TEXT("channel_points_sub_only")) return ETclTwitchChatMessageType::ChannelPointsSubOnly;
-		if (Str == TEXT("user_intro")) return ETclTwitchChatMessageType::UserIntro;
-		if (Str == TEXT("power_ups_message_effect")) return ETclTwitchChatMessageType::PowerUpsMessageEffect;
-		if (Str == TEXT("power_ups_gigantified_emote")) return ETclTwitchChatMessageType::PowerUpsGigantifiedEmote;
+		ETclTwitchChatMessageType Value;
+		if (TryStringToETclTwitchChatMessageType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchChatMessageType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchChatMessageType>(0);
 	}
@@ -604,13 +789,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchUnbanRequestStatus, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchUnbanRequestStatus(const FString& Str, ETclTwitchUnbanRequestStatus& Out)
+	{
+		if (Str == TEXT("canceled")) { Out = ETclTwitchUnbanRequestStatus::Canceled; return true; }
+		if (Str == TEXT("approved")) { Out = ETclTwitchUnbanRequestStatus::Approved; return true; }
+		if (Str == TEXT("denied")) { Out = ETclTwitchUnbanRequestStatus::Denied; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchUnbanRequestStatus.
 	 */
 	ETclTwitchUnbanRequestStatus StringToETclTwitchUnbanRequestStatus(const FString& Str)
 	{
-		if (Str == TEXT("canceled")) return ETclTwitchUnbanRequestStatus::Canceled;
-		if (Str == TEXT("approved")) return ETclTwitchUnbanRequestStatus::Approved;
-		if (Str == TEXT("denied")) return ETclTwitchUnbanRequestStatus::Denied;
+		ETclTwitchUnbanRequestStatus Value;
+		if (TryStringToETclTwitchUnbanRequestStatus(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchUnbanRequestStatus value: \"%s\""), *Str);
 		return static_cast<ETclTwitchUnbanRequestStatus>(0);
 	}
@@ -619,13 +814,24 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchSuspiciousUserLowTrustStatus, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchSuspiciousUserLowTrustStatus(const FString& Str, ETclTwitchSuspiciousUserLowTrustStatus& Out)
+	{
+		if (Str == TEXT("no_treatment")) { Out = ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment; return true; }
+		if (Str == TEXT("active_monitoring")) { Out = ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring; return true; }
+		if (Str == TEXT("restricted")) { Out = ETclTwitchSuspiciousUserLowTrustStatus::Restricted; return true; }
+		if (Str == TEXT("none")) { Out = ETclTwitchSuspiciousUserLowTrustStatus::None; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchSuspiciousUserLowTrustStatus.
 	 */
 	ETclTwitchSuspiciousUserLowTrustStatus StringToETclTwitchSuspiciousUserLowTrustStatus(const FString& Str)
 	{
-		if (Str == TEXT("no_treatment")) return ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment;
-		if (Str == TEXT("active_monitoring")) return ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring;
-		if (Str == TEXT("restricted")) return ETclTwitchSuspiciousUserLowTrustStatus::Restricted;
+		ETclTwitchSuspiciousUserLowTrustStatus Value;
+		if (TryStringToETclTwitchSuspiciousUserLowTrustStatus(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchSuspiciousUserLowTrustStatus value: \"%s\""), *Str);
 		return static_cast<ETclTwitchSuspiciousUserLowTrustStatus>(0);
 	}
@@ -634,13 +840,23 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchHypeTrainType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchHypeTrainType(const FString& Str, ETclTwitchHypeTrainType& Out)
+	{
+		if (Str == TEXT("regular")) { Out = ETclTwitchHypeTrainType::Regular; return true; }
+		if (Str == TEXT("treasure")) { Out = ETclTwitchHypeTrainType::Treasure; return true; }
+		if (Str == TEXT("golden_kappa")) { Out = ETclTwitchHypeTrainType::GoldenKappa; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchHypeTrainType.
 	 */
 	ETclTwitchHypeTrainType StringToETclTwitchHypeTrainType(const FString& Str)
 	{
-		if (Str == TEXT("regular")) return ETclTwitchHypeTrainType::Regular;
-		if (Str == TEXT("treasure")) return ETclTwitchHypeTrainType::Treasure;
-		if (Str == TEXT("golden_kappa")) return ETclTwitchHypeTrainType::GoldenKappa;
+		ETclTwitchHypeTrainType Value;
+		if (TryStringToETclTwitchHypeTrainType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchHypeTrainType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchHypeTrainType>(0);
 	}
@@ -649,15 +865,25 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchGoalType, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchGoalType(const FString& Str, ETclTwitchGoalType& Out)
+	{
+		if (Str == TEXT("follow")) { Out = ETclTwitchGoalType::Follow; return true; }
+		if (Str == TEXT("subscription")) { Out = ETclTwitchGoalType::Subscription; return true; }
+		if (Str == TEXT("subscription_count")) { Out = ETclTwitchGoalType::SubscriptionCount; return true; }
+		if (Str == TEXT("new_subscription")) { Out = ETclTwitchGoalType::NewSubscription; return true; }
+		if (Str == TEXT("new_subscription_count")) { Out = ETclTwitchGoalType::NewSubscriptionCount; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchGoalType.
 	 */
 	ETclTwitchGoalType StringToETclTwitchGoalType(const FString& Str)
 	{
-		if (Str == TEXT("follow")) return ETclTwitchGoalType::Follow;
-		if (Str == TEXT("subscription")) return ETclTwitchGoalType::Subscription;
-		if (Str == TEXT("subscription_count")) return ETclTwitchGoalType::SubscriptionCount;
-		if (Str == TEXT("new_subscription")) return ETclTwitchGoalType::NewSubscription;
-		if (Str == TEXT("new_subscription_count")) return ETclTwitchGoalType::NewSubscriptionCount;
+		ETclTwitchGoalType Value;
+		if (TryStringToETclTwitchGoalType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchGoalType value: \"%s\""), *Str);
 		return static_cast<ETclTwitchGoalType>(0);
 	}
@@ -666,12 +892,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTwitchPredictionColor, if it is one of its values.
+	 */
+	bool TryStringToETclTwitchPredictionColor(const FString& Str, ETclTwitchPredictionColor& Out)
+	{
+		if (Str == TEXT("blue")) { Out = ETclTwitchPredictionColor::Blue; return true; }
+		if (Str == TEXT("pink")) { Out = ETclTwitchPredictionColor::Pink; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclTwitchPredictionColor.
 	 */
 	ETclTwitchPredictionColor StringToETclTwitchPredictionColor(const FString& Str)
 	{
-		if (Str == TEXT("blue")) return ETclTwitchPredictionColor::Blue;
-		if (Str == TEXT("pink")) return ETclTwitchPredictionColor::Pink;
+		ETclTwitchPredictionColor Value;
+		if (TryStringToETclTwitchPredictionColor(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTwitchPredictionColor value: \"%s\""), *Str);
 		return static_cast<ETclTwitchPredictionColor>(0);
 	}
@@ -680,19 +916,29 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamEventType_Kick, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType_Kick(const FString& Str, ETclStreamEventType_Kick& Out)
+	{
+		if (Str == TEXT("channel.followed")) { Out = ETclStreamEventType_Kick::ChannelFollowed; return true; }
+		if (Str == TEXT("channel.reward.redemption.updated")) { Out = ETclStreamEventType_Kick::ChannelRewardRedemptionUpdated; return true; }
+		if (Str == TEXT("channel.subscription.gifts")) { Out = ETclStreamEventType_Kick::ChannelSubscriptionGifts; return true; }
+		if (Str == TEXT("channel.subscription.new")) { Out = ETclStreamEventType_Kick::ChannelSubscriptionNew; return true; }
+		if (Str == TEXT("channel.subscription.renewal")) { Out = ETclStreamEventType_Kick::ChannelSubscriptionRenewal; return true; }
+		if (Str == TEXT("chat.message.sent")) { Out = ETclStreamEventType_Kick::ChatMessageSent; return true; }
+		if (Str == TEXT("livestream.metadata.updated")) { Out = ETclStreamEventType_Kick::LivestreamMetadataUpdated; return true; }
+		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType_Kick::LivestreamStatusUpdated; return true; }
+		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType_Kick::ModerationBanned; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamEventType_Kick.
 	 */
 	ETclStreamEventType_Kick StringToETclStreamEventType_Kick(const FString& Str)
 	{
-		if (Str == TEXT("channel.followed")) return ETclStreamEventType_Kick::ChannelFollowed;
-		if (Str == TEXT("channel.reward.redemption.updated")) return ETclStreamEventType_Kick::ChannelRewardRedemptionUpdated;
-		if (Str == TEXT("channel.subscription.gifts")) return ETclStreamEventType_Kick::ChannelSubscriptionGifts;
-		if (Str == TEXT("channel.subscription.new")) return ETclStreamEventType_Kick::ChannelSubscriptionNew;
-		if (Str == TEXT("channel.subscription.renewal")) return ETclStreamEventType_Kick::ChannelSubscriptionRenewal;
-		if (Str == TEXT("chat.message.sent")) return ETclStreamEventType_Kick::ChatMessageSent;
-		if (Str == TEXT("livestream.metadata.updated")) return ETclStreamEventType_Kick::LivestreamMetadataUpdated;
-		if (Str == TEXT("livestream.status.updated")) return ETclStreamEventType_Kick::LivestreamStatusUpdated;
-		if (Str == TEXT("moderation.banned")) return ETclStreamEventType_Kick::ModerationBanned;
+		ETclStreamEventType_Kick Value;
+		if (TryStringToETclStreamEventType_Kick(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType_Kick value: \"%s\""), *Str);
 		return static_cast<ETclStreamEventType_Kick>(0);
 	}
@@ -701,25 +947,35 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclKickBadgeType, if it is one of its values.
+	 */
+	bool TryStringToETclKickBadgeType(const FString& Str, ETclKickBadgeType& Out)
+	{
+		if (Str == TEXT("staff")) { Out = ETclKickBadgeType::Staff; return true; }
+		if (Str == TEXT("broadcaster")) { Out = ETclKickBadgeType::Broadcaster; return true; }
+		if (Str == TEXT("founder")) { Out = ETclKickBadgeType::Founder; return true; }
+		if (Str == TEXT("moderator")) { Out = ETclKickBadgeType::Moderator; return true; }
+		if (Str == TEXT("og")) { Out = ETclKickBadgeType::Og; return true; }
+		if (Str == TEXT("sidekick")) { Out = ETclKickBadgeType::Sidekick; return true; }
+		if (Str == TEXT("sub_gifter")) { Out = ETclKickBadgeType::SubGifter; return true; }
+		if (Str == TEXT("sub_gifter100")) { Out = ETclKickBadgeType::SubGifter100; return true; }
+		if (Str == TEXT("sub_gifter200")) { Out = ETclKickBadgeType::SubGifter200; return true; }
+		if (Str == TEXT("sub_gifter25")) { Out = ETclKickBadgeType::SubGifter25; return true; }
+		if (Str == TEXT("sub_gifter50")) { Out = ETclKickBadgeType::SubGifter50; return true; }
+		if (Str == TEXT("subscriber")) { Out = ETclKickBadgeType::Subscriber; return true; }
+		if (Str == TEXT("trainwreckstv")) { Out = ETclKickBadgeType::Trainwreckstv; return true; }
+		if (Str == TEXT("verified")) { Out = ETclKickBadgeType::Verified; return true; }
+		if (Str == TEXT("vip")) { Out = ETclKickBadgeType::Vip; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclKickBadgeType.
 	 */
 	ETclKickBadgeType StringToETclKickBadgeType(const FString& Str)
 	{
-		if (Str == TEXT("staff")) return ETclKickBadgeType::Staff;
-		if (Str == TEXT("broadcaster")) return ETclKickBadgeType::Broadcaster;
-		if (Str == TEXT("founder")) return ETclKickBadgeType::Founder;
-		if (Str == TEXT("moderator")) return ETclKickBadgeType::Moderator;
-		if (Str == TEXT("og")) return ETclKickBadgeType::Og;
-		if (Str == TEXT("sidekick")) return ETclKickBadgeType::Sidekick;
-		if (Str == TEXT("sub_gifter")) return ETclKickBadgeType::SubGifter;
-		if (Str == TEXT("sub_gifter100")) return ETclKickBadgeType::SubGifter100;
-		if (Str == TEXT("sub_gifter200")) return ETclKickBadgeType::SubGifter200;
-		if (Str == TEXT("sub_gifter25")) return ETclKickBadgeType::SubGifter25;
-		if (Str == TEXT("sub_gifter50")) return ETclKickBadgeType::SubGifter50;
-		if (Str == TEXT("subscriber")) return ETclKickBadgeType::Subscriber;
-		if (Str == TEXT("trainwreckstv")) return ETclKickBadgeType::Trainwreckstv;
-		if (Str == TEXT("verified")) return ETclKickBadgeType::Verified;
-		if (Str == TEXT("vip")) return ETclKickBadgeType::Vip;
+		ETclKickBadgeType Value;
+		if (TryStringToETclKickBadgeType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclKickBadgeType value: \"%s\""), *Str);
 		return static_cast<ETclKickBadgeType>(0);
 	}
@@ -728,80 +984,91 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamEventType, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType(const FString& Str, ETclStreamEventType& Out)
+	{
+		if (Str == TEXT("channel.ad_break.begin")) { Out = ETclStreamEventType::ChannelAdBreakBegin; return true; }
+		if (Str == TEXT("channel.ban")) { Out = ETclStreamEventType::ChannelBan; return true; }
+		if (Str == TEXT("channel.bits.use")) { Out = ETclStreamEventType::ChannelBitsUse; return true; }
+		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) { Out = ETclStreamEventType::ChannelChannelPointsAutomaticRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.add")) { Out = ETclStreamEventType::ChannelChannelPointsCustomRewardAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.remove")) { Out = ETclStreamEventType::ChannelChannelPointsCustomRewardRemove; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.update")) { Out = ETclStreamEventType::ChannelChannelPointsCustomRewardUpdate; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) { Out = ETclStreamEventType::ChannelChannelPointsCustomRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) { Out = ETclStreamEventType::ChannelChannelPointsCustomRewardRedemptionUpdate; return true; }
+		if (Str == TEXT("channel.charity_campaign.donate")) { Out = ETclStreamEventType::ChannelCharityCampaignDonate; return true; }
+		if (Str == TEXT("channel.charity_campaign.progress")) { Out = ETclStreamEventType::ChannelCharityCampaignProgress; return true; }
+		if (Str == TEXT("channel.charity_campaign.start")) { Out = ETclStreamEventType::ChannelCharityCampaignStart; return true; }
+		if (Str == TEXT("channel.charity_campaign.stop")) { Out = ETclStreamEventType::ChannelCharityCampaignStop; return true; }
+		if (Str == TEXT("channel.chat.clear")) { Out = ETclStreamEventType::ChannelChatClear; return true; }
+		if (Str == TEXT("channel.chat.clear_user_messages")) { Out = ETclStreamEventType::ChannelChatClearUserMessages; return true; }
+		if (Str == TEXT("channel.chat.message")) { Out = ETclStreamEventType::ChannelChatMessage; return true; }
+		if (Str == TEXT("channel.chat.message_delete")) { Out = ETclStreamEventType::ChannelChatMessageDelete; return true; }
+		if (Str == TEXT("channel.chat_settings.update")) { Out = ETclStreamEventType::ChannelChatSettingsUpdate; return true; }
+		if (Str == TEXT("channel.cheer")) { Out = ETclStreamEventType::ChannelCheer; return true; }
+		if (Str == TEXT("channel.follow")) { Out = ETclStreamEventType::ChannelFollow; return true; }
+		if (Str == TEXT("channel.goal.begin")) { Out = ETclStreamEventType::ChannelGoalBegin; return true; }
+		if (Str == TEXT("channel.goal.end")) { Out = ETclStreamEventType::ChannelGoalEnd; return true; }
+		if (Str == TEXT("channel.goal.progress")) { Out = ETclStreamEventType::ChannelGoalProgress; return true; }
+		if (Str == TEXT("channel.hype_train.begin")) { Out = ETclStreamEventType::ChannelHypeTrainBegin; return true; }
+		if (Str == TEXT("channel.hype_train.end")) { Out = ETclStreamEventType::ChannelHypeTrainEnd; return true; }
+		if (Str == TEXT("channel.hype_train.progress")) { Out = ETclStreamEventType::ChannelHypeTrainProgress; return true; }
+		if (Str == TEXT("channel.moderator.add")) { Out = ETclStreamEventType::ChannelModeratorAdd; return true; }
+		if (Str == TEXT("channel.moderator.remove")) { Out = ETclStreamEventType::ChannelModeratorRemove; return true; }
+		if (Str == TEXT("channel.poll.begin")) { Out = ETclStreamEventType::ChannelPollBegin; return true; }
+		if (Str == TEXT("channel.poll.end")) { Out = ETclStreamEventType::ChannelPollEnd; return true; }
+		if (Str == TEXT("channel.poll.progress")) { Out = ETclStreamEventType::ChannelPollProgress; return true; }
+		if (Str == TEXT("channel.prediction.begin")) { Out = ETclStreamEventType::ChannelPredictionBegin; return true; }
+		if (Str == TEXT("channel.prediction.end")) { Out = ETclStreamEventType::ChannelPredictionEnd; return true; }
+		if (Str == TEXT("channel.prediction.lock")) { Out = ETclStreamEventType::ChannelPredictionLock; return true; }
+		if (Str == TEXT("channel.prediction.progress")) { Out = ETclStreamEventType::ChannelPredictionProgress; return true; }
+		if (Str == TEXT("channel.raid")) { Out = ETclStreamEventType::ChannelRaid; return true; }
+		if (Str == TEXT("channel.shared_chat.begin")) { Out = ETclStreamEventType::ChannelSharedChatBegin; return true; }
+		if (Str == TEXT("channel.shared_chat.end")) { Out = ETclStreamEventType::ChannelSharedChatEnd; return true; }
+		if (Str == TEXT("channel.shared_chat.update")) { Out = ETclStreamEventType::ChannelSharedChatUpdate; return true; }
+		if (Str == TEXT("channel.shield_mode.begin")) { Out = ETclStreamEventType::ChannelShieldModeBegin; return true; }
+		if (Str == TEXT("channel.shield_mode.end")) { Out = ETclStreamEventType::ChannelShieldModeEnd; return true; }
+		if (Str == TEXT("channel.shoutout.create")) { Out = ETclStreamEventType::ChannelShoutoutCreate; return true; }
+		if (Str == TEXT("channel.shoutout.receive")) { Out = ETclStreamEventType::ChannelShoutoutReceive; return true; }
+		if (Str == TEXT("channel.subscribe")) { Out = ETclStreamEventType::ChannelSubscribe; return true; }
+		if (Str == TEXT("channel.subscription.end")) { Out = ETclStreamEventType::ChannelSubscriptionEnd; return true; }
+		if (Str == TEXT("channel.subscription.gift")) { Out = ETclStreamEventType::ChannelSubscriptionGift; return true; }
+		if (Str == TEXT("channel.subscription.message")) { Out = ETclStreamEventType::ChannelSubscriptionMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.message")) { Out = ETclStreamEventType::ChannelSuspiciousUserMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.update")) { Out = ETclStreamEventType::ChannelSuspiciousUserUpdate; return true; }
+		if (Str == TEXT("channel.unban")) { Out = ETclStreamEventType::ChannelUnban; return true; }
+		if (Str == TEXT("channel.unban_request.create")) { Out = ETclStreamEventType::ChannelUnbanRequestCreate; return true; }
+		if (Str == TEXT("channel.unban_request.resolve")) { Out = ETclStreamEventType::ChannelUnbanRequestResolve; return true; }
+		if (Str == TEXT("channel.update")) { Out = ETclStreamEventType::ChannelUpdate; return true; }
+		if (Str == TEXT("channel.vip.add")) { Out = ETclStreamEventType::ChannelVipAdd; return true; }
+		if (Str == TEXT("channel.vip.remove")) { Out = ETclStreamEventType::ChannelVipRemove; return true; }
+		if (Str == TEXT("channel.warning.acknowledge")) { Out = ETclStreamEventType::ChannelWarningAcknowledge; return true; }
+		if (Str == TEXT("channel.warning.send")) { Out = ETclStreamEventType::ChannelWarningSend; return true; }
+		if (Str == TEXT("stream.offline")) { Out = ETclStreamEventType::StreamOffline; return true; }
+		if (Str == TEXT("stream.online")) { Out = ETclStreamEventType::StreamOnline; return true; }
+		if (Str == TEXT("user.update")) { Out = ETclStreamEventType::UserUpdate; return true; }
+		if (Str == TEXT("user.whisper.message")) { Out = ETclStreamEventType::UserWhisperMessage; return true; }
+		if (Str == TEXT("channel.followed")) { Out = ETclStreamEventType::ChannelFollowed; return true; }
+		if (Str == TEXT("channel.reward.redemption.updated")) { Out = ETclStreamEventType::ChannelRewardRedemptionUpdated; return true; }
+		if (Str == TEXT("channel.subscription.gifts")) { Out = ETclStreamEventType::ChannelSubscriptionGifts; return true; }
+		if (Str == TEXT("channel.subscription.new")) { Out = ETclStreamEventType::ChannelSubscriptionNew; return true; }
+		if (Str == TEXT("channel.subscription.renewal")) { Out = ETclStreamEventType::ChannelSubscriptionRenewal; return true; }
+		if (Str == TEXT("chat.message.sent")) { Out = ETclStreamEventType::ChatMessageSent; return true; }
+		if (Str == TEXT("livestream.metadata.updated")) { Out = ETclStreamEventType::LivestreamMetadataUpdated; return true; }
+		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType::LivestreamStatusUpdated; return true; }
+		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType::ModerationBanned; return true; }
+		if (Str == TEXT("channel.custom_power_up_redemption.add")) { Out = ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamEventType.
 	 */
 	ETclStreamEventType StringToETclStreamEventType(const FString& Str)
 	{
-		if (Str == TEXT("channel.ad_break.begin")) return ETclStreamEventType::ChannelAdBreakBegin;
-		if (Str == TEXT("channel.ban")) return ETclStreamEventType::ChannelBan;
-		if (Str == TEXT("channel.bits.use")) return ETclStreamEventType::ChannelBitsUse;
-		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) return ETclStreamEventType::ChannelChannelPointsAutomaticRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.add")) return ETclStreamEventType::ChannelChannelPointsCustomRewardAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.remove")) return ETclStreamEventType::ChannelChannelPointsCustomRewardRemove;
-		if (Str == TEXT("channel.channel_points_custom_reward.update")) return ETclStreamEventType::ChannelChannelPointsCustomRewardUpdate;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) return ETclStreamEventType::ChannelChannelPointsCustomRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) return ETclStreamEventType::ChannelChannelPointsCustomRewardRedemptionUpdate;
-		if (Str == TEXT("channel.charity_campaign.donate")) return ETclStreamEventType::ChannelCharityCampaignDonate;
-		if (Str == TEXT("channel.charity_campaign.progress")) return ETclStreamEventType::ChannelCharityCampaignProgress;
-		if (Str == TEXT("channel.charity_campaign.start")) return ETclStreamEventType::ChannelCharityCampaignStart;
-		if (Str == TEXT("channel.charity_campaign.stop")) return ETclStreamEventType::ChannelCharityCampaignStop;
-		if (Str == TEXT("channel.chat.clear")) return ETclStreamEventType::ChannelChatClear;
-		if (Str == TEXT("channel.chat.clear_user_messages")) return ETclStreamEventType::ChannelChatClearUserMessages;
-		if (Str == TEXT("channel.chat.message")) return ETclStreamEventType::ChannelChatMessage;
-		if (Str == TEXT("channel.chat.message_delete")) return ETclStreamEventType::ChannelChatMessageDelete;
-		if (Str == TEXT("channel.chat_settings.update")) return ETclStreamEventType::ChannelChatSettingsUpdate;
-		if (Str == TEXT("channel.cheer")) return ETclStreamEventType::ChannelCheer;
-		if (Str == TEXT("channel.follow")) return ETclStreamEventType::ChannelFollow;
-		if (Str == TEXT("channel.goal.begin")) return ETclStreamEventType::ChannelGoalBegin;
-		if (Str == TEXT("channel.goal.end")) return ETclStreamEventType::ChannelGoalEnd;
-		if (Str == TEXT("channel.goal.progress")) return ETclStreamEventType::ChannelGoalProgress;
-		if (Str == TEXT("channel.hype_train.begin")) return ETclStreamEventType::ChannelHypeTrainBegin;
-		if (Str == TEXT("channel.hype_train.end")) return ETclStreamEventType::ChannelHypeTrainEnd;
-		if (Str == TEXT("channel.hype_train.progress")) return ETclStreamEventType::ChannelHypeTrainProgress;
-		if (Str == TEXT("channel.moderator.add")) return ETclStreamEventType::ChannelModeratorAdd;
-		if (Str == TEXT("channel.moderator.remove")) return ETclStreamEventType::ChannelModeratorRemove;
-		if (Str == TEXT("channel.poll.begin")) return ETclStreamEventType::ChannelPollBegin;
-		if (Str == TEXT("channel.poll.end")) return ETclStreamEventType::ChannelPollEnd;
-		if (Str == TEXT("channel.poll.progress")) return ETclStreamEventType::ChannelPollProgress;
-		if (Str == TEXT("channel.prediction.begin")) return ETclStreamEventType::ChannelPredictionBegin;
-		if (Str == TEXT("channel.prediction.end")) return ETclStreamEventType::ChannelPredictionEnd;
-		if (Str == TEXT("channel.prediction.lock")) return ETclStreamEventType::ChannelPredictionLock;
-		if (Str == TEXT("channel.prediction.progress")) return ETclStreamEventType::ChannelPredictionProgress;
-		if (Str == TEXT("channel.raid")) return ETclStreamEventType::ChannelRaid;
-		if (Str == TEXT("channel.shared_chat.begin")) return ETclStreamEventType::ChannelSharedChatBegin;
-		if (Str == TEXT("channel.shared_chat.end")) return ETclStreamEventType::ChannelSharedChatEnd;
-		if (Str == TEXT("channel.shared_chat.update")) return ETclStreamEventType::ChannelSharedChatUpdate;
-		if (Str == TEXT("channel.shield_mode.begin")) return ETclStreamEventType::ChannelShieldModeBegin;
-		if (Str == TEXT("channel.shield_mode.end")) return ETclStreamEventType::ChannelShieldModeEnd;
-		if (Str == TEXT("channel.shoutout.create")) return ETclStreamEventType::ChannelShoutoutCreate;
-		if (Str == TEXT("channel.shoutout.receive")) return ETclStreamEventType::ChannelShoutoutReceive;
-		if (Str == TEXT("channel.subscribe")) return ETclStreamEventType::ChannelSubscribe;
-		if (Str == TEXT("channel.subscription.end")) return ETclStreamEventType::ChannelSubscriptionEnd;
-		if (Str == TEXT("channel.subscription.gift")) return ETclStreamEventType::ChannelSubscriptionGift;
-		if (Str == TEXT("channel.subscription.message")) return ETclStreamEventType::ChannelSubscriptionMessage;
-		if (Str == TEXT("channel.suspicious_user.message")) return ETclStreamEventType::ChannelSuspiciousUserMessage;
-		if (Str == TEXT("channel.suspicious_user.update")) return ETclStreamEventType::ChannelSuspiciousUserUpdate;
-		if (Str == TEXT("channel.unban")) return ETclStreamEventType::ChannelUnban;
-		if (Str == TEXT("channel.unban_request.create")) return ETclStreamEventType::ChannelUnbanRequestCreate;
-		if (Str == TEXT("channel.unban_request.resolve")) return ETclStreamEventType::ChannelUnbanRequestResolve;
-		if (Str == TEXT("channel.update")) return ETclStreamEventType::ChannelUpdate;
-		if (Str == TEXT("channel.vip.add")) return ETclStreamEventType::ChannelVipAdd;
-		if (Str == TEXT("channel.vip.remove")) return ETclStreamEventType::ChannelVipRemove;
-		if (Str == TEXT("channel.warning.acknowledge")) return ETclStreamEventType::ChannelWarningAcknowledge;
-		if (Str == TEXT("channel.warning.send")) return ETclStreamEventType::ChannelWarningSend;
-		if (Str == TEXT("stream.offline")) return ETclStreamEventType::StreamOffline;
-		if (Str == TEXT("stream.online")) return ETclStreamEventType::StreamOnline;
-		if (Str == TEXT("user.update")) return ETclStreamEventType::UserUpdate;
-		if (Str == TEXT("user.whisper.message")) return ETclStreamEventType::UserWhisperMessage;
-		if (Str == TEXT("channel.followed")) return ETclStreamEventType::ChannelFollowed;
-		if (Str == TEXT("channel.reward.redemption.updated")) return ETclStreamEventType::ChannelRewardRedemptionUpdated;
-		if (Str == TEXT("channel.subscription.gifts")) return ETclStreamEventType::ChannelSubscriptionGifts;
-		if (Str == TEXT("channel.subscription.new")) return ETclStreamEventType::ChannelSubscriptionNew;
-		if (Str == TEXT("channel.subscription.renewal")) return ETclStreamEventType::ChannelSubscriptionRenewal;
-		if (Str == TEXT("chat.message.sent")) return ETclStreamEventType::ChatMessageSent;
-		if (Str == TEXT("livestream.metadata.updated")) return ETclStreamEventType::LivestreamMetadataUpdated;
-		if (Str == TEXT("livestream.status.updated")) return ETclStreamEventType::LivestreamStatusUpdated;
-		if (Str == TEXT("moderation.banned")) return ETclStreamEventType::ModerationBanned;
+		ETclStreamEventType Value;
+		if (TryStringToETclStreamEventType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType value: \"%s\""), *Str);
 		return static_cast<ETclStreamEventType>(0);
 	}
@@ -810,12 +1077,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamEventType_Chat, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType_Chat(const FString& Str, ETclStreamEventType_Chat& Out)
+	{
+		if (Str == TEXT("channel.chat.message")) { Out = ETclStreamEventType_Chat::ChannelChatMessage; return true; }
+		if (Str == TEXT("chat.message.sent")) { Out = ETclStreamEventType_Chat::ChatMessageSent; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamEventType_Chat.
 	 */
 	ETclStreamEventType_Chat StringToETclStreamEventType_Chat(const FString& Str)
 	{
-		if (Str == TEXT("channel.chat.message")) return ETclStreamEventType_Chat::ChannelChatMessage;
-		if (Str == TEXT("chat.message.sent")) return ETclStreamEventType_Chat::ChatMessageSent;
+		ETclStreamEventType_Chat Value;
+		if (TryStringToETclStreamEventType_Chat(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType_Chat value: \"%s\""), *Str);
 		return static_cast<ETclStreamEventType_Chat>(0);
 	}
@@ -824,78 +1101,89 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclStreamEventType_NonChat, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType_NonChat(const FString& Str, ETclStreamEventType_NonChat& Out)
+	{
+		if (Str == TEXT("channel.ad_break.begin")) { Out = ETclStreamEventType_NonChat::ChannelAdBreakBegin; return true; }
+		if (Str == TEXT("channel.ban")) { Out = ETclStreamEventType_NonChat::ChannelBan; return true; }
+		if (Str == TEXT("channel.bits.use")) { Out = ETclStreamEventType_NonChat::ChannelBitsUse; return true; }
+		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsAutomaticRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.add")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.remove")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRemove; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward.update")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardUpdate; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRedemptionAdd; return true; }
+		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) { Out = ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRedemptionUpdate; return true; }
+		if (Str == TEXT("channel.charity_campaign.donate")) { Out = ETclStreamEventType_NonChat::ChannelCharityCampaignDonate; return true; }
+		if (Str == TEXT("channel.charity_campaign.progress")) { Out = ETclStreamEventType_NonChat::ChannelCharityCampaignProgress; return true; }
+		if (Str == TEXT("channel.charity_campaign.start")) { Out = ETclStreamEventType_NonChat::ChannelCharityCampaignStart; return true; }
+		if (Str == TEXT("channel.charity_campaign.stop")) { Out = ETclStreamEventType_NonChat::ChannelCharityCampaignStop; return true; }
+		if (Str == TEXT("channel.chat.clear")) { Out = ETclStreamEventType_NonChat::ChannelChatClear; return true; }
+		if (Str == TEXT("channel.chat.clear_user_messages")) { Out = ETclStreamEventType_NonChat::ChannelChatClearUserMessages; return true; }
+		if (Str == TEXT("channel.chat.message_delete")) { Out = ETclStreamEventType_NonChat::ChannelChatMessageDelete; return true; }
+		if (Str == TEXT("channel.chat_settings.update")) { Out = ETclStreamEventType_NonChat::ChannelChatSettingsUpdate; return true; }
+		if (Str == TEXT("channel.cheer")) { Out = ETclStreamEventType_NonChat::ChannelCheer; return true; }
+		if (Str == TEXT("channel.follow")) { Out = ETclStreamEventType_NonChat::ChannelFollow; return true; }
+		if (Str == TEXT("channel.goal.begin")) { Out = ETclStreamEventType_NonChat::ChannelGoalBegin; return true; }
+		if (Str == TEXT("channel.goal.end")) { Out = ETclStreamEventType_NonChat::ChannelGoalEnd; return true; }
+		if (Str == TEXT("channel.goal.progress")) { Out = ETclStreamEventType_NonChat::ChannelGoalProgress; return true; }
+		if (Str == TEXT("channel.hype_train.begin")) { Out = ETclStreamEventType_NonChat::ChannelHypeTrainBegin; return true; }
+		if (Str == TEXT("channel.hype_train.end")) { Out = ETclStreamEventType_NonChat::ChannelHypeTrainEnd; return true; }
+		if (Str == TEXT("channel.hype_train.progress")) { Out = ETclStreamEventType_NonChat::ChannelHypeTrainProgress; return true; }
+		if (Str == TEXT("channel.moderator.add")) { Out = ETclStreamEventType_NonChat::ChannelModeratorAdd; return true; }
+		if (Str == TEXT("channel.moderator.remove")) { Out = ETclStreamEventType_NonChat::ChannelModeratorRemove; return true; }
+		if (Str == TEXT("channel.poll.begin")) { Out = ETclStreamEventType_NonChat::ChannelPollBegin; return true; }
+		if (Str == TEXT("channel.poll.end")) { Out = ETclStreamEventType_NonChat::ChannelPollEnd; return true; }
+		if (Str == TEXT("channel.poll.progress")) { Out = ETclStreamEventType_NonChat::ChannelPollProgress; return true; }
+		if (Str == TEXT("channel.prediction.begin")) { Out = ETclStreamEventType_NonChat::ChannelPredictionBegin; return true; }
+		if (Str == TEXT("channel.prediction.end")) { Out = ETclStreamEventType_NonChat::ChannelPredictionEnd; return true; }
+		if (Str == TEXT("channel.prediction.lock")) { Out = ETclStreamEventType_NonChat::ChannelPredictionLock; return true; }
+		if (Str == TEXT("channel.prediction.progress")) { Out = ETclStreamEventType_NonChat::ChannelPredictionProgress; return true; }
+		if (Str == TEXT("channel.raid")) { Out = ETclStreamEventType_NonChat::ChannelRaid; return true; }
+		if (Str == TEXT("channel.shared_chat.begin")) { Out = ETclStreamEventType_NonChat::ChannelSharedChatBegin; return true; }
+		if (Str == TEXT("channel.shared_chat.end")) { Out = ETclStreamEventType_NonChat::ChannelSharedChatEnd; return true; }
+		if (Str == TEXT("channel.shared_chat.update")) { Out = ETclStreamEventType_NonChat::ChannelSharedChatUpdate; return true; }
+		if (Str == TEXT("channel.shield_mode.begin")) { Out = ETclStreamEventType_NonChat::ChannelShieldModeBegin; return true; }
+		if (Str == TEXT("channel.shield_mode.end")) { Out = ETclStreamEventType_NonChat::ChannelShieldModeEnd; return true; }
+		if (Str == TEXT("channel.shoutout.create")) { Out = ETclStreamEventType_NonChat::ChannelShoutoutCreate; return true; }
+		if (Str == TEXT("channel.shoutout.receive")) { Out = ETclStreamEventType_NonChat::ChannelShoutoutReceive; return true; }
+		if (Str == TEXT("channel.subscribe")) { Out = ETclStreamEventType_NonChat::ChannelSubscribe; return true; }
+		if (Str == TEXT("channel.subscription.end")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionEnd; return true; }
+		if (Str == TEXT("channel.subscription.gift")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionGift; return true; }
+		if (Str == TEXT("channel.subscription.message")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.message")) { Out = ETclStreamEventType_NonChat::ChannelSuspiciousUserMessage; return true; }
+		if (Str == TEXT("channel.suspicious_user.update")) { Out = ETclStreamEventType_NonChat::ChannelSuspiciousUserUpdate; return true; }
+		if (Str == TEXT("channel.unban")) { Out = ETclStreamEventType_NonChat::ChannelUnban; return true; }
+		if (Str == TEXT("channel.unban_request.create")) { Out = ETclStreamEventType_NonChat::ChannelUnbanRequestCreate; return true; }
+		if (Str == TEXT("channel.unban_request.resolve")) { Out = ETclStreamEventType_NonChat::ChannelUnbanRequestResolve; return true; }
+		if (Str == TEXT("channel.update")) { Out = ETclStreamEventType_NonChat::ChannelUpdate; return true; }
+		if (Str == TEXT("channel.vip.add")) { Out = ETclStreamEventType_NonChat::ChannelVipAdd; return true; }
+		if (Str == TEXT("channel.vip.remove")) { Out = ETclStreamEventType_NonChat::ChannelVipRemove; return true; }
+		if (Str == TEXT("channel.warning.acknowledge")) { Out = ETclStreamEventType_NonChat::ChannelWarningAcknowledge; return true; }
+		if (Str == TEXT("channel.warning.send")) { Out = ETclStreamEventType_NonChat::ChannelWarningSend; return true; }
+		if (Str == TEXT("stream.offline")) { Out = ETclStreamEventType_NonChat::StreamOffline; return true; }
+		if (Str == TEXT("stream.online")) { Out = ETclStreamEventType_NonChat::StreamOnline; return true; }
+		if (Str == TEXT("user.update")) { Out = ETclStreamEventType_NonChat::UserUpdate; return true; }
+		if (Str == TEXT("user.whisper.message")) { Out = ETclStreamEventType_NonChat::UserWhisperMessage; return true; }
+		if (Str == TEXT("channel.followed")) { Out = ETclStreamEventType_NonChat::ChannelFollowed; return true; }
+		if (Str == TEXT("channel.reward.redemption.updated")) { Out = ETclStreamEventType_NonChat::ChannelRewardRedemptionUpdated; return true; }
+		if (Str == TEXT("channel.subscription.gifts")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionGifts; return true; }
+		if (Str == TEXT("channel.subscription.new")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionNew; return true; }
+		if (Str == TEXT("channel.subscription.renewal")) { Out = ETclStreamEventType_NonChat::ChannelSubscriptionRenewal; return true; }
+		if (Str == TEXT("livestream.metadata.updated")) { Out = ETclStreamEventType_NonChat::LivestreamMetadataUpdated; return true; }
+		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType_NonChat::LivestreamStatusUpdated; return true; }
+		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType_NonChat::ModerationBanned; return true; }
+		if (Str == TEXT("channel.custom_power_up_redemption.add")) { Out = ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclStreamEventType_NonChat.
 	 */
 	ETclStreamEventType_NonChat StringToETclStreamEventType_NonChat(const FString& Str)
 	{
-		if (Str == TEXT("channel.ad_break.begin")) return ETclStreamEventType_NonChat::ChannelAdBreakBegin;
-		if (Str == TEXT("channel.ban")) return ETclStreamEventType_NonChat::ChannelBan;
-		if (Str == TEXT("channel.bits.use")) return ETclStreamEventType_NonChat::ChannelBitsUse;
-		if (Str == TEXT("channel.channel_points_automatic_reward_redemption.add")) return ETclStreamEventType_NonChat::ChannelChannelPointsAutomaticRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.add")) return ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward.remove")) return ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRemove;
-		if (Str == TEXT("channel.channel_points_custom_reward.update")) return ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardUpdate;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.add")) return ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRedemptionAdd;
-		if (Str == TEXT("channel.channel_points_custom_reward_redemption.update")) return ETclStreamEventType_NonChat::ChannelChannelPointsCustomRewardRedemptionUpdate;
-		if (Str == TEXT("channel.charity_campaign.donate")) return ETclStreamEventType_NonChat::ChannelCharityCampaignDonate;
-		if (Str == TEXT("channel.charity_campaign.progress")) return ETclStreamEventType_NonChat::ChannelCharityCampaignProgress;
-		if (Str == TEXT("channel.charity_campaign.start")) return ETclStreamEventType_NonChat::ChannelCharityCampaignStart;
-		if (Str == TEXT("channel.charity_campaign.stop")) return ETclStreamEventType_NonChat::ChannelCharityCampaignStop;
-		if (Str == TEXT("channel.chat.clear")) return ETclStreamEventType_NonChat::ChannelChatClear;
-		if (Str == TEXT("channel.chat.clear_user_messages")) return ETclStreamEventType_NonChat::ChannelChatClearUserMessages;
-		if (Str == TEXT("channel.chat.message_delete")) return ETclStreamEventType_NonChat::ChannelChatMessageDelete;
-		if (Str == TEXT("channel.chat_settings.update")) return ETclStreamEventType_NonChat::ChannelChatSettingsUpdate;
-		if (Str == TEXT("channel.cheer")) return ETclStreamEventType_NonChat::ChannelCheer;
-		if (Str == TEXT("channel.follow")) return ETclStreamEventType_NonChat::ChannelFollow;
-		if (Str == TEXT("channel.goal.begin")) return ETclStreamEventType_NonChat::ChannelGoalBegin;
-		if (Str == TEXT("channel.goal.end")) return ETclStreamEventType_NonChat::ChannelGoalEnd;
-		if (Str == TEXT("channel.goal.progress")) return ETclStreamEventType_NonChat::ChannelGoalProgress;
-		if (Str == TEXT("channel.hype_train.begin")) return ETclStreamEventType_NonChat::ChannelHypeTrainBegin;
-		if (Str == TEXT("channel.hype_train.end")) return ETclStreamEventType_NonChat::ChannelHypeTrainEnd;
-		if (Str == TEXT("channel.hype_train.progress")) return ETclStreamEventType_NonChat::ChannelHypeTrainProgress;
-		if (Str == TEXT("channel.moderator.add")) return ETclStreamEventType_NonChat::ChannelModeratorAdd;
-		if (Str == TEXT("channel.moderator.remove")) return ETclStreamEventType_NonChat::ChannelModeratorRemove;
-		if (Str == TEXT("channel.poll.begin")) return ETclStreamEventType_NonChat::ChannelPollBegin;
-		if (Str == TEXT("channel.poll.end")) return ETclStreamEventType_NonChat::ChannelPollEnd;
-		if (Str == TEXT("channel.poll.progress")) return ETclStreamEventType_NonChat::ChannelPollProgress;
-		if (Str == TEXT("channel.prediction.begin")) return ETclStreamEventType_NonChat::ChannelPredictionBegin;
-		if (Str == TEXT("channel.prediction.end")) return ETclStreamEventType_NonChat::ChannelPredictionEnd;
-		if (Str == TEXT("channel.prediction.lock")) return ETclStreamEventType_NonChat::ChannelPredictionLock;
-		if (Str == TEXT("channel.prediction.progress")) return ETclStreamEventType_NonChat::ChannelPredictionProgress;
-		if (Str == TEXT("channel.raid")) return ETclStreamEventType_NonChat::ChannelRaid;
-		if (Str == TEXT("channel.shared_chat.begin")) return ETclStreamEventType_NonChat::ChannelSharedChatBegin;
-		if (Str == TEXT("channel.shared_chat.end")) return ETclStreamEventType_NonChat::ChannelSharedChatEnd;
-		if (Str == TEXT("channel.shared_chat.update")) return ETclStreamEventType_NonChat::ChannelSharedChatUpdate;
-		if (Str == TEXT("channel.shield_mode.begin")) return ETclStreamEventType_NonChat::ChannelShieldModeBegin;
-		if (Str == TEXT("channel.shield_mode.end")) return ETclStreamEventType_NonChat::ChannelShieldModeEnd;
-		if (Str == TEXT("channel.shoutout.create")) return ETclStreamEventType_NonChat::ChannelShoutoutCreate;
-		if (Str == TEXT("channel.shoutout.receive")) return ETclStreamEventType_NonChat::ChannelShoutoutReceive;
-		if (Str == TEXT("channel.subscribe")) return ETclStreamEventType_NonChat::ChannelSubscribe;
-		if (Str == TEXT("channel.subscription.end")) return ETclStreamEventType_NonChat::ChannelSubscriptionEnd;
-		if (Str == TEXT("channel.subscription.gift")) return ETclStreamEventType_NonChat::ChannelSubscriptionGift;
-		if (Str == TEXT("channel.subscription.message")) return ETclStreamEventType_NonChat::ChannelSubscriptionMessage;
-		if (Str == TEXT("channel.suspicious_user.message")) return ETclStreamEventType_NonChat::ChannelSuspiciousUserMessage;
-		if (Str == TEXT("channel.suspicious_user.update")) return ETclStreamEventType_NonChat::ChannelSuspiciousUserUpdate;
-		if (Str == TEXT("channel.unban")) return ETclStreamEventType_NonChat::ChannelUnban;
-		if (Str == TEXT("channel.unban_request.create")) return ETclStreamEventType_NonChat::ChannelUnbanRequestCreate;
-		if (Str == TEXT("channel.unban_request.resolve")) return ETclStreamEventType_NonChat::ChannelUnbanRequestResolve;
-		if (Str == TEXT("channel.update")) return ETclStreamEventType_NonChat::ChannelUpdate;
-		if (Str == TEXT("channel.vip.add")) return ETclStreamEventType_NonChat::ChannelVipAdd;
-		if (Str == TEXT("channel.vip.remove")) return ETclStreamEventType_NonChat::ChannelVipRemove;
-		if (Str == TEXT("channel.warning.acknowledge")) return ETclStreamEventType_NonChat::ChannelWarningAcknowledge;
-		if (Str == TEXT("channel.warning.send")) return ETclStreamEventType_NonChat::ChannelWarningSend;
-		if (Str == TEXT("stream.offline")) return ETclStreamEventType_NonChat::StreamOffline;
-		if (Str == TEXT("stream.online")) return ETclStreamEventType_NonChat::StreamOnline;
-		if (Str == TEXT("user.update")) return ETclStreamEventType_NonChat::UserUpdate;
-		if (Str == TEXT("user.whisper.message")) return ETclStreamEventType_NonChat::UserWhisperMessage;
-		if (Str == TEXT("channel.followed")) return ETclStreamEventType_NonChat::ChannelFollowed;
-		if (Str == TEXT("channel.reward.redemption.updated")) return ETclStreamEventType_NonChat::ChannelRewardRedemptionUpdated;
-		if (Str == TEXT("channel.subscription.gifts")) return ETclStreamEventType_NonChat::ChannelSubscriptionGifts;
-		if (Str == TEXT("channel.subscription.new")) return ETclStreamEventType_NonChat::ChannelSubscriptionNew;
-		if (Str == TEXT("channel.subscription.renewal")) return ETclStreamEventType_NonChat::ChannelSubscriptionRenewal;
-		if (Str == TEXT("livestream.metadata.updated")) return ETclStreamEventType_NonChat::LivestreamMetadataUpdated;
-		if (Str == TEXT("livestream.status.updated")) return ETclStreamEventType_NonChat::LivestreamStatusUpdated;
-		if (Str == TEXT("moderation.banned")) return ETclStreamEventType_NonChat::ModerationBanned;
+		ETclStreamEventType_NonChat Value;
+		if (TryStringToETclStreamEventType_NonChat(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType_NonChat value: \"%s\""), *Str);
 		return static_cast<ETclStreamEventType_NonChat>(0);
 	}
@@ -904,12 +1192,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventTriggerOp_Boolean, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventTriggerOp_Boolean(const FString& Str, ETclCustomEventTriggerOp_Boolean& Out)
+	{
+		if (Str == TEXT("true")) { Out = ETclCustomEventTriggerOp_Boolean::IsTrue; return true; }
+		if (Str == TEXT("false")) { Out = ETclCustomEventTriggerOp_Boolean::IsFalse; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventTriggerOp_Boolean.
 	 */
 	ETclCustomEventTriggerOp_Boolean StringToETclCustomEventTriggerOp_Boolean(const FString& Str)
 	{
-		if (Str == TEXT("true")) return ETclCustomEventTriggerOp_Boolean::IsTrue;
-		if (Str == TEXT("false")) return ETclCustomEventTriggerOp_Boolean::IsFalse;
+		ETclCustomEventTriggerOp_Boolean Value;
+		if (TryStringToETclCustomEventTriggerOp_Boolean(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventTriggerOp_Boolean value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventTriggerOp_Boolean>(0);
 	}
@@ -918,15 +1216,25 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventTriggerOp_String, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventTriggerOp_String(const FString& Str, ETclCustomEventTriggerOp_String& Out)
+	{
+		if (Str == TEXT("=")) { Out = ETclCustomEventTriggerOp_String::Equal; return true; }
+		if (Str == TEXT("!=")) { Out = ETclCustomEventTriggerOp_String::NotEqual; return true; }
+		if (Str == TEXT("contains")) { Out = ETclCustomEventTriggerOp_String::Contains; return true; }
+		if (Str == TEXT("startsWith")) { Out = ETclCustomEventTriggerOp_String::StartsWith; return true; }
+		if (Str == TEXT("endsWith")) { Out = ETclCustomEventTriggerOp_String::EndsWith; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventTriggerOp_String.
 	 */
 	ETclCustomEventTriggerOp_String StringToETclCustomEventTriggerOp_String(const FString& Str)
 	{
-		if (Str == TEXT("=")) return ETclCustomEventTriggerOp_String::Equal;
-		if (Str == TEXT("!=")) return ETclCustomEventTriggerOp_String::NotEqual;
-		if (Str == TEXT("contains")) return ETclCustomEventTriggerOp_String::Contains;
-		if (Str == TEXT("startsWith")) return ETclCustomEventTriggerOp_String::StartsWith;
-		if (Str == TEXT("endsWith")) return ETclCustomEventTriggerOp_String::EndsWith;
+		ETclCustomEventTriggerOp_String Value;
+		if (TryStringToETclCustomEventTriggerOp_String(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventTriggerOp_String value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventTriggerOp_String>(0);
 	}
@@ -935,16 +1243,26 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventTriggerOp_Number, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventTriggerOp_Number(const FString& Str, ETclCustomEventTriggerOp_Number& Out)
+	{
+		if (Str == TEXT("=")) { Out = ETclCustomEventTriggerOp_Number::Equal; return true; }
+		if (Str == TEXT("!=")) { Out = ETclCustomEventTriggerOp_Number::NotEqual; return true; }
+		if (Str == TEXT(">")) { Out = ETclCustomEventTriggerOp_Number::GreaterThan; return true; }
+		if (Str == TEXT("<")) { Out = ETclCustomEventTriggerOp_Number::LessThan; return true; }
+		if (Str == TEXT(">=")) { Out = ETclCustomEventTriggerOp_Number::GreaterThanOrEqual; return true; }
+		if (Str == TEXT("<=")) { Out = ETclCustomEventTriggerOp_Number::LessThanOrEqual; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventTriggerOp_Number.
 	 */
 	ETclCustomEventTriggerOp_Number StringToETclCustomEventTriggerOp_Number(const FString& Str)
 	{
-		if (Str == TEXT("=")) return ETclCustomEventTriggerOp_Number::Equal;
-		if (Str == TEXT("!=")) return ETclCustomEventTriggerOp_Number::NotEqual;
-		if (Str == TEXT(">")) return ETclCustomEventTriggerOp_Number::GreaterThan;
-		if (Str == TEXT("<")) return ETclCustomEventTriggerOp_Number::LessThan;
-		if (Str == TEXT(">=")) return ETclCustomEventTriggerOp_Number::GreaterThanOrEqual;
-		if (Str == TEXT("<=")) return ETclCustomEventTriggerOp_Number::LessThanOrEqual;
+		ETclCustomEventTriggerOp_Number Value;
+		if (TryStringToETclCustomEventTriggerOp_Number(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventTriggerOp_Number value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventTriggerOp_Number>(0);
 	}
@@ -953,12 +1271,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventTriggerOp_Enum, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventTriggerOp_Enum(const FString& Str, ETclCustomEventTriggerOp_Enum& Out)
+	{
+		if (Str == TEXT("=")) { Out = ETclCustomEventTriggerOp_Enum::Equal; return true; }
+		if (Str == TEXT("!=")) { Out = ETclCustomEventTriggerOp_Enum::NotEqual; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventTriggerOp_Enum.
 	 */
 	ETclCustomEventTriggerOp_Enum StringToETclCustomEventTriggerOp_Enum(const FString& Str)
 	{
-		if (Str == TEXT("=")) return ETclCustomEventTriggerOp_Enum::Equal;
-		if (Str == TEXT("!=")) return ETclCustomEventTriggerOp_Enum::NotEqual;
+		ETclCustomEventTriggerOp_Enum Value;
+		if (TryStringToETclCustomEventTriggerOp_Enum(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventTriggerOp_Enum value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventTriggerOp_Enum>(0);
 	}
@@ -967,21 +1295,31 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventTriggerOp, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventTriggerOp(const FString& Str, ETclCustomEventTriggerOp& Out)
+	{
+		if (Str == TEXT("true")) { Out = ETclCustomEventTriggerOp::IsTrue; return true; }
+		if (Str == TEXT("false")) { Out = ETclCustomEventTriggerOp::IsFalse; return true; }
+		if (Str == TEXT("=")) { Out = ETclCustomEventTriggerOp::Equal; return true; }
+		if (Str == TEXT("!=")) { Out = ETclCustomEventTriggerOp::NotEqual; return true; }
+		if (Str == TEXT("contains")) { Out = ETclCustomEventTriggerOp::Contains; return true; }
+		if (Str == TEXT("startsWith")) { Out = ETclCustomEventTriggerOp::StartsWith; return true; }
+		if (Str == TEXT("endsWith")) { Out = ETclCustomEventTriggerOp::EndsWith; return true; }
+		if (Str == TEXT(">")) { Out = ETclCustomEventTriggerOp::GreaterThan; return true; }
+		if (Str == TEXT("<")) { Out = ETclCustomEventTriggerOp::LessThan; return true; }
+		if (Str == TEXT(">=")) { Out = ETclCustomEventTriggerOp::GreaterThanOrEqual; return true; }
+		if (Str == TEXT("<=")) { Out = ETclCustomEventTriggerOp::LessThanOrEqual; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventTriggerOp.
 	 */
 	ETclCustomEventTriggerOp StringToETclCustomEventTriggerOp(const FString& Str)
 	{
-		if (Str == TEXT("true")) return ETclCustomEventTriggerOp::IsTrue;
-		if (Str == TEXT("false")) return ETclCustomEventTriggerOp::IsFalse;
-		if (Str == TEXT("=")) return ETclCustomEventTriggerOp::Equal;
-		if (Str == TEXT("!=")) return ETclCustomEventTriggerOp::NotEqual;
-		if (Str == TEXT("contains")) return ETclCustomEventTriggerOp::Contains;
-		if (Str == TEXT("startsWith")) return ETclCustomEventTriggerOp::StartsWith;
-		if (Str == TEXT("endsWith")) return ETclCustomEventTriggerOp::EndsWith;
-		if (Str == TEXT(">")) return ETclCustomEventTriggerOp::GreaterThan;
-		if (Str == TEXT("<")) return ETclCustomEventTriggerOp::LessThan;
-		if (Str == TEXT(">=")) return ETclCustomEventTriggerOp::GreaterThanOrEqual;
-		if (Str == TEXT("<=")) return ETclCustomEventTriggerOp::LessThanOrEqual;
+		ETclCustomEventTriggerOp Value;
+		if (TryStringToETclCustomEventTriggerOp(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventTriggerOp value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventTriggerOp>(0);
 	}
@@ -990,12 +1328,22 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomEventConditionsMode, if it is one of its values.
+	 */
+	bool TryStringToETclCustomEventConditionsMode(const FString& Str, ETclCustomEventConditionsMode& Out)
+	{
+		if (Str == TEXT("any")) { Out = ETclCustomEventConditionsMode::Any; return true; }
+		if (Str == TEXT("all")) { Out = ETclCustomEventConditionsMode::All; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomEventConditionsMode.
 	 */
 	ETclCustomEventConditionsMode StringToETclCustomEventConditionsMode(const FString& Str)
 	{
-		if (Str == TEXT("any")) return ETclCustomEventConditionsMode::Any;
-		if (Str == TEXT("all")) return ETclCustomEventConditionsMode::All;
+		ETclCustomEventConditionsMode Value;
+		if (TryStringToETclCustomEventConditionsMode(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomEventConditionsMode value: \"%s\""), *Str);
 		return static_cast<ETclCustomEventConditionsMode>(0);
 	}
@@ -1004,12 +1352,73 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclTimerState, if it is one of its values.
+	 */
+	bool TryStringToETclTimerState(const FString& Str, ETclTimerState& Out)
+	{
+		if (Str == TEXT("stopped")) { Out = ETclTimerState::Stopped; return true; }
+		if (Str == TEXT("running")) { Out = ETclTimerState::Running; return true; }
+		if (Str == TEXT("paused")) { Out = ETclTimerState::Paused; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclTimerState.
+	 */
+	ETclTimerState StringToETclTimerState(const FString& Str)
+	{
+		ETclTimerState Value;
+		if (TryStringToETclTimerState(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclTimerState value: \"%s\""), *Str);
+		return static_cast<ETclTimerState>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclDefinitionResult, if it is one of its values.
+	 */
+	bool TryStringToETclDefinitionResult(const FString& Str, ETclDefinitionResult& Out)
+	{
+		if (Str == TEXT("success")) { Out = ETclDefinitionResult::Success; return true; }
+		if (Str == TEXT("notFound")) { Out = ETclDefinitionResult::NotFound; return true; }
+		if (Str == TEXT("nameTaken")) { Out = ETclDefinitionResult::NameTaken; return true; }
+		if (Str == TEXT("failed")) { Out = ETclDefinitionResult::Failed; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclDefinitionResult.
+	 */
+	ETclDefinitionResult StringToETclDefinitionResult(const FString& Str)
+	{
+		ETclDefinitionResult Value;
+		if (TryStringToETclDefinitionResult(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclDefinitionResult value: \"%s\""), *Str);
+		return static_cast<ETclDefinitionResult>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclBotCommandTriggerType, if it is one of its values.
+	 */
+	bool TryStringToETclBotCommandTriggerType(const FString& Str, ETclBotCommandTriggerType& Out)
+	{
+		if (Str == TEXT("command")) { Out = ETclBotCommandTriggerType::Command; return true; }
+		if (Str == TEXT("phrase")) { Out = ETclBotCommandTriggerType::Phrase; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclBotCommandTriggerType.
 	 */
 	ETclBotCommandTriggerType StringToETclBotCommandTriggerType(const FString& Str)
 	{
-		if (Str == TEXT("command")) return ETclBotCommandTriggerType::Command;
-		if (Str == TEXT("phrase")) return ETclBotCommandTriggerType::Phrase;
+		ETclBotCommandTriggerType Value;
+		if (TryStringToETclBotCommandTriggerType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclBotCommandTriggerType value: \"%s\""), *Str);
 		return static_cast<ETclBotCommandTriggerType>(0);
 	}
@@ -1018,15 +1427,25 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclBotCommandPermission, if it is one of its values.
+	 */
+	bool TryStringToETclBotCommandPermission(const FString& Str, ETclBotCommandPermission& Out)
+	{
+		if (Str == TEXT("broadcaster")) { Out = ETclBotCommandPermission::Broadcaster; return true; }
+		if (Str == TEXT("moderator")) { Out = ETclBotCommandPermission::Moderator; return true; }
+		if (Str == TEXT("subscriber")) { Out = ETclBotCommandPermission::Subscriber; return true; }
+		if (Str == TEXT("vip")) { Out = ETclBotCommandPermission::Vip; return true; }
+		if (Str == TEXT("everyone")) { Out = ETclBotCommandPermission::Everyone; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclBotCommandPermission.
 	 */
 	ETclBotCommandPermission StringToETclBotCommandPermission(const FString& Str)
 	{
-		if (Str == TEXT("broadcaster")) return ETclBotCommandPermission::Broadcaster;
-		if (Str == TEXT("moderator")) return ETclBotCommandPermission::Moderator;
-		if (Str == TEXT("subscriber")) return ETclBotCommandPermission::Subscriber;
-		if (Str == TEXT("vip")) return ETclBotCommandPermission::Vip;
-		if (Str == TEXT("everyone")) return ETclBotCommandPermission::Everyone;
+		ETclBotCommandPermission Value;
+		if (TryStringToETclBotCommandPermission(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclBotCommandPermission value: \"%s\""), *Str);
 		return static_cast<ETclBotCommandPermission>(0);
 	}
@@ -1035,15 +1454,25 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclBotAnnouncementColor, if it is one of its values.
+	 */
+	bool TryStringToETclBotAnnouncementColor(const FString& Str, ETclBotAnnouncementColor& Out)
+	{
+		if (Str == TEXT("blue")) { Out = ETclBotAnnouncementColor::Blue; return true; }
+		if (Str == TEXT("green")) { Out = ETclBotAnnouncementColor::Green; return true; }
+		if (Str == TEXT("orange")) { Out = ETclBotAnnouncementColor::Orange; return true; }
+		if (Str == TEXT("purple")) { Out = ETclBotAnnouncementColor::Purple; return true; }
+		if (Str == TEXT("primary")) { Out = ETclBotAnnouncementColor::Primary; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclBotAnnouncementColor.
 	 */
 	ETclBotAnnouncementColor StringToETclBotAnnouncementColor(const FString& Str)
 	{
-		if (Str == TEXT("blue")) return ETclBotAnnouncementColor::Blue;
-		if (Str == TEXT("green")) return ETclBotAnnouncementColor::Green;
-		if (Str == TEXT("orange")) return ETclBotAnnouncementColor::Orange;
-		if (Str == TEXT("purple")) return ETclBotAnnouncementColor::Purple;
-		if (Str == TEXT("primary")) return ETclBotAnnouncementColor::Primary;
+		ETclBotAnnouncementColor Value;
+		if (TryStringToETclBotAnnouncementColor(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclBotAnnouncementColor value: \"%s\""), *Str);
 		return static_cast<ETclBotAnnouncementColor>(0);
 	}
@@ -1052,16 +1481,177 @@ namespace
 namespace
 {
 	/**
+	 * Convert a string to ETclCustomControlEventType, if it is one of its values.
+	 */
+	bool TryStringToETclCustomControlEventType(const FString& Str, ETclCustomControlEventType& Out)
+	{
+		if (Str == TEXT("ValueChange")) { Out = ETclCustomControlEventType::ValueChange; return true; }
+		if (Str == TEXT("ValueCommit")) { Out = ETclCustomControlEventType::ValueCommit; return true; }
+		if (Str == TEXT("Click")) { Out = ETclCustomControlEventType::Click; return true; }
+		if (Str == TEXT("MouseDown")) { Out = ETclCustomControlEventType::MouseDown; return true; }
+		if (Str == TEXT("MouseUp")) { Out = ETclCustomControlEventType::MouseUp; return true; }
+		return false;
+	}
+
+	/**
 	 * Convert a string to ETclCustomControlEventType.
 	 */
 	ETclCustomControlEventType StringToETclCustomControlEventType(const FString& Str)
 	{
-		if (Str == TEXT("ValueChange")) return ETclCustomControlEventType::ValueChange;
-		if (Str == TEXT("ValueCommit")) return ETclCustomControlEventType::ValueCommit;
-		if (Str == TEXT("Click")) return ETclCustomControlEventType::Click;
-		if (Str == TEXT("MouseDown")) return ETclCustomControlEventType::MouseDown;
-		if (Str == TEXT("MouseUp")) return ETclCustomControlEventType::MouseUp;
+		ETclCustomControlEventType Value;
+		if (TryStringToETclCustomControlEventType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclCustomControlEventType value: \"%s\""), *Str);
 		return static_cast<ETclCustomControlEventType>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclPlatformConnectionStatus, if it is one of its values.
+	 */
+	bool TryStringToETclPlatformConnectionStatus(const FString& Str, ETclPlatformConnectionStatus& Out)
+	{
+		if (Str == TEXT("disconnected")) { Out = ETclPlatformConnectionStatus::Disconnected; return true; }
+		if (Str == TEXT("connecting")) { Out = ETclPlatformConnectionStatus::Connecting; return true; }
+		if (Str == TEXT("connected")) { Out = ETclPlatformConnectionStatus::Connected; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclPlatformConnectionStatus.
+	 */
+	ETclPlatformConnectionStatus StringToETclPlatformConnectionStatus(const FString& Str)
+	{
+		ETclPlatformConnectionStatus Value;
+		if (TryStringToETclPlatformConnectionStatus(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclPlatformConnectionStatus value: \"%s\""), *Str);
+		return static_cast<ETclPlatformConnectionStatus>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclPlatformConnectionReconnectReason, if it is one of its values.
+	 */
+	bool TryStringToETclPlatformConnectionReconnectReason(const FString& Str, ETclPlatformConnectionReconnectReason& Out)
+	{
+		if (Str == TEXT("expired")) { Out = ETclPlatformConnectionReconnectReason::Expired; return true; }
+		if (Str == TEXT("refresh_failed")) { Out = ETclPlatformConnectionReconnectReason::RefreshFailed; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclPlatformConnectionReconnectReason.
+	 */
+	ETclPlatformConnectionReconnectReason StringToETclPlatformConnectionReconnectReason(const FString& Str)
+	{
+		ETclPlatformConnectionReconnectReason Value;
+		if (TryStringToETclPlatformConnectionReconnectReason(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclPlatformConnectionReconnectReason value: \"%s\""), *Str);
+		return static_cast<ETclPlatformConnectionReconnectReason>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclPlatformConnectionOutcome, if it is one of its values.
+	 */
+	bool TryStringToETclPlatformConnectionOutcome(const FString& Str, ETclPlatformConnectionOutcome& Out)
+	{
+		if (Str == TEXT("denied")) { Out = ETclPlatformConnectionOutcome::Denied; return true; }
+		if (Str == TEXT("connected")) { Out = ETclPlatformConnectionOutcome::Connected; return true; }
+		if (Str == TEXT("expired")) { Out = ETclPlatformConnectionOutcome::Expired; return true; }
+		if (Str == TEXT("cancelled")) { Out = ETclPlatformConnectionOutcome::Cancelled; return true; }
+		if (Str == TEXT("error")) { Out = ETclPlatformConnectionOutcome::Error; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclPlatformConnectionOutcome.
+	 */
+	ETclPlatformConnectionOutcome StringToETclPlatformConnectionOutcome(const FString& Str)
+	{
+		ETclPlatformConnectionOutcome Value;
+		if (TryStringToETclPlatformConnectionOutcome(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclPlatformConnectionOutcome value: \"%s\""), *Str);
+		return static_cast<ETclPlatformConnectionOutcome>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclPlatformPermission, if it is one of its values.
+	 */
+	bool TryStringToETclPlatformPermission(const FString& Str, ETclPlatformPermission& Out)
+	{
+		if (Str == TEXT("chat")) { Out = ETclPlatformPermission::Chat; return true; }
+		if (Str == TEXT("chatters")) { Out = ETclPlatformPermission::Chatters; return true; }
+		if (Str == TEXT("follows")) { Out = ETclPlatformPermission::Follows; return true; }
+		if (Str == TEXT("subscriptions")) { Out = ETclPlatformPermission::Subscriptions; return true; }
+		if (Str == TEXT("bits")) { Out = ETclPlatformPermission::Bits; return true; }
+		if (Str == TEXT("kicks")) { Out = ETclPlatformPermission::Kicks; return true; }
+		if (Str == TEXT("channel_points")) { Out = ETclPlatformPermission::ChannelPoints; return true; }
+		if (Str == TEXT("polls")) { Out = ETclPlatformPermission::Polls; return true; }
+		if (Str == TEXT("predictions")) { Out = ETclPlatformPermission::Predictions; return true; }
+		if (Str == TEXT("hype_train")) { Out = ETclPlatformPermission::HypeTrain; return true; }
+		if (Str == TEXT("goals")) { Out = ETclPlatformPermission::Goals; return true; }
+		if (Str == TEXT("charity")) { Out = ETclPlatformPermission::Charity; return true; }
+		if (Str == TEXT("ads")) { Out = ETclPlatformPermission::Ads; return true; }
+		if (Str == TEXT("shoutouts")) { Out = ETclPlatformPermission::Shoutouts; return true; }
+		if (Str == TEXT("shield_mode")) { Out = ETclPlatformPermission::ShieldMode; return true; }
+		if (Str == TEXT("bans")) { Out = ETclPlatformPermission::Bans; return true; }
+		if (Str == TEXT("moderators")) { Out = ETclPlatformPermission::Moderators; return true; }
+		if (Str == TEXT("vips")) { Out = ETclPlatformPermission::Vips; return true; }
+		if (Str == TEXT("warnings")) { Out = ETclPlatformPermission::Warnings; return true; }
+		if (Str == TEXT("suspicious_users")) { Out = ETclPlatformPermission::SuspiciousUsers; return true; }
+		if (Str == TEXT("unban_requests")) { Out = ETclPlatformPermission::UnbanRequests; return true; }
+		if (Str == TEXT("whispers")) { Out = ETclPlatformPermission::Whispers; return true; }
+		if (Str == TEXT("moderate_chat")) { Out = ETclPlatformPermission::ModerateChat; return true; }
+		if (Str == TEXT("announcements")) { Out = ETclPlatformPermission::Announcements; return true; }
+		if (Str == TEXT("chat_settings")) { Out = ETclPlatformPermission::ChatSettings; return true; }
+		if (Str == TEXT("emotes")) { Out = ETclPlatformPermission::Emotes; return true; }
+		if (Str == TEXT("channel_points_manage")) { Out = ETclPlatformPermission::ChannelPointsManage; return true; }
+		if (Str == TEXT("polls_manage")) { Out = ETclPlatformPermission::PollsManage; return true; }
+		if (Str == TEXT("predictions_manage")) { Out = ETclPlatformPermission::PredictionsManage; return true; }
+		if (Str == TEXT("ads_manage")) { Out = ETclPlatformPermission::AdsManage; return true; }
+		if (Str == TEXT("shoutouts_manage")) { Out = ETclPlatformPermission::ShoutoutsManage; return true; }
+		if (Str == TEXT("shield_mode_manage")) { Out = ETclPlatformPermission::ShieldModeManage; return true; }
+		if (Str == TEXT("whispers_manage")) { Out = ETclPlatformPermission::WhispersManage; return true; }
+		if (Str == TEXT("stream_info")) { Out = ETclPlatformPermission::StreamInfo; return true; }
+		if (Str == TEXT("raids")) { Out = ETclPlatformPermission::Raids; return true; }
+		if (Str == TEXT("moderators_manage")) { Out = ETclPlatformPermission::ModeratorsManage; return true; }
+		if (Str == TEXT("vips_manage")) { Out = ETclPlatformPermission::VipsManage; return true; }
+		if (Str == TEXT("automod")) { Out = ETclPlatformPermission::Automod; return true; }
+		if (Str == TEXT("suspicious_users_manage")) { Out = ETclPlatformPermission::SuspiciousUsersManage; return true; }
+		if (Str == TEXT("unban_requests_manage")) { Out = ETclPlatformPermission::UnbanRequestsManage; return true; }
+		if (Str == TEXT("clips")) { Out = ETclPlatformPermission::Clips; return true; }
+		if (Str == TEXT("videos")) { Out = ETclPlatformPermission::Videos; return true; }
+		if (Str == TEXT("schedule")) { Out = ETclPlatformPermission::Schedule; return true; }
+		if (Str == TEXT("guest_star")) { Out = ETclPlatformPermission::GuestStar; return true; }
+		if (Str == TEXT("editors")) { Out = ETclPlatformPermission::Editors; return true; }
+		if (Str == TEXT("email")) { Out = ETclPlatformPermission::Email; return true; }
+		if (Str == TEXT("chat_color")) { Out = ETclPlatformPermission::ChatColor; return true; }
+		if (Str == TEXT("blocked_users")) { Out = ETclPlatformPermission::BlockedUsers; return true; }
+		if (Str == TEXT("followed_channels")) { Out = ETclPlatformPermission::FollowedChannels; return true; }
+		if (Str == TEXT("user_subscriptions")) { Out = ETclPlatformPermission::UserSubscriptions; return true; }
+		if (Str == TEXT("moderated_channels")) { Out = ETclPlatformPermission::ModeratedChannels; return true; }
+		if (Str == TEXT("profile")) { Out = ETclPlatformPermission::Profile; return true; }
+		if (Str == TEXT("extensions")) { Out = ETclPlatformPermission::Extensions; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclPlatformPermission.
+	 */
+	ETclPlatformPermission StringToETclPlatformPermission(const FString& Str)
+	{
+		ETclPlatformPermission Value;
+		if (TryStringToETclPlatformPermission(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclPlatformPermission value: \"%s\""), *Str);
+		return static_cast<ETclPlatformPermission>(0);
 	}
 }

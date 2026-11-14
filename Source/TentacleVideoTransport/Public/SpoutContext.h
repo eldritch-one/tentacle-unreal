@@ -2,6 +2,9 @@
 
 #pragma once
 #include "CoreMinimal.h"
+
+// Spout is Windows (DirectX) only; elsewhere this header declares nothing.
+#if TENTACLE_WITH_SPOUT
 #include "RHI.h"
 
 #include "Windows/AllowWindowsPlatformTypes.h"
@@ -49,3 +52,4 @@ public:
 	static DXGI_FORMAT
 	ToDXGIFormat(EPixelFormat Format);
 };
+#endif // TENTACLE_WITH_SPOUT

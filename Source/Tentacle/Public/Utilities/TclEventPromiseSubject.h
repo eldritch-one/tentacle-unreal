@@ -3,9 +3,9 @@
 #pragma once
 #include "CoreMinimal.h"
 
+// Replaces the TypeScript EventPromiseSubject<T> pattern.
 /**
  * Fire-once event with late-subscriber replay.
- * Replaces the TypeScript EventPromiseSubject<T> pattern.
  *
  * - Resolve(Data) fires all pending subscribers, then stores the value.
  * - Subscribe() after Resolve() immediately invokes the callback with the stored value.

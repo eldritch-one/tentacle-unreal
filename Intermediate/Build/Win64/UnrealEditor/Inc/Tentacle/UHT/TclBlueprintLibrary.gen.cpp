@@ -15,14 +15,35 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 	TENTACLE_API UClass* Z_Construct_UClass_UTclBlueprintLibrary();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclBlueprintLibrary_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Bot_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Connections_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_CustomControls_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_CustomEvents_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Kick_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Obs_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Stream_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Timers_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Twitch_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_ViewerProperties_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Viewers_NoRegister();
 	UPackage* Z_Construct_UPackage__Script_Tentacle();
 // End Cross Module References
+	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleConnections)
+	{
+		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTentacle_Connections**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleConnections(Z_Param_WorldContextObject);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleTimers)
+	{
+		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTentacle_Timers**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleTimers(Z_Param_WorldContextObject);
+		P_NATIVE_END;
+	}
 	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleBot)
 	{
 		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
@@ -71,6 +92,30 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 		*(UTentacle_Obs**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleObs(Z_Param_WorldContextObject);
 		P_NATIVE_END;
 	}
+	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleKick)
+	{
+		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTentacle_Kick**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleKick(Z_Param_WorldContextObject);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleTwitchExtras)
+	{
+		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTentacle_TwitchExtras**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleTwitchExtras(Z_Param_WorldContextObject);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleTwitch)
+	{
+		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTentacle_Twitch**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleTwitch(Z_Param_WorldContextObject);
+		P_NATIVE_END;
+	}
 	DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleStream)
 	{
 		P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
@@ -93,10 +138,15 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 		static const FNameNativePtrPair Funcs[] = {
 			{ "GetTentacle", &UTclBlueprintLibrary::execGetTentacle },
 			{ "GetTentacleBot", &UTclBlueprintLibrary::execGetTentacleBot },
+			{ "GetTentacleConnections", &UTclBlueprintLibrary::execGetTentacleConnections },
 			{ "GetTentacleCustomControls", &UTclBlueprintLibrary::execGetTentacleCustomControls },
 			{ "GetTentacleCustomEvents", &UTclBlueprintLibrary::execGetTentacleCustomEvents },
+			{ "GetTentacleKick", &UTclBlueprintLibrary::execGetTentacleKick },
 			{ "GetTentacleObs", &UTclBlueprintLibrary::execGetTentacleObs },
 			{ "GetTentacleStream", &UTclBlueprintLibrary::execGetTentacleStream },
+			{ "GetTentacleTimers", &UTclBlueprintLibrary::execGetTentacleTimers },
+			{ "GetTentacleTwitch", &UTclBlueprintLibrary::execGetTentacleTwitch },
+			{ "GetTentacleTwitchExtras", &UTclBlueprintLibrary::execGetTentacleTwitchExtras },
 			{ "GetTentacleViewerProperties", &UTclBlueprintLibrary::execGetTentacleViewerProperties },
 			{ "GetTentacleViewers", &UTclBlueprintLibrary::execGetTentacleViewers },
 		};
@@ -209,6 +259,66 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 		if (!ReturnFunction)
 		{
 			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleBot_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics
+	{
+		struct TclBlueprintLibrary_eventGetTentacleConnections_Parms
+		{
+			const UObject* WorldContextObject;
+			UTentacle_Connections* ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleConnections_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_WorldContextObject_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_WorldContextObject_MetaData) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_ReturnValue_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000080588, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleConnections_Parms, ReturnValue), Z_Construct_UClass_UTentacle_Connections_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_ReturnValue_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_ReturnValue_MetaData) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_WorldContextObject,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The Tentacle actor's platform connections, for signing in from the game, or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle Connections" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "The Tentacle actor's platform connections, for signing in from the game, or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleConnections", nullptr, nullptr, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::TclBlueprintLibrary_eventGetTentacleConnections_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::Function_MetaDataParams) };
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::PropPointers) < 2048);
+	static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::TclBlueprintLibrary_eventGetTentacleConnections_Parms) < MAX_uint16);
+	UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections_Statics::FuncParams);
 		}
 		return ReturnFunction;
 	}
@@ -328,6 +438,66 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 		}
 		return ReturnFunction;
 	}
+	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics
+	{
+		struct TclBlueprintLibrary_eventGetTentacleKick_Parms
+		{
+			const UObject* WorldContextObject;
+			UTentacle_Kick* ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleKick_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_WorldContextObject_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_WorldContextObject_MetaData) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_ReturnValue_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000080588, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleKick_Parms, ReturnValue), Z_Construct_UClass_UTentacle_Kick_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_ReturnValue_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_ReturnValue_MetaData) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_WorldContextObject,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The Tentacle actor's Kick component: every Kick event and call, or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle Kick" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "The Tentacle actor's Kick component: every Kick event and call, or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleKick", nullptr, nullptr, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::TclBlueprintLibrary_eventGetTentacleKick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::Function_MetaDataParams) };
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::PropPointers) < 2048);
+	static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::TclBlueprintLibrary_eventGetTentacleKick_Parms) < MAX_uint16);
+	UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
 	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleObs_Statics
 	{
 		struct TclBlueprintLibrary_eventGetTentacleObs_Parms
@@ -425,10 +595,14 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleStream_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/**\n\x09 * Deprecated, like the Stream component it returns. Cross-platform stream\n\x09 * events and chat live on the Tentacle actor (Get Tentacle), and each\n\x09 * platform's own on Get Tentacle Twitch and Get Tentacle Kick.\n\x09 */" },
 		{ "CompactNodeTitle", "Tentacle Stream" },
 		{ "DefaultToSelf", "WorldContextObject" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Get Tentacle for cross-platform stream events and chat, and Get Tentacle Twitch or Get Tentacle Kick for each platform's own." },
 		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "Deprecated, like the Stream component it returns. Cross-platform stream\nevents and chat live on the Tentacle actor (Get Tentacle), and each\nplatform's own on Get Tentacle Twitch and Get Tentacle Kick." },
 		{ "WorldContext", "WorldContextObject" },
 	};
 #endif
@@ -441,6 +615,178 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 		if (!ReturnFunction)
 		{
 			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleStream_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics
+	{
+		struct TclBlueprintLibrary_eventGetTentacleTimers_Parms
+		{
+			const UObject* WorldContextObject;
+			UTentacle_Timers* ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTimers_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_WorldContextObject_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_WorldContextObject_MetaData) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_ReturnValue_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000080588, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTimers_Parms, ReturnValue), Z_Construct_UClass_UTentacle_Timers_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_ReturnValue_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_ReturnValue_MetaData) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_WorldContextObject,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The Tentacle actor's timers, or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle Timers" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "The Tentacle actor's timers, or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleTimers", nullptr, nullptr, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::TclBlueprintLibrary_eventGetTentacleTimers_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::Function_MetaDataParams) };
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::PropPointers) < 2048);
+	static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::TclBlueprintLibrary_eventGetTentacleTimers_Parms) < MAX_uint16);
+	UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics
+	{
+		struct TclBlueprintLibrary_eventGetTentacleTwitch_Parms
+		{
+			const UObject* WorldContextObject;
+			UTentacle_Twitch* ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTwitch_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_WorldContextObject_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_WorldContextObject_MetaData) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_ReturnValue_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000080588, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTwitch_Parms, ReturnValue), Z_Construct_UClass_UTentacle_Twitch_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_ReturnValue_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_ReturnValue_MetaData) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_WorldContextObject,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The Tentacle actor's Twitch component: every Twitch event and call, or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle Twitch" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "The Tentacle actor's Twitch component: every Twitch event and call, or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleTwitch", nullptr, nullptr, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::TclBlueprintLibrary_eventGetTentacleTwitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::Function_MetaDataParams) };
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::PropPointers) < 2048);
+	static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::TclBlueprintLibrary_eventGetTentacleTwitch_Parms) < MAX_uint16);
+	UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics
+	{
+		struct TclBlueprintLibrary_eventGetTentacleTwitchExtras_Parms
+		{
+			const UObject* WorldContextObject;
+			UTentacle_TwitchExtras* ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTwitchExtras_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_WorldContextObject_MetaData), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_WorldContextObject_MetaData) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleTwitchExtras_Parms, ReturnValue), Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister, METADATA_PARAMS(0, nullptr) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_WorldContextObject,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** What Tentacle adds to Twitch (the incoming raid window), or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle Twitch Extras" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "What Tentacle adds to Twitch (the incoming raid window), or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleTwitchExtras", nullptr, nullptr, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::TclBlueprintLibrary_eventGetTentacleTwitchExtras_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::Function_MetaDataParams) };
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::PropPointers) < 2048);
+	static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::TclBlueprintLibrary_eventGetTentacleTwitchExtras_Parms) < MAX_uint16);
+	UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Statics::FuncParams);
 		}
 		return ReturnFunction;
 	}
@@ -585,10 +931,15 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTclBlueprintLibrary_Statics::FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacle, "GetTentacle" }, // 1200303357
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleBot, "GetTentacleBot" }, // 3055804128
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleConnections, "GetTentacleConnections" }, // 1554762676
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleCustomControls, "GetTentacleCustomControls" }, // 2487878521
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleCustomEvents, "GetTentacleCustomEvents" }, // 2946437911
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleKick, "GetTentacleKick" }, // 1786997431
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleObs, "GetTentacleObs" }, // 981437821
-		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleStream, "GetTentacleStream" }, // 1958971092
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleStream, "GetTentacleStream" }, // 1264971551
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers, "GetTentacleTimers" }, // 4207776620
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch, "GetTentacleTwitch" }, // 3309287683
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras, "GetTentacleTwitchExtras" }, // 3748912273
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleViewerProperties, "GetTentacleViewerProperties" }, // 2468236054
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleViewers, "GetTentacleViewers" }, // 2836783868
 	};
@@ -634,15 +985,15 @@ void EmptyLinkFunctionForGeneratedCodeTclBlueprintLibrary() {}
 	UTclBlueprintLibrary::UTclBlueprintLibrary(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclBlueprintLibrary);
 	UTclBlueprintLibrary::~UTclBlueprintLibrary() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBlueprintLibrary, UTclBlueprintLibrary::StaticClass, TEXT("UTclBlueprintLibrary"), &Z_Registration_Info_UClass_UTclBlueprintLibrary, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBlueprintLibrary), 126135949U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclBlueprintLibrary, UTclBlueprintLibrary::StaticClass, TEXT("UTclBlueprintLibrary"), &Z_Registration_Info_UClass_UTclBlueprintLibrary, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBlueprintLibrary), 3149794521U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_2755451207(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_10252939(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

@@ -4,6 +4,11 @@
 #include "CoreMinimal.h"
 #include "UObject/Object.h"
 #include "Base/TclCustomControlComponents.h"
+#include "Sdk/TclDefinitionResult.h"
+#include "Sdk/PlatformApi/TclTwitchApiTypes.h"
+#include "Utilities/TclConnectionStatus.h"
+#include "Base/Tentacle.h"
+#include "UI/TclSignInState.h"
 #include "TclTestDoubles.generated.h"
 
 // Test doubles for the plugin's automation tests (Private/Tests). They are
@@ -14,13 +19,18 @@
 // the Add Component menu; nothing outside the tests creates one.
 
 class UTclViewer;
+class UTclPlatformConnection;
 class UTclCustomEvent;
+class UTclTimerEvent;
 class UTclStreamEventBase;
 class UTclStreamEvent_Twitch_Base;
 class UTclStreamEvent_Kick_Base;
 class UTclStreamEvent_Twitch_Follow;
 class UTclStreamEvent_Kick_ChannelFollowed;
 class UTclStreamEvent_Anywhere_Follow;
+class UTclStreamEvent_Anywhere_ChatMessage;
+class UTclStreamEvent_Twitch_ChatMessage;
+class UTclStreamEvent_Twitch_Raid;
 
 /**
  * One delegate call a UTclTestRecorder saw.
@@ -38,6 +48,23 @@ struct FTclRecordedCall
 
 	/** Anything else worth asserting on, as text (a value, a pair of values). */
 	FString Detail;
+};
+
+/**
+ * A Tentacle actor whose play a test can end. A test world never initializes
+ * its actors for play, so RouteEndPlay passes them by; this calls EndPlay as
+ * leaving play does.
+ */
+UCLASS(Transient, HideDropdown, NotBlueprintable, NotBlueprintType, NotPlaceable)
+class ATclTestTentacle : public ATentacle
+{
+	GENERATED_BODY()
+
+public:
+	void EndPlayForTest(const EEndPlayReason::Type Reason) { EndPlay(Reason); }
+
+	/** Hands the actor one message from Tentacle, as its connection would. */
+	void ReceiveForTest(const FString& Json) { HandleWebSocketMessage(Json); }
 };
 
 /**
@@ -73,17 +100,60 @@ public:
 	UFUNCTION() void OnChatJoin_Twitch(UTclViewer* Viewer);
 	UFUNCTION() void OnChatJoin_Kick(UTclViewer* Viewer);
 	UFUNCTION() void OnChatJoin_Anywhere(UTclViewer* Viewer);
+	UFUNCTION() void OnRaidEnded_Twitch();
+
+	// The entry point's and the platform components' stream members. Each handler
+	// is named after its surface as well as its delegate, because the surfaces
+	// can share delegate names (Tentacle's On Chat Message and Kick's).
+	UFUNCTION() void Root_OnStreamEvent(const UTclStreamEventBase* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnFollow(const UTclStreamEvent_Anywhere_Follow* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnChatJoin(UTclViewer* Viewer);
+	UFUNCTION() void Root_OnChatMessage(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnChatCommand(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer);
+	UFUNCTION() void Twitch_OnChannelFollow(const UTclStreamEvent_Twitch_Follow* Event, UTclViewer* Viewer);
+	UFUNCTION() void Twitch_OnChannelChatMessage(const UTclStreamEvent_Twitch_ChatMessage* Event, UTclViewer* Viewer);
+	UFUNCTION() void Twitch_OnChannelRaid(const UTclStreamEvent_Twitch_Raid* Event, UTclViewer* Viewer);
+	UFUNCTION() void TwitchExtras_OnIncomingRaidEnded();
+	UFUNCTION() void Kick_OnChannelFollow(const UTclStreamEvent_Kick_ChannelFollowed* Event, UTclViewer* Viewer);
+
 	UFUNCTION() void OnViewerAdded_Actor(const UTclViewer* Viewer);
 	UFUNCTION() void OnViewerAdded_Viewers(const UTclViewer* Viewer);
 	UFUNCTION() void OnCustomEvent(const UTclCustomEvent* Event, UTclViewer* Viewer);
 	UFUNCTION() void OnSubscribed(const UTclCustomEvent* Event, UTclViewer* Viewer);
 	UFUNCTION() void OnSubscribedOther(const UTclCustomEvent* Event, UTclViewer* Viewer);
 	UFUNCTION() void OnTriggered(const UTclCustomEvent* Event, UTclViewer* Viewer);
+	UFUNCTION() void OnTimerFired(const UTclTimerEvent* Event);
+	UFUNCTION() void OnTimerSubscribed(const UTclTimerEvent* Event);
+	UFUNCTION() void OnTimerSubscribedOther(const UTclTimerEvent* Event);
+	UFUNCTION() void OnTimerListenerFired(const UTclTimerEvent* Event);
 	UFUNCTION() void OnInitialize();
 	UFUNCTION() void OnCommandsChanged();
 	UFUNCTION() void OnDefinitionsChanged();
 	UFUNCTION() void OnIntValueChangedFromApp(int32 NewValue, int32 OldValue);
 	UFUNCTION() void OnIntValueCommittedFromApp(int32 NewValue);
+	UFUNCTION() void OnDefinitionComplete(ETclDefinitionResult Result);
+	UFUNCTION() void OnConnectionStatusChanged(ETclConnectionStatus ConnectionStatus);
+
+	// The Twitch and Kick API request nodes' pins. Get Streams records how many
+	// streams it read, the first one's login, the next page's cursor, and the
+	// status and message; the plain success records the status and message.
+	UFUNCTION() void OnGetStreams(const FTclTwitchApiGetStreamsOutput& Response, int32 StatusCode, const FString& ErrorMessage);
+	UFUNCTION() void OnPlatformRequestSucceeded(int32 StatusCode, const FString& ErrorMessage);
+	UFUNCTION() void OnPlatformRequestFailed(int32 StatusCode, const FString& ErrorMessage);
+
+	// The Sign In node's pins. Each records its pins as "url|code|message".
+	UFUNCTION() void SignIn_OnPrompt(const FString& Url, const FString& UserCode, const FString& Message);
+	UFUNCTION() void SignIn_OnConnected(const FString& Url, const FString& UserCode, const FString& Message);
+	UFUNCTION() void SignIn_OnFailed(const FString& Url, const FString& UserCode, const FString& Message);
+
+	// A request refused for a permission, recorded as "Request|platform|first permission".
+	UFUNCTION() void OnPermissionNeeded(const UTclPlatformPermissionNeeded* PermissionNeeded);
+
+	// A platform's connection changing, recorded as "platform|status".
+	UFUNCTION() void OnConnectionChanged(const UTclPlatformConnection* Connection);
+
+	// A sign-in controller's or Sign In Button's state, recorded as "Stage|Label".
+	UFUNCTION() void OnSignInStateChanged(const FTclSignInState& State);
 
 private:
 	void Record(const FString& Name, const UObject* Event, const UTclViewer* Viewer, const FString& Detail = FString());

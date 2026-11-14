@@ -42,5 +42,6 @@ UTclRealtimeEvent_StreamEvent* UTclRealtimeEvent_StreamEvent::ParseFromJson(UObj
 			}
 		}
 	}
+	SafeGetBool(JsonObject, TEXT("suppressed"), Result->bSuppressed, false, TEXT("UTclRealtimeEvent_StreamEvent"));
 	return Result;
 }

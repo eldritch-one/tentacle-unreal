@@ -102,6 +102,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		{ "ETclStreamEventType_NonChat::LivestreamMetadataUpdated", (int64)ETclStreamEventType_NonChat::LivestreamMetadataUpdated },
 		{ "ETclStreamEventType_NonChat::LivestreamStatusUpdated", (int64)ETclStreamEventType_NonChat::LivestreamStatusUpdated },
 		{ "ETclStreamEventType_NonChat::ModerationBanned", (int64)ETclStreamEventType_NonChat::ModerationBanned },
+		{ "ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd", (int64)ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclStreamEventType_NonChat_Statics::Enum_MetaDataParams[] = {
@@ -160,6 +161,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		{ "ChannelCheer.Comment", "/** \"channel.cheer\" */" },
 		{ "ChannelCheer.Name", "ETclStreamEventType_NonChat::ChannelCheer" },
 		{ "ChannelCheer.ToolTip", "\"channel.cheer\"" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Comment", "/** \"channel.custom_power_up_redemption.add\" */" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Name", "ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd" },
+		{ "ChannelCustomPowerUpRedemptionAdd.ToolTip", "\"channel.custom_power_up_redemption.add\"" },
 		{ "ChannelFollow.Comment", "/** \"channel.follow\" */" },
 		{ "ChannelFollow.Name", "ETclStreamEventType_NonChat::ChannelFollow" },
 		{ "ChannelFollow.ToolTip", "\"channel.follow\"" },
@@ -336,15 +340,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		}
 		return Z_Registration_Info_UEnum_ETclStreamEventType_NonChat.InnerSingleton;
 	}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics
 	{
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
-	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo[] = {
-		{ ETclStreamEventType_NonChat_StaticEnum, TEXT("ETclStreamEventType_NonChat"), &Z_Registration_Info_UEnum_ETclStreamEventType_NonChat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 725768865U) },
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo[] = {
+		{ ETclStreamEventType_NonChat_StaticEnum, TEXT("ETclStreamEventType_NonChat"), &Z_Registration_Info_UEnum_ETclStreamEventType_NonChat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3884031809U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_393411368(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_27458387(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo));
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

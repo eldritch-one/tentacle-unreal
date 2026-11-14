@@ -6,6 +6,7 @@
 #include "Sdk/TclViewerPropertyType.h"
 #include "Sdk/TclOrderDirection.h"
 #include "Base/TclViewer.h"
+#include "Base/TclDefinitionChange.h"
 #include "Sdk/TclViewerPropertyCollection.h"
 #include "Sdk/TclViewerPropertyDefinition.h"
 #include "Tentacle_ViewerProperties.generated.h"
@@ -114,6 +115,98 @@ public:
 	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties")
 	void ResetPropertyValues(const FString& CollectionName, const FString& PropertyName);
 
+	// --- Changing the definitions ---
+	//
+	// Each names what it acts on through the registry, under the usual case rule,
+	// and sends Tentacle its id. After a change is made the registry is reloaded
+	// before On Complete runs, so a name the change introduced resolves by then.
+
+	/**
+	 * Create a collection. Configuring viewer properties in Tentacle and shipping
+	 * its export is the easier way to give a game the properties it needs; this
+	 * is for ones the game decides on as it runs. On Complete runs once with
+	 * Success, Name Taken when another collection has the name, or Failed (the
+	 * reason is logged).
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void CreateCollection(const FString& CollectionName, const FTclOnDefinitionComplete& OnComplete);
+
+	/**
+	 * Rename a collection. On Complete runs once with Success, Not Found, Name
+	 * Taken when another collection has the new name, or Failed.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void RenameCollection(const FString& CollectionName, const FString& NewName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/**
+	 * Delete a collection, its properties, and every viewer's values for them.
+	 * On Complete runs once with Success, Not Found, or Failed.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void DeleteCollection(const FString& CollectionName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/**
+	 * Create a whole-number property in a collection, which every viewer has at
+	 * Default Value until a value of their own is written. On Complete runs once
+	 * with Success, Not Found when there is no such collection, Name Taken when
+	 * the collection already has a property by that name, or Failed.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void CreateProperty_Int(const FString& CollectionName, const FString& PropertyName, int64 DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Create a floating-point property in a collection; see Create Property (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void CreateProperty_Float(const FString& CollectionName, const FString& PropertyName, double DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Create a boolean property in a collection; see Create Property (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void CreateProperty_Bool(const FString& CollectionName, const FString& PropertyName, bool DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Create a string property in a collection; see Create Property (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void CreateProperty_String(const FString& CollectionName, const FString& PropertyName, const FString& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/**
+	 * Change a whole-number property's default, which every viewer without a
+	 * value of their own then has. On Complete runs once with Success, Not
+	 * Found, or Failed, including when the property is not a whole-number one
+	 * (the log says which type it is).
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void SetPropertyDefault_Int(const FString& CollectionName, const FString& PropertyName, int64 DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Change a floating-point property's default; see Set Property Default (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void SetPropertyDefault_Float(const FString& CollectionName, const FString& PropertyName, double DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Change a boolean property's default; see Set Property Default (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void SetPropertyDefault_Bool(const FString& CollectionName, const FString& PropertyName, bool DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Change a string property's default; see Set Property Default (Int). */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void SetPropertyDefault_String(const FString& CollectionName, const FString& PropertyName, const FString& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/**
+	 * Rename a property, keeping every viewer's value for it. On Complete runs
+	 * once with Success, Not Found, Name Taken when the collection has another
+	 * property by the new name, or Failed.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void RenameProperty(const FString& CollectionName, const FString& PropertyName, const FString& NewName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/**
+	 * Delete a property and every viewer's value for it. On Complete runs once
+	 * with Success, Not Found, or Failed.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Viewer Properties", meta=(AutoCreateRefTerm="OnComplete"))
+	void DeleteProperty(const FString& CollectionName, const FString& PropertyName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive = false);
+
+	/** Fetch the registry now and run OnDone once it is applied, or once the
+	 *  fetch has failed (its retries carry on without OnDone). Used after a
+	 *  definition change, so the change's completion sees the new registry. */
+	void ReloadRegistry(TFunction<void()> OnDone);
+
 	// --- Internal ---
 
 	void PostInitialize();
@@ -132,6 +225,12 @@ private:
 	FTimerHandle RefreshRetryTimerHandle;
 	int32 RefreshRetryCount = 0;
 
+	/** Set by EndPlay, after which a failed registry fetch is not retried. */
+	bool bEndedPlay = false;
+
+	/** The property-update subscriptions made on each viewer, removed at EndPlay. */
+	TArray<TPair<TWeakObjectPtr<UTclViewer>, TTclEventSubject<FTclViewerPropertyUpdatedData>::FHandle>> ViewerSubscriptions;
+
 	bool bAreDefinitionsLoaded = false;
 	FTimerHandle RegistryRefreshDebounceTimer;
 	bool bRegistryRefreshPending = false;
@@ -140,6 +239,9 @@ private:
 	TSet<FString> RequestedDefinitionRefreshIds;
 
 	void RefreshRegistry();
+
+	/** Fetch the registry and apply it; OnDone, when set, runs after the apply or on failure. */
+	void FetchRegistry(TFunction<void()> OnDone);
 
 	/** Arm the debounced, single-flight refresh both request paths share. */
 	void ScheduleRegistryRefresh();

@@ -45,11 +45,11 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_BotCommands() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclRealtimeEvent_BotCommands_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Realtime bot commands: every command the streamer configured, sent as the\nconnection opens and again whenever a command or the bot's settings change.\n`client.bot` keeps the latest one. */" },
+		{ "Comment", "/** Realtime bot commands: every command the streamer configured, sent as the\nconnection opens and again whenever a command or the bot's settings change. */" },
 		{ "DisplayName", "RealtimeEvent_BotCommands" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent_BotCommands.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_BotCommands.h" },
-		{ "ToolTip", "Realtime bot commands: every command the streamer configured, sent as the\nconnection opens and again whenever a command or the bot's settings change.\n`client.bot` keeps the latest one." },
+		{ "ToolTip", "Realtime bot commands: every command the streamer configured, sent as the\nconnection opens and again whenever a command or the bot's settings change." },
 	};
 #endif
 #if WITH_METADATA
@@ -96,15 +96,15 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_BotCommands() {}
 	UTclRealtimeEvent_BotCommands::UTclRealtimeEvent_BotCommands(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclRealtimeEvent_BotCommands);
 	UTclRealtimeEvent_BotCommands::~UTclRealtimeEvent_BotCommands() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclRealtimeEvent_BotCommands, UTclRealtimeEvent_BotCommands::StaticClass, TEXT("UTclRealtimeEvent_BotCommands"), &Z_Registration_Info_UClass_UTclRealtimeEvent_BotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_BotCommands), 3424623349U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclRealtimeEvent_BotCommands, UTclRealtimeEvent_BotCommands::StaticClass, TEXT("UTclRealtimeEvent_BotCommands"), &Z_Registration_Info_UClass_UTclRealtimeEvent_BotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_BotCommands), 1949276903U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_1885517636(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_3408356210(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_BotCommands_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

@@ -150,5 +150,7 @@ enum class ETclStreamEventType : uint8
 	/** "livestream.status.updated" */
 	LivestreamStatusUpdated,
 	/** "moderation.banned" */
-	ModerationBanned
+	ModerationBanned,
+	/** "channel.custom_power_up_redemption.add" */
+	ChannelCustomPowerUpRedemptionAdd
 };

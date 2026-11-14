@@ -29,10 +29,9 @@ public:
 /** Realtime server shutdown notification.
 
 Emitted when the Tentacle server is performing a graceful shutdown (e.g.
-during a deployment). `client.realtime` acts on it: once the connection
-closes it comes straight back when `reconnectImmediately` is true, and waits
-out the usual backoff when it is false. The event still reaches `onEvent`, so
-a consumer can show that Tentacle is restarting. */
+during a deployment). Once the connection closes, a client reconnects
+straight away when `reconnectImmediately` is true, and waits out its usual
+backoff when it is false. */
 UCLASS(BlueprintType, meta=(DisplayName="RealtimeEvent_ServerShutdown"))
 class TENTACLE_API UTclRealtimeEvent_ServerShutdown : public UTclRealtimeEvent
 {

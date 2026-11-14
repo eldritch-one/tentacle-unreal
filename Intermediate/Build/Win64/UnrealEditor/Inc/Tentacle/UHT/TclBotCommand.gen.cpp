@@ -120,7 +120,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Name_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The command without its prefix (for example `dice` for a `!dice` command), or the phrase for a phrase trigger. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "The command without its prefix (for example `dice` for a `!dice` command), or the phrase for a phrase trigger." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Name = { "Name", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Name), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Name_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Name_MetaData) };
@@ -146,14 +148,18 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Description_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** What the streamer wrote the command is for, or `null` when they wrote nothing. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "What the streamer wrote the command is for, or `null` when they wrote nothing." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Description = { "Description", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Description), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Description_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Description_MetaData) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_ResponseTemplate_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * What the bot replies with, template variables such as `{user}` and\n\x09 * `{commands}` still in it, or `null` for a command that only acts.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "What the bot replies with, template variables such as `{user}` and\n`{commands}` still in it, or `null` for a command that only acts." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_ResponseTemplate = { "ResponseTemplate", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, ResponseTemplate), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_ResponseTemplate_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_ResponseTemplate_MetaData) };
@@ -178,28 +184,36 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The platforms the command answers on. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "The platforms the command answers on." },
 	};
 #endif
 	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData) }; // 1673518072
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_UserCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long one viewer waits before using the command again, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How long one viewer waits before using the command again, in seconds." },
 	};
 #endif
 	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_UserCooldownSeconds = { "UserCooldownSeconds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, UserCooldownSeconds), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_UserCooldownSeconds_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_UserCooldownSeconds_MetaData) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_GlobalCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long everyone waits before the command answers again, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How long everyone waits before the command answers again, in seconds." },
 	};
 #endif
 	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_GlobalCooldownSeconds = { "GlobalCooldownSeconds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, GlobalCooldownSeconds), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_GlobalCooldownSeconds_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_GlobalCooldownSeconds_MetaData) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_bIgnoreFirstTimeChatters_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Meant to ignore a viewer chatting in the channel for the first time. It\n\x09 * has no effect yet: Tentacle does not tell first-time chatters apart, so\n\x09 * the bot answers them like anyone else.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "Meant to ignore a viewer chatting in the channel for the first time. It\nhas no effect yet: Tentacle does not tell first-time chatters apart, so\nthe bot answers them like anyone else." },
 	};
 #endif
 	void Z_Construct_UClass_UTclBotCommand_Statics::NewProp_bIgnoreFirstTimeChatters_SetBit(void* Obj)
@@ -210,7 +224,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_MinAccountAgeDays_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How old a viewer's account must be to use the command, in days. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How old a viewer's account must be to use the command, in days." },
 	};
 #endif
 	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_MinAccountAgeDays = { "MinAccountAgeDays", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, MinAccountAgeDays), METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_MinAccountAgeDays_MetaData), Z_Construct_UClass_UTclBotCommand_Statics::NewProp_MinAccountAgeDays_MetaData) };
@@ -268,15 +284,15 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 	UTclBotCommand::UTclBotCommand(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclBotCommand);
 	UTclBotCommand::~UTclBotCommand() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommand, UTclBotCommand::StaticClass, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 2775936407U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclBotCommand, UTclBotCommand::StaticClass, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 757754517U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_4248131836(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_3439008648(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

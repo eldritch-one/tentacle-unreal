@@ -31,7 +31,14 @@ public:
 	DECLARE_MULTICAST_DELEGATE_OneParam(FOnCustomEventsEvent, const FString& /*DataJson*/);
 	DECLARE_MULTICAST_DELEGATE_OneParam(FOnStreamChatJoin, const FString& /*DataJson*/);
 	DECLARE_MULTICAST_DELEGATE_OneParam(FOnStreamEvent, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnTimersDefinitions, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnTimersFired, const FString& /*DataJson*/);
 	DECLARE_MULTICAST_DELEGATE_OneParam(FOnViewerActionAction, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnConnectionsStatus, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnConnectionsPrompt, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnConnectionsResult, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnConnectionsPermissionNeeded, const FString& /*DataJson*/);
+	DECLARE_MULTICAST_DELEGATE_OneParam(FOnRpcResponse, const FString& /*DataJson*/);
 
 	/** Called when the WebSocket connection is established. */
 	FOnConnected OnConnected;
@@ -63,8 +70,29 @@ public:
 	/** Fired when a "Stream_Event" message is received. */
 	FOnStreamEvent OnStreamEvent;
 
+	/** Fired when a "Timers_Definitions" message is received. */
+	FOnTimersDefinitions OnTimersDefinitions;
+
+	/** Fired when a "Timers_Fired" message is received. */
+	FOnTimersFired OnTimersFired;
+
 	/** Fired when a "ViewerAction_Action" message is received. */
 	FOnViewerActionAction OnViewerActionAction;
+
+	/** Fired when a "Connections_Status" message is received. */
+	FOnConnectionsStatus OnConnectionsStatus;
+
+	/** Fired when a "Connections_Prompt" message is received. */
+	FOnConnectionsPrompt OnConnectionsPrompt;
+
+	/** Fired when a "Connections_Result" message is received. */
+	FOnConnectionsResult OnConnectionsResult;
+
+	/** Fired when a "Connections_PermissionNeeded" message is received. */
+	FOnConnectionsPermissionNeeded OnConnectionsPermissionNeeded;
+
+	/** Fired when a "Rpc_Response" message is received. */
+	FOnRpcResponse OnRpcResponse;
 
 	/** Connect to the Tentacle WebSocket server. */
 	void Connect(const FString& Url, const FString& Token);
@@ -89,6 +117,27 @@ public:
 
 	/** Send a "Stream_SendChatMessage" message to the server. */
 	void SendStreamSendChatMessage(const FString& DataJson);
+
+	/** Send a "Twitch_SendChatMessage" message to the server. */
+	void SendTwitchSendChatMessage(const FString& DataJson);
+
+	/** Send a "Kick_PostChatMessage" message to the server. */
+	void SendKickPostChatMessage(const FString& DataJson);
+
+	/** Send a "Connections_Connect" message to the server. */
+	void SendConnectionsConnect(const FString& DataJson);
+
+	/** Send a "Connections_CancelConnect" message to the server. */
+	void SendConnectionsCancelConnect(const FString& DataJson);
+
+	/** Send a "Connections_DeclinePermissions" message to the server. */
+	void SendConnectionsDeclinePermissions(const FString& DataJson);
+
+	/** Send a "Connections_Disconnect" message to the server. */
+	void SendConnectionsDisconnect(const FString& DataJson);
+
+	/** Send a "Rpc_Request" message to the server. */
+	void SendRpcRequest(const FString& DataJson);
 
 private:
 	TSharedPtr<class IWebSocket> WebSocket;

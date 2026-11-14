@@ -36,7 +36,8 @@ UTclChatMessageEmoji* UTclChatMessageEmoji::Parse(UObject* Outer, const TSharedP
 			for (const auto& Elem : *ArrPtr)
 			{
 				if (!IsJsonValueValid(Elem)) continue;
-				Result->SkinTones.Add(StringToETclEmojiSkinTone(Elem->AsString()));
+				ETclEmojiSkinTone EnumValue;
+				if (TryStringToETclEmojiSkinTone(Elem->AsString(), EnumValue)) Result->SkinTones.Add(EnumValue);
 			}
 		}
 	}

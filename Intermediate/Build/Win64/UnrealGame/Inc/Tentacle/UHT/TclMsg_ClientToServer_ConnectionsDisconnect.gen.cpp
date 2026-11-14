@@ -1,0 +1,111 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclMsg_ClientToServer_ConnectionsDisconnect.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclMsg_ClientToServer_ConnectionsDisconnect() {}
+// Cross Module References
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ClientToServer();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_NoRegister();
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclStreamPlatform();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	void UTclMsg_ClientToServer_ConnectionsDisconnect::StaticRegisterNativesUTclMsg_ClientToServer_ConnectionsDisconnect()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclMsg_ClientToServer_ConnectionsDisconnect);
+	UClass* Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_NoRegister()
+	{
+		return UTclMsg_ClientToServer_ConnectionsDisconnect::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FBytePropertyParams NewProp_Platform_Underlying;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Platform_MetaData[];
+#endif
+		static const UECodeGen_Private::FEnumPropertyParams NewProp_Platform;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UTclMsg_ClientToServer,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::DependentSingletons) < 16);
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "DisplayName", "Msg_ClientToServer_ConnectionsDisconnect" },
+		{ "IncludePath", "Sdk/TclMsg_ClientToServer_ConnectionsDisconnect.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_ConnectionsDisconnect.h" },
+	};
+#endif
+	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_ConnectionsDisconnect.h" },
+	};
+#endif
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclMsg_ClientToServer_ConnectionsDisconnect, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform_MetaData), Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform_MetaData) }; // 1673518072
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform_Underlying,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::NewProp_Platform,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclMsg_ClientToServer_ConnectionsDisconnect>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::ClassParams = {
+		&UTclMsg_ClientToServer_ConnectionsDisconnect::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::Class_MetaDataParams)
+	};
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::PropPointers) < 2048);
+	UClass* Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect()
+	{
+		if (!Z_Registration_Info_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect.OuterSingleton, Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclMsg_ClientToServer_ConnectionsDisconnect>()
+	{
+		return UTclMsg_ClientToServer_ConnectionsDisconnect::StaticClass();
+	}
+	UTclMsg_ClientToServer_ConnectionsDisconnect::UTclMsg_ClientToServer_ConnectionsDisconnect(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclMsg_ClientToServer_ConnectionsDisconnect);
+	UTclMsg_ClientToServer_ConnectionsDisconnect::~UTclMsg_ClientToServer_ConnectionsDisconnect() {}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_ConnectionsDisconnect_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_ConnectionsDisconnect_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect, UTclMsg_ClientToServer_ConnectionsDisconnect::StaticClass, TEXT("UTclMsg_ClientToServer_ConnectionsDisconnect"), &Z_Registration_Info_UClass_UTclMsg_ClientToServer_ConnectionsDisconnect, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ClientToServer_ConnectionsDisconnect), 1841932161U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_ConnectionsDisconnect_h_3526986208(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_ConnectionsDisconnect_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_ConnectionsDisconnect_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

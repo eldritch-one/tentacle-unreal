@@ -5,14 +5,18 @@
 #include "Utilities/TclEngineIdentity.h"
 #include "Utilities/TclReconnectPolicy.h"
 
-class IWebSocket;
+class ITclEngineSocket;
+struct FTclEmbeddedOptions;
 
 DECLARE_DELEGATE_OneParam(FTclEngineConnectionMessage, const FString& /*JsonMessage*/);
 DECLARE_DELEGATE_OneParam(FTclEngineSessionOpened, const FString& /*SessionId*/);
 DECLARE_DELEGATE(FTclEngineSessionClosed);
 
 /**
- * The plugin's WebSocket connection to the Tentacle sidecar.
+ * The plugin's connection to Tentacle: a WebSocket to the Tentacle app
+ * (Start), or a connection to the Tentacle core running inside the game
+ * (StartEmbedded). Both speak the same messages, so nothing above the
+ * connection changes with the mode.
  *
  * Tentacle hosts the engine listener and this plugin dials in, so several
  * games - an editor PIE session next to a packaged build - can be connected at
@@ -44,6 +48,15 @@ public:
 	void
 	Start(const FString& Url, const FTclEngineIdentity& InIdentity);
 
+	/**
+	 * Open a connection to the Tentacle core running inside this process,
+	 * starting it with Options if it is not running yet, and introducing this
+	 * process as Identity. Reconnects until Stop(), as Start() does: a core
+	 * that is missing or stopped is tried again with the same backoff.
+	 */
+	void
+	StartEmbedded(const FTclEmbeddedOptions& Options, const FTclEngineIdentity& InIdentity);
+
 	/** Close the connection and stop reconnecting. Safe to call more than once. */
 	void
 	Stop();
@@ -67,6 +80,12 @@ public:
 	/** The id Tentacle assigned to this session; empty while not open. */
 	const FString&
 	GetSessionId() const { return SessionId; }
+
+	/**
+	 * The reason Tentacle closes a session with when its user set a connection
+	 * password and the hello carried none, or a wrong one.
+	 */
+	static const TCHAR* const PasswordRefusedReason;
 
 	/** Backoff between reconnect attempts. */
 	FTclReconnectPolicy ReconnectPolicy;
@@ -112,13 +131,21 @@ private:
 	void
 	ScheduleReconnect(const FString& Why);
 
-	/** Drop the socket. Only ever called from Tick() or Stop(), never from inside a socket callback. */
+	/** Drop the socket, reporting nothing. */
 	void
 	ReleaseSocket();
 
+	/** Shared by Start and StartEmbedded once they know how to make a socket. */
+	void
+	Begin(const FTclEngineIdentity& InIdentity);
+
+	/** Where the connection goes, for the log: the app's URL, or the embedded core. */
 	FString Url;
 	FTclEngineIdentity Identity;
-	TSharedPtr<IWebSocket> Socket;
+
+	/** Makes a fresh socket for each attempt. */
+	TFunction<TSharedRef<ITclEngineSocket>()> MakeSocket;
+	TSharedPtr<ITclEngineSocket> Socket;
 	EState State = EState::Idle;
 	FString SessionId;
 
@@ -133,4 +160,7 @@ private:
 
 	/** Whether the "cannot reach Tentacle" warning has been logged for this outage. */
 	bool bReportedUnreachable = false;
+
+	/** Whether the "Tentacle wants its connection password" error has been logged since the last session. */
+	bool bReportedPasswordRefused = false;
 };

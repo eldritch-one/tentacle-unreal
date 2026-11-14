@@ -95,6 +95,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_Twitch() {}
 		{ "ETclStreamEventType_Twitch::StreamOnline", (int64)ETclStreamEventType_Twitch::StreamOnline },
 		{ "ETclStreamEventType_Twitch::UserUpdate", (int64)ETclStreamEventType_Twitch::UserUpdate },
 		{ "ETclStreamEventType_Twitch::UserWhisperMessage", (int64)ETclStreamEventType_Twitch::UserWhisperMessage },
+		{ "ETclStreamEventType_Twitch::ChannelCustomPowerUpRedemptionAdd", (int64)ETclStreamEventType_Twitch::ChannelCustomPowerUpRedemptionAdd },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclStreamEventType_Twitch_Statics::Enum_MetaDataParams[] = {
@@ -156,6 +157,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_Twitch() {}
 		{ "ChannelCheer.Comment", "/** \"channel.cheer\" */" },
 		{ "ChannelCheer.Name", "ETclStreamEventType_Twitch::ChannelCheer" },
 		{ "ChannelCheer.ToolTip", "\"channel.cheer\"" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Comment", "/** \"channel.custom_power_up_redemption.add\" */" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Name", "ETclStreamEventType_Twitch::ChannelCustomPowerUpRedemptionAdd" },
+		{ "ChannelCustomPowerUpRedemptionAdd.ToolTip", "\"channel.custom_power_up_redemption.add\"" },
 		{ "ChannelFollow.Comment", "/** \"channel.follow\" */" },
 		{ "ChannelFollow.Name", "ETclStreamEventType_Twitch::ChannelFollow" },
 		{ "ChannelFollow.ToolTip", "\"channel.follow\"" },
@@ -308,15 +312,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_Twitch() {}
 		}
 		return Z_Registration_Info_UEnum_ETclStreamEventType_Twitch.InnerSingleton;
 	}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics
 	{
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
-	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo[] = {
-		{ ETclStreamEventType_Twitch_StaticEnum, TEXT("ETclStreamEventType_Twitch"), &Z_Registration_Info_UEnum_ETclStreamEventType_Twitch, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 633711945U) },
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo[] = {
+		{ ETclStreamEventType_Twitch_StaticEnum, TEXT("ETclStreamEventType_Twitch"), &Z_Registration_Info_UEnum_ETclStreamEventType_Twitch, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 337085405U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_1968516867(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_385492598(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo));
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Twitch_h_Statics::EnumInfo));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

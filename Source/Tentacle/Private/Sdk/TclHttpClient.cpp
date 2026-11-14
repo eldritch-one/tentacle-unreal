@@ -22,6 +22,28 @@ void UTentacleHttpClient::SetAccessToken(const FString& InAccessToken)
 	AccessToken = InAccessToken;
 }
 
+void UTentacleHttpClient::SetConnectionPassword(const FString& InPassword)
+{
+	ConnectionPassword = InPassword;
+}
+
+void UTentacleHttpClient::SetProcedureTransport(TFunction<void(const FString& Procedure, bool bIsQuery, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)> InTransport)
+{
+	ProcedureTransport = MoveTemp(InTransport);
+}
+
+void UTentacleHttpClient::CallProcedure(const FString& Procedure, bool bIsQuery, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	if (bIsQuery)
+	{
+		SendQuery(Procedure, InputJson, OnSuccess, OnError);
+	}
+	else
+	{
+		SendMutation(Procedure, InputJson, OnSuccess, OnError);
+	}
+}
+
 void UTentacleHttpClient::CreateCollection(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
 {
 	SendMutation(TEXT("viewerProperty.createCollection"), InputJson, OnSuccess, OnError);
@@ -70,6 +92,11 @@ void UTentacleHttpClient::ListDefinitions(const FString& InputJson, const FOnSuc
 void UTentacleHttpClient::UpdateDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
 {
 	SendMutation(TEXT("viewerProperty.updateDefinition"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::RenameDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("viewerProperty.renameDefinition"), InputJson, OnSuccess, OnError);
 }
 
 void UTentacleHttpClient::DeleteDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
@@ -147,8 +174,54 @@ void UTentacleHttpClient::GetViewer(const FString& InputJson, const FOnSuccess& 
 	SendQuery(TEXT("viewer.getViewer"), InputJson, OnSuccess, OnError);
 }
 
+void UTentacleHttpClient::CreateTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.create"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::UpdateTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.update"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::DeleteTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.delete"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::StartTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.start"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::PauseTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.pause"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::ResetTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.reset"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::FireTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("timers.fire"), InputJson, OnSuccess, OnError);
+}
+
+void UTentacleHttpClient::SetConnectionSettings(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+{
+	SendMutation(TEXT("obs.setConnectionSettings"), InputJson, OnSuccess, OnError, false);
+}
+
 void UTentacleHttpClient::SendQuery(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
 {
+	if (ProcedureTransport)
+	{
+		ProcedureTransport(Procedure, true, InputJson, OnSuccess, OnError);
+		return;
+	}
+
 	FString Url = FString::Printf(TEXT("%s/api/trpc/%s"), *BaseUrl, *Procedure);
 	if (!InputJson.IsEmpty())
 	{
@@ -162,6 +235,10 @@ void UTentacleHttpClient::SendQuery(const FString& Procedure, const FString& Inp
 	if (!AccessToken.IsEmpty())
 	{
 		Request->SetHeader(TEXT("Authorization"), FString::Printf(TEXT("Bearer %s"), *AccessToken));
+	}
+	if (!ConnectionPassword.IsEmpty())
+	{
+		Request->SetHeader(TEXT("x-tentacle-password"), ConnectionPassword);
 	}
 
 	Request->OnProcessRequestComplete().BindLambda([Url, OnSuccess, OnError](FHttpRequestPtr, FHttpResponsePtr Response, bool bConnectedSuccessfully)
@@ -184,9 +261,18 @@ void UTentacleHttpClient::SendQuery(const FString& Procedure, const FString& Inp
 	Request->ProcessRequest();
 }
 
-void UTentacleHttpClient::SendMutation(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)
+void UTentacleHttpClient::SendMutation(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError, bool bLogInput)
 {
+	if (ProcedureTransport)
+	{
+		ProcedureTransport(Procedure, false, InputJson, OnSuccess, OnError);
+		return;
+	}
+
 	FString Url = FString::Printf(TEXT("%s/api/trpc/%s"), *BaseUrl, *Procedure);
+
+	// An input carrying a password stays out of the log, which users paste into bug reports.
+	const FString LoggedInput = bLogInput ? InputJson : FString(TEXT("(not logged: it carries a password)"));
 
 	TSharedRef<IHttpRequest, ESPMode::ThreadSafe> Request = FHttpModule::Get().CreateRequest();
 	Request->SetURL(Url);
@@ -196,22 +282,26 @@ void UTentacleHttpClient::SendMutation(const FString& Procedure, const FString& 
 	{
 		Request->SetHeader(TEXT("Authorization"), FString::Printf(TEXT("Bearer %s"), *AccessToken));
 	}
+	if (!ConnectionPassword.IsEmpty())
+	{
+		Request->SetHeader(TEXT("x-tentacle-password"), ConnectionPassword);
+	}
 	if (!InputJson.IsEmpty())
 	{
 		Request->SetContentAsString(InputJson);
 	}
 
-	Request->OnProcessRequestComplete().BindLambda([Url, InputJson, OnSuccess, OnError](FHttpRequestPtr, FHttpResponsePtr Response, bool bConnectedSuccessfully)
+	Request->OnProcessRequestComplete().BindLambda([Url, LoggedInput, OnSuccess, OnError](FHttpRequestPtr, FHttpResponsePtr Response, bool bConnectedSuccessfully)
 	{
 		if (!bConnectedSuccessfully || !Response.IsValid())
 		{
-			UE_LOG(LogTentacle, Warning, TEXT("HTTP request failed (connection): POST %s — Body: %s"), *Url, *InputJson);
+			UE_LOG(LogTentacle, Warning, TEXT("HTTP request failed (connection): POST %s — Body: %s"), *Url, *LoggedInput);
 			OnError.ExecuteIfBound(0, TEXT("Connection failed"));
 			return;
 		}
 		if (Response->GetResponseCode() >= 400)
 		{
-			UE_LOG(LogTentacle, Warning, TEXT("HTTP request failed (%d): POST %s — Body: %s — Response: %s"), Response->GetResponseCode(), *Url, *InputJson, *Response->GetContentAsString());
+			UE_LOG(LogTentacle, Warning, TEXT("HTTP request failed (%d): POST %s — Body: %s — Response: %s"), Response->GetResponseCode(), *Url, *LoggedInput, *Response->GetContentAsString());
 			OnError.ExecuteIfBound(Response->GetResponseCode(), Response->GetContentAsString());
 			return;
 		}
