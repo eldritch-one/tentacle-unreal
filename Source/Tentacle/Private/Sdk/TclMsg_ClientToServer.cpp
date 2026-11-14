@@ -8,6 +8,13 @@
 #include "TclMsg_ClientToServer_CustomControlsUnregisterControl.h"
 #include "TclMsg_ClientToServer_ObsCall.h"
 #include "TclMsg_ClientToServer_StreamSendChatMessage.h"
+#include "TclMsg_ClientToServer_TwitchSendChatMessage.h"
+#include "TclMsg_ClientToServer_KickPostChatMessage.h"
+#include "TclMsg_ClientToServer_ConnectionsConnect.h"
+#include "TclMsg_ClientToServer_ConnectionsCancelConnect.h"
+#include "TclMsg_ClientToServer_ConnectionsDeclinePermissions.h"
+#include "TclMsg_ClientToServer_ConnectionsDisconnect.h"
+#include "TclMsg_ClientToServer_RpcRequest.h"
 #include "TclJsonInternal.h"
 
 UTclMsg_ClientToServer* UTclMsg_ClientToServer::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -44,6 +51,34 @@ UTclMsg_ClientToServer* UTclMsg_ClientToServer::Parse(UObject* Outer, const TSha
 	else if (Discriminant == TEXT("Stream_SendChatMessage"))
 	{
 		return UTclMsg_ClientToServer_StreamSendChatMessage::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Twitch_SendChatMessage"))
+	{
+		return UTclMsg_ClientToServer_TwitchSendChatMessage::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Kick_PostChatMessage"))
+	{
+		return UTclMsg_ClientToServer_KickPostChatMessage::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_Connect"))
+	{
+		return UTclMsg_ClientToServer_ConnectionsConnect::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_CancelConnect"))
+	{
+		return UTclMsg_ClientToServer_ConnectionsCancelConnect::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_DeclinePermissions"))
+	{
+		return UTclMsg_ClientToServer_ConnectionsDeclinePermissions::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Connections_Disconnect"))
+	{
+		return UTclMsg_ClientToServer_ConnectionsDisconnect::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("Rpc_Request"))
+	{
+		return UTclMsg_ClientToServer_RpcRequest::ParseFromJson(Outer, JsonObject);
 	}
 
 	// Unknown discriminant — return base class with warning

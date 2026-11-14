@@ -40,7 +40,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Text_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Display label, e.g. \"Subscriber\". Optional: Kick's realtime (Pusher)\n\x09 * transport delivers some badges as just a `type` (e.g. moderator) with no\n\x09 * `text`, whereas webhook payloads include it.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclKickBadge.h" },
+		{ "ToolTip", "Display label, e.g. \"Subscriber\". Optional: Kick's realtime (Pusher)\ntransport delivers some badges as just a `type` (e.g. moderator) with no\n`text`, whereas webhook payloads include it." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Type_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -139,14 +141,14 @@ UTclKickBadge::~UTclKickBadge() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclKickBadge, TEXT("UTclKickBadge"), &Z_Registration_Info_UClass_UTclKickBadge, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickBadge), 2954080525U) },
+		{ Z_Construct_UClass_UTclKickBadge, TEXT("UTclKickBadge"), &Z_Registration_Info_UClass_UTclKickBadge, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickBadge), 4266112682U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h__Script_Tentacle_33025b24dbec44d296768421e985b1d42aa4dd3b{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickBadge_h__Script_Tentacle_c4e318c7ee6df9a98e6ce0784574a905c9db7dfb{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

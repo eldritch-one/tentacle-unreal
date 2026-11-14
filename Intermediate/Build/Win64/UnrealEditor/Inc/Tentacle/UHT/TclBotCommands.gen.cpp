@@ -41,19 +41,27 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bBotEnabled_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Whether the bot answers in chat at all. When false, no command answers. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "Whether the bot answers in chat at all. When false, no command answers." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CommandPrefix_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** What a chat message starts with to be read as a command, such as `!`. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "What a chat message starts with to be read as a command, such as `!`." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GlobalCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The bot-wide cooldown that spaces out every command, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "The bot-wide cooldown that spaces out every command, in seconds." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Commands_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Every command and phrase, enabled or not, ordered by name. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "Every command and phrase, enabled or not, ordered by name." },
 	};
 #endif // WITH_METADATA
 
@@ -154,14 +162,14 @@ UTclBotCommands::~UTclBotCommands() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommands, TEXT("UTclBotCommands"), &Z_Registration_Info_UClass_UTclBotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommands), 292746619U) },
+		{ Z_Construct_UClass_UTclBotCommands, TEXT("UTclBotCommands"), &Z_Registration_Info_UClass_UTclBotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommands), 176158893U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h__Script_Tentacle_931e6e9ace3d98be5bb7346e129872e56425cadc{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h__Script_Tentacle_66af35049fdb7b55764e3838667cacd6dfff52aa{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

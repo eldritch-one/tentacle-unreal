@@ -40,7 +40,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DurationSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long the timeout lasts, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Timeout.h" },
+		{ "ToolTip", "How long the timeout lasts, in seconds." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Reason_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -132,14 +134,14 @@ UTclBotCommandAction_Timeout::~UTclBotCommandAction_Timeout() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommandAction_Timeout, TEXT("UTclBotCommandAction_Timeout"), &Z_Registration_Info_UClass_UTclBotCommandAction_Timeout, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Timeout), 81274109U) },
+		{ Z_Construct_UClass_UTclBotCommandAction_Timeout, TEXT("UTclBotCommandAction_Timeout"), &Z_Registration_Info_UClass_UTclBotCommandAction_Timeout, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Timeout), 1531442721U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h__Script_Tentacle_51ce946763149187e559de4bc59723fdaea9bc27{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h__Script_Tentacle_4a879aa5718bbd15977aeae190bacfa3edc9fe82{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

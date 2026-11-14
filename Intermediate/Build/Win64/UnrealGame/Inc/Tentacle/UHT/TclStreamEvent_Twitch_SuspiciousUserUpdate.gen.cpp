@@ -113,7 +113,7 @@ const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserId = { "Use
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserName = { "UserName", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserUpdate, UserName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserName_MetaData), NewProp_UserName_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserLogin = { "UserLogin", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserUpdate, UserLogin), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserLogin_MetaData), NewProp_UserLogin_MetaData) };
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_LowTrustStatus_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_LowTrustStatus = { "LowTrustStatus", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserUpdate, LowTrustStatus), Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_LowTrustStatus_MetaData), NewProp_LowTrustStatus_MetaData) }; // e1952972b0e30e52c79e94d315bd0c4b6d90c785
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_LowTrustStatus = { "LowTrustStatus", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserUpdate, LowTrustStatus), Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_LowTrustStatus_MetaData), NewProp_LowTrustStatus_MetaData) }; // 20b6e79f3dc82e6581f17a305014d9a2cf0317c8
 const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_BroadcasterUserId,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_BroadcasterUserName,
@@ -192,14 +192,14 @@ UTclStreamEvent_Twitch_SuspiciousUserUpdate::~UTclStreamEvent_Twitch_SuspiciousU
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserUpdate_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserUpdate_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate, TEXT("UTclStreamEvent_Twitch_SuspiciousUserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SuspiciousUserUpdate), 4154069199U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate, TEXT("UTclStreamEvent_Twitch_SuspiciousUserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SuspiciousUserUpdate), 3094234712U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserUpdate_h__Script_Tentacle_381687dc71d2c99e1d7aef3001fc1e1913c8e29c{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserUpdate_h__Script_Tentacle_a8529dcb299cca4be91c7a75bd50feaaf490b2e8{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

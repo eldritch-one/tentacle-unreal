@@ -218,9 +218,9 @@ struct UHT_STATICS
 	};
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Comment", "// Every event\n//\n// Catch-alls that fire ahead of the per-kind delegates: one for every stream\n// event, and one for every event of each platform. They take the events' base\n// classes, so a graph casts to the kind it wants - and still hears about kinds\n// this plugin version has no delegate for yet.\n" },
+		{ "Comment", "// Every event\n" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Every event\n\nCatch-alls that fire ahead of the per-kind delegates: one for every stream\nevent, and one for every event of each platform. They take the events' base\nclasses, so a graph casts to the kind it wants - and still hears about kinds\nthis plugin version has no delegate for yet." },
+		{ "ToolTip", "Every event" },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
 		{ "NativeConst", "" },
@@ -375,9 +375,9 @@ struct UHT_STATICS
 	};
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Comment", "// Stream (anywhere)\n//\n// One delegate per cross-platform event view. Events that identify a\n// specific viewer pass that viewer alongside the event; events that describe\n// the channel itself pass the event only.\n" },
+		{ "Comment", "// Stream (anywhere)\n" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Stream (anywhere)\n\nOne delegate per cross-platform event view. Events that identify a\nspecific viewer pass that viewer alongside the event; events that describe\nthe channel itself pass the event only." },
+		{ "ToolTip", "Stream (anywhere)" },
 	};
 #endif // WITH_METADATA
 
@@ -5141,9 +5141,13 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use End Incoming Raid on the Extras of Tentacle's Twitch component." },
 		{ "DisplayName", "End Raid (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too." },
 	};
 #endif // WITH_METADATA
 
@@ -5180,11 +5184,13 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// --- Subathon fetch methods ---\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Donations (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "--- Subathon fetch methods ---" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif // WITH_METADATA
 
@@ -5221,9 +5227,13 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Gifted Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif // WITH_METADATA
 
@@ -5260,9 +5270,13 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif // WITH_METADATA
 
@@ -5303,10 +5317,12 @@ struct UHT_STATICS
 	};
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * The longest message Send Chat Message and Send Chat Message To Viewer\n\x09 * accept, in characters (500). A longer message is not sent.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use Get Chat Message Max Length on the Tentacle actor. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Get Chat Message Max Length on the Tentacle actor." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "The longest message Send Chat Message and Send Chat Message To Viewer\naccept, in characters (500). A longer message is not sent." },
+		{ "ToolTip", "Deprecated: use Get Chat Message Max Length on the Tentacle actor." },
 	};
 #endif // WITH_METADATA
 
@@ -5361,13 +5377,15 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "AdvancedDisplay", "Target,bIsBot" },
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Send a chat message to the stream.\n\x09 *\n\x09 * Fire-and-forget: the message is handed to Tentacle, which sends it on\n\x09 * every targeted platform that is connected. Nothing is reported back, so a\n\x09 * send that fails app-side (no account connected, platform outage) surfaces\n\x09 * in Tentacle's log rather than in the game.\n\x09 *\n\x09 * @param Message The chat text. 1-500 characters; anything else is refused\n\x09 *                with a warning in the log instead of being sent.\n\x09 * @param Target  Which platform to send on. Defaults to every connected one.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one\n\x09 *                (Kick). Twitch has no separate bot identity yet, so the\n\x09 *                message comes from the broadcaster account there.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/**\n\x09 * Deprecated: use Send Chat Message on the Tentacle actor for every\n\x09 * connected platform (Target All Connected), or for one platform alone,\n\x09 * Send Chat Message on Tentacle's Twitch component or Post Chat Message on\n\x09 * its Kick component. Still sends exactly as it always has.\n\x09 */" },
 		{ "CPP_Default_bIsBot", "false" },
 		{ "CPP_Default_Target", "AllConnected" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Send Chat Message on the Tentacle actor for every connected platform. For one platform alone, use Send Chat Message on Tentacle's Twitch component or Post Chat Message on its Kick component." },
 		{ "DisplayName", "Send Chat Message" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Send a chat message to the stream.\n\nFire-and-forget: the message is handed to Tentacle, which sends it on\nevery targeted platform that is connected. Nothing is reported back, so a\nsend that fails app-side (no account connected, platform outage) surfaces\nin Tentacle's log rather than in the game.\n\n@param Message The chat text. 1-500 characters; anything else is refused\n               with a warning in the log instead of being sent.\n@param Target  Which platform to send on. Defaults to every connected one.\n@param bIsBot  Send as the bot identity where the platform supports one\n               (Kick). Twitch has no separate bot identity yet, so the\n               message comes from the broadcaster account there." },
+		{ "ToolTip", "Deprecated: use Send Chat Message on the Tentacle actor for every\nconnected platform (Target All Connected), or for one platform alone,\nSend Chat Message on Tentacle's Twitch component or Post Chat Message on\nits Kick component. Still sends exactly as it always has." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
 		{ "NativeConst", "" },
@@ -5442,13 +5460,15 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "AdvancedDisplay", "Target,bIsBot" },
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Send a chat message that mentions a specific viewer (\"@name message\").\n\x09 *\n\x09 * The mention uses the viewer's name on each platform, so the message only\n\x09 * reaches platforms where the viewer has an identity.\n\x09 *\n\x09 * @param Viewer  The viewer to mention. Required.\n\x09 * @param Message The chat text, before the mention is prepended. 1-500\n\x09 *                characters.\n\x09 * @param Target  Which platform to send on. Defaults to every connected one.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/**\n\x09 * Deprecated: use Send Chat Message To Viewer on the Tentacle actor, which\n\x09 * mentions the viewer on every connected platform. Still sends exactly as it\n\x09 * always has, a Target of one platform included.\n\x09 */" },
 		{ "CPP_Default_bIsBot", "false" },
 		{ "CPP_Default_Target", "AllConnected" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Send Chat Message To Viewer on the Tentacle actor, which mentions the viewer on every connected platform." },
 		{ "DisplayName", "Send Chat Message To Viewer" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Send a chat message that mentions a specific viewer (\"@name message\").\n\nThe mention uses the viewer's name on each platform, so the message only\nreaches platforms where the viewer has an identity.\n\n@param Viewer  The viewer to mention. Required.\n@param Message The chat text, before the mention is prepended. 1-500\n               characters.\n@param Target  Which platform to send on. Defaults to every connected one.\n@param bIsBot  Send as the bot identity where the platform supports one." },
+		{ "ToolTip", "Deprecated: use Send Chat Message To Viewer on the Tentacle actor, which\nmentions the viewer on every connected platform. Still sends exactly as it\nalways has, a Target of one platform included." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
 		{ "NativeConst", "" },
@@ -5520,516 +5540,900 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Deprecated: the stream surface as it shipped in 1.0, with the platform in\n * every name (On Follow (Anywhere), On Cheer (Twitch)).\n *\n * Cross-platform events and chat now live on the Tentacle actor itself (On\n * Follow, Send Chat Message), and each platform's own on its Twitch and Kick\n * components (On Cheer on the Twitch component). Every member here keeps\n * firing and working, after the new ones, so graphs built on it keep running;\n * each one's deprecation message names its replacement.\n */" },
 		{ "IncludePath", "Base/Tentacle_Stream.h" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: the stream surface as it shipped in 1.0, with the platform in\nevery name (On Follow (Anywhere), On Cheer (Twitch)).\n\nCross-platform events and chat now live on the Tentacle actor itself (On\nFollow, Send Chat Message), and each platform's own on its Twitch and Kick\ncomponents (On Cheer on the Twitch component). Every member here keeps\nfiring and working, after the new ones, so graphs built on it keep running;\neach one's deprecation message names its replacement." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnEvent_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every stream event, whatever its platform or kind, including\n\x09 * kinds this version of the plugin has no delegate of its own for. Cast\n\x09 * Event to the event class you want to handle.\n\x09 *\n\x09 * For one event this fires first, then On Event (Twitch) or On Event (Kick),\n\x09 * then the event's own delegate (for example On Follow (Twitch)), then its\n\x09 * cross-platform view (for example On Follow (Anywhere)). Viewer is the\n\x09 * viewer the event is about, or null for an event about the channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor." },
 		{ "DisplayName", "On Event (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every stream event, whatever its platform or kind, including\nkinds this version of the plugin has no delegate of its own for. Cast\nEvent to the event class you want to handle.\n\nFor one event this fires first, then On Event (Twitch) or On Event (Kick),\nthen the event's own delegate (for example On Follow (Twitch)), then its\ncross-platform view (for example On Follow (Anywhere)). Viewer is the\nviewer the event is about, or null for an event about the channel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnEvent_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every Twitch event, whatever its kind, right after On Event\n\x09 * (Anywhere) and before the event's own delegate. Cast Event to the Twitch\n\x09 * event class you want to handle. Viewer is null for an event about the\n\x09 * channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 		{ "DisplayName", "On Event (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every Twitch event, whatever its kind, right after On Event\n(Anywhere) and before the event's own delegate. Cast Event to the Twitch\nevent class you want to handle. Viewer is null for an event about the\nchannel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnEvent_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every Kick event, whatever its kind, right after On Event\n\x09 * (Anywhere) and before the event's own delegate. Cast Event to the Kick\n\x09 * event class you want to handle. Viewer is null for an event about the\n\x09 * channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 		{ "DisplayName", "On Event (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every Kick event, whatever its kind, right after On Event\n(Anywhere) and before the event's own delegate. Cast Event to the Kick\nevent class you want to handle. Viewer is null for an event about the\nchannel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatJoin_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires when a viewer joins chat, on any platform. It fires right after the\n\x09 * platform's own On Chat Join (Twitch) or On Chat Join (Kick).\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor." },
 		{ "DisplayName", "On Chat Join (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires when a viewer joins chat, on any platform. It fires right after the\nplatform's own On Chat Join (Twitch) or On Chat Join (Kick)." },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatCommand_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor." },
 		{ "DisplayName", "On Chat Command (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessage_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmojis_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message With Emojis (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmotes_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message With Emotes (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnBan_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Ban on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Ban on the Tentacle actor." },
 		{ "DisplayName", "On Ban (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Ban on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUpdate_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Update on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Update on the Tentacle actor." },
 		{ "DisplayName", "On Channel Update (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Update on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnDonation_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Donation on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Donation on the Tentacle actor." },
 		{ "DisplayName", "On Donation (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Donation on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFollow_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Follow on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Follow on the Tentacle actor." },
 		{ "DisplayName", "On Follow (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Follow on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscription_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription on the Tentacle actor." },
 		{ "DisplayName", "On Subscription (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscriptionGift_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription Gift on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription Gift on the Tentacle actor." },
 		{ "DisplayName", "On Subscription Gift (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription Gift on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscriptionRenewal_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription Renewal on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription Renewal on the Tentacle actor." },
 		{ "DisplayName", "On Subscription Renewal (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription Renewal on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRedemption_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Redemption on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Redemption on the Tentacle actor." },
 		{ "DisplayName", "On Redemption (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Redemption on the Tentacle actor." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatCommand_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Kick\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Command (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Kick" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatJoin_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 		{ "DisplayName", "On Chat Join (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessage_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands." },
 		{ "DisplayName", "On Chat Message (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmojis_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emojis (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmotes_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emotes (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelFollowed_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Follow on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Follow on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Followed (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Follow on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelRewardRedemptionUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Reward Redemption Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Reward Redemption Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Reward Redemption Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Reward Redemption Updated on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionGifts_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Gifts on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Gifts on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription Gifts (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Gifts on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionNew_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Created on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Created on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription New (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Created on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionRenewal_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Renewal on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Renewal on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription Renewal (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Renewal on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnLivestreamMetadataUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Livestream Metadata Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Livestream Metadata Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Livestream Metadata Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Livestream Metadata Updated on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnLivestreamStatusUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Livestream Status Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Livestream Status Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Livestream Status Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Livestream Status Updated on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnModerationBanned_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Moderation Banned on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Moderation Banned on Tentacle's Kick component." },
 		{ "DisplayName", "On Moderation Banned (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Moderation Banned on Tentacle's Kick component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatCommand_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Twitch\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Command (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Twitch" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatJoin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 		{ "DisplayName", "On Chat Join (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands." },
 		{ "DisplayName", "On Chat Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmojis_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emojis (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageWithEmotes_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emotes (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnAdBreakBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Ad Break Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Ad Break Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Ad Break Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Ad Break Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnAutomaticRewardRedemptionAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Automatic Reward Redemption Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnBan_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Ban on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Ban on Tentacle's Twitch component." },
 		{ "DisplayName", "On Ban (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Ban on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnBitsUse_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Bits Use on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Bits Use on Tentacle's Twitch component." },
 		{ "DisplayName", "On Bits Use (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Bits Use on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Channel Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Progress on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignStart_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Start on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Start on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Start (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Start on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignStop_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Stop on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Stop on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Stop (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Stop on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityDonation_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Donation on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Donation on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Donation (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Donation on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatClear_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Clear on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Clear on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Clear (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Clear on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatClearUserMessages_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Clear User Messages on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Clear User Messages on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Clear User Messages (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Clear User Messages on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatMessageDelete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Message Delete on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Message Delete on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Message Delete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Message Delete on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnChatSettingsUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Settings Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Settings Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Settings Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Settings Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnCheer_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Cheer on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Cheer on Tentacle's Twitch component." },
 		{ "DisplayName", "On Cheer (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Cheer on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFollow_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Follow on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Follow on Tentacle's Twitch component." },
 		{ "DisplayName", "On Follow (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Follow on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal Progress on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train Progress on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnModeratorAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Moderator Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Moderator Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Moderator Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Moderator Add on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnModeratorRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Moderator Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Moderator Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On Moderator Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Moderator Remove on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPollBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPollEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPollProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll Progress on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPredictionBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPredictionEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPredictionLock_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Lock on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Lock on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Lock (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Lock on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnPredictionProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Progress on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRaid_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Raid on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Raid on Tentacle's Twitch component." },
 		{ "DisplayName", "On Raid (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Raid on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRaidEnded_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
 		{ "DisplayName", "On Raid Ended (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRedemptionAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Redemption Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRedemptionUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Redemption Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRewardAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Add on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRewardRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Remove on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnRewardUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSharedChatBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSharedChatEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSharedChatUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnShieldModeBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shield Mode Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shield Mode Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shield Mode Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shield Mode Begin on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnShieldModeEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shield Mode End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shield Mode End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shield Mode End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shield Mode End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnShoutoutCreate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shoutout Create on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shoutout Create on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shoutout Create (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shoutout Create on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnShoutoutReceive_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shoutout Received on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shoutout Received on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shoutout Receive (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shoutout Received on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnStreamOffline_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Offline on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Offline on Tentacle's Twitch component." },
 		{ "DisplayName", "On Stream Offline (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Stream Offline on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnStreamOnline_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Online on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Online on Tentacle's Twitch component." },
 		{ "DisplayName", "On Stream Online (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Stream Online on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscription_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscribe on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscribe on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscribe on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscriptionEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription End on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscriptionGift_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Gift on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Gift on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription Gift (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Gift on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSubscriptionMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Message on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Message on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Message on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSuspiciousUserMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Suspicious User Message on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Suspicious User Message on Tentacle's Twitch component." },
 		{ "DisplayName", "On Suspicious User Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Suspicious User Message on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnSuspiciousUserUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Suspicious User Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Suspicious User Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Suspicious User Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Suspicious User Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnUnban_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnUnbanRequestCreate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban Request Create on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban Request Create on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban Request Create (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban Request Create on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnUnbanRequestResolve_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban Request Resolve on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban Request Resolve on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban Request Resolve (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban Request Resolve on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnUserUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On User Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On User Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On User Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On User Update on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnVipAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel VIP Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel VIP Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On VIP Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel VIP Add on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnVipRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel VIP Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel VIP Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On VIP Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel VIP Remove on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnWarningAcknowledge_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Warning Acknowledgement on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Warning Acknowledgement on Tentacle's Twitch component." },
 		{ "DisplayName", "On Warning Acknowledge (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Warning Acknowledgement on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnWarningSend_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Warning Send on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Warning Send on Tentacle's Twitch component." },
 		{ "DisplayName", "On Warning Send (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Warning Send on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnWhisperMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Whisper Received on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Whisper Received on Tentacle's Twitch component." },
 		{ "DisplayName", "On Whisper Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Whisper Received on Tentacle's Twitch component." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Subathon\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Donations Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Subathon" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Gifted Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bIsTwitchRaidOngoing_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it." },
 	};
 #endif // WITH_METADATA
 
@@ -6150,11 +6554,11 @@ struct UHT_STATICS
 	};
 	static FTypeConstructFunc* DependentSingletons[];
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // bf70b00a7ce5a69bbb28f100be469e03b5116780
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 7357662aec221a98fb8c081f86f66d41ebaa3526
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 73d6011627e76eae3078815f5d09b0e79052e67f
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 22f040cdc234c9c6455dd893b87d16e52f5a4bed
-		{ &Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // 2e50e68a353aa9b1c404fc96607bf31f2c142749
+		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // b3eb56cb47f18b94cace5c833e5f8f6c9fb61ee2
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 2532d66a23d1a0f62a58f96cd0058f924bb43a65
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 934ac54a85b2226e017dad369c535fc2247b6107
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 14d92413f897b304049224a8e93cb367d10653ac
+		{ &Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // d7ddeed9ae6b4994c77bd38f01cd1edb756c70de
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAdBreakBegin_Twitch__DelegateSignature, "OnAdBreakBegin_Twitch__DelegateSignature" }, // ff987fc8c7034a2cf5446a555425b2d158da6b21
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature, "OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature" }, // 9f4da55874373dafd9d3083fc8f9dbb41f8a97ee
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnBan_Anywhere__DelegateSignature, "OnBan_Anywhere__DelegateSignature" }, // 129875d39072f7a455468dc34579fac9a17e0bbc
@@ -6176,7 +6580,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Anywhere__DelegateSignature, "OnChatCommand_Anywhere__DelegateSignature" }, // 287b1bf48239c4c3dff7b8e2d91b12e51ca243e1
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Kick__DelegateSignature, "OnChatCommand_Kick__DelegateSignature" }, // e45c911f36d6d65869dfa8553495dac7a93f5794
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Twitch__DelegateSignature, "OnChatCommand_Twitch__DelegateSignature" }, // d1e4482469a353d1676ffe789b7d010c62982e17
-		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, "OnChatJoin_Anywhere__DelegateSignature" }, // 18c050a8747ec6c54d708a70a3ac8d213c257ed3
+		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, "OnChatJoin_Anywhere__DelegateSignature" }, // e3742ec5173076d03cb86994e234dec68d32906d
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Kick__DelegateSignature, "OnChatJoin_Kick__DelegateSignature" }, // 1805a8a08c5bf8aa80646c9a2a0a155ec26b8fdc
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Twitch__DelegateSignature, "OnChatJoin_Twitch__DelegateSignature" }, // 881d30f0a3b0b817e0f1b3827764273c27f5792f
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Anywhere__DelegateSignature, "OnChatMessage_Anywhere__DelegateSignature" }, // 40e8904bea95d29e98fffaadff66545527dbf857
@@ -6192,7 +6596,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatSettingsUpdate_Twitch__DelegateSignature, "OnChatSettingsUpdate_Twitch__DelegateSignature" }, // ca87e4e2d60ad25ad14730c3ad877835c842b561
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnCheer_Twitch__DelegateSignature, "OnCheer_Twitch__DelegateSignature" }, // 42592cf6d44f4f205f2e708548c09b46ea97c8c7
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnDonation_Anywhere__DelegateSignature, "OnDonation_Anywhere__DelegateSignature" }, // 74775e9c3794b1957a916f73656d4fd97e54413b
-		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, "OnEvent_Anywhere__DelegateSignature" }, // a1151f55f663e4b45b41405048c5786d792c600d
+		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, "OnEvent_Anywhere__DelegateSignature" }, // 3b2b19aa6b738a7b107443035edacbcaabca7210
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Kick__DelegateSignature, "OnEvent_Kick__DelegateSignature" }, // 049846c749e28a3dc5f7fb1f07bdb22c4fc974f3
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Twitch__DelegateSignature, "OnEvent_Twitch__DelegateSignature" }, // 14ad7e39d3da21293b4249426cbd164ea0a63f52
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonDonationsComplete_Twitch__DelegateSignature, "OnFetchSubathonDonationsComplete_Twitch__DelegateSignature" }, // 24624b349a0ab6fcc918541888e35543db8e51b7
@@ -6253,8 +6657,8 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningAcknowledge_Twitch__DelegateSignature, "OnWarningAcknowledge_Twitch__DelegateSignature" }, // 700d0a2b9c1583f0983726d85dd69069b36dd28b
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningSend_Twitch__DelegateSignature, "OnWarningSend_Twitch__DelegateSignature" }, // 21008ded342686ee7a8ac914af1d58292926b70b
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWhisperMessage_Twitch__DelegateSignature, "OnWhisperMessage_Twitch__DelegateSignature" }, // 91192b42f3b1f9286b818e39400ac46740f47ae0
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // b3b11f6ecd798d1e05bfca6c08495eb2ddee7a82
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // c391dada682a83f0b55d7eca434753b7a52f29c7
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // c9d37addd0a9185254cf2ea2d628b57809cd9459
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // dff56b6158f5211d4dd810d0489934dc03293564
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -6264,10 +6668,10 @@ struct UHT_STATICS
 }; // struct UHT_STATICS
 
 // ********** Begin Class UTentacle_Stream Property Definitions ************************************
-const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnEvent_Anywhere = { "OnEvent_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnEvent_Anywhere_MetaData), NewProp_OnEvent_Anywhere_MetaData) }; // a1151f55f663e4b45b41405048c5786d792c600d
+const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnEvent_Anywhere = { "OnEvent_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnEvent_Anywhere_MetaData), NewProp_OnEvent_Anywhere_MetaData) }; // 3b2b19aa6b738a7b107443035edacbcaabca7210
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnEvent_Twitch = { "OnEvent_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Twitch__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnEvent_Twitch_MetaData), NewProp_OnEvent_Twitch_MetaData) }; // 14ad7e39d3da21293b4249426cbd164ea0a63f52
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnEvent_Kick = { "OnEvent_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Kick__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnEvent_Kick_MetaData), NewProp_OnEvent_Kick_MetaData) }; // 049846c749e28a3dc5f7fb1f07bdb22c4fc974f3
-const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatJoin_Anywhere = { "OnChatJoin_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatJoin_Anywhere_MetaData), NewProp_OnChatJoin_Anywhere_MetaData) }; // 18c050a8747ec6c54d708a70a3ac8d213c257ed3
+const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatJoin_Anywhere = { "OnChatJoin_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatJoin_Anywhere_MetaData), NewProp_OnChatJoin_Anywhere_MetaData) }; // e3742ec5173076d03cb86994e234dec68d32906d
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatCommand_Anywhere = { "OnChatCommand_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnChatCommand_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatCommand_Anywhere_MetaData), NewProp_OnChatCommand_Anywhere_MetaData) }; // 287b1bf48239c4c3dff7b8e2d91b12e51ca243e1
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatMessage_Anywhere = { "OnChatMessage_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnChatMessage_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatMessage_Anywhere_MetaData), NewProp_OnChatMessage_Anywhere_MetaData) }; // 40e8904bea95d29e98fffaadff66545527dbf857
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatMessageWithEmojis_Anywhere = { "OnChatMessageWithEmojis_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmojis_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmojis_Anywhere__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatMessageWithEmojis_Anywhere_MetaData), NewProp_OnChatMessageWithEmojis_Anywhere_MetaData) }; // eb805b5ed4ac702bb1a860666df86703630e8ac2
@@ -6534,14 +6938,14 @@ UTentacle_Stream::~UTentacle_Stream() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Stream, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 3221696012U) },
+		{ Z_Construct_UClass_UTentacle_Stream, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 4003845493U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h__Script_Tentacle_2cbd099dbb71eba7612ef66c90f825383ccd4634{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h__Script_Tentacle_d3be0d1595f04ffdd8462c7bbc70284deeb88935{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

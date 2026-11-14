@@ -19,7 +19,7 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h
 
 // ********** Begin Enum ETclStreamEventType *******************************************************
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE(op) \
@@ -92,7 +92,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType::ChatMessageSent) \
 	op(ETclStreamEventType::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType::LivestreamStatusUpdated) \
-	op(ETclStreamEventType::ModerationBanned) 
+	op(ETclStreamEventType::ModerationBanned) \
+	op(ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd) 
 
 enum class ETclStreamEventType : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType> { enum { Value = true }; };

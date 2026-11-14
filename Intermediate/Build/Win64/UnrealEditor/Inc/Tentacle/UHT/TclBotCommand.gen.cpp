@@ -48,7 +48,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Name_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The command without its prefix (for example `dice` for a `!dice` command), or the phrase for a phrase trigger. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "The command without its prefix (for example `dice` for a `!dice` command), or the phrase for a phrase trigger." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_TriggerType_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -60,11 +62,15 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Description_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** What the streamer wrote the command is for, or `null` when they wrote nothing. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "What the streamer wrote the command is for, or `null` when they wrote nothing." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ResponseTemplate_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * What the bot replies with, template variables such as `{user}` and\n\x09 * `{commands}` still in it, or `null` for a command that only acts.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "What the bot replies with, template variables such as `{user}` and\n`{commands}` still in it, or `null` for a command that only acts." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Actions_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -76,23 +82,33 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Platforms_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The platforms the command answers on. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "The platforms the command answers on." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long one viewer waits before using the command again, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How long one viewer waits before using the command again, in seconds." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GlobalCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long everyone waits before the command answers again, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How long everyone waits before the command answers again, in seconds." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bIgnoreFirstTimeChatters_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Meant to ignore a viewer chatting in the channel for the first time. It\n\x09 * has no effect yet: Tentacle does not tell first-time chatters apart, so\n\x09 * the bot answers them like anyone else.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "Meant to ignore a viewer chatting in the channel for the first time. It\nhas no effect yet: Tentacle does not tell first-time chatters apart, so\nthe bot answers them like anyone else." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_MinAccountAgeDays_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How old a viewer's account must be to use the command, in days. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommand.h" },
+		{ "ToolTip", "How old a viewer's account must be to use the command, in days." },
 	};
 #endif // WITH_METADATA
 
@@ -236,14 +252,14 @@ UTclBotCommand::~UTclBotCommand() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommand, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 3896487837U) },
+		{ Z_Construct_UClass_UTclBotCommand, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 311998225U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_8334456c1ed333822f0c38ec649be2d566435da2{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_2f2373c5c0aded4f065c9090eb27cef3b5c78978{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

@@ -38,19 +38,27 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** 1-500 characters. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "1-500 characters." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Platform_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Omit to send to every connected platform. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Omit to send to every connected platform." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_IsBot_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Send as the bot identity where the platform supports one. Defaults to false. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Send as the bot identity where the platform supports one. Defaults to false." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ViewerId_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Mention a viewer (`@name message`) using their per-platform name. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Mention a viewer (`@name message`) using their per-platform name." },
 	};
 #endif // WITH_METADATA
 
@@ -148,14 +156,14 @@ UTclMsg_ClientToServer_StreamSendChatMessage::~UTclMsg_ClientToServer_StreamSend
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, TEXT("UTclMsg_ClientToServer_StreamSendChatMessage"), &Z_Registration_Info_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ClientToServer_StreamSendChatMessage), 644803786U) },
+		{ Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, TEXT("UTclMsg_ClientToServer_StreamSendChatMessage"), &Z_Registration_Info_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ClientToServer_StreamSendChatMessage), 437432946U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h__Script_Tentacle_867c123e4efe6917b9fddbd54e4f245e48d1bc7d{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h__Script_Tentacle_8a09d20037e54f3c8c27c345b2e23e9de2948ca3{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

@@ -86,5 +86,9 @@ protected:
 	void SendControlState();
 
 	FString Group;
+
+private:
+	/** The Tentacle actor registered with at BeginPlay, which EndPlay unregisters from. */
+	TWeakObjectPtr<class ATentacle> BoundTentacle;
 };
 

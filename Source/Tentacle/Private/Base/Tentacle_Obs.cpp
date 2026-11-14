@@ -2,6 +2,8 @@
 
 #include "Base/Tentacle_Obs.h"
 #include "Base/Tentacle.h"
+#include "Base/TclDefinitionChangeInternal.h"
+#include "Sdk/TclHttpClient.h"
 #include "Utilities/TclCommon.h"
 #include "Dom/JsonObject.h"
 #include "Serialization/JsonReader.h"
@@ -79,4 +81,21 @@ UTentacle_Obs::Call(const FString& RequestType, const TSharedPtr<FJsonObject>& R
 	FJsonSerializer::Serialize(MsgObj, Writer);
 
 	Tentacle->SendMsg(JsonString);
+}
+
+void
+UTentacle_Obs::SetConnectionSettings(const FString& Host, int32 Port, const FString& Password, const FTclOnDefinitionComplete& OnComplete)
+{
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("host"), Host);
+	Input->SetNumberField(TEXT("port"), Port);
+	Input->SetStringField(TEXT("password"), Password);
+
+	const ATentacle* Tentacle = GetOwner<ATentacle>();
+	FTclDefinitionChange::Change(
+		Tentacle ? Tentacle->HttpClient : nullptr,
+		&UTentacleHttpClient::SetConnectionSettings,
+		TEXT("obs.setConnectionSettings"),
+		Input,
+		OnComplete);
 }

@@ -235,7 +235,7 @@ const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserId = { "Use
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserName = { "UserName", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserMessage, UserName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserName_MetaData), NewProp_UserName_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UserLogin = { "UserLogin", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserMessage, UserLogin), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserLogin_MetaData), NewProp_UserLogin_MetaData) };
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_LowTrustStatus_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_LowTrustStatus = { "LowTrustStatus", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserMessage, LowTrustStatus), Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_LowTrustStatus_MetaData), NewProp_LowTrustStatus_MetaData) }; // e1952972b0e30e52c79e94d315bd0c4b6d90c785
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_LowTrustStatus = { "LowTrustStatus", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserMessage, LowTrustStatus), Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_LowTrustStatus_MetaData), NewProp_LowTrustStatus_MetaData) }; // 20b6e79f3dc82e6581f17a305014d9a2cf0317c8
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_SharedBanChannelIds_Inner = { "SharedBanChannelIds", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, 0, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FArrayPropertyParams UHT_STATICS::NewProp_SharedBanChannelIds = { "SharedBanChannelIds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_Twitch_SuspiciousUserMessage, SharedBanChannelIds), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SharedBanChannelIds_MetaData), NewProp_SharedBanChannelIds_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_Types_Inner = { "Types", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, 0, METADATA_PARAMS(0, nullptr) };
@@ -323,15 +323,15 @@ UTclStreamEvent_Twitch_SuspiciousUserMessage::~UTclStreamEvent_Twitch_Suspicious
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserMessage_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserMessage_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage_Message, TEXT("UTclStreamEvent_Twitch_SuspiciousUserMessage_Message"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage_Message, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SuspiciousUserMessage_Message), 2801842078U) },
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage, TEXT("UTclStreamEvent_Twitch_SuspiciousUserMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SuspiciousUserMessage), 3129176592U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage, TEXT("UTclStreamEvent_Twitch_SuspiciousUserMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SuspiciousUserMessage), 4225907160U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserMessage_h__Script_Tentacle_bfa447e4ddb0df4f19f423ee356660f66375d144{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SuspiciousUserMessage_h__Script_Tentacle_22a82e286770be96df61e23cc58323c488d0aae4{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

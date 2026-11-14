@@ -5,7 +5,6 @@
 
 /**
  * Ring-buffer deduplicator for message/event IDs.
- * Replaces the inline HandledChatMessageIds + HandledEventIds pattern in Tentacle_Stream.ts.
  *
  * Uses a TSet for O(1) lookup and a TArray FIFO queue to evict old entries.
  */

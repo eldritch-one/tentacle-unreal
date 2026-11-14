@@ -8,6 +8,7 @@
 #include "Dom/JsonObject.h"
 
 // Enum includes
+#include "TclKickChatMessageType.h"
 #include "TclOrderDirection.h"
 #include "TclStreamPlatform.h"
 #include "TclViewerPropertyType.h"
@@ -40,10 +41,16 @@
 #include "TclCustomEventTriggerOp_Enum.h"
 #include "TclCustomEventTriggerOp.h"
 #include "TclCustomEventConditionsMode.h"
+#include "TclTimerState.h"
+#include "TclDefinitionResult.h"
 #include "TclBotCommandTriggerType.h"
 #include "TclBotCommandPermission.h"
 #include "TclBotAnnouncementColor.h"
 #include "TclCustomControlEventType.h"
+#include "TclPlatformConnectionStatus.h"
+#include "TclPlatformConnectionReconnectReason.h"
+#include "TclPlatformConnectionOutcome.h"
+#include "TclPlatformPermission.h"
 
 // Forward declarations
 #include "TclViewerData_Properties.h"
@@ -103,6 +110,7 @@ class UTclStreamEvent_Twitch_WarningAcknowledge;
 class UTclStreamEvent_Twitch_SuspiciousUserMessage;
 class UTclStreamEvent_Twitch_SuspiciousUserUpdate;
 class UTclStreamEvent_Twitch_BitsUse;
+class UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd;
 class UTclStreamEvent_Twitch_HypeTrainBegin;
 class UTclStreamEvent_Twitch_HypeTrainProgress;
 class UTclStreamEvent_Twitch_HypeTrainEnd;
@@ -154,6 +162,10 @@ class UTclStreamViewerActivity;
 class UTclViewerPropertyCollection;
 class UTclViewerPropertyDefinition;
 class UTclViewerPropertyValue;
+class UTclTwitchViewerSubscription;
+class UTclTwitchViewerBan;
+class UTclTwitchViewerBits;
+class UTclTwitchViewerStanding;
 class UTclViewerTwitch;
 class UTclViewerKick;
 class UTclViewerMinimal;
@@ -179,11 +191,19 @@ class UTclCustomEventTrigger_Anywhere_Donation;
 class UTclCustomEventTrigger_Anywhere_ChannelUpdate;
 class UTclCustomEventDefinition;
 class UTclCustomEvent;
+class UTclTimerDefinition;
+class UTclTimerEvent;
 class UTclBotCommand;
 class UTclBotCommands;
 class UTclSubathonStats_Subscriptions;
 class UTclSubathonStats_GiftedSubscriptions;
 class UTclSubathonStats_Donations;
+class UTclPlatformConnectionAccount;
+class UTclPlatformConnectionPermissions;
+class UTclPlatformConnection;
+class UTclPlatformConnectionPrompt;
+class UTclPlatformPermissionNeeded;
+class UTclPlatformConnectionResult;
 class UTclViewerPropertyRegistry;
 class UTclStreamEvent_Twitch_Base;
 class UTclStreamEvent_Kick_Base;
@@ -229,6 +249,8 @@ class UTclRealtimeEvent_ServerShutdown;
 class UTclRealtimeEvent_CustomEvent;
 class UTclRealtimeEvent_BotCommands;
 class UTclRealtimeEvent_CustomEventDefinitions;
+class UTclRealtimeEvent_TimerFired;
+class UTclRealtimeEvent_TimerDefinitions;
 class UTclMsg_ServerToClient;
 class UTclMsg_ServerToClient_BotCommands;
 class UTclMsg_ServerToClient_CustomControlsInitialize;
@@ -237,10 +259,24 @@ class UTclMsg_ServerToClient_CustomEventsDefinitions;
 class UTclMsg_ServerToClient_CustomEventsEvent;
 class UTclMsg_ServerToClient_StreamChatJoin;
 class UTclMsg_ServerToClient_StreamEvent;
+class UTclMsg_ServerToClient_TimersDefinitions;
+class UTclMsg_ServerToClient_TimersFired;
 class UTclMsg_ServerToClient_ViewerActionAction;
+class UTclMsg_ServerToClient_ConnectionsStatus;
+class UTclMsg_ServerToClient_ConnectionsPrompt;
+class UTclMsg_ServerToClient_ConnectionsResult;
+class UTclMsg_ServerToClient_ConnectionsPermissionNeeded;
+class UTclMsg_ServerToClient_RpcResponse;
 class UTclMsg_ClientToServer;
 class UTclMsg_ClientToServer_CustomControlsControlState;
 class UTclMsg_ClientToServer_CustomControlsRegisterControl;
 class UTclMsg_ClientToServer_CustomControlsUnregisterControl;
 class UTclMsg_ClientToServer_ObsCall;
 class UTclMsg_ClientToServer_StreamSendChatMessage;
+class UTclMsg_ClientToServer_TwitchSendChatMessage;
+class UTclMsg_ClientToServer_KickPostChatMessage;
+class UTclMsg_ClientToServer_ConnectionsConnect;
+class UTclMsg_ClientToServer_ConnectionsCancelConnect;
+class UTclMsg_ClientToServer_ConnectionsDeclinePermissions;
+class UTclMsg_ClientToServer_ConnectionsDisconnect;
+class UTclMsg_ClientToServer_RpcRequest;

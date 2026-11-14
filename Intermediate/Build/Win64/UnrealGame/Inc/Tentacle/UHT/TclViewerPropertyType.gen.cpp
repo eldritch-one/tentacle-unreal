@@ -37,7 +37,7 @@ struct UHT_STATICS
 		{ "Bool.Comment", "/** \"bool\" */" },
 		{ "Bool.Name", "ETclViewerPropertyType::Bool" },
 		{ "Bool.ToolTip", "\"bool\"" },
-		{ "Comment", "/** Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JS `number` over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write. `float` was previously named `number`.\n\nNote: `int` values are limited to JavaScript's safe-integer range\n(+/-2^53, i.e. +/-9,007,199,254,740,991), not the full 64-bit range, because\nthey cross the wire as JSON numbers. The Unreal plugin exposes `int` properties\nas Integer64, but the same 2^53 ceiling applies end-to-end. */" },
+		{ "Comment", "/** Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JSON number over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write.\n\nNote: `int` values are limited to +/-2^53 (+/-9,007,199,254,740,991), not the\nfull 64-bit range, because they cross the wire as JSON numbers. The limit\nholds even where an `int` property is read as a 64-bit integer. */" },
 		{ "DisplayName", "ViewerPropertyType" },
 		{ "Float.Comment", "/** \"float\" */" },
 		{ "Float.Name", "ETclViewerPropertyType::Float" },
@@ -49,7 +49,7 @@ struct UHT_STATICS
 		{ "String.Comment", "/** \"string\" */" },
 		{ "String.Name", "ETclViewerPropertyType::String" },
 		{ "String.ToolTip", "\"string\"" },
-		{ "ToolTip", "Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JS `number` over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write. `float` was previously named `number`.\n\nNote: `int` values are limited to JavaScript's safe-integer range\n(+/-2^53, i.e. +/-9,007,199,254,740,991), not the full 64-bit range, because\nthey cross the wire as JSON numbers. The Unreal plugin exposes `int` properties\nas Integer64, but the same 2^53 ceiling applies end-to-end." },
+		{ "ToolTip", "Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JSON number over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write.\n\nNote: `int` values are limited to +/-2^53 (+/-9,007,199,254,740,991), not the\nfull 64-bit range, because they cross the wire as JSON numbers. The limit\nholds even where an `int` property is read as a 64-bit integer." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
@@ -97,14 +97,14 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclViewerPropertyType(ETypeConstructPhase Pha
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, TEXT("ETclViewerPropertyType"), &ZRIE_ETclViewerPropertyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3579757630U) },
+		{ Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, TEXT("ETclViewerPropertyType"), &ZRIE_ETclViewerPropertyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1553149879U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_1e607815bfe79c2ee00f41608e5cc97b14ba5207{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_01815c31e6395e8c4ae6de1f937ad54465ae618b{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,

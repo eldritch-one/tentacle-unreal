@@ -515,7 +515,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Gif_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Set on `\"gif\"` fragments. Unlike the other subfields the key is absent\n\x09 * (rather than null) on messages that carry no GIF, including every message\n\x09 * from before Twitch shipped chat GIFs.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclTwitchChatMessageFragment.h" },
+		{ "ToolTip", "Set on `\"gif\"` fragments. Unlike the other subfields the key is absent\n(rather than null) on messages that carry no GIF, including every message\nfrom before Twitch shipped chat GIFs." },
 	};
 #endif // WITH_METADATA
 
@@ -615,7 +617,7 @@ UTclTwitchChatMessageFragment::~UTclTwitchChatMessageFragment() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageFragment_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageFragment_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
@@ -623,10 +625,10 @@ struct UHT_STATICS
 		{ Z_Construct_UClass_UTclTwitchChatMessageFragment_Emote, TEXT("UTclTwitchChatMessageFragment_Emote"), &Z_Registration_Info_UClass_UTclTwitchChatMessageFragment_Emote, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTwitchChatMessageFragment_Emote), 1530869046U) },
 		{ Z_Construct_UClass_UTclTwitchChatMessageFragment_Mention, TEXT("UTclTwitchChatMessageFragment_Mention"), &Z_Registration_Info_UClass_UTclTwitchChatMessageFragment_Mention, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTwitchChatMessageFragment_Mention), 3993537848U) },
 		{ Z_Construct_UClass_UTclTwitchChatMessageFragment_Gif, TEXT("UTclTwitchChatMessageFragment_Gif"), &Z_Registration_Info_UClass_UTclTwitchChatMessageFragment_Gif, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTwitchChatMessageFragment_Gif), 210727707U) },
-		{ Z_Construct_UClass_UTclTwitchChatMessageFragment, TEXT("UTclTwitchChatMessageFragment"), &Z_Registration_Info_UClass_UTclTwitchChatMessageFragment, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTwitchChatMessageFragment), 2528644681U) },
+		{ Z_Construct_UClass_UTclTwitchChatMessageFragment, TEXT("UTclTwitchChatMessageFragment"), &Z_Registration_Info_UClass_UTclTwitchChatMessageFragment, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTwitchChatMessageFragment), 2948365820U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageFragment_h__Script_Tentacle_e27b5cf73dd6309d05b2e21147fc0139d818687f{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchChatMessageFragment_h__Script_Tentacle_617fe3fc94dd667373edace3437b0a12d7dfd113{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

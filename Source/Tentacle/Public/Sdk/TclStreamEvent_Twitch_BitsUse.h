@@ -47,6 +47,24 @@ public:
 
 };
 
+UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Twitch_BitsUse_Custom_Power_Up"))
+class TENTACLE_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up : public UObject
+{
+	GENERATED_BODY()
+
+public:
+	static UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject);
+
+	static UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* ParseFromString(UObject* Outer, const FString& JsonString);
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	FString Title;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	FString RewardId;
+
+};
+
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Twitch_BitsUse_Message"))
 class TENTACLE_API UTclStreamEvent_Twitch_BitsUse_Message : public UObject
 {
@@ -65,7 +83,7 @@ public:
 
 };
 
-/** Twitch bits use event (cheer, power-up, or combo). */
+/** Twitch bits use event (a cheer, a Power-up, or a custom Power-up). */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Twitch_BitsUse"))
 class TENTACLE_API UTclStreamEvent_Twitch_BitsUse : public UTclStreamEvent_Twitch_Base
 {
@@ -101,6 +119,10 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclStreamEvent_Twitch_BitsUse_Power_Up* PowerUp = nullptr;
+
+	/** The custom Power-up the viewer used, when `type` is `"custom_power_up"`. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* CustomPowerUp = nullptr;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclStreamEvent_Twitch_BitsUse_Message* Message = nullptr;

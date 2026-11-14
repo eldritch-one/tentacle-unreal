@@ -25,7 +25,7 @@ public:
 
 /** Realtime custom event definitions: every custom event the streamer
 configured, sent as the connection opens and again whenever one is created,
-changed or removed. `client.customEvents` keeps the latest one. */
+changed or removed. */
 UCLASS(BlueprintType, meta=(DisplayName="RealtimeEvent_CustomEventDefinitions"))
 class TENTACLE_API UTclRealtimeEvent_CustomEventDefinitions : public UTclRealtimeEvent
 {

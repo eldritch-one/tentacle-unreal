@@ -3,6 +3,7 @@
 	"Modules": 
 	{
 		"Tentacle": "UnrealEditor-Tentacle.dll",
+		"TentacleUncooked": "UnrealEditor-TentacleUncooked.dll",
 		"TentacleVideoTransport": "UnrealEditor-TentacleVideoTransport.dll"
 	}
 }

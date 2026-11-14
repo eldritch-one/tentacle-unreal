@@ -37,22 +37,26 @@ struct UHT_STATICS
 		{ "ActiveMonitoring.Name", "ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring" },
 		{ "ActiveMonitoring.ToolTip", "\"active_monitoring\"" },
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Low-trust treatment status of a Twitch suspicious user. */" },
+		{ "Comment", "/** Low-trust treatment status of a Twitch suspicious user: `none` once Twitch stops treating them as suspicious. */" },
 		{ "DisplayName", "TwitchSuspiciousUserLowTrustStatus" },
 		{ "ModuleRelativePath", "Public/Sdk/TclTwitchSuspiciousUserLowTrustStatus.h" },
+		{ "None.Comment", "/** \"none\" */" },
+		{ "None.Name", "ETclTwitchSuspiciousUserLowTrustStatus::None" },
+		{ "None.ToolTip", "\"none\"" },
 		{ "NoTreatment.Comment", "/** \"no_treatment\" */" },
 		{ "NoTreatment.Name", "ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment" },
 		{ "NoTreatment.ToolTip", "\"no_treatment\"" },
 		{ "Restricted.Comment", "/** \"restricted\" */" },
 		{ "Restricted.Name", "ETclTwitchSuspiciousUserLowTrustStatus::Restricted" },
 		{ "Restricted.ToolTip", "\"restricted\"" },
-		{ "ToolTip", "Low-trust treatment status of a Twitch suspicious user." },
+		{ "ToolTip", "Low-trust treatment status of a Twitch suspicious user: `none` once Twitch stops treating them as suspicious." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment", (int64)ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment },
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring", (int64)ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring },
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::Restricted", (int64)ETclTwitchSuspiciousUserLowTrustStatus::Restricted },
+		{ "ETclTwitchSuspiciousUserLowTrustStatus::None", (int64)ETclTwitchSuspiciousUserLowTrustStatus::None },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 }; // struct UHT_STATICS 
@@ -93,14 +97,14 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus(ETypeCo
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, TEXT("ETclTwitchSuspiciousUserLowTrustStatus"), &ZRIE_ETclTwitchSuspiciousUserLowTrustStatus, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3784649074U) },
+		{ Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus, TEXT("ETclTwitchSuspiciousUserLowTrustStatus"), &ZRIE_ETclTwitchSuspiciousUserLowTrustStatus, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 548857759U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h__Script_Tentacle_fa8b70637c5de340bb019e764805b2ff92fe55e4{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h__Script_Tentacle_851a17b1f0be4a4df9429f691608bfe4fd30d072{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
