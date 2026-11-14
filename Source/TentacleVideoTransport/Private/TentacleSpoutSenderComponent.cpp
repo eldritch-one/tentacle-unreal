@@ -1,10 +1,16 @@
 // © 2025 Eldritch One. All rights reserved.
 
 #include "TentacleSpoutSenderComponent.h"
-#include "SpoutSender.h"
+#include "SpoutAvailability.h"
 #include "Async/Async.h"
 #include "Engine/TextureRenderTarget2D.h"
 #include "RenderingThread.h"
+#if TENTACLE_WITH_SPOUT
+#include "SpoutSender.h"
+#endif
+
+// Without Spout (any platform but Windows) the sender never makes an
+// FSpoutSender: Start fails, and nothing ever ticks.
 
 void
 UTentacleSpoutSenderComponent::BeginDestroy()
@@ -20,6 +26,7 @@ UTentacleSpoutSenderComponent::Start(
 	const double FrameRate
 )
 {
+#if TENTACLE_WITH_SPOUT
 	if (!Source || bIsInitialized || Sender.IsValid())
 		return false;
 
@@ -36,6 +43,10 @@ UTentacleSpoutSenderComponent::Start(
 	}
 
 	return bIsInitialized;
+#else
+	TclSpout::WarnUnavailable();
+	return false;
+#endif
 }
 
 void
@@ -65,6 +76,7 @@ UTentacleSpoutSenderComponent::ChangeFrameRate(const double FrameRate)
 void
 UTentacleSpoutSenderComponent::TickThread()
 {
+#if TENTACLE_WITH_SPOUT
 	// Runs on the FTickProvider worker thread. Sending a frame reads UObjects
 	// (SizeX/Format), can call FlushRenderingCommands, and enqueues render
 	// commands — all of which must happen on the game thread. Marshal there and
@@ -82,4 +94,5 @@ UTentacleSpoutSenderComponent::TickThread()
 			Self->Sender->SendCurrentFrame();
 		Self->bFrameInFlight = false;
 	});
+#endif
 }

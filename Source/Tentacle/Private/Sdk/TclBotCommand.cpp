@@ -57,7 +57,8 @@ UTclBotCommand* UTclBotCommand::Parse(UObject* Outer, const TSharedPtr<FJsonObje
 			for (const auto& Elem : *ArrPtr)
 			{
 				if (!IsJsonValueValid(Elem)) continue;
-				Result->Platforms.Add(StringToETclStreamPlatform(Elem->AsString()));
+				ETclStreamPlatform EnumValue;
+				if (TryStringToETclStreamPlatform(Elem->AsString(), EnumValue)) Result->Platforms.Add(EnumValue);
 			}
 		}
 	}

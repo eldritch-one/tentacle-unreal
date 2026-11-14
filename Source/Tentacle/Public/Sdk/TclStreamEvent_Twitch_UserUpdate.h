@@ -27,6 +27,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString UserName;
 
+	/** Only present when the token carries the `user:read:email` scope. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Email;
 

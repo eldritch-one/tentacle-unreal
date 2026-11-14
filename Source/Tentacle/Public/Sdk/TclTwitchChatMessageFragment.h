@@ -120,6 +120,11 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclTwitchChatMessageFragment_Mention* Mention = nullptr;
 
+	/**
+	 * Set on `"gif"` fragments. Unlike the other subfields the key is absent
+	 * (rather than null) on messages that carry no GIF, including every message
+	 * from before Twitch shipped chat GIFs.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	UTclTwitchChatMessageFragment_Gif* Gif = nullptr;
 

@@ -30,6 +30,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TMap<FString, UTclChatMessageEmote*> Emotes;
 
+	/** The message as HTML, each emote an image and the rest of the text escaped, so it is safe to render as markup. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Html;
 

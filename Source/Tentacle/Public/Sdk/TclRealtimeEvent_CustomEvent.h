@@ -32,9 +32,9 @@ public:
 /** Realtime custom event: one of the named events the streamer configured in
 Tentacle, fired by a stream event or by the app's own Test button.
 
-Subscribers match on `name`, which is what the streamer types and what every
-Tentacle plugin subscribes by; `id` identifies the definition, and is the
-only stable handle when two definitions share a name. `viewer` is absent for
+Subscribers match on `name`, which is what the streamer types; `id`
+identifies the definition, and is the only stable handle when two
+definitions share a name. `viewer` is absent for
 a custom event that is about nobody. */
 UCLASS(BlueprintType, meta=(DisplayName="RealtimeEvent_CustomEvent"))
 class TENTACLE_API UTclRealtimeEvent_CustomEvent : public UTclRealtimeEvent

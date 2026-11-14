@@ -36,6 +36,14 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	ETclCustomEventConditionsMode ConditionsMode;
 
+	/**
+	 * Whether a stream event that fires this custom event is withheld from your
+	 * app's stream events, so it arrives only as this custom event. When false,
+	 * the stream event arrives as usual, followed by this custom event.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	bool bSuppressStreamEvent = false;
+
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString CreatedAt;
 
@@ -45,6 +53,13 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString UserId;
 
+	/**
+	 * The chat commands that fire this custom event, without the command prefix
+	 * (`jump` for `!jump`), in the order its triggers name them. A command counts
+	 * when a trigger on a chat message requires the command to be exactly that
+	 * word; a condition that only excludes, contains or starts with something is
+	 * left out. Listed whether or not the event is enabled.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TArray<FString> ChatCommands;
 

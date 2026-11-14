@@ -8,6 +8,8 @@
 #include "Sdk/TclViewerPropertyValue.h"
 #include "Sdk/TclViewerTwitch.h"
 #include "Sdk/TclViewerKick.h"
+#include "Sdk/TclTwitchViewerBan.h"
+#include "Utilities/TclBadges.h"
 #include "Utilities/TclCommon.h"
 #include "Utilities/TclEnumUtils.h"
 #include "Dom/JsonObject.h"
@@ -87,6 +89,26 @@ FLinearColor UTclViewer::GetColor() const
 	return FLinearColor::White;
 }
 
+bool UTclViewer::IsBroadcaster() const
+{
+	return IsBroadcaster_Twitch() || IsBroadcaster_Kick();
+}
+
+bool UTclViewer::IsModerator() const
+{
+	return IsModerator_Twitch() || IsModerator_Kick();
+}
+
+bool UTclViewer::IsVip() const
+{
+	return IsVip_Twitch() || IsVip_Kick();
+}
+
+bool UTclViewer::IsSubscriber() const
+{
+	return IsSubscriber_Twitch() || IsSubscriber_Kick();
+}
+
 // --- Twitch ---
 
 bool UTclViewer::HasTwitchData() const
@@ -144,6 +166,66 @@ FString UTclViewer::GetUserName_Twitch() const
 	return (Data && Data->Twitch) ? Data->Twitch->Name : FString();
 }
 
+UTclTwitchViewerStanding* UTclViewer::GetStanding_Twitch() const
+{
+	return (Data && Data->Twitch) ? Data->Twitch->Standing : nullptr;
+}
+
+TArray<UTclTwitchChatBadge*> UTclViewer::GetBadges_Twitch() const
+{
+	return (Data && Data->Twitch) ? Data->Twitch->Badges : TArray<UTclTwitchChatBadge*>();
+}
+
+bool UTclViewer::HasBadge_Twitch(const FString& SetId, bool bCaseSensitive) const
+{
+	return TclBadges::AnyTwitch(GetBadges_Twitch(), { SetId }, bCaseSensitive);
+}
+
+// Each role reads what Twitch said (the standing) and falls back to the badges
+// only for a viewer sent by a Tentacle that predates the standing.
+
+bool UTclViewer::IsBroadcaster_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	return Standing ? Standing->bIsBroadcaster : TclBadges::AnyTwitch(GetBadges_Twitch(), TclBadges::TwitchBroadcaster());
+}
+
+bool UTclViewer::IsModerator_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	return Standing ? Standing->bIsModerator : TclBadges::AnyTwitch(GetBadges_Twitch(), TclBadges::TwitchModerator());
+}
+
+bool UTclViewer::IsVip_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	return Standing ? Standing->bIsVip : TclBadges::AnyTwitch(GetBadges_Twitch(), TclBadges::TwitchVip());
+}
+
+bool UTclViewer::IsSubscriber_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	return Standing ? Standing->bIsSubscriber : TclBadges::AnyTwitch(GetBadges_Twitch(), TclBadges::TwitchSubscriber());
+}
+
+bool UTclViewer::IsFollower_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	return Standing && Standing->bIsFollower;
+}
+
+bool UTclViewer::IsBanned_Twitch() const
+{
+	const UTclTwitchViewerStanding* Standing = GetStanding_Twitch();
+	const UTclTwitchViewerBan* Ban = Standing ? Standing->Ban : nullptr;
+	if (!Ban) return false;
+	if (Ban->ExpiresAt.IsEmpty()) return true;
+	// A time that does not read counts as in force, so a ban is never lifted by
+	// a malformed expiry.
+	FDateTime ExpiresAt;
+	return !FDateTime::ParseIso8601(*Ban->ExpiresAt, ExpiresAt) || ExpiresAt > FDateTime::UtcNow();
+}
+
 // --- Kick ---
 
 bool UTclViewer::HasKickData() const
@@ -189,6 +271,31 @@ FString UTclViewer::GetProfilePicture_Kick() const
 FString UTclViewer::GetUserName_Kick() const
 {
 	return (Data && Data->Kick) ? Data->Kick->Username : FString();
+}
+
+bool UTclViewer::HasBadge_Kick(const FString& Type, bool bCaseSensitive) const
+{
+	return TclBadges::AnyKick(GetBadges_Kick(), { Type }, bCaseSensitive);
+}
+
+bool UTclViewer::IsBroadcaster_Kick() const
+{
+	return TclBadges::AnyKick(GetBadges_Kick(), TclBadges::KickBroadcaster());
+}
+
+bool UTclViewer::IsModerator_Kick() const
+{
+	return TclBadges::AnyKick(GetBadges_Kick(), TclBadges::KickModerator());
+}
+
+bool UTclViewer::IsVip_Kick() const
+{
+	return TclBadges::AnyKick(GetBadges_Kick(), TclBadges::KickVip());
+}
+
+bool UTclViewer::IsSubscriber_Kick() const
+{
+	return TclBadges::AnyKick(GetBadges_Kick(), TclBadges::KickSubscriber());
 }
 
 // --- Mutators ---

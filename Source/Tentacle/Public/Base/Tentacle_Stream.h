@@ -4,7 +4,6 @@
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
 #include "Enums/TclChatSendTarget.h"
-#include "Utilities/TclDeduplicator.h"
 #include "Sdk/TclStreamEventBase.h"
 #include "Sdk/TclStreamEvent_Twitch_Base.h"
 #include "Sdk/TclStreamEvent_Kick_Base.h"
@@ -90,29 +89,34 @@
 #include "Tentacle_Stream.generated.h"
 
 class UTclViewer;
+class UTclViewerData;
 class UTclMsg_ServerToClient_StreamChatJoin;
 class UTclMsg_ServerToClient_StreamEvent;
 
+/**
+ * Deprecated: the stream surface as it shipped in 1.0, with the platform in
+ * every name (On Follow (Anywhere), On Cheer (Twitch)).
+ *
+ * Cross-platform events and chat now live on the Tentacle actor itself (On
+ * Follow, Send Chat Message), and each platform's own on its Twitch and Kick
+ * components (On Cheer on the Twitch component). Every member here keeps
+ * firing and working, after the new ones, so graphs built on it keep running;
+ * each one's deprecation message names its replacement.
+ */
 UCLASS(BlueprintType)
 class TENTACLE_API UTentacle_Stream : public UActorComponent
 {
 	GENERATED_BODY()
 
+	// These delegate types are shipped API: their names and signatures stay
+	// exactly as they were, whatever replaces them.
+
 	// Every event
-	//
-	// Catch-alls that fire ahead of the per-kind delegates: one for every stream
-	// event, and one for every event of each platform. They take the events' base
-	// classes, so a graph casts to the kind it wants - and still hears about kinds
-	// this plugin version has no delegate for yet.
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnEvent_Anywhere, const UTclStreamEventBase*, Event, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnEvent_Twitch, const UTclStreamEvent_Twitch_Base*, Event, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnEvent_Kick, const UTclStreamEvent_Kick_Base*, Event, UTclViewer*, Viewer);
 
 	// Stream (anywhere)
-	//
-	// One delegate per cross-platform event view. Events that identify a
-	// specific viewer pass that viewer alongside the event; events that describe
-	// the channel itself pass the event only.
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnChatJoin_Anywhere, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnChatCommand_Anywhere, const UTclStreamEvent_Anywhere_ChatMessage*, ChatMessage, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnChatMessage_Anywhere, const UTclStreamEvent_Anywhere_ChatMessage*, ChatMessage, UTclViewer*, Viewer);
@@ -222,416 +226,491 @@ class TENTACLE_API UTentacle_Stream : public UActorComponent
 public:
 	// Every event
 
-	/**
-	 * Fires for every stream event, whatever its platform or kind, including
-	 * kinds this version of the plugin has no delegate of its own for. Cast
-	 * Event to the event class you want to handle.
-	 *
-	 * For one event this fires first, then On Event (Twitch) or On Event (Kick),
-	 * then the event's own delegate (for example On Follow (Twitch)), then its
-	 * cross-platform view (for example On Follow (Anywhere)). Viewer is the
-	 * viewer the event is about, or null for an event about the channel itself.
-	 */
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Event (Anywhere)"))
+	/** Deprecated: use On Stream Event on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Event (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Stream Event on the Tentacle actor."))
 	FOnEvent_Anywhere OnEvent_Anywhere;
 
-	/**
-	 * Fires for every Twitch event, whatever its kind, right after On Event
-	 * (Anywhere) and before the event's own delegate. Cast Event to the Twitch
-	 * event class you want to handle. Viewer is null for an event about the
-	 * channel itself.
-	 */
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Event (Twitch)"))
+	/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Event (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Stream Event on the Tentacle actor, and check the event's class for its platform."))
 	FOnEvent_Twitch OnEvent_Twitch;
 
-	/**
-	 * Fires for every Kick event, whatever its kind, right after On Event
-	 * (Anywhere) and before the event's own delegate. Cast Event to the Kick
-	 * event class you want to handle. Viewer is null for an event about the
-	 * channel itself.
-	 */
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Event (Kick)"))
+	/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Event (Kick)", DeprecatedProperty, DeprecationMessage="Use On Stream Event on the Tentacle actor, and check the event's class for its platform."))
 	FOnEvent_Kick OnEvent_Kick;
 
 	// Stream (anywhere)
 
-	/**
-	 * Fires when a viewer joins chat, on any platform. It fires right after the
-	 * platform's own On Chat Join (Twitch) or On Chat Join (Kick).
-	 */
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Join (Anywhere)"))
+	/** Deprecated: use On Chat Join on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Join (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Chat Join on the Tentacle actor."))
 	FOnChatJoin_Anywhere OnChatJoin_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Command (Anywhere)"))
+	/** Deprecated: use On Chat Command on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Command (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Chat Command on the Tentacle actor."))
 	FOnChatCommand_Anywhere OnChatCommand_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message (Anywhere)"))
+	/** Deprecated: use On Chat Message on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Chat Message on the Tentacle actor."))
 	FOnChatMessage_Anywhere OnChatMessage_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emojis (Anywhere)"))
+	/** Deprecated: use On Chat Message With Emojis on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emojis (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emojis on the Tentacle actor."))
 	FOnChatMessageWithEmojis_Anywhere OnChatMessageWithEmojis_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emotes (Anywhere)"))
+	/** Deprecated: use On Chat Message With Emotes on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emotes (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emotes on the Tentacle actor."))
 	FOnChatMessageWithEmotes_Anywhere OnChatMessageWithEmotes_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Ban (Anywhere)"))
+	/** Deprecated: use On Ban on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Ban (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Ban on the Tentacle actor."))
 	FOnBan_Anywhere OnBan_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Update (Anywhere)"))
+	/** Deprecated: use On Channel Update on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Update (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Channel Update on the Tentacle actor."))
 	FOnChannelUpdate_Anywhere OnChannelUpdate_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Donation (Anywhere)"))
+	/** Deprecated: use On Donation on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Donation (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Donation on the Tentacle actor."))
 	FOnDonation_Anywhere OnDonation_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Follow (Anywhere)"))
+	/** Deprecated: use On Follow on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Follow (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Follow on the Tentacle actor."))
 	FOnFollow_Anywhere OnFollow_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription (Anywhere)"))
+	/** Deprecated: use On Subscription on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Subscription on the Tentacle actor."))
 	FOnSubscription_Anywhere OnSubscription_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription Gift (Anywhere)"))
+	/** Deprecated: use On Subscription Gift on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription Gift (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Subscription Gift on the Tentacle actor."))
 	FOnSubscriptionGift_Anywhere OnSubscriptionGift_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription Renewal (Anywhere)"))
+	/** Deprecated: use On Subscription Renewal on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription Renewal (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Subscription Renewal on the Tentacle actor."))
 	FOnSubscriptionRenewal_Anywhere OnSubscriptionRenewal_Anywhere;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Redemption (Anywhere)"))
+	/** Deprecated: use On Redemption on the Tentacle actor. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Redemption (Anywhere)", DeprecatedProperty, DeprecationMessage="Use On Redemption on the Tentacle actor."))
 	FOnRedemption_Anywhere OnRedemption_Anywhere;
 
 	// Kick
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Command (Kick)"))
+
+	/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Command (Kick)", DeprecatedProperty, DeprecationMessage="Use On Chat Command on the Tentacle actor, and check the message's platform."))
 	FOnChatCommand_Kick OnChatCommand_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Join (Kick)"))
+	/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Join (Kick)", DeprecatedProperty, DeprecationMessage="Use On Chat Join on the Tentacle actor, and check the viewer's platform."))
 	FOnChatJoin_Kick OnChatJoin_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message (Kick)"))
+	/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message (Kick)", DeprecatedProperty, DeprecationMessage="Use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands."))
 	FOnChatMessage_Kick OnChatMessage_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emojis (Kick)"))
+	/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emojis (Kick)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform."))
 	FOnChatMessageWithEmojis_Kick OnChatMessageWithEmojis_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emotes (Kick)"))
+	/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emotes (Kick)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform."))
 	FOnChatMessageWithEmotes_Kick OnChatMessageWithEmotes_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Followed (Kick)"))
+	/** Deprecated: use On Channel Follow on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Followed (Kick)", DeprecatedProperty, DeprecationMessage="Use On Channel Follow on Tentacle's Kick component."))
 	FOnChannelFollowed_Kick OnChannelFollowed_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Reward Redemption Updated (Kick)"))
+	/** Deprecated: use On Channel Reward Redemption Updated on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Reward Redemption Updated (Kick)", DeprecatedProperty, DeprecationMessage="Use On Channel Reward Redemption Updated on Tentacle's Kick component."))
 	FOnChannelRewardRedemptionUpdated_Kick OnChannelRewardRedemptionUpdated_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Subscription Gifts (Kick)"))
+	/** Deprecated: use On Channel Subscription Gifts on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Subscription Gifts (Kick)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription Gifts on Tentacle's Kick component."))
 	FOnChannelSubscriptionGifts_Kick OnChannelSubscriptionGifts_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Subscription New (Kick)"))
+	/** Deprecated: use On Channel Subscription Created on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Subscription New (Kick)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription Created on Tentacle's Kick component."))
 	FOnChannelSubscriptionNew_Kick OnChannelSubscriptionNew_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Subscription Renewal (Kick)"))
+	/** Deprecated: use On Channel Subscription Renewal on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Subscription Renewal (Kick)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription Renewal on Tentacle's Kick component."))
 	FOnChannelSubscriptionRenewal_Kick OnChannelSubscriptionRenewal_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Livestream Metadata Updated (Kick)"))
+	/** Deprecated: use On Livestream Metadata Updated on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Livestream Metadata Updated (Kick)", DeprecatedProperty, DeprecationMessage="Use On Livestream Metadata Updated on Tentacle's Kick component."))
 	FOnLivestreamMetadataUpdated_Kick OnLivestreamMetadataUpdated_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Livestream Status Updated (Kick)"))
+	/** Deprecated: use On Livestream Status Updated on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Livestream Status Updated (Kick)", DeprecatedProperty, DeprecationMessage="Use On Livestream Status Updated on Tentacle's Kick component."))
 	FOnLivestreamStatusUpdated_Kick OnLivestreamStatusUpdated_Kick;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Moderation Banned (Kick)"))
+	/** Deprecated: use On Moderation Banned on Tentacle's Kick component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Moderation Banned (Kick)", DeprecatedProperty, DeprecationMessage="Use On Moderation Banned on Tentacle's Kick component."))
 	FOnModerationBanned_Kick OnModerationBanned_Kick;
 
 	// Twitch
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Command (Twitch)"))
+
+	/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Command (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Chat Command on the Tentacle actor, and check the message's platform."))
 	FOnChatCommand_Twitch OnChatCommand_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Join (Twitch)"))
+	/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Join (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Chat Join on the Tentacle actor, and check the viewer's platform."))
 	FOnChatJoin_Twitch OnChatJoin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message (Twitch)"))
+	/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands."))
 	FOnChatMessage_Twitch OnChatMessage_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emojis (Twitch)"))
+	/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emojis (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform."))
 	FOnChatMessageWithEmojis_Twitch OnChatMessageWithEmojis_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message With Emotes (Twitch)"))
+	/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message With Emotes (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform."))
 	FOnChatMessageWithEmotes_Twitch OnChatMessageWithEmotes_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Ad Break Begin (Twitch)"))
+	/** Deprecated: use On Channel Ad Break Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Ad Break Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Ad Break Begin on Tentacle's Twitch component."))
 	FOnAdBreakBegin_Twitch OnAdBreakBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Automatic Reward Redemption Add (Twitch)"))
+	/** Deprecated: use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Automatic Reward Redemption Add (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component."))
 	FOnAutomaticRewardRedemptionAdd_Twitch OnAutomaticRewardRedemptionAdd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Ban (Twitch)"))
+	/** Deprecated: use On Channel Ban on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Ban (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Ban on Tentacle's Twitch component."))
 	FOnBan_Twitch OnBan_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Bits Use (Twitch)"))
+	/** Deprecated: use On Channel Bits Use on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Bits Use (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Bits Use on Tentacle's Twitch component."))
 	FOnBitsUse_Twitch OnBitsUse_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Channel Update (Twitch)"))
+	/** Deprecated: use On Channel Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Channel Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Update on Tentacle's Twitch component."))
 	FOnChannelUpdate_Twitch OnChannelUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Charity Campaign Progress (Twitch)"))
+	/** Deprecated: use On Charity Campaign Progress on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Charity Campaign Progress (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Charity Campaign Progress on Tentacle's Twitch component."))
 	FOnCharityCampaignProgress_Twitch OnCharityCampaignProgress_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Charity Campaign Start (Twitch)"))
+	/** Deprecated: use On Charity Campaign Start on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Charity Campaign Start (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Charity Campaign Start on Tentacle's Twitch component."))
 	FOnCharityCampaignStart_Twitch OnCharityCampaignStart_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Charity Campaign Stop (Twitch)"))
+	/** Deprecated: use On Charity Campaign Stop on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Charity Campaign Stop (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Charity Campaign Stop on Tentacle's Twitch component."))
 	FOnCharityCampaignStop_Twitch OnCharityCampaignStop_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Charity Donation (Twitch)"))
+	/** Deprecated: use On Charity Donation on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Charity Donation (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Charity Donation on Tentacle's Twitch component."))
 	FOnCharityDonation_Twitch OnCharityDonation_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Clear (Twitch)"))
+	/** Deprecated: use On Channel Chat Clear on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Clear (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Chat Clear on Tentacle's Twitch component."))
 	FOnChatClear_Twitch OnChatClear_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Clear User Messages (Twitch)"))
+	/** Deprecated: use On Channel Chat Clear User Messages on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Clear User Messages (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Chat Clear User Messages on Tentacle's Twitch component."))
 	FOnChatClearUserMessages_Twitch OnChatClearUserMessages_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Message Delete (Twitch)"))
+	/** Deprecated: use On Channel Chat Message Delete on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Message Delete (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Chat Message Delete on Tentacle's Twitch component."))
 	FOnChatMessageDelete_Twitch OnChatMessageDelete_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Chat Settings Update (Twitch)"))
+	/** Deprecated: use On Channel Chat Settings Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Chat Settings Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Chat Settings Update on Tentacle's Twitch component."))
 	FOnChatSettingsUpdate_Twitch OnChatSettingsUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Cheer (Twitch)"))
+	/** Deprecated: use On Channel Cheer on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Cheer (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Cheer on Tentacle's Twitch component."))
 	FOnCheer_Twitch OnCheer_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Follow (Twitch)"))
+	/** Deprecated: use On Channel Follow on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Follow (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Follow on Tentacle's Twitch component."))
 	FOnFollow_Twitch OnFollow_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Goal Begin (Twitch)"))
+	/** Deprecated: use On Goal Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Goal Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Goal Begin on Tentacle's Twitch component."))
 	FOnGoalBegin_Twitch OnGoalBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Goal End (Twitch)"))
+	/** Deprecated: use On Goal End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Goal End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Goal End on Tentacle's Twitch component."))
 	FOnGoalEnd_Twitch OnGoalEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Goal Progress (Twitch)"))
+	/** Deprecated: use On Goal Progress on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Goal Progress (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Goal Progress on Tentacle's Twitch component."))
 	FOnGoalProgress_Twitch OnGoalProgress_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Hype Train Begin (Twitch)"))
+	/** Deprecated: use On Hype Train Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Hype Train Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Hype Train Begin on Tentacle's Twitch component."))
 	FOnHypeTrainBegin_Twitch OnHypeTrainBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Hype Train End (Twitch)"))
+	/** Deprecated: use On Hype Train End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Hype Train End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Hype Train End on Tentacle's Twitch component."))
 	FOnHypeTrainEnd_Twitch OnHypeTrainEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Hype Train Progress (Twitch)"))
+	/** Deprecated: use On Hype Train Progress on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Hype Train Progress (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Hype Train Progress on Tentacle's Twitch component."))
 	FOnHypeTrainProgress_Twitch OnHypeTrainProgress_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Moderator Add (Twitch)"))
+	/** Deprecated: use On Channel Moderator Add on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Moderator Add (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Moderator Add on Tentacle's Twitch component."))
 	FOnModeratorAdd_Twitch OnModeratorAdd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Moderator Remove (Twitch)"))
+	/** Deprecated: use On Channel Moderator Remove on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Moderator Remove (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Moderator Remove on Tentacle's Twitch component."))
 	FOnModeratorRemove_Twitch OnModeratorRemove_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Poll Begin (Twitch)"))
+	/** Deprecated: use On Channel Poll Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Poll Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Poll Begin on Tentacle's Twitch component."))
 	FOnPollBegin_Twitch OnPollBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Poll End (Twitch)"))
+	/** Deprecated: use On Channel Poll End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Poll End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Poll End on Tentacle's Twitch component."))
 	FOnPollEnd_Twitch OnPollEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Poll Progress (Twitch)"))
+	/** Deprecated: use On Channel Poll Progress on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Poll Progress (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Poll Progress on Tentacle's Twitch component."))
 	FOnPollProgress_Twitch OnPollProgress_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Prediction Begin (Twitch)"))
+	/** Deprecated: use On Channel Prediction Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Prediction Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Prediction Begin on Tentacle's Twitch component."))
 	FOnPredictionBegin_Twitch OnPredictionBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Prediction End (Twitch)"))
+	/** Deprecated: use On Channel Prediction End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Prediction End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Prediction End on Tentacle's Twitch component."))
 	FOnPredictionEnd_Twitch OnPredictionEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Prediction Lock (Twitch)"))
+	/** Deprecated: use On Channel Prediction Lock on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Prediction Lock (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Prediction Lock on Tentacle's Twitch component."))
 	FOnPredictionLock_Twitch OnPredictionLock_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Prediction Progress (Twitch)"))
+	/** Deprecated: use On Channel Prediction Progress on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Prediction Progress (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Prediction Progress on Tentacle's Twitch component."))
 	FOnPredictionProgress_Twitch OnPredictionProgress_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Raid (Twitch)"))
+	/** Deprecated: use On Channel Raid on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Raid (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Raid on Tentacle's Twitch component."))
 	FOnRaid_Twitch OnRaid_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Raid Ended (Twitch)"))
+	/** Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Raid Ended (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Incoming Raid Ended on the Extras of Tentacle's Twitch component."))
 	FOnRaidEnded_Twitch OnRaidEnded_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Redemption Add (Twitch)"))
+	/** Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Redemption Add (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component."))
 	FOnRedemptionAdd_Twitch OnRedemptionAdd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Redemption Update (Twitch)"))
+	/** Deprecated: use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Redemption Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component."))
 	FOnRedemptionUpdate_Twitch OnRedemptionUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Reward Add (Twitch)"))
+	/** Deprecated: use On Channel Points Custom Reward Add on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Reward Add (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Custom Reward Add on Tentacle's Twitch component."))
 	FOnRewardAdd_Twitch OnRewardAdd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Reward Remove (Twitch)"))
+	/** Deprecated: use On Channel Points Custom Reward Remove on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Reward Remove (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Custom Reward Remove on Tentacle's Twitch component."))
 	FOnRewardRemove_Twitch OnRewardRemove_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Reward Update (Twitch)"))
+	/** Deprecated: use On Channel Points Custom Reward Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Reward Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Points Custom Reward Update on Tentacle's Twitch component."))
 	FOnRewardUpdate_Twitch OnRewardUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shared Chat Begin (Twitch)"))
+	/** Deprecated: use On Channel Shared Chat Session Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shared Chat Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Shared Chat Session Begin on Tentacle's Twitch component."))
 	FOnSharedChatBegin_Twitch OnSharedChatBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shared Chat End (Twitch)"))
+	/** Deprecated: use On Channel Shared Chat Session End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shared Chat End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Shared Chat Session End on Tentacle's Twitch component."))
 	FOnSharedChatEnd_Twitch OnSharedChatEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shared Chat Update (Twitch)"))
+	/** Deprecated: use On Channel Shared Chat Session Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shared Chat Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Shared Chat Session Update on Tentacle's Twitch component."))
 	FOnSharedChatUpdate_Twitch OnSharedChatUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shield Mode Begin (Twitch)"))
+	/** Deprecated: use On Shield Mode Begin on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shield Mode Begin (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Shield Mode Begin on Tentacle's Twitch component."))
 	FOnShieldModeBegin_Twitch OnShieldModeBegin_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shield Mode End (Twitch)"))
+	/** Deprecated: use On Shield Mode End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shield Mode End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Shield Mode End on Tentacle's Twitch component."))
 	FOnShieldModeEnd_Twitch OnShieldModeEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shoutout Create (Twitch)"))
+	/** Deprecated: use On Shoutout Create on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shoutout Create (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Shoutout Create on Tentacle's Twitch component."))
 	FOnShoutoutCreate_Twitch OnShoutoutCreate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Shoutout Receive (Twitch)"))
+	/** Deprecated: use On Shoutout Received on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Shoutout Receive (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Shoutout Received on Tentacle's Twitch component."))
 	FOnShoutoutReceive_Twitch OnShoutoutReceive_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Stream Offline (Twitch)"))
+	/** Deprecated: use On Stream Offline on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Stream Offline (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Stream Offline on Tentacle's Twitch component."))
 	FOnStreamOffline_Twitch OnStreamOffline_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Stream Online (Twitch)"))
+	/** Deprecated: use On Stream Online on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Stream Online (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Stream Online on Tentacle's Twitch component."))
 	FOnStreamOnline_Twitch OnStreamOnline_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription (Twitch)"))
+	/** Deprecated: use On Channel Subscribe on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscribe on Tentacle's Twitch component."))
 	FOnSubscription_Twitch OnSubscription_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription End (Twitch)"))
+	/** Deprecated: use On Channel Subscription End on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription End (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription End on Tentacle's Twitch component."))
 	FOnSubscriptionEnd_Twitch OnSubscriptionEnd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription Gift (Twitch)"))
+	/** Deprecated: use On Channel Subscription Gift on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription Gift (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription Gift on Tentacle's Twitch component."))
 	FOnSubscriptionGift_Twitch OnSubscriptionGift_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Subscription Message (Twitch)"))
+	/** Deprecated: use On Channel Subscription Message on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Subscription Message (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Subscription Message on Tentacle's Twitch component."))
 	FOnSubscriptionMessage_Twitch OnSubscriptionMessage_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Suspicious User Message (Twitch)"))
+	/** Deprecated: use On Channel Suspicious User Message on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Suspicious User Message (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Suspicious User Message on Tentacle's Twitch component."))
 	FOnSuspiciousUserMessage_Twitch OnSuspiciousUserMessage_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Suspicious User Update (Twitch)"))
+	/** Deprecated: use On Channel Suspicious User Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Suspicious User Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Suspicious User Update on Tentacle's Twitch component."))
 	FOnSuspiciousUserUpdate_Twitch OnSuspiciousUserUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Unban (Twitch)"))
+	/** Deprecated: use On Channel Unban on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Unban (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Unban on Tentacle's Twitch component."))
 	FOnUnban_Twitch OnUnban_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Unban Request Create (Twitch)"))
+	/** Deprecated: use On Channel Unban Request Create on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Unban Request Create (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Unban Request Create on Tentacle's Twitch component."))
 	FOnUnbanRequestCreate_Twitch OnUnbanRequestCreate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Unban Request Resolve (Twitch)"))
+	/** Deprecated: use On Channel Unban Request Resolve on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Unban Request Resolve (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Unban Request Resolve on Tentacle's Twitch component."))
 	FOnUnbanRequestResolve_Twitch OnUnbanRequestResolve_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On User Update (Twitch)"))
+	/** Deprecated: use On User Update on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On User Update (Twitch)", DeprecatedProperty, DeprecationMessage="Use On User Update on Tentacle's Twitch component."))
 	FOnUserUpdate_Twitch OnUserUpdate_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On VIP Add (Twitch)"))
+	/** Deprecated: use On Channel VIP Add on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On VIP Add (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel VIP Add on Tentacle's Twitch component."))
 	FOnVipAdd_Twitch OnVipAdd_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On VIP Remove (Twitch)"))
+	/** Deprecated: use On Channel VIP Remove on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On VIP Remove (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel VIP Remove on Tentacle's Twitch component."))
 	FOnVipRemove_Twitch OnVipRemove_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Warning Acknowledge (Twitch)"))
+	/** Deprecated: use On Channel Warning Acknowledgement on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Warning Acknowledge (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Warning Acknowledgement on Tentacle's Twitch component."))
 	FOnWarningAcknowledge_Twitch OnWarningAcknowledge_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Warning Send (Twitch)"))
+	/** Deprecated: use On Channel Warning Send on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Warning Send (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Warning Send on Tentacle's Twitch component."))
 	FOnWarningSend_Twitch OnWarningSend_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Whisper Message (Twitch)"))
+	/** Deprecated: use On Whisper Received on Tentacle's Twitch component. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Whisper Message (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Whisper Received on Tentacle's Twitch component."))
 	FOnWhisperMessage_Twitch OnWhisperMessage_Twitch;
 
 	// Subathon
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Fetch Subathon Donations Complete (Twitch)"))
+	//
+	// Internal only, and not working yet: the subathon counters behind these are
+	// unfinished (the start date and goals are fixed presets in the app). They
+	// are deprecated here along with the rest of the component.
+
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Donations Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonDonationsComplete_Twitch OnFetchSubathonDonationsComplete_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Fetch Subathon Gifted Subscriptions Complete (Twitch)"))
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Gifted Subscriptions Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonGiftedSubscriptionsComplete_Twitch OnFetchSubathonGiftedSubscriptionsComplete_Twitch;
 
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream", meta=(DisplayName="On Fetch Subathon Subscriptions Complete (Twitch)"))
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Subscriptions Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonSubscriptionsComplete_Twitch OnFetchSubathonSubscriptionsComplete_Twitch;
 
-	// --- Handler methods (called from ATentacle::HandleMsg) ---
+	// --- Handler methods ---
 
+	/** Deprecated C++ entry point: forwards to ATentacle::HandleChatJoin, which fires every surface. */
 	void HandleMsg_ChatJoin(UTclMsg_ServerToClient_StreamChatJoin* Msg);
+
+	/** Deprecated C++ entry point: forwards to ATentacle::HandleStreamEvent, which fires every surface. */
 	void HandleMsg_Event(UTclMsg_ServerToClient_StreamEvent* Msg);
+
+	/**
+	 * Fire this component's delegates for one stream event, in their original
+	 * order. Called by ATentacle after the new surfaces, once per event, after
+	 * de-duplication and the viewer upsert.
+	 */
+	void DispatchDeprecatedEvent(UTclStreamEventBase* Event, UTclViewer* Viewer);
+
+	/** Fire this component's chat join delegates. Called by ATentacle after the new surfaces. */
+	void DispatchDeprecatedChatJoin(UTclViewerData* ViewerData, UTclViewer* Viewer);
+
+	/**
+	 * Close this component's copy of the raid window and fire its raid-ended
+	 * event. Called by End Incoming Raid on the Twitch component's Extras, which
+	 * own the window.
+	 */
+	void MirrorRaidEnded();
 
 	// --- Subathon fetch methods ---
 
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="Fetch Subathon Donations (Twitch)"))
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Donations (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonDonations();
 
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="Fetch Subathon Gifted Subscriptions (Twitch)"))
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Gifted Subscriptions (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonGiftedSubscriptions();
 
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="Fetch Subathon Subscriptions (Twitch)"))
+	/** Deprecated, and internal only: subathon stats do not work yet. */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Subscriptions (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonSubscriptions();
 
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="End Raid (Twitch)"))
+	/** Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too. */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="End Raid (Twitch)", DeprecatedFunction, DeprecationMessage="Use End Incoming Raid on the Extras of Tentacle's Twitch component."))
 	void EndRaid_Twitch();
 
-	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Stream")
+	/** Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it. */
+	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Deprecated", meta=(DeprecatedProperty, DeprecationMessage="Use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component."))
 	bool bIsTwitchRaidOngoing = false;
 
 	// --- Chat send methods ---
 
-	/**
-	 * The longest message Send Chat Message and Send Chat Message To Viewer
-	 * accept, in characters. Twitch and Kick both cap a chat message at 500.
-	 */
+	/** Deprecated: use ATentacle::ChatMessageMaxLength. */
 	static constexpr int32 ChatMessageMaxLength = 500;
 
-	/**
-	 * The longest message Send Chat Message and Send Chat Message To Viewer
-	 * accept, in characters (500). A longer message is not sent.
-	 */
-	UFUNCTION(BlueprintPure, Category="Tentacle|Stream")
+	/** Deprecated: use Get Chat Message Max Length on the Tentacle actor. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Deprecated", meta=(DeprecatedFunction, DeprecationMessage="Use Get Chat Message Max Length on the Tentacle actor."))
 	static int32 GetChatMessageMaxLength();
 
 	/**
-	 * Send a chat message to the stream.
-	 *
-	 * Fire-and-forget: the message is handed to Tentacle, which sends it on
-	 * every targeted platform that is connected. Nothing is reported back, so a
-	 * send that fails app-side (no account connected, platform outage) surfaces
-	 * in Tentacle's log rather than in the game.
-	 *
-	 * @param Message The chat text. 1-500 characters; anything else is refused
-	 *                with a warning in the log instead of being sent.
-	 * @param Target  Which platform to send on. Defaults to every connected one.
-	 * @param bIsBot  Send as the bot identity where the platform supports one
-	 *                (Kick). Twitch has no separate bot identity yet, so the
-	 *                message comes from the broadcaster account there.
+	 * Deprecated: use Send Chat Message on the Tentacle actor for every
+	 * connected platform (Target All Connected), or for one platform alone,
+	 * Send Chat Message on Tentacle's Twitch component or Post Chat Message on
+	 * its Kick component. Still sends exactly as it always has.
 	 */
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="Send Chat Message", AdvancedDisplay="Target,bIsBot"))
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Send Chat Message", AdvancedDisplay="Target,bIsBot", DeprecatedFunction, DeprecationMessage="Use Send Chat Message on the Tentacle actor for every connected platform. For one platform alone, use Send Chat Message on Tentacle's Twitch component or Post Chat Message on its Kick component."))
 	void SendChatMessage(
 		const FString& Message,
 		ETclChatSendTarget Target = ETclChatSendTarget::AllConnected,
 		bool bIsBot = false);
 
 	/**
-	 * Send a chat message that mentions a specific viewer ("@name message").
-	 *
-	 * The mention uses the viewer's name on each platform, so the message only
-	 * reaches platforms where the viewer has an identity.
-	 *
-	 * @param Viewer  The viewer to mention. Required.
-	 * @param Message The chat text, before the mention is prepended. 1-500
-	 *                characters.
-	 * @param Target  Which platform to send on. Defaults to every connected one.
-	 * @param bIsBot  Send as the bot identity where the platform supports one.
+	 * Deprecated: use Send Chat Message To Viewer on the Tentacle actor, which
+	 * mentions the viewer on every connected platform. Still sends exactly as it
+	 * always has, a Target of one platform included.
 	 */
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(DisplayName="Send Chat Message To Viewer", AdvancedDisplay="Target,bIsBot"))
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Send Chat Message To Viewer", AdvancedDisplay="Target,bIsBot", DeprecatedFunction, DeprecationMessage="Use Send Chat Message To Viewer on the Tentacle actor, which mentions the viewer on every connected platform."))
 	void SendChatMessageToViewer(
 		UTclViewer* Viewer,
 		const FString& Message,
 		ETclChatSendTarget Target = ETclChatSendTarget::AllConnected,
 		bool bIsBot = false);
 
-	/**
-	 * Serialize a Stream_SendChatMessage message for the given arguments.
-	 *
-	 * Split out from the send path so the wire contract can be asserted without
-	 * a live WebSocket connection. Performs no validation; the send nodes check
-	 * the message before calling this. An empty ViewerId is untargeted, and
-	 * ETclChatSendTarget::AllConnected omits the platform field entirely.
-	 */
+	/** Deprecated: use ATentacle::BuildChatMessagePayload, which this forwards to. */
 	static FString BuildChatMessagePayload(
 		const FString& Message,
 		ETclChatSendTarget Target,
@@ -639,15 +718,6 @@ public:
 		const FString& ViewerId);
 
 private:
-	FTclDeduplicator EventDedup{100};
-
-	/** Shared body of the two chat send nodes. An empty ViewerId is untargeted. */
-	void SendChatMessageInternal(
-		const FString& Message,
-		ETclChatSendTarget Target,
-		bool bIsBot,
-		const FString& ViewerId);
-
 	void DispatchEvent_Twitch(UTclStreamEventBase* Event, UTclViewer* Viewer);
 	void DispatchEvent_Kick(UTclStreamEventBase* Event, UTclViewer* Viewer);
 	void DispatchChatMessage_Twitch(UTclStreamEvent_Twitch_ChatMessage* ChatMsg, UTclViewer* Viewer);

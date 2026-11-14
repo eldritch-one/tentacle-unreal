@@ -7,7 +7,7 @@
 #include "CoreMinimal.h"
 #include "TclTwitchSuspiciousUserLowTrustStatus.generated.h"
 
-/** Low-trust treatment status of a Twitch suspicious user. */
+/** Low-trust treatment status of a Twitch suspicious user: `none` once Twitch stops treating them as suspicious. */
 UENUM(BlueprintType, meta=(DisplayName="TwitchSuspiciousUserLowTrustStatus"))
 enum class ETclTwitchSuspiciousUserLowTrustStatus : uint8
 {
@@ -16,5 +16,7 @@ enum class ETclTwitchSuspiciousUserLowTrustStatus : uint8
 	/** "active_monitoring" */
 	ActiveMonitoring,
 	/** "restricted" */
-	Restricted
+	Restricted,
+	/** "none" */
+	None
 };

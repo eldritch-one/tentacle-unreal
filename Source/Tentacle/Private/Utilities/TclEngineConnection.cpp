@@ -2,11 +2,14 @@
 
 #include "Utilities/TclEngineConnection.h"
 #include "Utilities/TclCommon.h"
+#include "Utilities/TclEmbeddedOptions.h"
+#include "Utilities/TclEngineSocket.h"
 #include "Dom/JsonObject.h"
-#include "IWebSocket.h"
 #include "Serialization/JsonReader.h"
 #include "Serialization/JsonSerializer.h"
-#include "WebSocketsModule.h"
+
+// The app's SESSION_PASSWORD_REFUSED (packages/common/src/json/engine-session-json.ts).
+const TCHAR* const FTclEngineConnection::PasswordRefusedReason = TEXT("connection password missing or wrong");
 
 FTclEngineConnection::FTclEngineConnection()
 {
@@ -20,6 +23,26 @@ FTclEngineConnection::~FTclEngineConnection()
 void
 FTclEngineConnection::Start(const FString& InUrl, const FTclEngineIdentity& InIdentity)
 {
+	Stop();
+
+	Url = InUrl;
+	MakeSocket = [InUrl]() { return ITclEngineSocket::MakeWebSocket(InUrl); };
+	Begin(InIdentity);
+}
+
+void
+FTclEngineConnection::StartEmbedded(const FTclEmbeddedOptions& Options, const FTclEngineIdentity& InIdentity)
+{
+	Stop();
+
+	Url = TEXT("the embedded Tentacle core");
+	MakeSocket = [Options]() { return ITclEngineSocket::MakeEmbedded(Options); };
+	Begin(InIdentity);
+}
+
+void
+FTclEngineConnection::Begin(const FTclEngineIdentity& InIdentity)
+{
 	FString Problem;
 	if (!InIdentity.IsValid(Problem))
 	{
@@ -27,12 +50,10 @@ FTclEngineConnection::Start(const FString& InUrl, const FTclEngineIdentity& InId
 		return;
 	}
 
-	Stop();
-
-	Url = InUrl;
 	Identity = InIdentity;
 	bStopping = false;
 	bReportedUnreachable = false;
+	bReportedPasswordRefused = false;
 	Attempt = 0;
 
 	Connect();
@@ -50,7 +71,7 @@ FTclEngineConnection::Stop()
 
 	if (bWasOpen)
 	{
-		tclInfo("Tentacle: disconnected from the sidecar");
+		tclInfoF("Tentacle: disconnected from %s", *Url);
 		OnSessionClosed.ExecuteIfBound();
 	}
 }
@@ -58,16 +79,21 @@ FTclEngineConnection::Stop()
 void
 FTclEngineConnection::Tick(float DeltaSeconds)
 {
-	if (State != EState::WaitingToReconnect)
+	if (State == EState::WaitingToReconnect)
+	{
+		// The socket that dropped is released here, outside its own callbacks, so
+		// it is never asked to destroy itself while it is still dispatching.
+		ReleaseSocket();
+
+		if (FPlatformTime::Seconds() >= ReconnectAt)
+			Connect();
 		return;
+	}
 
-	// The socket that dropped is released here, outside its own callbacks, so
-	// the WebSockets module is never asked to destroy an object it is still
-	// dispatching into.
-	ReleaseSocket();
-
-	if (FPlatformTime::Seconds() >= ReconnectAt)
-		Connect();
+	// A socket that delivers by polling does so here. Held for the call, so a
+	// handler that disconnects cannot free the socket mid-tick.
+	if (const TSharedPtr<ITclEngineSocket> Ticking = Socket)
+		Ticking->Tick();
 }
 
 bool
@@ -86,30 +112,36 @@ FTclEngineConnection::Send(const FString& JsonString)
 void
 FTclEngineConnection::Connect()
 {
-	if (bStopping)
+	if (bStopping || !MakeSocket)
 		return;
 
 	ReleaseSocket();
 	State = EState::Connecting;
+	Socket = MakeSocket();
 
-	// The WebSockets module must be loaded before the first CreateWebSocket, and
-	// loading it from here (rather than relying on a module dependency having
-	// already done so) keeps the plugin usable from a commandlet or a test.
-	FWebSocketsModule::Get();
-	Socket = FWebSocketsModule::Get().CreateWebSocket(Url, TEXT("ws"));
-	if (!Socket.IsValid())
-	{
-		tclErrorF("Tentacle: could not create a WebSocket for %s", *Url);
-		ScheduleReconnect(TEXT("socket creation failed"));
-		return;
-	}
-
-	// Weak bindings: a callback arriving after the owner released this object
+	// Weak captures: a callback arriving after the owner released this object
 	// finds nothing to call, instead of a dangling pointer.
-	Socket->OnConnected().AddSP(this, &FTclEngineConnection::HandleConnected);
-	Socket->OnConnectionError().AddSP(this, &FTclEngineConnection::HandleConnectionError);
-	Socket->OnClosed().AddSP(this, &FTclEngineConnection::HandleClosed);
-	Socket->OnMessage().AddSP(this, &FTclEngineConnection::HandleMessage);
+	const TWeakPtr<FTclEngineConnection> Weak = AsShared();
+	Socket->OnConnected = [Weak]()
+	{
+		if (const TSharedPtr<FTclEngineConnection> Self = Weak.Pin())
+			Self->HandleConnected();
+	};
+	Socket->OnConnectionError = [Weak](const FString& Error)
+	{
+		if (const TSharedPtr<FTclEngineConnection> Self = Weak.Pin())
+			Self->HandleConnectionError(Error);
+	};
+	Socket->OnClosed = [Weak](int32 StatusCode, const FString& Reason, bool bWasClean)
+	{
+		if (const TSharedPtr<FTclEngineConnection> Self = Weak.Pin())
+			Self->HandleClosed(StatusCode, Reason, bWasClean);
+	};
+	Socket->OnMessage = [Weak](const FString& Message)
+	{
+		if (const TSharedPtr<FTclEngineConnection> Self = Weak.Pin())
+			Self->HandleMessage(Message);
+	};
 
 	tclDebugF("Tentacle: connecting to %s (attempt %d)", *Url, Attempt + 1);
 	Socket->Connect();
@@ -138,11 +170,11 @@ FTclEngineConnection::HandleConnectionError(const FString& Error)
 	if (!bReportedUnreachable)
 	{
 		bReportedUnreachable = true;
-		tclWarnF("Tentacle: could not reach the sidecar at %s (%s). Is Tentacle running? Retrying in the background", *Url, *Error);
+		tclWarnF("Tentacle: could not reach %s (%s). Is Tentacle running? Retrying in the background", *Url, *Error);
 	}
 	else
 	{
-		tclDebugF("Tentacle: still cannot reach the sidecar at %s (%s)", *Url, *Error);
+		tclDebugF("Tentacle: still cannot reach %s (%s)", *Url, *Error);
 	}
 
 	ScheduleReconnect(TEXT("connection error"));
@@ -154,12 +186,25 @@ FTclEngineConnection::HandleClosed(int32 StatusCode, const FString& Reason, bool
 	if (bStopping)
 		return;
 
-	if (State == EState::Handshaking)
+	if (State == EState::Handshaking && Reason == PasswordRefusedReason)
+	{
+		// The user's to fix, on one side or the other, so it is said once, plainly,
+		// and the connection keeps trying: clearing or matching the password in
+		// Tentacle lets the next attempt in.
+		if (!bReportedPasswordRefused)
+		{
+			bReportedPasswordRefused = true;
+			tclErrorF("Tentacle: %s has a connection password set, and %s. Set Connection Password on the Tentacle actor "
+				"to the one under Settings > System > Connection Password in Tentacle. Retrying in the background",
+				*Url, Identity.Password.IsEmpty() ? TEXT("this game sent none") : TEXT("the one this game sent is wrong"));
+		}
+	}
+	else if (State == EState::Handshaking)
 	{
 		// A close during the handshake is the server refusing the hello, which
 		// only an invalid identity or a full session registry produces; say so
 		// rather than retrying silently.
-		tclWarnF("Tentacle: the sidecar closed the session during the handshake (%d %s)", StatusCode, *Reason);
+		tclWarnF("Tentacle: %s closed the session during the handshake (%d %s)", *Url, StatusCode, *Reason);
 	}
 	else
 	{
@@ -218,6 +263,7 @@ FTclEngineConnection::HandleWelcome(const FString& Message)
 	State = EState::Ready;
 	Attempt = 0;
 	bReportedUnreachable = false;
+	bReportedPasswordRefused = false;
 
 	tclInfoF("Tentacle: connected to %s (session %s)", *Url, *SessionId);
 	OnSessionOpened.ExecuteIfBound(SessionId);
@@ -240,7 +286,7 @@ FTclEngineConnection::ScheduleReconnect(const FString& Why)
 
 	if (bWasOpen)
 	{
-		tclInfo("Tentacle: disconnected from the sidecar, reconnecting");
+		tclInfoF("Tentacle: disconnected from %s, reconnecting", *Url);
 		OnSessionClosed.ExecuteIfBound();
 	}
 }
@@ -251,15 +297,6 @@ FTclEngineConnection::ReleaseSocket()
 	if (!Socket.IsValid())
 		return;
 
-	// Clear before closing: Close() can fire OnClosed synchronously, and that
-	// callback must not schedule a reconnect for a socket being discarded.
-	Socket->OnConnected().Clear();
-	Socket->OnConnectionError().Clear();
-	Socket->OnClosed().Clear();
-	Socket->OnMessage().Clear();
-
-	if (Socket->IsConnected())
-		Socket->Close();
-
+	Socket->Close();
 	Socket.Reset();
 }

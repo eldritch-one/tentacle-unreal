@@ -9,6 +9,8 @@
 #include "TclRealtimeEvent_CustomEvent.h"
 #include "TclRealtimeEvent_BotCommands.h"
 #include "TclRealtimeEvent_CustomEventDefinitions.h"
+#include "TclRealtimeEvent_TimerFired.h"
+#include "TclRealtimeEvent_TimerDefinitions.h"
 #include "TclJsonInternal.h"
 
 UTclRealtimeEvent* UTclRealtimeEvent::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -49,6 +51,14 @@ UTclRealtimeEvent* UTclRealtimeEvent::Parse(UObject* Outer, const TSharedPtr<FJs
 	else if (Discriminant == TEXT("CustomEventDefinitions"))
 	{
 		return UTclRealtimeEvent_CustomEventDefinitions::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("TimerFired"))
+	{
+		return UTclRealtimeEvent_TimerFired::ParseFromJson(Outer, JsonObject);
+	}
+	else if (Discriminant == TEXT("TimerDefinitions"))
+	{
+		return UTclRealtimeEvent_TimerDefinitions::ParseFromJson(Outer, JsonObject);
 	}
 
 	// Unknown discriminant — return base class with warning

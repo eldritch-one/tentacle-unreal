@@ -65,6 +65,32 @@ UTclStreamEvent_Twitch_BitsUse_Power_Up* UTclStreamEvent_Twitch_BitsUse_Power_Up
 	return Parse(Outer, JsonObject);
 }
 
+UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
+{
+	if (!JsonObject.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Null JSON object passed to UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::Parse"));
+		return nullptr;
+	}
+
+	UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* Result = NewObject<UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up>(Outer);
+
+	SafeGetString(JsonObject, TEXT("title"), Result->Title, true, TEXT("UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up"));
+	SafeGetString(JsonObject, TEXT("reward_id"), Result->RewardId, true, TEXT("UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up"));
+	return Result;
+}
+
+UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up* UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::ParseFromString(UObject* Outer, const FString& JsonString)
+{
+	TSharedPtr<FJsonObject> JsonObject = TentacleJsonUtils::ParseJsonString(JsonString);
+	if (!JsonObject.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Failed to parse JSON string in UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::ParseFromString"));
+		return nullptr;
+	}
+	return Parse(Outer, JsonObject);
+}
+
 UTclStreamEvent_Twitch_BitsUse_Message* UTclStreamEvent_Twitch_BitsUse_Message::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
 {
 	if (!JsonObject.IsValid())
@@ -140,6 +166,13 @@ UTclStreamEvent_Twitch_BitsUse* UTclStreamEvent_Twitch_BitsUse::Parse(UObject* O
 		if (SafeGetObject(JsonObject, TEXT("power_up"), SubObj, false, TEXT("UTclStreamEvent_Twitch_BitsUse")))
 		{
 			Result->PowerUp = UTclStreamEvent_Twitch_BitsUse_Power_Up::Parse(Outer, *SubObj);
+		}
+	}
+	{
+		const TSharedPtr<FJsonObject>* SubObj;
+		if (SafeGetObject(JsonObject, TEXT("custom_power_up"), SubObj, false, TEXT("UTclStreamEvent_Twitch_BitsUse")))
+		{
+			Result->CustomPowerUp = UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::Parse(Outer, *SubObj);
 		}
 	}
 	{
