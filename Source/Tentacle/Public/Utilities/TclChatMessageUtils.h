@@ -8,11 +8,14 @@
 
 class UTclChatMessageEmoji;
 class UTclStreamEvent_Anywhere_ChatMessage;
+class UTclStreamEvent_Twitch_ChatMessage;
 
 /**
  * Utility functions for querying emoji/emote counts on the cross-platform
  * "Anywhere" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,
  * which carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.
+ * Also reads the roles a Twitch chat message's own badges stand for, as a
+ * viewer's Is Moderator (Twitch) and its siblings read the badges they last wore.
  */
 UCLASS()
 class TENTACLE_API UTclChatMessageUtils : public UBlueprintFunctionLibrary
@@ -55,6 +58,31 @@ public:
 	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils")
 	static bool
 	HasEmotes(const UTclStreamEvent_Anywhere_ChatMessage* Message);
+
+	/** Whether a Twitch chat message wears a badge of this set, such as "bits". False for an invalid message. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils", meta=(DisplayName="Has Badge (Twitch)"))
+	static bool
+	HasBadge_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message, const FString& SetId, bool bCaseSensitive = false);
+
+	/** Whether a Twitch chat message is the broadcaster's. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils", meta=(DisplayName="Is Broadcaster (Twitch)"))
+	static bool
+	IsBroadcaster_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message);
+
+	/** Whether a Twitch chat message is a moderator's, Lead Moderators included. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils", meta=(DisplayName="Is Moderator (Twitch)"))
+	static bool
+	IsModerator_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message);
+
+	/** Whether a Twitch chat message is a VIP's. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils", meta=(DisplayName="Is Vip (Twitch)"))
+	static bool
+	IsVip_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message);
+
+	/** Whether a Twitch chat message wears the subscriber or founder badge. */
+	UFUNCTION(BlueprintPure, Category="Tentacle|Chat Message Utils", meta=(DisplayName="Is Subscriber (Twitch)"))
+	static bool
+	IsSubscriber_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message);
 
 	/**
 	 * Get the Unicode code points of an emoji string, formatted "U+1F600"

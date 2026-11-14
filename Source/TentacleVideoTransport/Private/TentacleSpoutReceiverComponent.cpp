@@ -1,8 +1,14 @@
 ﻿// © 2025 Eldritch One. All rights reserved.
 
 #include "TentacleSpoutReceiverComponent.h"
-#include "SpoutReceiver.h"
+#include "SpoutAvailability.h"
 #include "Async/Async.h"
+#if TENTACLE_WITH_SPOUT
+#include "SpoutReceiver.h"
+#endif
+
+// Without Spout (any platform but Windows) the receiver never makes an
+// FSpoutReceiver: GetList is empty, Connect fails, and nothing ever ticks.
 
 void
 UTentacleSpoutReceiverComponent::BeginDestroy()
@@ -20,15 +26,22 @@ void
 UTentacleSpoutReceiverComponent::BeginPlay()
 {
 	Super::BeginPlay();
+#if TENTACLE_WITH_SPOUT
 	Receiver = MakeShared<FSpoutReceiver>();
+#endif
 }
 
 TArray<FString>
 UTentacleSpoutReceiverComponent::GetList() const
 {
+#if TENTACLE_WITH_SPOUT
 	if (!Receiver.IsValid())
 		return TArray<FString>();
 	return Receiver->GetList();
+#else
+	TclSpout::WarnUnavailable();
+	return TArray<FString>();
+#endif
 }
 
 bool
@@ -56,6 +69,7 @@ UTentacleSpoutReceiverComponent::Connect(
 	const double FrameRate
 )
 {
+#if TENTACLE_WITH_SPOUT
 	if (!IsValid(Output) || !Receiver.IsValid())
 		return false;
 	if (bIsReceiving)
@@ -71,6 +85,10 @@ UTentacleSpoutReceiverComponent::Connect(
 	}
 
 	return bIsReceiving;
+#else
+	TclSpout::WarnUnavailable();
+	return false;
+#endif
 }
 
 void
@@ -86,6 +104,7 @@ UTentacleSpoutReceiverComponent::StopReceive()
 void
 UTentacleSpoutReceiverComponent::TickThread()
 {
+#if TENTACLE_WITH_SPOUT
 	// Runs on the FTickProvider worker thread. Receiving a frame can resize the
 	// target render target (ResizeTarget / UpdateResourceImmediate), call
 	// FlushRenderingCommands, and enqueue render commands — all game-thread-only
@@ -104,4 +123,5 @@ UTentacleSpoutReceiverComponent::TickThread()
 			Self->Receiver->ReceiveCurrentFrame();
 		Self->bFrameInFlight = false;
 	});
+#endif
 }

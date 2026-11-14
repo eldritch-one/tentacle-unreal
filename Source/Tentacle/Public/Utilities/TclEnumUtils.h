@@ -6,6 +6,7 @@
 #include "Sdk/TclViewerPropertyType.h"
 #include "Sdk/TclOrderDirection.h"
 #include "Sdk/TclStreamPlatform.h"
+#include "Sdk/TclPlatformPermission.h"
 
 /**
  * Bidirectional SDK string <-> UE enum converters.
@@ -90,5 +91,34 @@ namespace TclEnumUtils
 			UE_LOG(LogTentacle, Error, TEXT("TclEnumUtils: Unknown StreamPlatform enum value %d"), static_cast<int>(Value));
 			return TEXT("twitch");
 		}
+	}
+
+	// --- PlatformPermission ---
+
+	/**
+	 * A permission's id, such as "polls_manage": its enum name in snake case,
+	 * which the generated reader reads back (Tentacle.Permissions tests every
+	 * value), so the 50-odd ids are not written out a second time here.
+	 */
+	inline FString
+	PlatformPermissionToString(ETclPlatformPermission Value)
+	{
+		const FString Name = StaticEnum<ETclPlatformPermission>()->GetNameStringByValue(static_cast<int64>(Value));
+		FString Id;
+		for (int32 Index = 0; Index < Name.Len(); ++Index)
+		{
+			const TCHAR Char = Name[Index];
+			if (FChar::IsUpper(Char))
+			{
+				if (Index > 0)
+					Id.AppendChar(TEXT('_'));
+				Id.AppendChar(FChar::ToLower(Char));
+			}
+			else
+			{
+				Id.AppendChar(Char);
+			}
+		}
+		return Id;
 	}
 }

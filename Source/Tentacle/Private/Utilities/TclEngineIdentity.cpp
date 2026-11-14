@@ -32,6 +32,11 @@ FTclEngineIdentity::ToHelloPayload() const
 	Payload->SetStringField(TEXT("pluginVersion"), Clamp(PluginVersion));
 	Payload->SetStringField(TEXT("instanceId"), Clamp(InstanceId));
 	Payload->SetStringField(TEXT("label"), Clamp(Label));
+	// Never clamped: a password with a space at either end is still that password.
+	if (!Password.IsEmpty())
+	{
+		Payload->SetStringField(TEXT("password"), Password);
+	}
 	return Payload;
 }
 

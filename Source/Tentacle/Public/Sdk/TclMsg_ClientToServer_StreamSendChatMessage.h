@@ -17,15 +17,19 @@ public:
 	/** Parse variant-specific fields from JSON. */
 	static UTclMsg_ClientToServer_StreamSendChatMessage* ParseFromJson(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject);
 
+	/** 1-500 characters. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Message;
 
+	/** Omit to send to every connected platform. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Platform;
 
+	/** Send as the bot identity where the platform supports one. Defaults to false. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	bool IsBot = false;
 
+	/** Mention a viewer (`@name message`) using their per-platform name. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString ViewerId;
 

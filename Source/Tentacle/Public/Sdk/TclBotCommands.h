@@ -22,15 +22,19 @@ public:
 	/** Parse from a JSON string. */
 	static UTclBotCommands* ParseFromString(UObject* Outer, const FString& JsonString);
 
+	/** Whether the bot answers in chat at all. When false, no command answers. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	bool bBotEnabled = false;
 
+	/** What a chat message starts with to be read as a command, such as `!`. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString CommandPrefix;
 
+	/** The bot-wide cooldown that spaces out every command, in seconds. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	int32 GlobalCooldownSeconds = 0;
 
+	/** Every command and phrase, enabled or not, ordered by name. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TArray<UTclBotCommand*> Commands;
 

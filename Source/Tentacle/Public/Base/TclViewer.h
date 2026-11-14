@@ -8,6 +8,8 @@
 #include "Sdk/TclViewerTwitch.h"
 #include "Sdk/TclViewerKick.h"
 #include "Sdk/TclKickBadge.h"
+#include "Sdk/TclTwitchChatBadge.h"
+#include "Sdk/TclTwitchViewerStanding.h"
 #include "TclViewer.generated.h"
 
 class ATentacle;
@@ -146,11 +148,35 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	FLinearColor GetColor() const;
 
+	/** Whether the viewer is the broadcaster on any platform, by their Twitch or Kick badges. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
+	bool IsBroadcaster() const;
+
+	/**
+	 * Whether the viewer moderates the streamer's chat on any platform, by their
+	 * Twitch or Kick badges. The broadcaster is not a moderator; ask Is
+	 * Broadcaster as well.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
+	bool IsModerator() const;
+
+	/** Whether the viewer is a VIP on any platform, by their Twitch or Kick badges. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
+	bool IsVip() const;
+
+	/** Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
+	bool IsSubscriber() const;
+
 	// --- Twitch ---
 
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	bool HasTwitchData() const;
 
+	/**
+	 * The viewer's Twitch broadcaster type: "partner", "affiliate", or an empty string for
+	 * any other channel. Empty when the viewer has no Twitch data.
+	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Broadcaster Type (Twitch)"))
 	FString GetBroadcasterType_Twitch() const;
 
@@ -175,11 +201,83 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Profile Image Url (Twitch)"))
 	FString GetProfileImageUrl_Twitch() const;
 
+	/**
+	 * The viewer's Twitch-wide user type: "staff", "admin", or "global_mod" for Twitch
+	 * staff, administrators, and global moderators, and an empty string for everyone else,
+	 * so it is empty for almost every viewer. It is not the viewer's role in your channel;
+	 * for that, use Is Moderator (Twitch), Is Vip (Twitch), and Is Subscriber (Twitch).
+	 * Empty when the viewer has no Twitch data.
+	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Type (Twitch)"))
 	FString GetType_Twitch() const;
 
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get User Name (Twitch)"))
 	FString GetUserName_Twitch() const;
+
+	/**
+	 * The viewer's standing in the streamer's Twitch channel, as Tentacle last
+	 * learned it from Twitch: roles, subscription, follow, ban, and bits. None
+	 * when they have no Twitch profile, or the Tentacle that sent them predates
+	 * it.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Standing (Twitch)"))
+	UTclTwitchViewerStanding* GetStanding_Twitch() const;
+
+	/**
+	 * The badges the viewer last wore in the streamer's Twitch chat. Twitch has
+	 * no way to ask for someone's badges, so these are only as current as their
+	 * last chat message; for their roles, use Is Moderator (Twitch) and its
+	 * siblings, which ask Twitch. Empty when they have none, have no Twitch
+	 * profile, or have not chatted yet.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Badges (Twitch)"))
+	TArray<UTclTwitchChatBadge*> GetBadges_Twitch() const;
+
+	/** Whether the viewer last wore a Twitch badge of this set, such as "bits" or "hype-train". */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Has Badge (Twitch)"))
+	bool HasBadge_Twitch(const FString& SetId, bool bCaseSensitive = false) const;
+
+	/** Whether the viewer is the streamer, on Twitch. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Broadcaster (Twitch)"))
+	bool IsBroadcaster_Twitch() const;
+
+	/**
+	 * Whether the viewer moderates the streamer's Twitch channel, Lead
+	 * Moderators included. Tentacle asks Twitch rather than waiting for them to
+	 * chat. The broadcaster is not a moderator; ask Is Broadcaster (Twitch) as
+	 * well.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Moderator (Twitch)"))
+	bool IsModerator_Twitch() const;
+
+	/**
+	 * Whether the viewer is a VIP in the streamer's Twitch channel. Tentacle
+	 * asks Twitch rather than waiting for them to chat.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Vip (Twitch)"))
+	bool IsVip_Twitch() const;
+
+	/**
+	 * Whether the viewer subscribes to the streamer on Twitch. Tentacle asks
+	 * Twitch rather than waiting for them to chat.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Subscriber (Twitch)"))
+	bool IsSubscriber_Twitch() const;
+
+	/**
+	 * Whether the viewer follows the streamer on Twitch, as of Tentacle's last
+	 * check with Twitch. Twitch says nothing when someone unfollows, so an
+	 * unfollow shows once Tentacle next looks the viewer up, within a day.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Follower (Twitch)"))
+	bool IsFollower_Twitch() const;
+
+	/**
+	 * Whether the viewer is banned from the streamer's Twitch chat, or in a
+	 * timeout that has not run out yet.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Banned (Twitch)"))
+	bool IsBanned_Twitch() const;
 
 	// --- Kick ---
 
@@ -210,6 +308,29 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get User Name (Kick)"))
 	FString GetUserName_Kick() const;
 
+	/** Whether the viewer last wore a Kick badge of this type, such as "og" or "sub_gifter". */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Has Badge (Kick)"))
+	bool HasBadge_Kick(const FString& Type, bool bCaseSensitive = false) const;
+
+	/** Whether the viewer wears Kick's broadcaster badge. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Broadcaster (Kick)"))
+	bool IsBroadcaster_Kick() const;
+
+	/**
+	 * Whether the viewer moderates the streamer's Kick chat. The broadcaster is
+	 * not a moderator; ask Is Broadcaster (Kick) as well.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Moderator (Kick)"))
+	bool IsModerator_Kick() const;
+
+	/** Whether the viewer is a VIP in the streamer's Kick chat. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Vip (Kick)"))
+	bool IsVip_Kick() const;
+
+	/** Whether the viewer wears Kick's subscriber or founder badge. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Subscriber (Kick)"))
+	bool IsSubscriber_Kick() const;
+
 	// --- Properties ---
 
 	/** Returns the value type (String, Number, or Bool) of a viewer property — or String if the property is not found. */
@@ -220,7 +341,7 @@ public:
 	UFUNCTION(BlueprintCallable, BlueprintPure=false, Category = "Tentacle|Viewer", meta=(ExpandEnumAsExecs="OutResult", DisplayName="Get Property (Float)"))
 	double GetProperty_Float(const FString& CollectionName, const FString& PropertyName, ETclFindPropertyResult& OutResult, bool bCaseSensitive = false) const;
 
-	/** Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the JS-number / JSON-wire ceiling. */
+	/** Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the most the JSON wire carries exactly. */
 	UFUNCTION(BlueprintCallable, BlueprintPure=false, Category = "Tentacle|Viewer", meta=(ExpandEnumAsExecs="OutResult", DisplayName="Get Property (Int)"))
 	int64 GetProperty_Int(const FString& CollectionName, const FString& PropertyName, ETclFindPropertyResult& OutResult, bool bCaseSensitive = false) const;
 

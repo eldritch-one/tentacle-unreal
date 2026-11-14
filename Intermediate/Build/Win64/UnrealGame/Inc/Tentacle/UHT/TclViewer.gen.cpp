@@ -14,6 +14,8 @@ COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
 COREUOBJECT_API UScriptStruct* Z_Construct_UScriptStruct_FLinearColor();
 TENTACLE_API UClass* Z_Construct_UClass_ATentacle_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclKickBadge_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchChatBadge_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchViewerStanding_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewer();
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewer_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewerData_NoRegister();
@@ -406,6 +408,54 @@ DEFINE_FUNCTION(UTclViewer::execGetBadges_Kick)
 }
 // End Class UTclViewer Function GetBadges_Kick
 
+// Begin Class UTclViewer Function GetBadges_Twitch
+struct Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics
+{
+	struct TclViewer_eventGetBadges_Twitch_Parms
+	{
+		TArray<UTclTwitchChatBadge*> ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * The badges the viewer last wore in the streamer's Twitch chat. Twitch has\n\x09 * no way to ask for someone's badges, so these are only as current as their\n\x09 * last chat message; for their roles, use Is Moderator (Twitch) and its\n\x09 * siblings, which ask Twitch. Empty when they have none, have no Twitch\n\x09 * profile, or have not chatted yet.\n\x09 */" },
+		{ "DisplayName", "Get Badges (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "The badges the viewer last wore in the streamer's Twitch chat. Twitch has\nno way to ask for someone's badges, so these are only as current as their\nlast chat message; for their roles, use Is Moderator (Twitch) and its\nsiblings, which ask Twitch. Empty when they have none, have no Twitch\nprofile, or have not chatted yet." },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue_Inner;
+	static const UECodeGen_Private::FArrayPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::NewProp_ReturnValue_Inner = { "ReturnValue", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_UTclTwitchChatBadge_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FArrayPropertyParams Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetBadges_Twitch_Parms, ReturnValue), EArrayPropertyFlags::None, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::NewProp_ReturnValue_Inner,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "GetBadges_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::TclViewer_eventGetBadges_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::TclViewer_eventGetBadges_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetBadges_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_GetBadges_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execGetBadges_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(TArray<UTclTwitchChatBadge*>*)Z_Param__Result=P_THIS->GetBadges_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function GetBadges_Twitch
+
 // Begin Class UTclViewer Function GetBroadcasterType_Twitch
 struct Z_Construct_UFunction_UTclViewer_GetBroadcasterType_Twitch_Statics
 {
@@ -416,8 +466,10 @@ struct Z_Construct_UFunction_UTclViewer_GetBroadcasterType_Twitch_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * The viewer's Twitch broadcaster type: \"partner\", \"affiliate\", or an empty string for\n\x09 * any other channel. Empty when the viewer has no Twitch data.\n\x09 */" },
 		{ "DisplayName", "Get Broadcaster Type (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "The viewer's Twitch broadcaster type: \"partner\", \"affiliate\", or an empty string for\nany other channel. Empty when the viewer has no Twitch data." },
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
@@ -1190,12 +1242,12 @@ struct Z_Construct_UFunction_UTclViewer_GetProperty_Int_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Viewer" },
-		{ "Comment", "/** Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the JS-number / JSON-wire ceiling. */" },
+		{ "Comment", "/** Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the most the JSON wire carries exactly. */" },
 		{ "CPP_Default_bCaseSensitive", "false" },
 		{ "DisplayName", "Get Property (Int)" },
 		{ "ExpandEnumAsExecs", "OutResult" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
-		{ "ToolTip", "Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the JS-number / JSON-wire ceiling." },
+		{ "ToolTip", "Reads a viewer's int property as a 64-bit integer. Returns the stored whole number on the Found pin, or 0 on the failure pins. Exact up to 2^53, the most the JSON wire carries exactly." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
 		{ "NativeConst", "" },
@@ -1380,7 +1432,7 @@ void Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_bCaseSens
 }
 const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventGetPropertyType_Parms), &Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_ReturnValue_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetPropertyType_Parms, ReturnValue), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 3731645657
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetPropertyType_Parms, ReturnValue), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 2577287963
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_CollectionName,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_GetPropertyType_Statics::NewProp_PropertyName,
@@ -1412,6 +1464,51 @@ DEFINE_FUNCTION(UTclViewer::execGetPropertyType)
 }
 // End Class UTclViewer Function GetPropertyType
 
+// Begin Class UTclViewer Function GetStanding_Twitch
+struct Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics
+{
+	struct TclViewer_eventGetStanding_Twitch_Parms
+	{
+		UTclTwitchViewerStanding* ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * The viewer's standing in the streamer's Twitch channel, as Tentacle last\n\x09 * learned it from Twitch: roles, subscription, follow, ban, and bits. None\n\x09 * when they have no Twitch profile, or the Tentacle that sent them predates\n\x09 * it.\n\x09 */" },
+		{ "DisplayName", "Get Standing (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "The viewer's standing in the streamer's Twitch channel, as Tentacle last\nlearned it from Twitch: roles, subscription, follow, ban, and bits. None\nwhen they have no Twitch profile, or the Tentacle that sent them predates\nit." },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetStanding_Twitch_Parms, ReturnValue), Z_Construct_UClass_UTclTwitchViewerStanding_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "GetStanding_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::TclViewer_eventGetStanding_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::TclViewer_eventGetStanding_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetStanding_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_GetStanding_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execGetStanding_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(UTclTwitchViewerStanding**)Z_Param__Result=P_THIS->GetStanding_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function GetStanding_Twitch
+
 // Begin Class UTclViewer Function GetType_Twitch
 struct Z_Construct_UFunction_UTclViewer_GetType_Twitch_Statics
 {
@@ -1422,8 +1519,10 @@ struct Z_Construct_UFunction_UTclViewer_GetType_Twitch_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * The viewer's Twitch-wide user type: \"staff\", \"admin\", or \"global_mod\" for Twitch\n\x09 * staff, administrators, and global moderators, and an empty string for everyone else,\n\x09 * so it is empty for almost every viewer. It is not the viewer's role in your channel;\n\x09 * for that, use Is Moderator (Twitch), Is Vip (Twitch), and Is Subscriber (Twitch).\n\x09 * Empty when the viewer has no Twitch data.\n\x09 */" },
 		{ "DisplayName", "Get Type (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "The viewer's Twitch-wide user type: \"staff\", \"admin\", or \"global_mod\" for Twitch\nstaff, administrators, and global moderators, and an empty string for everyone else,\nso it is empty for almost every viewer. It is not the viewer's role in your channel;\nfor that, use Is Moderator (Twitch), Is Vip (Twitch), and Is Subscriber (Twitch).\nEmpty when the viewer has no Twitch data." },
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
@@ -1671,6 +1770,144 @@ DEFINE_FUNCTION(UTclViewer::execGetViewerId)
 }
 // End Class UTclViewer Function GetViewerId
 
+// Begin Class UTclViewer Function HasBadge_Kick
+struct Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics
+{
+	struct TclViewer_eventHasBadge_Kick_Parms
+	{
+		FString Type;
+		bool bCaseSensitive;
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer last wore a Kick badge of this type, such as \"og\" or \"sub_gifter\". */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "DisplayName", "Has Badge (Kick)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer last wore a Kick badge of this type, such as \"og\" or \"sub_gifter\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Type_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Type;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_Type = { "Type", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventHasBadge_Kick_Parms, Type), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Type_MetaData), NewProp_Type_MetaData) };
+void Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((TclViewer_eventHasBadge_Kick_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventHasBadge_Kick_Parms), &Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+void Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventHasBadge_Kick_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventHasBadge_Kick_Parms), &Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_Type,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_bCaseSensitive,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "HasBadge_Kick", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::TclViewer_eventHasBadge_Kick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::TclViewer_eventHasBadge_Kick_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_HasBadge_Kick()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_HasBadge_Kick_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execHasBadge_Kick)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Type);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->HasBadge_Kick(Z_Param_Type,Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function HasBadge_Kick
+
+// Begin Class UTclViewer Function HasBadge_Twitch
+struct Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics
+{
+	struct TclViewer_eventHasBadge_Twitch_Parms
+	{
+		FString SetId;
+		bool bCaseSensitive;
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer last wore a Twitch badge of this set, such as \"bits\" or \"hype-train\". */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "DisplayName", "Has Badge (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer last wore a Twitch badge of this set, such as \"bits\" or \"hype-train\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_SetId_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_SetId;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_SetId = { "SetId", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventHasBadge_Twitch_Parms, SetId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SetId_MetaData), NewProp_SetId_MetaData) };
+void Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((TclViewer_eventHasBadge_Twitch_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventHasBadge_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+void Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventHasBadge_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventHasBadge_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_SetId,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_bCaseSensitive,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "HasBadge_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::TclViewer_eventHasBadge_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::TclViewer_eventHasBadge_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_HasBadge_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_HasBadge_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execHasBadge_Twitch)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_SetId);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->HasBadge_Twitch(Z_Param_SetId,Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function HasBadge_Twitch
+
 // Begin Class UTclViewer Function HasKickData
 struct Z_Construct_UFunction_UTclViewer_HasKickData_Statics
 {
@@ -1817,6 +2054,255 @@ DEFINE_FUNCTION(UTclViewer::execIsAnonymous_Kick)
 }
 // End Class UTclViewer Function IsAnonymous_Kick
 
+// Begin Class UTclViewer Function IsBanned_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics
+{
+	struct TclViewer_eventIsBanned_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer is banned from the streamer's Twitch chat, or in a\n\x09 * timeout that has not run out yet.\n\x09 */" },
+		{ "DisplayName", "Is Banned (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is banned from the streamer's Twitch chat, or in a\ntimeout that has not run out yet." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsBanned_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsBanned_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsBanned_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::TclViewer_eventIsBanned_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::TclViewer_eventIsBanned_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsBanned_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsBanned_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsBanned_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsBanned_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsBanned_Twitch
+
+// Begin Class UTclViewer Function IsBroadcaster
+struct Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics
+{
+	struct TclViewer_eventIsBroadcaster_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer is the broadcaster on any platform, by their Twitch or Kick badges. */" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is the broadcaster on any platform, by their Twitch or Kick badges." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsBroadcaster_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsBroadcaster_Parms), &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsBroadcaster", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::TclViewer_eventIsBroadcaster_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::TclViewer_eventIsBroadcaster_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsBroadcaster()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsBroadcaster)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsBroadcaster();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsBroadcaster
+
+// Begin Class UTclViewer Function IsBroadcaster_Kick
+struct Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics
+{
+	struct TclViewer_eventIsBroadcaster_Kick_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer wears Kick's broadcaster badge. */" },
+		{ "DisplayName", "Is Broadcaster (Kick)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer wears Kick's broadcaster badge." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsBroadcaster_Kick_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsBroadcaster_Kick_Parms), &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsBroadcaster_Kick", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::TclViewer_eventIsBroadcaster_Kick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::TclViewer_eventIsBroadcaster_Kick_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsBroadcaster_Kick)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsBroadcaster_Kick();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsBroadcaster_Kick
+
+// Begin Class UTclViewer Function IsBroadcaster_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics
+{
+	struct TclViewer_eventIsBroadcaster_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer is the streamer, on Twitch. */" },
+		{ "DisplayName", "Is Broadcaster (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is the streamer, on Twitch." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsBroadcaster_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsBroadcaster_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsBroadcaster_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::TclViewer_eventIsBroadcaster_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::TclViewer_eventIsBroadcaster_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsBroadcaster_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsBroadcaster_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsBroadcaster_Twitch
+
+// Begin Class UTclViewer Function IsFollower_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics
+{
+	struct TclViewer_eventIsFollower_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer follows the streamer on Twitch, as of Tentacle's last\n\x09 * check with Twitch. Twitch says nothing when someone unfollows, so an\n\x09 * unfollow shows once Tentacle next looks the viewer up, within a day.\n\x09 */" },
+		{ "DisplayName", "Is Follower (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer follows the streamer on Twitch, as of Tentacle's last\ncheck with Twitch. Twitch says nothing when someone unfollows, so an\nunfollow shows once Tentacle next looks the viewer up, within a day." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsFollower_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsFollower_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsFollower_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::TclViewer_eventIsFollower_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::TclViewer_eventIsFollower_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsFollower_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsFollower_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsFollower_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsFollower_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsFollower_Twitch
+
 // Begin Class UTclViewer Function IsKnownBot_Twitch
 struct Z_Construct_UFunction_UTclViewer_IsKnownBot_Twitch_Statics
 {
@@ -1865,6 +2351,304 @@ DEFINE_FUNCTION(UTclViewer::execIsKnownBot_Twitch)
 }
 // End Class UTclViewer Function IsKnownBot_Twitch
 
+// Begin Class UTclViewer Function IsModerator
+struct Z_Construct_UFunction_UTclViewer_IsModerator_Statics
+{
+	struct TclViewer_eventIsModerator_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's chat on any platform, by their\n\x09 * Twitch or Kick badges. The broadcaster is not a moderator; ask Is\n\x09 * Broadcaster as well.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer moderates the streamer's chat on any platform, by their\nTwitch or Kick badges. The broadcaster is not a moderator; ask Is\nBroadcaster as well." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsModerator_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsModerator_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsModerator_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsModerator_Parms), &Z_Construct_UFunction_UTclViewer_IsModerator_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsModerator_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsModerator_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsModerator_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsModerator", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsModerator_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Statics::TclViewer_eventIsModerator_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsModerator_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Statics::TclViewer_eventIsModerator_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsModerator()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsModerator_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsModerator)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsModerator();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsModerator
+
+// Begin Class UTclViewer Function IsModerator_Kick
+struct Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics
+{
+	struct TclViewer_eventIsModerator_Kick_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's Kick chat. The broadcaster is\n\x09 * not a moderator; ask Is Broadcaster (Kick) as well.\n\x09 */" },
+		{ "DisplayName", "Is Moderator (Kick)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer moderates the streamer's Kick chat. The broadcaster is\nnot a moderator; ask Is Broadcaster (Kick) as well." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsModerator_Kick_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsModerator_Kick_Parms), &Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsModerator_Kick", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::TclViewer_eventIsModerator_Kick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::TclViewer_eventIsModerator_Kick_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsModerator_Kick()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsModerator_Kick_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsModerator_Kick)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsModerator_Kick();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsModerator_Kick
+
+// Begin Class UTclViewer Function IsModerator_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics
+{
+	struct TclViewer_eventIsModerator_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's Twitch channel, Lead\n\x09 * Moderators included. Tentacle asks Twitch rather than waiting for them to\n\x09 * chat. The broadcaster is not a moderator; ask Is Broadcaster (Twitch) as\n\x09 * well.\n\x09 */" },
+		{ "DisplayName", "Is Moderator (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer moderates the streamer's Twitch channel, Lead\nModerators included. Tentacle asks Twitch rather than waiting for them to\nchat. The broadcaster is not a moderator; ask Is Broadcaster (Twitch) as\nwell." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsModerator_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsModerator_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsModerator_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::TclViewer_eventIsModerator_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::TclViewer_eventIsModerator_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsModerator_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsModerator_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsModerator_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsModerator_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsModerator_Twitch
+
+// Begin Class UTclViewer Function IsSubscriber
+struct Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics
+{
+	struct TclViewer_eventIsSubscriber_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges. */" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsSubscriber_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsSubscriber_Parms), &Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsSubscriber", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::TclViewer_eventIsSubscriber_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::TclViewer_eventIsSubscriber_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsSubscriber()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsSubscriber_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsSubscriber)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsSubscriber();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsSubscriber
+
+// Begin Class UTclViewer Function IsSubscriber_Kick
+struct Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics
+{
+	struct TclViewer_eventIsSubscriber_Kick_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer wears Kick's subscriber or founder badge. */" },
+		{ "DisplayName", "Is Subscriber (Kick)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer wears Kick's subscriber or founder badge." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsSubscriber_Kick_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsSubscriber_Kick_Parms), &Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsSubscriber_Kick", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::TclViewer_eventIsSubscriber_Kick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::TclViewer_eventIsSubscriber_Kick_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsSubscriber_Kick)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsSubscriber_Kick();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsSubscriber_Kick
+
+// Begin Class UTclViewer Function IsSubscriber_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics
+{
+	struct TclViewer_eventIsSubscriber_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer subscribes to the streamer on Twitch. Tentacle asks\n\x09 * Twitch rather than waiting for them to chat.\n\x09 */" },
+		{ "DisplayName", "Is Subscriber (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer subscribes to the streamer on Twitch. Tentacle asks\nTwitch rather than waiting for them to chat." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsSubscriber_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsSubscriber_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsSubscriber_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::TclViewer_eventIsSubscriber_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::TclViewer_eventIsSubscriber_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsSubscriber_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsSubscriber_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsSubscriber_Twitch
+
 // Begin Class UTclViewer Function IsVerified_Kick
 struct Z_Construct_UFunction_UTclViewer_IsVerified_Kick_Statics
 {
@@ -1912,6 +2696,155 @@ DEFINE_FUNCTION(UTclViewer::execIsVerified_Kick)
 	P_NATIVE_END;
 }
 // End Class UTclViewer Function IsVerified_Kick
+
+// Begin Class UTclViewer Function IsVip
+struct Z_Construct_UFunction_UTclViewer_IsVip_Statics
+{
+	struct TclViewer_eventIsVip_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer is a VIP on any platform, by their Twitch or Kick badges. */" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is a VIP on any platform, by their Twitch or Kick badges." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsVip_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsVip_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsVip_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsVip_Parms), &Z_Construct_UFunction_UTclViewer_IsVip_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsVip_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsVip_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsVip_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsVip", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsVip_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Statics::TclViewer_eventIsVip_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsVip_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Statics::TclViewer_eventIsVip_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsVip()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsVip_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsVip)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsVip();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsVip
+
+// Begin Class UTclViewer Function IsVip_Kick
+struct Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics
+{
+	struct TclViewer_eventIsVip_Kick_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether the viewer is a VIP in the streamer's Kick chat. */" },
+		{ "DisplayName", "Is Vip (Kick)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is a VIP in the streamer's Kick chat." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsVip_Kick_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsVip_Kick_Parms), &Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsVip_Kick", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::TclViewer_eventIsVip_Kick_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::TclViewer_eventIsVip_Kick_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsVip_Kick()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsVip_Kick_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsVip_Kick)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsVip_Kick();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsVip_Kick
+
+// Begin Class UTclViewer Function IsVip_Twitch
+struct Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics
+{
+	struct TclViewer_eventIsVip_Twitch_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer is a VIP in the streamer's Twitch channel. Tentacle\n\x09 * asks Twitch rather than waiting for them to chat.\n\x09 */" },
+		{ "DisplayName", "Is Vip (Twitch)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is a VIP in the streamer's Twitch channel. Tentacle\nasks Twitch rather than waiting for them to chat." },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((TclViewer_eventIsVip_Twitch_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsVip_Twitch_Parms), &Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclViewer, nullptr, "IsVip_Twitch", nullptr, nullptr, Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::TclViewer_eventIsVip_Twitch_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::TclViewer_eventIsVip_Twitch_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsVip_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclViewer_IsVip_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclViewer::execIsVip_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsVip_Twitch();
+	P_NATIVE_END;
+}
+// End Class UTclViewer Function IsVip_Twitch
 
 // Begin Class UTclViewer Function SetProperty_Bool
 struct Z_Construct_UFunction_UTclViewer_SetProperty_Bool_Statics
@@ -2409,6 +3342,7 @@ void UTclViewer::StaticRegisterNativesUTclViewer()
 		{ "AddToProperty_Float", &UTclViewer::execAddToProperty_Float },
 		{ "AddToProperty_Int", &UTclViewer::execAddToProperty_Int },
 		{ "GetBadges_Kick", &UTclViewer::execGetBadges_Kick },
+		{ "GetBadges_Twitch", &UTclViewer::execGetBadges_Twitch },
 		{ "GetBroadcasterType_Twitch", &UTclViewer::execGetBroadcasterType_Twitch },
 		{ "GetChannelSlug_Kick", &UTclViewer::execGetChannelSlug_Kick },
 		{ "GetColor", &UTclViewer::execGetColor },
@@ -2428,17 +3362,34 @@ void UTclViewer::StaticRegisterNativesUTclViewer()
 		{ "GetProperty_Int", &UTclViewer::execGetProperty_Int },
 		{ "GetProperty_String", &UTclViewer::execGetProperty_String },
 		{ "GetPropertyType", &UTclViewer::execGetPropertyType },
+		{ "GetStanding_Twitch", &UTclViewer::execGetStanding_Twitch },
 		{ "GetType_Twitch", &UTclViewer::execGetType_Twitch },
 		{ "GetUpdatedAt", &UTclViewer::execGetUpdatedAt },
 		{ "GetUserName", &UTclViewer::execGetUserName },
 		{ "GetUserName_Kick", &UTclViewer::execGetUserName_Kick },
 		{ "GetUserName_Twitch", &UTclViewer::execGetUserName_Twitch },
 		{ "GetViewerId", &UTclViewer::execGetViewerId },
+		{ "HasBadge_Kick", &UTclViewer::execHasBadge_Kick },
+		{ "HasBadge_Twitch", &UTclViewer::execHasBadge_Twitch },
 		{ "HasKickData", &UTclViewer::execHasKickData },
 		{ "HasTwitchData", &UTclViewer::execHasTwitchData },
 		{ "IsAnonymous_Kick", &UTclViewer::execIsAnonymous_Kick },
+		{ "IsBanned_Twitch", &UTclViewer::execIsBanned_Twitch },
+		{ "IsBroadcaster", &UTclViewer::execIsBroadcaster },
+		{ "IsBroadcaster_Kick", &UTclViewer::execIsBroadcaster_Kick },
+		{ "IsBroadcaster_Twitch", &UTclViewer::execIsBroadcaster_Twitch },
+		{ "IsFollower_Twitch", &UTclViewer::execIsFollower_Twitch },
 		{ "IsKnownBot_Twitch", &UTclViewer::execIsKnownBot_Twitch },
+		{ "IsModerator", &UTclViewer::execIsModerator },
+		{ "IsModerator_Kick", &UTclViewer::execIsModerator_Kick },
+		{ "IsModerator_Twitch", &UTclViewer::execIsModerator_Twitch },
+		{ "IsSubscriber", &UTclViewer::execIsSubscriber },
+		{ "IsSubscriber_Kick", &UTclViewer::execIsSubscriber_Kick },
+		{ "IsSubscriber_Twitch", &UTclViewer::execIsSubscriber_Twitch },
 		{ "IsVerified_Kick", &UTclViewer::execIsVerified_Kick },
+		{ "IsVip", &UTclViewer::execIsVip },
+		{ "IsVip_Kick", &UTclViewer::execIsVip_Kick },
+		{ "IsVip_Twitch", &UTclViewer::execIsVip_Twitch },
 		{ "SetProperty_Bool", &UTclViewer::execSetProperty_Bool },
 		{ "SetProperty_Float", &UTclViewer::execSetProperty_Float },
 		{ "SetProperty_Int", &UTclViewer::execSetProperty_Int },
@@ -2487,7 +3438,8 @@ struct Z_Construct_UClass_UTclViewer_Statics
 		{ &Z_Construct_UFunction_UTclViewer_AddToProperty_Float, "AddToProperty_Float" }, // 3155486038
 		{ &Z_Construct_UFunction_UTclViewer_AddToProperty_Int, "AddToProperty_Int" }, // 790468672
 		{ &Z_Construct_UFunction_UTclViewer_GetBadges_Kick, "GetBadges_Kick" }, // 3630927173
-		{ &Z_Construct_UFunction_UTclViewer_GetBroadcasterType_Twitch, "GetBroadcasterType_Twitch" }, // 680423151
+		{ &Z_Construct_UFunction_UTclViewer_GetBadges_Twitch, "GetBadges_Twitch" }, // 2134038851
+		{ &Z_Construct_UFunction_UTclViewer_GetBroadcasterType_Twitch, "GetBroadcasterType_Twitch" }, // 2581851829
 		{ &Z_Construct_UFunction_UTclViewer_GetChannelSlug_Kick, "GetChannelSlug_Kick" }, // 3345023624
 		{ &Z_Construct_UFunction_UTclViewer_GetColor, "GetColor" }, // 3994526804
 		{ &Z_Construct_UFunction_UTclViewer_GetColor_Kick, "GetColor_Kick" }, // 3799333362
@@ -2503,20 +3455,37 @@ struct Z_Construct_UClass_UTclViewer_Statics
 		{ &Z_Construct_UFunction_UTclViewer_GetProfilePicture_Kick, "GetProfilePicture_Kick" }, // 2600401138
 		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Bool, "GetProperty_Bool" }, // 810733005
 		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Float, "GetProperty_Float" }, // 600704058
-		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Int, "GetProperty_Int" }, // 4157480398
+		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Int, "GetProperty_Int" }, // 939156234
 		{ &Z_Construct_UFunction_UTclViewer_GetProperty_String, "GetProperty_String" }, // 3019186526
-		{ &Z_Construct_UFunction_UTclViewer_GetPropertyType, "GetPropertyType" }, // 151886071
-		{ &Z_Construct_UFunction_UTclViewer_GetType_Twitch, "GetType_Twitch" }, // 571414623
+		{ &Z_Construct_UFunction_UTclViewer_GetPropertyType, "GetPropertyType" }, // 2511283223
+		{ &Z_Construct_UFunction_UTclViewer_GetStanding_Twitch, "GetStanding_Twitch" }, // 2949832160
+		{ &Z_Construct_UFunction_UTclViewer_GetType_Twitch, "GetType_Twitch" }, // 578671002
 		{ &Z_Construct_UFunction_UTclViewer_GetUpdatedAt, "GetUpdatedAt" }, // 4138629462
 		{ &Z_Construct_UFunction_UTclViewer_GetUserName, "GetUserName" }, // 3868533435
 		{ &Z_Construct_UFunction_UTclViewer_GetUserName_Kick, "GetUserName_Kick" }, // 2726485978
 		{ &Z_Construct_UFunction_UTclViewer_GetUserName_Twitch, "GetUserName_Twitch" }, // 396761187
 		{ &Z_Construct_UFunction_UTclViewer_GetViewerId, "GetViewerId" }, // 1733925489
+		{ &Z_Construct_UFunction_UTclViewer_HasBadge_Kick, "HasBadge_Kick" }, // 1614814499
+		{ &Z_Construct_UFunction_UTclViewer_HasBadge_Twitch, "HasBadge_Twitch" }, // 1987369004
 		{ &Z_Construct_UFunction_UTclViewer_HasKickData, "HasKickData" }, // 2693092115
 		{ &Z_Construct_UFunction_UTclViewer_HasTwitchData, "HasTwitchData" }, // 3178925016
 		{ &Z_Construct_UFunction_UTclViewer_IsAnonymous_Kick, "IsAnonymous_Kick" }, // 997555606
+		{ &Z_Construct_UFunction_UTclViewer_IsBanned_Twitch, "IsBanned_Twitch" }, // 2748671245
+		{ &Z_Construct_UFunction_UTclViewer_IsBroadcaster, "IsBroadcaster" }, // 2345778289
+		{ &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Kick, "IsBroadcaster_Kick" }, // 1611934171
+		{ &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch, "IsBroadcaster_Twitch" }, // 3205142619
+		{ &Z_Construct_UFunction_UTclViewer_IsFollower_Twitch, "IsFollower_Twitch" }, // 1382855421
 		{ &Z_Construct_UFunction_UTclViewer_IsKnownBot_Twitch, "IsKnownBot_Twitch" }, // 4030351614
+		{ &Z_Construct_UFunction_UTclViewer_IsModerator, "IsModerator" }, // 4189847591
+		{ &Z_Construct_UFunction_UTclViewer_IsModerator_Kick, "IsModerator_Kick" }, // 2851732931
+		{ &Z_Construct_UFunction_UTclViewer_IsModerator_Twitch, "IsModerator_Twitch" }, // 2478534022
+		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber, "IsSubscriber" }, // 3672063192
+		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick, "IsSubscriber_Kick" }, // 996850860
+		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch, "IsSubscriber_Twitch" }, // 166040461
 		{ &Z_Construct_UFunction_UTclViewer_IsVerified_Kick, "IsVerified_Kick" }, // 3847625844
+		{ &Z_Construct_UFunction_UTclViewer_IsVip, "IsVip" }, // 3269644273
+		{ &Z_Construct_UFunction_UTclViewer_IsVip_Kick, "IsVip_Kick" }, // 1618251742
+		{ &Z_Construct_UFunction_UTclViewer_IsVip_Twitch, "IsVip_Twitch" }, // 1844995827
 		{ &Z_Construct_UFunction_UTclViewer_SetProperty_Bool, "SetProperty_Bool" }, // 2721672632
 		{ &Z_Construct_UFunction_UTclViewer_SetProperty_Float, "SetProperty_Float" }, // 3234006158
 		{ &Z_Construct_UFunction_UTclViewer_SetProperty_Int, "SetProperty_Int" }, // 2164967047
@@ -2581,7 +3550,7 @@ UTclViewer::~UTclViewer() {}
 // End Class UTclViewer
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
 		{ ETclFindPropertyResult_StaticEnum, TEXT("ETclFindPropertyResult"), &Z_Registration_Info_UEnum_ETclFindPropertyResult, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3061382606U) },
@@ -2591,12 +3560,12 @@ struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Ten
 		{ FTclViewerPropertyEntry::StaticStruct, Z_Construct_UScriptStruct_FTclViewerPropertyEntry_Statics::NewStructOps, TEXT("TclViewerPropertyEntry"), &Z_Registration_Info_UScriptStruct_TclViewerPropertyEntry, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclViewerPropertyEntry), 2457028420U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclViewer, UTclViewer::StaticClass, TEXT("UTclViewer"), &Z_Registration_Info_UClass_UTclViewer, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewer), 1433909638U) },
+		{ Z_Construct_UClass_UTclViewer, UTclViewer::StaticClass, TEXT("UTclViewer"), &Z_Registration_Info_UClass_UTclViewer, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewer), 1729175745U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_1173154159(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ClassInfo),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ScriptStructInfo),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::EnumInfo));
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_3777860475(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h_Statics::EnumInfo));
 // End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

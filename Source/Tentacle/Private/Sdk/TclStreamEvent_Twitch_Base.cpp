@@ -35,6 +35,7 @@
 #include "TclStreamEvent_Twitch_SuspiciousUserMessage.h"
 #include "TclStreamEvent_Twitch_SuspiciousUserUpdate.h"
 #include "TclStreamEvent_Twitch_BitsUse.h"
+#include "TclStreamEvent_Twitch_CustomPowerUpRedemptionAdd.h"
 #include "TclStreamEvent_Twitch_HypeTrainBegin.h"
 #include "TclStreamEvent_Twitch_HypeTrainProgress.h"
 #include "TclStreamEvent_Twitch_HypeTrainEnd.h"
@@ -141,6 +142,8 @@ UTclStreamEvent_Twitch_Base* UTclStreamEvent_Twitch_Base::Parse(UObject* Outer, 
 			return UTclStreamEvent_Twitch_SuspiciousUserUpdate::Parse(Outer, JsonObject);
 		else if (Discriminant == TEXT("channel.bits.use"))
 			return UTclStreamEvent_Twitch_BitsUse::Parse(Outer, JsonObject);
+		else if (Discriminant == TEXT("channel.custom_power_up_redemption.add"))
+			return UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd::Parse(Outer, JsonObject);
 		else if (Discriminant == TEXT("channel.hype_train.begin"))
 			return UTclStreamEvent_Twitch_HypeTrainBegin::Parse(Outer, JsonObject);
 		else if (Discriminant == TEXT("channel.hype_train.progress"))
