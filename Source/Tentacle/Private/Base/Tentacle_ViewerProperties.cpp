@@ -2,6 +2,7 @@
 
 #include "Base/Tentacle_ViewerProperties.h"
 #include "Base/Tentacle.h"
+#include "Base/TclDefinitionChangeInternal.h"
 #include "Sdk/TclHttpClient.h"
 #include "Sdk/TclViewerPropertyCollection.h"
 #include "Sdk/TclViewerPropertyDefinition.h"
@@ -14,6 +15,226 @@
 #include "Serialization/JsonWriter.h"
 #include "TimerManager.h"
 
+namespace
+{
+	/** The HTTP client of the Tentacle actor that owns these properties, or null. */
+	UTentacleHttpClient* PropertiesHttpClient(const UTentacle_ViewerProperties& Properties)
+	{
+		const ATentacle* Tentacle = Properties.GetOwner<ATentacle>();
+		return Tentacle ? Tentacle->HttpClient : nullptr;
+	}
+
+	/**
+	 * The collection with this name, or null after running OnComplete with why:
+	 * Not Found when there is no such collection, Failed when the registry has
+	 * not loaded, which says nothing about the name (a load is requested, as a
+	 * read would).
+	 */
+	UTclViewerPropertyCollection* ResolveCollectionForChange(
+		UTentacle_ViewerProperties& Properties, const FString& CollectionName, bool bCaseSensitive, const FTclOnDefinitionComplete& OnComplete)
+	{
+		if (!Properties.AreDefinitionsLoaded())
+		{
+			tclWarnF("Tentacle ViewerProperties: the registry has not loaded yet, so the collection '%s' cannot be found; a load has been requested", *CollectionName);
+			Properties.RequestRegistryLoad();
+			FTclDefinitionChange::Finish(OnComplete, ETclDefinitionResult::Failed);
+			return nullptr;
+		}
+
+		bool bFound = false;
+		UTclViewerPropertyCollection* Collection = Properties.FindCollectionByName(CollectionName, bFound, bCaseSensitive);
+		if (!Collection)
+			FTclDefinitionChange::Finish(OnComplete, ETclDefinitionResult::NotFound);
+		return Collection;
+	}
+
+	/** The property with this name in this collection, or null after running OnComplete with why, as for a collection. */
+	UTclViewerPropertyDefinition* ResolvePropertyForChange(
+		UTentacle_ViewerProperties& Properties, const FString& CollectionName, const FString& PropertyName, bool bCaseSensitive, const FTclOnDefinitionComplete& OnComplete)
+	{
+		const UTclViewerPropertyCollection* Collection = ResolveCollectionForChange(Properties, CollectionName, bCaseSensitive, OnComplete);
+		if (!Collection)
+			return nullptr;
+
+		UTclViewerPropertyDefinition* Definition = Properties.FindDefinitionByName(Collection->Id, PropertyName, bCaseSensitive);
+		if (!Definition)
+			FTclDefinitionChange::Finish(OnComplete, ETclDefinitionResult::NotFound);
+		return Definition;
+	}
+
+	/**
+	 * Make one change, and once it is made reload the registry before reporting
+	 * it. A reload that fails keeps the registry the game had and is logged; the
+	 * change was still made, so it still reports Success.
+	 */
+	void ChangeThenReload(
+		UTentacle_ViewerProperties& Properties, FTclDefinitionChange::FCall Call, const TCHAR* Procedure,
+		const TSharedRef<FJsonObject>& Input, const FTclOnDefinitionComplete& OnComplete)
+	{
+		const TWeakObjectPtr<UTentacle_ViewerProperties> WeakProperties(&Properties);
+		FTclDefinitionChange::Change(PropertiesHttpClient(Properties), Call, Procedure, Input,
+			[WeakProperties, OnComplete](ETclDefinitionResult Result)
+			{
+				UTentacle_ViewerProperties* Self = WeakProperties.Get();
+				if (Result != ETclDefinitionResult::Success || !Self)
+				{
+					FTclDefinitionChange::Finish(OnComplete, Result);
+					return;
+				}
+				Self->ReloadRegistry([OnComplete]() { FTclDefinitionChange::Finish(OnComplete, ETclDefinitionResult::Success); });
+			});
+	}
+
+	/** Create a property of one type (as Tentacle spells it) in a collection named through the registry. */
+	void CreatePropertyOfType(
+		UTentacle_ViewerProperties& Properties, const FString& CollectionName, const FString& PropertyName,
+		const TCHAR* Type, const TSharedRef<FJsonValue>& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+	{
+		const UTclViewerPropertyCollection* Collection = ResolveCollectionForChange(Properties, CollectionName, bCaseSensitive, OnComplete);
+		if (!Collection)
+			return;
+
+		const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+		Input->SetStringField(TEXT("collectionId"), Collection->Id);
+		Input->SetStringField(TEXT("name"), PropertyName);
+		Input->SetStringField(TEXT("type"), Type);
+		Input->SetField(TEXT("defaultValue"), DefaultValue);
+		ChangeThenReload(Properties, &UTentacleHttpClient::CreateDefinition, TEXT("viewerProperty.createDefinition"), Input, OnComplete);
+	}
+
+	/**
+	 * Change a property's default, after checking it is of the type the caller
+	 * wrote it as: Tentacle would store a value of another type as given.
+	 */
+	void SetDefaultOfType(
+		UTentacle_ViewerProperties& Properties, const FString& CollectionName, const FString& PropertyName,
+		ETclViewerPropertyType Type, const TSharedRef<FJsonValue>& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+	{
+		const UTclViewerPropertyDefinition* Definition = ResolvePropertyForChange(Properties, CollectionName, PropertyName, bCaseSensitive, OnComplete);
+		if (!Definition)
+			return;
+
+		if (Definition->Type != Type)
+		{
+			tclWarnF("Tentacle ViewerProperties: '%s/%s' is of type %s, so its default cannot be set as %s; nothing changed",
+				*CollectionName, *PropertyName, *UEnum::GetDisplayValueAsText(Definition->Type).ToString(), *UEnum::GetDisplayValueAsText(Type).ToString());
+			FTclDefinitionChange::Finish(OnComplete, ETclDefinitionResult::Failed);
+			return;
+		}
+
+		const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+		Input->SetStringField(TEXT("definitionId"), Definition->Id);
+		Input->SetField(TEXT("defaultValue"), DefaultValue);
+		ChangeThenReload(Properties, &UTentacleHttpClient::UpdateDefinition, TEXT("viewerProperty.updateDefinition"), Input, OnComplete);
+	}
+}
+
+void
+UTentacle_ViewerProperties::CreateCollection(const FString& CollectionName, const FTclOnDefinitionComplete& OnComplete)
+{
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("name"), CollectionName);
+	ChangeThenReload(*this, &UTentacleHttpClient::CreateCollection, TEXT("viewerProperty.createCollection"), Input, OnComplete);
+}
+
+void
+UTentacle_ViewerProperties::RenameCollection(const FString& CollectionName, const FString& NewName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	const UTclViewerPropertyCollection* Collection = ResolveCollectionForChange(*this, CollectionName, bCaseSensitive, OnComplete);
+	if (!Collection)
+		return;
+
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("collectionId"), Collection->Id);
+	Input->SetStringField(TEXT("name"), NewName);
+	ChangeThenReload(*this, &UTentacleHttpClient::RenameCollection, TEXT("viewerProperty.renameCollection"), Input, OnComplete);
+}
+
+void
+UTentacle_ViewerProperties::DeleteCollection(const FString& CollectionName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	const UTclViewerPropertyCollection* Collection = ResolveCollectionForChange(*this, CollectionName, bCaseSensitive, OnComplete);
+	if (!Collection)
+		return;
+
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("collectionId"), Collection->Id);
+	ChangeThenReload(*this, &UTentacleHttpClient::DeleteCollection, TEXT("viewerProperty.deleteCollection"), Input, OnComplete);
+}
+
+void
+UTentacle_ViewerProperties::CreateProperty_Int(const FString& CollectionName, const FString& PropertyName, int64 DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	CreatePropertyOfType(*this, CollectionName, PropertyName, TEXT("int"), MakeShared<FJsonValueNumber>(static_cast<double>(DefaultValue)), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::CreateProperty_Float(const FString& CollectionName, const FString& PropertyName, double DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	CreatePropertyOfType(*this, CollectionName, PropertyName, TEXT("float"), MakeShared<FJsonValueNumber>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::CreateProperty_Bool(const FString& CollectionName, const FString& PropertyName, bool DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	CreatePropertyOfType(*this, CollectionName, PropertyName, TEXT("bool"), MakeShared<FJsonValueBoolean>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::CreateProperty_String(const FString& CollectionName, const FString& PropertyName, const FString& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	CreatePropertyOfType(*this, CollectionName, PropertyName, TEXT("string"), MakeShared<FJsonValueString>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::SetPropertyDefault_Int(const FString& CollectionName, const FString& PropertyName, int64 DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	SetDefaultOfType(*this, CollectionName, PropertyName, ETclViewerPropertyType::Int, MakeShared<FJsonValueNumber>(static_cast<double>(DefaultValue)), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::SetPropertyDefault_Float(const FString& CollectionName, const FString& PropertyName, double DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	SetDefaultOfType(*this, CollectionName, PropertyName, ETclViewerPropertyType::Float, MakeShared<FJsonValueNumber>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::SetPropertyDefault_Bool(const FString& CollectionName, const FString& PropertyName, bool DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	SetDefaultOfType(*this, CollectionName, PropertyName, ETclViewerPropertyType::Bool, MakeShared<FJsonValueBoolean>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::SetPropertyDefault_String(const FString& CollectionName, const FString& PropertyName, const FString& DefaultValue, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	SetDefaultOfType(*this, CollectionName, PropertyName, ETclViewerPropertyType::String, MakeShared<FJsonValueString>(DefaultValue), OnComplete, bCaseSensitive);
+}
+
+void
+UTentacle_ViewerProperties::RenameProperty(const FString& CollectionName, const FString& PropertyName, const FString& NewName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	const UTclViewerPropertyDefinition* Definition = ResolvePropertyForChange(*this, CollectionName, PropertyName, bCaseSensitive, OnComplete);
+	if (!Definition)
+		return;
+
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("definitionId"), Definition->Id);
+	Input->SetStringField(TEXT("name"), NewName);
+	ChangeThenReload(*this, &UTentacleHttpClient::RenameDefinition, TEXT("viewerProperty.renameDefinition"), Input, OnComplete);
+}
+
+void
+UTentacle_ViewerProperties::DeleteProperty(const FString& CollectionName, const FString& PropertyName, const FTclOnDefinitionComplete& OnComplete, bool bCaseSensitive)
+{
+	const UTclViewerPropertyDefinition* Definition = ResolvePropertyForChange(*this, CollectionName, PropertyName, bCaseSensitive, OnComplete);
+	if (!Definition)
+		return;
+
+	const TSharedRef<FJsonObject> Input = MakeShared<FJsonObject>();
+	Input->SetStringField(TEXT("definitionId"), Definition->Id);
+	ChangeThenReload(*this, &UTentacleHttpClient::DeleteDefinition, TEXT("viewerProperty.deleteDefinition"), Input, OnComplete);
+}
+
 void
 UTentacle_ViewerProperties::PostInitialize()
 {
@@ -21,8 +242,10 @@ UTentacle_ViewerProperties::PostInitialize()
 	tclSoftAssert(Tentacle);
 
 	// Tentacle runs locally now (no auth gate) — fetch the registry (collections +
-	// definitions) immediately.
-	RefreshRegistry();
+	// definitions) immediately. Embedded, its procedures only travel once a
+	// session is open, and the actor fetches it then.
+	if (!Tentacle->IsEmbedded())
+		RefreshRegistry();
 
 	// Re-broadcast viewer property updates
 	Tentacle->OnViewerAdded.AddDynamic(this, &UTentacle_ViewerProperties::HandleViewerAdded);
@@ -31,6 +254,17 @@ UTentacle_ViewerProperties::PostInitialize()
 void
 UTentacle_ViewerProperties::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
+	bEndedPlay = true;
+
+	// A viewer the game still holds would otherwise keep calling into this
+	// component after it has ended.
+	for (const auto& Subscription : ViewerSubscriptions)
+	{
+		if (UTclViewer* Viewer = Subscription.Key.Get())
+			Viewer->OnPropertyUpdated.Unsubscribe(Subscription.Value);
+	}
+	ViewerSubscriptions.Reset();
+
 	if (GetWorld())
 	{
 		if (RefreshRetryTimerHandle.IsValid())
@@ -55,17 +289,30 @@ UTentacle_ViewerProperties::HandleViewerAdded(const UTclViewer* ViewerConst)
 
 	// We need a non-const pointer to subscribe to the event
 	auto* Viewer = const_cast<UTclViewer*>(ViewerConst);
-	Viewer->OnPropertyUpdated.Subscribe([this](const FTclViewerPropertyUpdatedData& Data)
+	const auto Handle = Viewer->OnPropertyUpdated.Subscribe([WeakThis = TWeakObjectPtr<UTentacle_ViewerProperties>(this)](const FTclViewerPropertyUpdatedData& Data)
 	{
-		if (Data.Collection)
+		if (Data.Collection && WeakThis.IsValid())
 		{
-			OnViewerPropertyUpdated.Broadcast(Data.Collection, Data.Viewer, Data.PropertyName, Data.PropertyType);
+			WeakThis->OnViewerPropertyUpdated.Broadcast(Data.Collection, Data.Viewer, Data.PropertyName, Data.PropertyType);
 		}
 	});
+	ViewerSubscriptions.Emplace(Viewer, Handle);
 }
 
 void
 UTentacle_ViewerProperties::RefreshRegistry()
+{
+	FetchRegistry(nullptr);
+}
+
+void
+UTentacle_ViewerProperties::ReloadRegistry(TFunction<void()> OnDone)
+{
+	FetchRegistry(MoveTemp(OnDone));
+}
+
+void
+UTentacle_ViewerProperties::FetchRegistry(TFunction<void()> OnDone)
 {
 	bRegistryRefreshPending = false;  // a scheduled debounce/retry has now fired
 
@@ -76,12 +323,24 @@ UTentacle_ViewerProperties::RefreshRegistry()
 	// unknown-definition refresh, so this is an ordinary "not ready" rather than
 	// a contract violation: BeginPlay does the first fetch itself.
 	if (!Tentacle || !Tentacle->HttpClient)
+	{
+		if (OnDone)
+			OnDone();
 		return;
+	}
+
+	// Runs OnDone on every way out of the answer, the early ones included.
+	struct FDone
+	{
+		TFunction<void()> Callback;
+		~FDone() { if (Callback) Callback(); }
+	};
 
 	Tentacle->HttpClient->GetRegistry(
 		TEXT(""),
-		UTentacleHttpClient::FOnSuccess::CreateLambda([tclLambdaCapture(this, Self)](const FString& ResponseJson)
+		UTentacleHttpClient::FOnSuccess::CreateLambda([tclLambdaCapture(this, Self), OnDone](const FString& ResponseJson)
 		{
+			const FDone Done{ OnDone };
 			tclLambdaGet(Self);
 
 			// A successful request clears the retry budget for any future refresh.
@@ -130,15 +389,19 @@ UTentacle_ViewerProperties::RefreshRegistry()
 
 			Self->ApplyRegistry(ParsedCollections, ParsedDefinitions);
 		}),
-		UTentacleHttpClient::FOnError::CreateLambda([tclLambdaCapture(this, Self)](int32, const FString& Err)
+		UTentacleHttpClient::FOnError::CreateLambda([tclLambdaCapture(this, Self), OnDone](int32, const FString& Err)
 		{
+			const FDone Done{ OnDone };
 			tclLambdaGet(Self);
 
 			UE_LOG(LogTentacle, Warning, TEXT("Tentacle ViewerProperties: GetRegistry failed: %s"), *Err);
 
 			constexpr int32 MaxRetries = 3;
 			constexpr float RetryDelaySec = 5.0f;
-			if (Self->RefreshRetryCount < MaxRetries && Self->GetWorld())
+			// Not once the component has ended: a fetch failing after EndPlay
+			// (its session closing as it ends) would otherwise arm a retry that
+			// EndPlay already cleared, for a game that is gone.
+			if (Self->RefreshRetryCount < MaxRetries && Self->GetWorld() && !Self->bEndedPlay)
 			{
 				Self->RefreshRetryCount++;
 				UE_LOG(LogTentacle, Warning, TEXT("Tentacle ViewerProperties: Retrying GetRegistry (%d/%d) in %.0fs..."), Self->RefreshRetryCount, MaxRetries, RetryDelaySec);

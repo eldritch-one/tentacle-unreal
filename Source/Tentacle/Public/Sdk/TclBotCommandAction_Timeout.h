@@ -18,6 +18,7 @@ public:
 	/** Parse variant-specific fields from JSON. */
 	static UTclBotCommandAction_Timeout* ParseFromJson(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject);
 
+	/** How long the timeout lasts, in seconds. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	int32 DurationSeconds = 0;
 

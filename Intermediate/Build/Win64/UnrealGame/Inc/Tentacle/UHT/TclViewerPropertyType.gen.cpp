@@ -38,7 +38,7 @@ struct Z_Construct_UEnum_Tentacle_ETclViewerPropertyType_Statics
 		{ "Bool.Comment", "/** \"bool\" */" },
 		{ "Bool.Name", "ETclViewerPropertyType::Bool" },
 		{ "Bool.ToolTip", "\"bool\"" },
-		{ "Comment", "/** Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JS `number` over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write. `float` was previously named `number`.\n\nNote: `int` values are limited to JavaScript's safe-integer range\n(+/-2^53, i.e. +/-9,007,199,254,740,991), not the full 64-bit range, because\nthey cross the wire as JSON numbers. The Unreal plugin exposes `int` properties\nas Integer64, but the same 2^53 ceiling applies end-to-end. */" },
+		{ "Comment", "/** Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JSON number over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write.\n\nNote: `int` values are limited to +/-2^53 (+/-9,007,199,254,740,991), not the\nfull 64-bit range, because they cross the wire as JSON numbers. The limit\nholds even where an `int` property is read as a 64-bit integer. */" },
 		{ "DisplayName", "ViewerPropertyType" },
 		{ "Float.Comment", "/** \"float\" */" },
 		{ "Float.Name", "ETclViewerPropertyType::Float" },
@@ -50,7 +50,7 @@ struct Z_Construct_UEnum_Tentacle_ETclViewerPropertyType_Statics
 		{ "String.Comment", "/** \"string\" */" },
 		{ "String.Name", "ETclViewerPropertyType::String" },
 		{ "String.ToolTip", "\"string\"" },
-		{ "ToolTip", "Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JS `number` over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write. `float` was previously named `number`.\n\nNote: `int` values are limited to JavaScript's safe-integer range\n(+/-2^53, i.e. +/-9,007,199,254,740,991), not the full 64-bit range, because\nthey cross the wire as JSON numbers. The Unreal plugin exposes `int` properties\nas Integer64, but the same 2^53 ceiling applies end-to-end." },
+		{ "ToolTip", "Viewer property value type.\n\n`float` and `int` are both numeric (carried as a JSON number over the wire);\n`int` values are whole numbers - the server truncates any fractional part\ntoward zero on write.\n\nNote: `int` values are limited to +/-2^53 (+/-9,007,199,254,740,991), not the\nfull 64-bit range, because they cross the wire as JSON numbers. The limit\nholds even where an `int` property is read as a 64-bit integer." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
@@ -84,17 +84,17 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclViewerPropertyType()
 // ********** End Enum ETclViewerPropertyType ******************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclViewerPropertyType_StaticEnum, TEXT("ETclViewerPropertyType"), &Z_Registration_Info_UEnum_ETclViewerPropertyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1218006697U) },
+		{ ETclViewerPropertyType_StaticEnum, TEXT("ETclViewerPropertyType"), &Z_Registration_Info_UEnum_ETclViewerPropertyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3935435246U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_2806981056{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_3297150019{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics::EnumInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyType_h__Script_Tentacle_Statics::EnumInfo),
 };
 // ********** End Registration *********************************************************************
 

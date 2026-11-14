@@ -67,7 +67,9 @@ struct Z_Construct_UClass_UTclChatMessageEmoji_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CodePoints_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The emoji's code points in order, as Unicode writes them: uppercase hex, at least four digits (`[\"2764\", \"FE0F\"]`). */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclChatMessageEmoji.h" },
+		{ "ToolTip", "The emoji's code points in order, as Unicode writes them: uppercase hex, at least four digits (`[\"2764\", \"FE0F\"]`)." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Name_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -189,15 +191,15 @@ UTclChatMessageEmoji::~UTclChatMessageEmoji() {}
 // ********** End Class UTclChatMessageEmoji *******************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclChatMessageEmoji, UTclChatMessageEmoji::StaticClass, TEXT("UTclChatMessageEmoji"), &Z_Registration_Info_UClass_UTclChatMessageEmoji, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageEmoji), 3745522890U) },
+		{ Z_Construct_UClass_UTclChatMessageEmoji, UTclChatMessageEmoji::StaticClass, TEXT("UTclChatMessageEmoji"), &Z_Registration_Info_UClass_UTclChatMessageEmoji, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageEmoji), 755886710U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_1251669041{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_1560359318{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclChatMessageEmoji_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

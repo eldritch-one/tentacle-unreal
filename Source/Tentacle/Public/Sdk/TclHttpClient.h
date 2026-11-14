@@ -29,6 +29,27 @@ public:
 	/** Set the access token (can be changed after initial configuration). */
 	void SetAccessToken(const FString& InAccessToken);
 
+	/**
+	 * Set the connection password the user set in Tentacle's Settings > System,
+	 * sent with every request. Empty, the default, sends none.
+	 */
+	void SetConnectionPassword(const FString& InPassword);
+
+	/**
+	 * Carry every procedure call some other way than HTTP: Tentacle embedded in
+	 * the game answers them over its connection. The transport is handed the
+	 * procedure, whether it is a query, its input JSON, and the two callbacks,
+	 * and must call exactly one of them with what HTTP would have given. An
+	 * empty function puts the calls back on HTTP.
+	 */
+	void SetProcedureTransport(TFunction<void(const FString& Procedure, bool bIsQuery, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError)> InTransport);
+
+	/**
+	 * Call a procedure by its name (`twitch.getStreams`), for the calls that are
+	 * not listed below one by one: the Twitch and Kick API request nodes.
+	 */
+	void CallProcedure(const FString& Procedure, bool bIsQuery, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
 	/** Call viewerProperty.createCollection (mutate). */
 	void CreateCollection(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
 
@@ -58,6 +79,9 @@ public:
 
 	/** Call viewerProperty.updateDefinition (mutate). */
 	void UpdateDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call viewerProperty.renameDefinition (mutate). */
+	void RenameDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
 
 	/** Call viewerProperty.deleteDefinition (mutate). */
 	void DeleteDefinition(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
@@ -104,10 +128,36 @@ public:
 	/** Call viewer.getViewer (query). */
 	void GetViewer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
 
+	/** Call timers.create (mutate). */
+	void CreateTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.update (mutate). */
+	void UpdateTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.delete (mutate). */
+	void DeleteTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.start (mutate). */
+	void StartTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.pause (mutate). */
+	void PauseTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.reset (mutate). */
+	void ResetTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call timers.fire (mutate). */
+	void FireTimer(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
+	/** Call obs.setConnectionSettings (mutate). */
+	void SetConnectionSettings(const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+
 private:
 	FString BaseUrl;
 	FString AccessToken;
+	FString ConnectionPassword;
+	TFunction<void(const FString&, bool, const FString&, const FOnSuccess&, const FOnError&)> ProcedureTransport;
 
 	void SendQuery(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
-	void SendMutation(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError);
+	void SendMutation(const FString& Procedure, const FString& InputJson, const FOnSuccess& OnSuccess, const FOnError& OnError, bool bLogInput = true);
 };

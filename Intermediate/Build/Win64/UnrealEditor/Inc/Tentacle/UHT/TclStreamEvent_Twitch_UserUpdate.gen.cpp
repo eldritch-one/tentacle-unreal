@@ -73,7 +73,9 @@ struct Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Email_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Only present when the token carries the `user:read:email` scope. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_UserUpdate.h" },
+		{ "ToolTip", "Only present when the token carries the `user:read:email` scope." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bEmailVerified_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -160,15 +162,15 @@ UTclStreamEvent_Twitch_UserUpdate::~UTclStreamEvent_Twitch_UserUpdate() {}
 // ********** End Class UTclStreamEvent_Twitch_UserUpdate ******************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate, UTclStreamEvent_Twitch_UserUpdate::StaticClass, TEXT("UTclStreamEvent_Twitch_UserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_UserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_UserUpdate), 3258503847U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate, UTclStreamEvent_Twitch_UserUpdate::StaticClass, TEXT("UTclStreamEvent_Twitch_UserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_UserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_UserUpdate), 1478711537U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_1336309178{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_1594860495{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

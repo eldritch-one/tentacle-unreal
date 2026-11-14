@@ -148,6 +148,28 @@ void UTentacleWebSocketClient::OnMessageReceived(const FString& Message)
 		}
 		OnStreamEvent.Broadcast(DataJson);
 	}
+	else if (MsgType == TEXT("Timers_Definitions"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnTimersDefinitions.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Timers_Fired"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnTimersFired.Broadcast(DataJson);
+	}
 	else if (MsgType == TEXT("ViewerAction_Action"))
 	{
 		const TSharedPtr<FJsonObject>* DataObj;
@@ -158,6 +180,61 @@ void UTentacleWebSocketClient::OnMessageReceived(const FString& Message)
 			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
 		}
 		OnViewerActionAction.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Connections_Status"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnConnectionsStatus.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Connections_Prompt"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnConnectionsPrompt.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Connections_Result"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnConnectionsResult.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Connections_PermissionNeeded"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnConnectionsPermissionNeeded.Broadcast(DataJson);
+	}
+	else if (MsgType == TEXT("Rpc_Response"))
+	{
+		const TSharedPtr<FJsonObject>* DataObj;
+		FString DataJson;
+		if (JsonObject->TryGetObjectField(TEXT("data"), DataObj))
+		{
+			TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&DataJson);
+			FJsonSerializer::Serialize((*DataObj).ToSharedRef(), Writer);
+		}
+		OnRpcResponse.Broadcast(DataJson);
 	}
 }
 
@@ -193,5 +270,54 @@ void UTentacleWebSocketClient::SendStreamSendChatMessage(const FString& DataJson
 {
 	if (!WebSocket.IsValid()) return;
 	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Stream_SendChatMessage"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendTwitchSendChatMessage(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Twitch_SendChatMessage"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendKickPostChatMessage(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Kick_PostChatMessage"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendConnectionsConnect(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Connections_Connect"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendConnectionsCancelConnect(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Connections_CancelConnect"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendConnectionsDeclinePermissions(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Connections_DeclinePermissions"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendConnectionsDisconnect(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Connections_Disconnect"), *DataJson);
+	WebSocket->Send(Payload);
+}
+
+void UTentacleWebSocketClient::SendRpcRequest(const FString& DataJson)
+{
+	if (!WebSocket.IsValid()) return;
+	FString Payload = FString::Printf(TEXT("{\"type\":\"%s\",\"data\":%s}"), TEXT("Rpc_Request"), *DataJson);
 	WebSocket->Send(Payload);
 }

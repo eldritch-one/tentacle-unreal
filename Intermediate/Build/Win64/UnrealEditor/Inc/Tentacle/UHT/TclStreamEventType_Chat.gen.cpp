@@ -41,10 +41,10 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamEventType_Chat_Statics
 		{ "ChatMessageSent.Comment", "/** \"chat.message.sent\" */" },
 		{ "ChatMessageSent.Name", "ETclStreamEventType_Chat::ChatMessageSent" },
 		{ "ChatMessageSent.ToolTip", "\"chat.message.sent\"" },
-		{ "Comment", "/** Chat-message stream event types (both platforms). */" },
+		{ "Comment", "/** Chat-message stream event types (every platform). */" },
 		{ "DisplayName", "StreamEventType_Chat" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_Chat.h" },
-		{ "ToolTip", "Chat-message stream event types (both platforms)." },
+		{ "ToolTip", "Chat-message stream event types (every platform)." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
@@ -76,17 +76,17 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamEventType_Chat()
 // ********** End Enum ETclStreamEventType_Chat ****************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3217948597U) },
+		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 175945103U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_3440720568{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_216443546{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics::EnumInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h__Script_Tentacle_Statics::EnumInfo),
 };
 // ********** End Registration *********************************************************************
 

@@ -15,6 +15,7 @@ void EmptyLinkFunctionForGeneratedCodeTentacle_Obs() {}
 ENGINE_API UClass* Z_Construct_UClass_UActorComponent();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Obs();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Obs_NoRegister();
+TENTACLE_API UFunction* Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature();
 UPackage* Z_Construct_UPackage__Script_Tentacle();
 // ********** End Cross Module References **********************************************************
 
@@ -83,6 +84,86 @@ DEFINE_FUNCTION(UTentacle_Obs::execCallRequest)
 	P_NATIVE_END;
 }
 // ********** End Class UTentacle_Obs Function CallRequest *****************************************
+
+// ********** Begin Class UTentacle_Obs Function SetConnectionSettings *****************************
+struct Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics
+{
+	struct Tentacle_Obs_eventSetConnectionSettings_Parms
+	{
+		FString Host;
+		int32 Port;
+		FString Password;
+		FScriptDelegate OnComplete;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|OBS" },
+		{ "Comment", "/**\n\x09 * Tell Tentacle where OBS is, as the OBS fields in Tentacle's settings do,\n\x09 * and Tentacle connects to it there.\n\x09 *\n\x09 * @param Host       The machine OBS runs on; empty means this one.\n\x09 * @param Port       OBS's websocket port, 4455 unless it was changed in OBS.\n\x09 * @param Password   OBS's websocket password, empty when it has none.\n\x09 * @param OnComplete Runs once with Success, or Failed when Tentacle is not\n\x09 *                   running or refused the settings, such as a port outside\n\x09 *                   1 to 65535 (the reason is logged).\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Obs.h" },
+		{ "Port", "4455" },
+		{ "ToolTip", "Tell Tentacle where OBS is, as the OBS fields in Tentacle's settings do,\nand Tentacle connects to it there.\n\n@param Host       The machine OBS runs on; empty means this one.\n@param Port       OBS's websocket port, 4455 unless it was changed in OBS.\n@param Password   OBS's websocket password, empty when it has none.\n@param OnComplete Runs once with Success, or Failed when Tentacle is not\n                  running or refused the settings, such as a port outside\n                  1 to 65535 (the reason is logged)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Host_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Password_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function SetConnectionSettings constinit property declarations *****************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Host;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_Port;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Password;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function SetConnectionSettings constinit property declarations *******************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function SetConnectionSettings Property Definitions ****************************
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Host = { "Host", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Obs_eventSetConnectionSettings_Parms, Host), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Host_MetaData), NewProp_Host_MetaData) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Port = { "Port", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Obs_eventSetConnectionSettings_Parms, Port), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Password = { "Password", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Obs_eventSetConnectionSettings_Parms, Password), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Password_MetaData), NewProp_Password_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Obs_eventSetConnectionSettings_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 2415240509
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Host,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Port,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_Password,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::NewProp_OnComplete,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::PropPointers) < 2048);
+// ********** End Function SetConnectionSettings Property Definitions ******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTentacle_Obs, nullptr, "SetConnectionSettings", 	Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::Tentacle_Obs_eventSetConnectionSettings_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::Tentacle_Obs_eventSetConnectionSettings_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_Obs::execSetConnectionSettings)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Host);
+	P_GET_PROPERTY(FIntProperty,Z_Param_Port);
+	P_GET_PROPERTY(FStrProperty,Z_Param_Password);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetConnectionSettings(Z_Param_Host,Z_Param_Port,Z_Param_Password,FTclOnDefinitionComplete(Z_Param_Out_OnComplete));
+	P_NATIVE_END;
+}
+// ********** End Class UTentacle_Obs Function SetConnectionSettings *******************************
 
 // ********** Begin Class UTentacle_Obs Function SetCurrentProgramScene ****************************
 struct Z_Construct_UFunction_UTentacle_Obs_SetCurrentProgramScene_Statics
@@ -257,12 +338,14 @@ struct Z_Construct_UClass_UTentacle_Obs_Statics
 // ********** End Class UTentacle_Obs constinit property declarations ******************************
 	static constexpr UE::CodeGen::FClassNativeFunction Funcs[] = {
 		{ .NameUTF8 = UTF8TEXT("CallRequest"), .Pointer = &UTentacle_Obs::execCallRequest },
+		{ .NameUTF8 = UTF8TEXT("SetConnectionSettings"), .Pointer = &UTentacle_Obs::execSetConnectionSettings },
 		{ .NameUTF8 = UTF8TEXT("SetCurrentProgramScene"), .Pointer = &UTentacle_Obs::execSetCurrentProgramScene },
 		{ .NameUTF8 = UTF8TEXT("SetSourceFilterEnabled"), .Pointer = &UTentacle_Obs::execSetSourceFilterEnabled },
 	};
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTentacle_Obs_CallRequest, "CallRequest" }, // 1290082723
+		{ &Z_Construct_UFunction_UTentacle_Obs_SetConnectionSettings, "SetConnectionSettings" }, // 2308479014
 		{ &Z_Construct_UFunction_UTentacle_Obs_SetCurrentProgramScene, "SetCurrentProgramScene" }, // 1635009570
 		{ &Z_Construct_UFunction_UTentacle_Obs_SetSourceFilterEnabled, "SetSourceFilterEnabled" }, // 4025536706
 	};
@@ -311,15 +394,15 @@ UTentacle_Obs::~UTentacle_Obs() {}
 // ********** End Class UTentacle_Obs **************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Obs, UTentacle_Obs::StaticClass, TEXT("UTentacle_Obs"), &Z_Registration_Info_UClass_UTentacle_Obs, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Obs), 1180550208U) },
+		{ Z_Construct_UClass_UTentacle_Obs, UTentacle_Obs::StaticClass, TEXT("UTentacle_Obs"), &Z_Registration_Info_UClass_UTentacle_Obs, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Obs), 1676365560U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_2619563077{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_509422595{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Obs_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

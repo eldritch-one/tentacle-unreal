@@ -6,6 +6,8 @@
 
 #include "UObject/GeneratedCppIncludes.h"
 #include "Tests/TclTestDoubles.h"
+#include "PlatformApi/TclTwitchApiTypes.h"
+#include "UI/TclSignInState.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compiled with !UE_WITH_CONSTINIT_OBJECT");
@@ -13,6 +15,9 @@ void EmptyLinkFunctionForGeneratedCodeTclTestDoubles() {}
 
 // ********** Begin Cross Module References ********************************************************
 COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+TENTACLE_API UClass* Z_Construct_UClass_ATclTestTentacle();
+TENTACLE_API UClass* Z_Construct_UClass_ATclTestTentacle_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_ATentacle();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Color();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Int();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Number();
@@ -24,11 +29,16 @@ TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Vector2();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Vector3();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomControlComponent_Vector4();
 TENTACLE_API UClass* Z_Construct_UClass_UTclCustomEvent_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclPlatformConnection_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclPlatformPermissionNeeded_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Follow_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_Base_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelFollowed_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Base_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Follow_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Raid_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEventBase_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclTestControl_Color();
 TENTACLE_API UClass* Z_Construct_UClass_UTclTestControl_Color_NoRegister();
@@ -52,9 +62,160 @@ TENTACLE_API UClass* Z_Construct_UClass_UTclTestControl_Vector4();
 TENTACLE_API UClass* Z_Construct_UClass_UTclTestControl_Vector4_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclTestRecorder();
 TENTACLE_API UClass* Z_Construct_UClass_UTclTestRecorder_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclTimerEvent_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewer_NoRegister();
+TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclConnectionStatus();
+TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclDefinitionResult();
+TENTACLE_API UScriptStruct* Z_Construct_UScriptStruct_FTclSignInState();
+TENTACLE_API UScriptStruct* Z_Construct_UScriptStruct_FTclTwitchApiGetStreamsOutput();
 UPackage* Z_Construct_UPackage__Script_Tentacle();
 // ********** End Cross Module References **********************************************************
+
+// ********** Begin Class ATclTestTentacle *********************************************************
+FClassRegistrationInfo Z_Registration_Info_UClass_ATclTestTentacle;
+UClass* ATclTestTentacle::GetPrivateStaticClass()
+{
+	using TClass = ATclTestTentacle;
+	if (!Z_Registration_Info_UClass_ATclTestTentacle.InnerSingleton)
+	{
+		GetPrivateStaticClassBody(
+			TClass::StaticPackage(),
+			TEXT("TclTestTentacle"),
+			Z_Registration_Info_UClass_ATclTestTentacle.InnerSingleton,
+			StaticRegisterNativesATclTestTentacle,
+			sizeof(TClass),
+			alignof(TClass),
+			TClass::StaticClassFlags,
+			TClass::StaticClassCastFlags(),
+			TClass::StaticConfigName(),
+			(UClass::ClassConstructorType)InternalConstructor<TClass>,
+			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+			&TClass::Super::StaticClass,
+			&TClass::WithinClass::StaticClass
+		);
+	}
+	return Z_Registration_Info_UClass_ATclTestTentacle.InnerSingleton;
+}
+UClass* Z_Construct_UClass_ATclTestTentacle_NoRegister()
+{
+	return ATclTestTentacle::GetPrivateStaticClass();
+}
+struct Z_Construct_UClass_ATclTestTentacle_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "Comment", "/**\n * A Tentacle actor whose play a test can end. A test world never initializes\n * its actors for play, so RouteEndPlay passes them by; this calls EndPlay as\n * leaving play does.\n */" },
+		{ "IncludePath", "Tests/TclTestDoubles.h" },
+		{ "IsBlueprintBase", "false" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "NotBlueprintType", "true" },
+		{ "ToolTip", "A Tentacle actor whose play a test can end. A test world never initializes\nits actors for play, so RouteEndPlay passes them by; this calls EndPlay as\nleaving play does." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Class ATclTestTentacle constinit property declarations *************************
+// ********** End Class ATclTestTentacle constinit property declarations ***************************
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<ATclTestTentacle>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+}; // struct Z_Construct_UClass_ATclTestTentacle_Statics
+UObject* (*const Z_Construct_UClass_ATclTestTentacle_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_ATentacle,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ATclTestTentacle_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_ATclTestTentacle_Statics::ClassParams = {
+	&ATclTestTentacle::StaticClass,
+	"Engine",
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	nullptr,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	0,
+	0,
+	0x048002ACu,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_ATclTestTentacle_Statics::Class_MetaDataParams), Z_Construct_UClass_ATclTestTentacle_Statics::Class_MetaDataParams)
+};
+void ATclTestTentacle::StaticRegisterNativesATclTestTentacle()
+{
+}
+UClass* Z_Construct_UClass_ATclTestTentacle()
+{
+	if (!Z_Registration_Info_UClass_ATclTestTentacle.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_ATclTestTentacle.OuterSingleton, Z_Construct_UClass_ATclTestTentacle_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_ATclTestTentacle.OuterSingleton;
+}
+ATclTestTentacle::ATclTestTentacle() {}
+DEFINE_VTABLE_PTR_HELPER_CTOR_NS(, ATclTestTentacle);
+ATclTestTentacle::~ATclTestTentacle() {}
+// ********** End Class ATclTestTentacle ***********************************************************
+
+// ********** Begin Class UTclTestRecorder Function Kick_OnChannelFollow ***************************
+struct Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics
+{
+	struct TclTestRecorder_eventKick_OnChannelFollow_Parms
+	{
+		const UTclStreamEvent_Kick_ChannelFollowed* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Kick_OnChannelFollow constinit property declarations ******************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Kick_OnChannelFollow constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Kick_OnChannelFollow Property Definitions *****************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventKick_OnChannelFollow_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Kick_ChannelFollowed_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventKick_OnChannelFollow_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::PropPointers) < 2048);
+// ********** End Function Kick_OnChannelFollow Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Kick_OnChannelFollow", 	Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::TclTestRecorder_eventKick_OnChannelFollow_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::TclTestRecorder_eventKick_OnChannelFollow_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execKick_OnChannelFollow)
+{
+	P_GET_OBJECT(UTclStreamEvent_Kick_ChannelFollowed,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Kick_OnChannelFollow(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Kick_OnChannelFollow *****************************
 
 // ********** Begin Class UTclTestRecorder Function OnChannelFollowed_Kick *************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnChannelFollowed_Kick_Statics
@@ -303,6 +464,116 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnCommandsChanged)
 }
 // ********** End Class UTclTestRecorder Function OnCommandsChanged ********************************
 
+// ********** Begin Class UTclTestRecorder Function OnConnectionChanged ****************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics
+{
+	struct TclTestRecorder_eventOnConnectionChanged_Parms
+	{
+		const UTclPlatformConnection* Connection;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// A platform's connection changing, recorded as \"platform|status\".\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "A platform's connection changing, recorded as \"platform|status\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Connection_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnConnectionChanged constinit property declarations *******************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Connection;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnConnectionChanged constinit property declarations *********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnConnectionChanged Property Definitions ******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::NewProp_Connection = { "Connection", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnConnectionChanged_Parms, Connection), Z_Construct_UClass_UTclPlatformConnection_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Connection_MetaData), NewProp_Connection_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::NewProp_Connection,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::PropPointers) < 2048);
+// ********** End Function OnConnectionChanged Property Definitions ********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnConnectionChanged", 	Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::TclTestRecorder_eventOnConnectionChanged_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::TclTestRecorder_eventOnConnectionChanged_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnConnectionChanged)
+{
+	P_GET_OBJECT(UTclPlatformConnection,Z_Param_Connection);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnConnectionChanged(Z_Param_Connection);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnConnectionChanged ******************************
+
+// ********** Begin Class UTclTestRecorder Function OnConnectionStatusChanged **********************
+struct Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics
+{
+	struct TclTestRecorder_eventOnConnectionStatusChanged_Parms
+	{
+		ETclConnectionStatus ConnectionStatus;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnConnectionStatusChanged constinit property declarations *************
+	static const UECodeGen_Private::FBytePropertyParams NewProp_ConnectionStatus_Underlying;
+	static const UECodeGen_Private::FEnumPropertyParams NewProp_ConnectionStatus;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnConnectionStatusChanged constinit property declarations ***************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnConnectionStatusChanged Property Definitions ************************
+const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::NewProp_ConnectionStatus_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::NewProp_ConnectionStatus = { "ConnectionStatus", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnConnectionStatusChanged_Parms, ConnectionStatus), Z_Construct_UEnum_Tentacle_ETclConnectionStatus, METADATA_PARAMS(0, nullptr) }; // 2736468102
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::NewProp_ConnectionStatus_Underlying,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::NewProp_ConnectionStatus,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::PropPointers) < 2048);
+// ********** End Function OnConnectionStatusChanged Property Definitions **************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnConnectionStatusChanged", 	Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::TclTestRecorder_eventOnConnectionStatusChanged_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::TclTestRecorder_eventOnConnectionStatusChanged_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnConnectionStatusChanged)
+{
+	P_GET_ENUM(ETclConnectionStatus,Z_Param_ConnectionStatus);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnConnectionStatusChanged(ETclConnectionStatus(Z_Param_ConnectionStatus));
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnConnectionStatusChanged ************************
+
 // ********** Begin Class UTclTestRecorder Function OnCustomEvent **********************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnCustomEvent_Statics
 {
@@ -361,6 +632,60 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnCustomEvent)
 	P_NATIVE_END;
 }
 // ********** End Class UTclTestRecorder Function OnCustomEvent ************************************
+
+// ********** Begin Class UTclTestRecorder Function OnDefinitionComplete ***************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics
+{
+	struct TclTestRecorder_eventOnDefinitionComplete_Parms
+	{
+		ETclDefinitionResult Result;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnDefinitionComplete constinit property declarations ******************
+	static const UECodeGen_Private::FBytePropertyParams NewProp_Result_Underlying;
+	static const UECodeGen_Private::FEnumPropertyParams NewProp_Result;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnDefinitionComplete constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnDefinitionComplete Property Definitions *****************************
+const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::NewProp_Result_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::NewProp_Result = { "Result", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnDefinitionComplete_Parms, Result), Z_Construct_UEnum_Tentacle_ETclDefinitionResult, METADATA_PARAMS(0, nullptr) }; // 76671945
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::NewProp_Result_Underlying,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::NewProp_Result,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::PropPointers) < 2048);
+// ********** End Function OnDefinitionComplete Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnDefinitionComplete", 	Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::TclTestRecorder_eventOnDefinitionComplete_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::TclTestRecorder_eventOnDefinitionComplete_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnDefinitionComplete)
+{
+	P_GET_ENUM(ETclDefinitionResult,Z_Param_Result);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnDefinitionComplete(ETclDefinitionResult(Z_Param_Result));
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnDefinitionComplete *****************************
 
 // ********** Begin Class UTclTestRecorder Function OnDefinitionsChanged ***************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnDefinitionsChanged_Statics
@@ -692,6 +1017,75 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnFollow_Twitch)
 }
 // ********** End Class UTclTestRecorder Function OnFollow_Twitch **********************************
 
+// ********** Begin Class UTclTestRecorder Function OnGetStreams ***********************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics
+{
+	struct TclTestRecorder_eventOnGetStreams_Parms
+	{
+		FTclTwitchApiGetStreamsOutput Response;
+		int32 StatusCode;
+		FString ErrorMessage;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// The Twitch and Kick API request nodes' pins. Get Streams records how many\n// streams it read, the first one's login, the next page's cursor, and the\n// status and message; the plain success records the status and message.\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "The Twitch and Kick API request nodes' pins. Get Streams records how many\nstreams it read, the first one's login, the next page's cursor, and the\nstatus and message; the plain success records the status and message." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Response_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ErrorMessage_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnGetStreams constinit property declarations **************************
+	static const UECodeGen_Private::FStructPropertyParams NewProp_Response;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_StatusCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ErrorMessage;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnGetStreams constinit property declarations ****************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnGetStreams Property Definitions *************************************
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_Response = { "Response", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnGetStreams_Parms, Response), Z_Construct_UScriptStruct_FTclTwitchApiGetStreamsOutput, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Response_MetaData), NewProp_Response_MetaData) }; // 3688064228
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_StatusCode = { "StatusCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnGetStreams_Parms, StatusCode), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_ErrorMessage = { "ErrorMessage", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnGetStreams_Parms, ErrorMessage), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ErrorMessage_MetaData), NewProp_ErrorMessage_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_Response,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_StatusCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::NewProp_ErrorMessage,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::PropPointers) < 2048);
+// ********** End Function OnGetStreams Property Definitions ***************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnGetStreams", 	Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::TclTestRecorder_eventOnGetStreams_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::TclTestRecorder_eventOnGetStreams_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnGetStreams()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnGetStreams_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnGetStreams)
+{
+	P_GET_STRUCT_REF(FTclTwitchApiGetStreamsOutput,Z_Param_Out_Response);
+	P_GET_PROPERTY(FIntProperty,Z_Param_StatusCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_ErrorMessage);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnGetStreams(Z_Param_Out_Response,Z_Param_StatusCode,Z_Param_ErrorMessage);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnGetStreams *************************************
+
 // ********** Begin Class UTclTestRecorder Function OnInitialize ***********************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnInitialize_Statics
 {
@@ -834,6 +1228,271 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnIntValueCommittedFromApp)
 }
 // ********** End Class UTclTestRecorder Function OnIntValueCommittedFromApp ***********************
 
+// ********** Begin Class UTclTestRecorder Function OnPermissionNeeded *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics
+{
+	struct TclTestRecorder_eventOnPermissionNeeded_Parms
+	{
+		const UTclPlatformPermissionNeeded* PermissionNeeded;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// A request refused for a permission, recorded as \"Request|platform|first permission\".\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "A request refused for a permission, recorded as \"Request|platform|first permission\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PermissionNeeded_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnPermissionNeeded constinit property declarations ********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_PermissionNeeded;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnPermissionNeeded constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnPermissionNeeded Property Definitions *******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::NewProp_PermissionNeeded = { "PermissionNeeded", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnPermissionNeeded_Parms, PermissionNeeded), Z_Construct_UClass_UTclPlatformPermissionNeeded_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PermissionNeeded_MetaData), NewProp_PermissionNeeded_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::NewProp_PermissionNeeded,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::PropPointers) < 2048);
+// ********** End Function OnPermissionNeeded Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnPermissionNeeded", 	Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::TclTestRecorder_eventOnPermissionNeeded_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::TclTestRecorder_eventOnPermissionNeeded_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnPermissionNeeded)
+{
+	P_GET_OBJECT(UTclPlatformPermissionNeeded,Z_Param_PermissionNeeded);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnPermissionNeeded(Z_Param_PermissionNeeded);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnPermissionNeeded *******************************
+
+// ********** Begin Class UTclTestRecorder Function OnPlatformRequestFailed ************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics
+{
+	struct TclTestRecorder_eventOnPlatformRequestFailed_Parms
+	{
+		int32 StatusCode;
+		FString ErrorMessage;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ErrorMessage_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnPlatformRequestFailed constinit property declarations ***************
+	static const UECodeGen_Private::FIntPropertyParams NewProp_StatusCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ErrorMessage;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnPlatformRequestFailed constinit property declarations *****************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnPlatformRequestFailed Property Definitions **************************
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::NewProp_StatusCode = { "StatusCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnPlatformRequestFailed_Parms, StatusCode), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::NewProp_ErrorMessage = { "ErrorMessage", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnPlatformRequestFailed_Parms, ErrorMessage), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ErrorMessage_MetaData), NewProp_ErrorMessage_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::NewProp_StatusCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::NewProp_ErrorMessage,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::PropPointers) < 2048);
+// ********** End Function OnPlatformRequestFailed Property Definitions ****************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnPlatformRequestFailed", 	Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::TclTestRecorder_eventOnPlatformRequestFailed_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::TclTestRecorder_eventOnPlatformRequestFailed_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnPlatformRequestFailed)
+{
+	P_GET_PROPERTY(FIntProperty,Z_Param_StatusCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_ErrorMessage);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnPlatformRequestFailed(Z_Param_StatusCode,Z_Param_ErrorMessage);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnPlatformRequestFailed **************************
+
+// ********** Begin Class UTclTestRecorder Function OnPlatformRequestSucceeded *********************
+struct Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics
+{
+	struct TclTestRecorder_eventOnPlatformRequestSucceeded_Parms
+	{
+		int32 StatusCode;
+		FString ErrorMessage;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ErrorMessage_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnPlatformRequestSucceeded constinit property declarations ************
+	static const UECodeGen_Private::FIntPropertyParams NewProp_StatusCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ErrorMessage;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnPlatformRequestSucceeded constinit property declarations **************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnPlatformRequestSucceeded Property Definitions ***********************
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::NewProp_StatusCode = { "StatusCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnPlatformRequestSucceeded_Parms, StatusCode), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::NewProp_ErrorMessage = { "ErrorMessage", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnPlatformRequestSucceeded_Parms, ErrorMessage), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ErrorMessage_MetaData), NewProp_ErrorMessage_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::NewProp_StatusCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::NewProp_ErrorMessage,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::PropPointers) < 2048);
+// ********** End Function OnPlatformRequestSucceeded Property Definitions *************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnPlatformRequestSucceeded", 	Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::TclTestRecorder_eventOnPlatformRequestSucceeded_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::TclTestRecorder_eventOnPlatformRequestSucceeded_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnPlatformRequestSucceeded)
+{
+	P_GET_PROPERTY(FIntProperty,Z_Param_StatusCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_ErrorMessage);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnPlatformRequestSucceeded(Z_Param_StatusCode,Z_Param_ErrorMessage);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnPlatformRequestSucceeded ***********************
+
+// ********** Begin Class UTclTestRecorder Function OnRaidEnded_Twitch *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnRaidEnded_Twitch constinit property declarations ********************
+// ********** End Function OnRaidEnded_Twitch constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnRaidEnded_Twitch", 	nullptr, 
+	0, 
+0,
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch_Statics::Function_MetaDataParams)},  };
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnRaidEnded_Twitch)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnRaidEnded_Twitch();
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnRaidEnded_Twitch *******************************
+
+// ********** Begin Class UTclTestRecorder Function OnSignInStateChanged ***************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics
+{
+	struct TclTestRecorder_eventOnSignInStateChanged_Parms
+	{
+		FTclSignInState State;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// A sign-in controller's or Sign In Button's state, recorded as \"Stage|Label\".\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "A sign-in controller's or Sign In Button's state, recorded as \"Stage|Label\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_State_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnSignInStateChanged constinit property declarations ******************
+	static const UECodeGen_Private::FStructPropertyParams NewProp_State;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnSignInStateChanged constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnSignInStateChanged Property Definitions *****************************
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::NewProp_State = { "State", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnSignInStateChanged_Parms, State), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_State_MetaData), NewProp_State_MetaData) }; // 2041459613
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::NewProp_State,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::PropPointers) < 2048);
+// ********** End Function OnSignInStateChanged Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnSignInStateChanged", 	Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::TclTestRecorder_eventOnSignInStateChanged_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::TclTestRecorder_eventOnSignInStateChanged_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnSignInStateChanged)
+{
+	P_GET_STRUCT_REF(FTclSignInState,Z_Param_Out_State);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnSignInStateChanged(Z_Param_Out_State);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnSignInStateChanged *****************************
+
 // ********** Begin Class UTclTestRecorder Function OnSubscribed ***********************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnSubscribed_Statics
 {
@@ -951,6 +1610,222 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnSubscribedOther)
 	P_NATIVE_END;
 }
 // ********** End Class UTclTestRecorder Function OnSubscribedOther ********************************
+
+// ********** Begin Class UTclTestRecorder Function OnTimerFired ***********************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics
+{
+	struct TclTestRecorder_eventOnTimerFired_Parms
+	{
+		const UTclTimerEvent* Event;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnTimerFired constinit property declarations **************************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnTimerFired constinit property declarations ****************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnTimerFired Property Definitions *************************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnTimerFired_Parms, Event), Z_Construct_UClass_UTclTimerEvent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::NewProp_Event,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::PropPointers) < 2048);
+// ********** End Function OnTimerFired Property Definitions ***************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnTimerFired", 	Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::TclTestRecorder_eventOnTimerFired_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::TclTestRecorder_eventOnTimerFired_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnTimerFired()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnTimerFired_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnTimerFired)
+{
+	P_GET_OBJECT(UTclTimerEvent,Z_Param_Event);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnTimerFired(Z_Param_Event);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnTimerFired *************************************
+
+// ********** Begin Class UTclTestRecorder Function OnTimerListenerFired ***************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics
+{
+	struct TclTestRecorder_eventOnTimerListenerFired_Parms
+	{
+		const UTclTimerEvent* Event;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnTimerListenerFired constinit property declarations ******************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnTimerListenerFired constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnTimerListenerFired Property Definitions *****************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnTimerListenerFired_Parms, Event), Z_Construct_UClass_UTclTimerEvent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::NewProp_Event,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::PropPointers) < 2048);
+// ********** End Function OnTimerListenerFired Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnTimerListenerFired", 	Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::TclTestRecorder_eventOnTimerListenerFired_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::TclTestRecorder_eventOnTimerListenerFired_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnTimerListenerFired)
+{
+	P_GET_OBJECT(UTclTimerEvent,Z_Param_Event);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnTimerListenerFired(Z_Param_Event);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnTimerListenerFired *****************************
+
+// ********** Begin Class UTclTestRecorder Function OnTimerSubscribed ******************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics
+{
+	struct TclTestRecorder_eventOnTimerSubscribed_Parms
+	{
+		const UTclTimerEvent* Event;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnTimerSubscribed constinit property declarations *********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnTimerSubscribed constinit property declarations ***********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnTimerSubscribed Property Definitions ********************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnTimerSubscribed_Parms, Event), Z_Construct_UClass_UTclTimerEvent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::NewProp_Event,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::PropPointers) < 2048);
+// ********** End Function OnTimerSubscribed Property Definitions **********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnTimerSubscribed", 	Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::TclTestRecorder_eventOnTimerSubscribed_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::TclTestRecorder_eventOnTimerSubscribed_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnTimerSubscribed)
+{
+	P_GET_OBJECT(UTclTimerEvent,Z_Param_Event);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnTimerSubscribed(Z_Param_Event);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnTimerSubscribed ********************************
+
+// ********** Begin Class UTclTestRecorder Function OnTimerSubscribedOther *************************
+struct Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics
+{
+	struct TclTestRecorder_eventOnTimerSubscribedOther_Parms
+	{
+		const UTclTimerEvent* Event;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function OnTimerSubscribedOther constinit property declarations ****************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function OnTimerSubscribedOther constinit property declarations ******************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function OnTimerSubscribedOther Property Definitions ***************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventOnTimerSubscribedOther_Parms, Event), Z_Construct_UClass_UTclTimerEvent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::NewProp_Event,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::PropPointers) < 2048);
+// ********** End Function OnTimerSubscribedOther Property Definitions *****************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "OnTimerSubscribedOther", 	Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::TclTestRecorder_eventOnTimerSubscribedOther_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::TclTestRecorder_eventOnTimerSubscribedOther_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execOnTimerSubscribedOther)
+{
+	P_GET_OBJECT(UTclTimerEvent,Z_Param_Event);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnTimerSubscribedOther(Z_Param_Event);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function OnTimerSubscribedOther ***************************
 
 // ********** Begin Class UTclTestRecorder Function OnTriggered ************************************
 struct Z_Construct_UFunction_UTclTestRecorder_OnTriggered_Statics
@@ -1119,6 +1994,719 @@ DEFINE_FUNCTION(UTclTestRecorder::execOnViewerAdded_Viewers)
 }
 // ********** End Class UTclTestRecorder Function OnViewerAdded_Viewers ****************************
 
+// ********** Begin Class UTclTestRecorder Function Root_OnChatCommand *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics
+{
+	struct TclTestRecorder_eventRoot_OnChatCommand_Parms
+	{
+		const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ChatMessage_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Root_OnChatCommand constinit property declarations ********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ChatMessage;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Root_OnChatCommand constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Root_OnChatCommand Property Definitions *******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::NewProp_ChatMessage = { "ChatMessage", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnChatCommand_Parms, ChatMessage), Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ChatMessage_MetaData), NewProp_ChatMessage_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnChatCommand_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::NewProp_ChatMessage,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::PropPointers) < 2048);
+// ********** End Function Root_OnChatCommand Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Root_OnChatCommand", 	Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::TclTestRecorder_eventRoot_OnChatCommand_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::TclTestRecorder_eventRoot_OnChatCommand_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execRoot_OnChatCommand)
+{
+	P_GET_OBJECT(UTclStreamEvent_Anywhere_ChatMessage,Z_Param_ChatMessage);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Root_OnChatCommand(Z_Param_ChatMessage,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Root_OnChatCommand *******************************
+
+// ********** Begin Class UTclTestRecorder Function Root_OnChatJoin ********************************
+struct Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics
+{
+	struct TclTestRecorder_eventRoot_OnChatJoin_Parms
+	{
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Root_OnChatJoin constinit property declarations ***********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Root_OnChatJoin constinit property declarations *************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Root_OnChatJoin Property Definitions **********************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnChatJoin_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::PropPointers) < 2048);
+// ********** End Function Root_OnChatJoin Property Definitions ************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Root_OnChatJoin", 	Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::TclTestRecorder_eventRoot_OnChatJoin_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::TclTestRecorder_eventRoot_OnChatJoin_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execRoot_OnChatJoin)
+{
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Root_OnChatJoin(Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Root_OnChatJoin **********************************
+
+// ********** Begin Class UTclTestRecorder Function Root_OnChatMessage *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics
+{
+	struct TclTestRecorder_eventRoot_OnChatMessage_Parms
+	{
+		const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ChatMessage_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Root_OnChatMessage constinit property declarations ********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ChatMessage;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Root_OnChatMessage constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Root_OnChatMessage Property Definitions *******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::NewProp_ChatMessage = { "ChatMessage", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnChatMessage_Parms, ChatMessage), Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ChatMessage_MetaData), NewProp_ChatMessage_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnChatMessage_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::NewProp_ChatMessage,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::PropPointers) < 2048);
+// ********** End Function Root_OnChatMessage Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Root_OnChatMessage", 	Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::TclTestRecorder_eventRoot_OnChatMessage_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::TclTestRecorder_eventRoot_OnChatMessage_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execRoot_OnChatMessage)
+{
+	P_GET_OBJECT(UTclStreamEvent_Anywhere_ChatMessage,Z_Param_ChatMessage);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Root_OnChatMessage(Z_Param_ChatMessage,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Root_OnChatMessage *******************************
+
+// ********** Begin Class UTclTestRecorder Function Root_OnFollow **********************************
+struct Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics
+{
+	struct TclTestRecorder_eventRoot_OnFollow_Parms
+	{
+		const UTclStreamEvent_Anywhere_Follow* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Root_OnFollow constinit property declarations *************************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Root_OnFollow constinit property declarations ***************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Root_OnFollow Property Definitions ************************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnFollow_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Anywhere_Follow_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnFollow_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::PropPointers) < 2048);
+// ********** End Function Root_OnFollow Property Definitions **************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Root_OnFollow", 	Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::TclTestRecorder_eventRoot_OnFollow_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::TclTestRecorder_eventRoot_OnFollow_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execRoot_OnFollow)
+{
+	P_GET_OBJECT(UTclStreamEvent_Anywhere_Follow,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Root_OnFollow(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Root_OnFollow ************************************
+
+// ********** Begin Class UTclTestRecorder Function Root_OnStreamEvent *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics
+{
+	struct TclTestRecorder_eventRoot_OnStreamEvent_Parms
+	{
+		const UTclStreamEventBase* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// The entry point's and the platform components' stream members. Each handler\n// is named after its surface as well as its delegate, because the surfaces\n// can share delegate names (Tentacle's On Chat Message and Kick's).\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "The entry point's and the platform components' stream members. Each handler\nis named after its surface as well as its delegate, because the surfaces\ncan share delegate names (Tentacle's On Chat Message and Kick's)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Root_OnStreamEvent constinit property declarations ********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Root_OnStreamEvent constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Root_OnStreamEvent Property Definitions *******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnStreamEvent_Parms, Event), Z_Construct_UClass_UTclStreamEventBase_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventRoot_OnStreamEvent_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::PropPointers) < 2048);
+// ********** End Function Root_OnStreamEvent Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Root_OnStreamEvent", 	Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::TclTestRecorder_eventRoot_OnStreamEvent_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::TclTestRecorder_eventRoot_OnStreamEvent_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execRoot_OnStreamEvent)
+{
+	P_GET_OBJECT(UTclStreamEventBase,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Root_OnStreamEvent(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Root_OnStreamEvent *******************************
+
+// ********** Begin Class UTclTestRecorder Function SignIn_OnConnected *****************************
+struct Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics
+{
+	struct TclTestRecorder_eventSignIn_OnConnected_Parms
+	{
+		FString Url;
+		FString UserCode;
+		FString Message;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Url_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserCode_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function SignIn_OnConnected constinit property declarations ********************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Url;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UserCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function SignIn_OnConnected constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function SignIn_OnConnected Property Definitions *******************************
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_Url = { "Url", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnConnected_Parms, Url), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Url_MetaData), NewProp_Url_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_UserCode = { "UserCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnConnected_Parms, UserCode), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserCode_MetaData), NewProp_UserCode_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnConnected_Parms, Message), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Message_MetaData), NewProp_Message_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_Url,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_UserCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::NewProp_Message,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::PropPointers) < 2048);
+// ********** End Function SignIn_OnConnected Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "SignIn_OnConnected", 	Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::TclTestRecorder_eventSignIn_OnConnected_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::TclTestRecorder_eventSignIn_OnConnected_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execSignIn_OnConnected)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Url);
+	P_GET_PROPERTY(FStrProperty,Z_Param_UserCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_Message);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SignIn_OnConnected(Z_Param_Url,Z_Param_UserCode,Z_Param_Message);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function SignIn_OnConnected *******************************
+
+// ********** Begin Class UTclTestRecorder Function SignIn_OnFailed ********************************
+struct Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics
+{
+	struct TclTestRecorder_eventSignIn_OnFailed_Parms
+	{
+		FString Url;
+		FString UserCode;
+		FString Message;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Url_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserCode_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function SignIn_OnFailed constinit property declarations ***********************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Url;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UserCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function SignIn_OnFailed constinit property declarations *************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function SignIn_OnFailed Property Definitions **********************************
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_Url = { "Url", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnFailed_Parms, Url), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Url_MetaData), NewProp_Url_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_UserCode = { "UserCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnFailed_Parms, UserCode), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserCode_MetaData), NewProp_UserCode_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnFailed_Parms, Message), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Message_MetaData), NewProp_Message_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_Url,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_UserCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::NewProp_Message,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::PropPointers) < 2048);
+// ********** End Function SignIn_OnFailed Property Definitions ************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "SignIn_OnFailed", 	Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::TclTestRecorder_eventSignIn_OnFailed_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::TclTestRecorder_eventSignIn_OnFailed_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execSignIn_OnFailed)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Url);
+	P_GET_PROPERTY(FStrProperty,Z_Param_UserCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_Message);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SignIn_OnFailed(Z_Param_Url,Z_Param_UserCode,Z_Param_Message);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function SignIn_OnFailed **********************************
+
+// ********** Begin Class UTclTestRecorder Function SignIn_OnPrompt ********************************
+struct Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics
+{
+	struct TclTestRecorder_eventSignIn_OnPrompt_Parms
+	{
+		FString Url;
+		FString UserCode;
+		FString Message;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "// The Sign In node's pins. Each records its pins as \"url|code|message\".\n" },
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+		{ "ToolTip", "The Sign In node's pins. Each records its pins as \"url|code|message\"." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Url_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserCode_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function SignIn_OnPrompt constinit property declarations ***********************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Url;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_UserCode;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function SignIn_OnPrompt constinit property declarations *************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function SignIn_OnPrompt Property Definitions **********************************
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_Url = { "Url", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnPrompt_Parms, Url), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Url_MetaData), NewProp_Url_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_UserCode = { "UserCode", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnPrompt_Parms, UserCode), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserCode_MetaData), NewProp_UserCode_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventSignIn_OnPrompt_Parms, Message), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Message_MetaData), NewProp_Message_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_Url,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_UserCode,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::NewProp_Message,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::PropPointers) < 2048);
+// ********** End Function SignIn_OnPrompt Property Definitions ************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "SignIn_OnPrompt", 	Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::TclTestRecorder_eventSignIn_OnPrompt_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::TclTestRecorder_eventSignIn_OnPrompt_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execSignIn_OnPrompt)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Url);
+	P_GET_PROPERTY(FStrProperty,Z_Param_UserCode);
+	P_GET_PROPERTY(FStrProperty,Z_Param_Message);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SignIn_OnPrompt(Z_Param_Url,Z_Param_UserCode,Z_Param_Message);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function SignIn_OnPrompt **********************************
+
+// ********** Begin Class UTclTestRecorder Function Twitch_OnChannelChatMessage ********************
+struct Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics
+{
+	struct TclTestRecorder_eventTwitch_OnChannelChatMessage_Parms
+	{
+		const UTclStreamEvent_Twitch_ChatMessage* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Twitch_OnChannelChatMessage constinit property declarations ***********
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Twitch_OnChannelChatMessage constinit property declarations *************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Twitch_OnChannelChatMessage Property Definitions **********************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelChatMessage_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelChatMessage_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::PropPointers) < 2048);
+// ********** End Function Twitch_OnChannelChatMessage Property Definitions ************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Twitch_OnChannelChatMessage", 	Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::TclTestRecorder_eventTwitch_OnChannelChatMessage_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::TclTestRecorder_eventTwitch_OnChannelChatMessage_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execTwitch_OnChannelChatMessage)
+{
+	P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Twitch_OnChannelChatMessage(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Twitch_OnChannelChatMessage **********************
+
+// ********** Begin Class UTclTestRecorder Function Twitch_OnChannelFollow *************************
+struct Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics
+{
+	struct TclTestRecorder_eventTwitch_OnChannelFollow_Parms
+	{
+		const UTclStreamEvent_Twitch_Follow* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Twitch_OnChannelFollow constinit property declarations ****************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Twitch_OnChannelFollow constinit property declarations ******************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Twitch_OnChannelFollow Property Definitions ***************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelFollow_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Follow_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelFollow_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::PropPointers) < 2048);
+// ********** End Function Twitch_OnChannelFollow Property Definitions *****************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Twitch_OnChannelFollow", 	Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::TclTestRecorder_eventTwitch_OnChannelFollow_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::TclTestRecorder_eventTwitch_OnChannelFollow_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execTwitch_OnChannelFollow)
+{
+	P_GET_OBJECT(UTclStreamEvent_Twitch_Follow,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Twitch_OnChannelFollow(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Twitch_OnChannelFollow ***************************
+
+// ********** Begin Class UTclTestRecorder Function Twitch_OnChannelRaid ***************************
+struct Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics
+{
+	struct TclTestRecorder_eventTwitch_OnChannelRaid_Parms
+	{
+		const UTclStreamEvent_Twitch_Raid* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function Twitch_OnChannelRaid constinit property declarations ******************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function Twitch_OnChannelRaid constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function Twitch_OnChannelRaid Property Definitions *****************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelRaid_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Raid_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclTestRecorder_eventTwitch_OnChannelRaid_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::PropPointers) < 2048);
+// ********** End Function Twitch_OnChannelRaid Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "Twitch_OnChannelRaid", 	Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::TclTestRecorder_eventTwitch_OnChannelRaid_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::TclTestRecorder_eventTwitch_OnChannelRaid_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execTwitch_OnChannelRaid)
+{
+	P_GET_OBJECT(UTclStreamEvent_Twitch_Raid,Z_Param_Event);
+	P_GET_OBJECT(UTclViewer,Z_Param_Viewer);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->Twitch_OnChannelRaid(Z_Param_Event,Z_Param_Viewer);
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function Twitch_OnChannelRaid *****************************
+
+// ********** Begin Class UTclTestRecorder Function TwitchExtras_OnIncomingRaidEnded ***************
+struct Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Private/Tests/TclTestDoubles.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function TwitchExtras_OnIncomingRaidEnded constinit property declarations ******
+// ********** End Function TwitchExtras_OnIncomingRaidEnded constinit property declarations ********
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclTestRecorder, nullptr, "TwitchExtras_OnIncomingRaidEnded", 	nullptr, 
+	0, 
+0,
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded_Statics::Function_MetaDataParams)},  };
+UFunction* Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclTestRecorder::execTwitchExtras_OnIncomingRaidEnded)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->TwitchExtras_OnIncomingRaidEnded();
+	P_NATIVE_END;
+}
+// ********** End Class UTclTestRecorder Function TwitchExtras_OnIncomingRaidEnded *****************
+
 // ********** Begin Class UTclTestRecorder *********************************************************
 FClassRegistrationInfo Z_Registration_Info_UClass_UTclTestRecorder;
 UClass* UTclTestRecorder::GetPrivateStaticClass()
@@ -1165,49 +2753,101 @@ struct Z_Construct_UClass_UTclTestRecorder_Statics
 // ********** Begin Class UTclTestRecorder constinit property declarations *************************
 // ********** End Class UTclTestRecorder constinit property declarations ***************************
 	static constexpr UE::CodeGen::FClassNativeFunction Funcs[] = {
+		{ .NameUTF8 = UTF8TEXT("Kick_OnChannelFollow"), .Pointer = &UTclTestRecorder::execKick_OnChannelFollow },
 		{ .NameUTF8 = UTF8TEXT("OnChannelFollowed_Kick"), .Pointer = &UTclTestRecorder::execOnChannelFollowed_Kick },
 		{ .NameUTF8 = UTF8TEXT("OnChatJoin_Anywhere"), .Pointer = &UTclTestRecorder::execOnChatJoin_Anywhere },
 		{ .NameUTF8 = UTF8TEXT("OnChatJoin_Kick"), .Pointer = &UTclTestRecorder::execOnChatJoin_Kick },
 		{ .NameUTF8 = UTF8TEXT("OnChatJoin_Twitch"), .Pointer = &UTclTestRecorder::execOnChatJoin_Twitch },
 		{ .NameUTF8 = UTF8TEXT("OnCommandsChanged"), .Pointer = &UTclTestRecorder::execOnCommandsChanged },
+		{ .NameUTF8 = UTF8TEXT("OnConnectionChanged"), .Pointer = &UTclTestRecorder::execOnConnectionChanged },
+		{ .NameUTF8 = UTF8TEXT("OnConnectionStatusChanged"), .Pointer = &UTclTestRecorder::execOnConnectionStatusChanged },
 		{ .NameUTF8 = UTF8TEXT("OnCustomEvent"), .Pointer = &UTclTestRecorder::execOnCustomEvent },
+		{ .NameUTF8 = UTF8TEXT("OnDefinitionComplete"), .Pointer = &UTclTestRecorder::execOnDefinitionComplete },
 		{ .NameUTF8 = UTF8TEXT("OnDefinitionsChanged"), .Pointer = &UTclTestRecorder::execOnDefinitionsChanged },
 		{ .NameUTF8 = UTF8TEXT("OnEvent_Anywhere"), .Pointer = &UTclTestRecorder::execOnEvent_Anywhere },
 		{ .NameUTF8 = UTF8TEXT("OnEvent_Kick"), .Pointer = &UTclTestRecorder::execOnEvent_Kick },
 		{ .NameUTF8 = UTF8TEXT("OnEvent_Twitch"), .Pointer = &UTclTestRecorder::execOnEvent_Twitch },
 		{ .NameUTF8 = UTF8TEXT("OnFollow_Anywhere"), .Pointer = &UTclTestRecorder::execOnFollow_Anywhere },
 		{ .NameUTF8 = UTF8TEXT("OnFollow_Twitch"), .Pointer = &UTclTestRecorder::execOnFollow_Twitch },
+		{ .NameUTF8 = UTF8TEXT("OnGetStreams"), .Pointer = &UTclTestRecorder::execOnGetStreams },
 		{ .NameUTF8 = UTF8TEXT("OnInitialize"), .Pointer = &UTclTestRecorder::execOnInitialize },
 		{ .NameUTF8 = UTF8TEXT("OnIntValueChangedFromApp"), .Pointer = &UTclTestRecorder::execOnIntValueChangedFromApp },
 		{ .NameUTF8 = UTF8TEXT("OnIntValueCommittedFromApp"), .Pointer = &UTclTestRecorder::execOnIntValueCommittedFromApp },
+		{ .NameUTF8 = UTF8TEXT("OnPermissionNeeded"), .Pointer = &UTclTestRecorder::execOnPermissionNeeded },
+		{ .NameUTF8 = UTF8TEXT("OnPlatformRequestFailed"), .Pointer = &UTclTestRecorder::execOnPlatformRequestFailed },
+		{ .NameUTF8 = UTF8TEXT("OnPlatformRequestSucceeded"), .Pointer = &UTclTestRecorder::execOnPlatformRequestSucceeded },
+		{ .NameUTF8 = UTF8TEXT("OnRaidEnded_Twitch"), .Pointer = &UTclTestRecorder::execOnRaidEnded_Twitch },
+		{ .NameUTF8 = UTF8TEXT("OnSignInStateChanged"), .Pointer = &UTclTestRecorder::execOnSignInStateChanged },
 		{ .NameUTF8 = UTF8TEXT("OnSubscribed"), .Pointer = &UTclTestRecorder::execOnSubscribed },
 		{ .NameUTF8 = UTF8TEXT("OnSubscribedOther"), .Pointer = &UTclTestRecorder::execOnSubscribedOther },
+		{ .NameUTF8 = UTF8TEXT("OnTimerFired"), .Pointer = &UTclTestRecorder::execOnTimerFired },
+		{ .NameUTF8 = UTF8TEXT("OnTimerListenerFired"), .Pointer = &UTclTestRecorder::execOnTimerListenerFired },
+		{ .NameUTF8 = UTF8TEXT("OnTimerSubscribed"), .Pointer = &UTclTestRecorder::execOnTimerSubscribed },
+		{ .NameUTF8 = UTF8TEXT("OnTimerSubscribedOther"), .Pointer = &UTclTestRecorder::execOnTimerSubscribedOther },
 		{ .NameUTF8 = UTF8TEXT("OnTriggered"), .Pointer = &UTclTestRecorder::execOnTriggered },
 		{ .NameUTF8 = UTF8TEXT("OnViewerAdded_Actor"), .Pointer = &UTclTestRecorder::execOnViewerAdded_Actor },
 		{ .NameUTF8 = UTF8TEXT("OnViewerAdded_Viewers"), .Pointer = &UTclTestRecorder::execOnViewerAdded_Viewers },
+		{ .NameUTF8 = UTF8TEXT("Root_OnChatCommand"), .Pointer = &UTclTestRecorder::execRoot_OnChatCommand },
+		{ .NameUTF8 = UTF8TEXT("Root_OnChatJoin"), .Pointer = &UTclTestRecorder::execRoot_OnChatJoin },
+		{ .NameUTF8 = UTF8TEXT("Root_OnChatMessage"), .Pointer = &UTclTestRecorder::execRoot_OnChatMessage },
+		{ .NameUTF8 = UTF8TEXT("Root_OnFollow"), .Pointer = &UTclTestRecorder::execRoot_OnFollow },
+		{ .NameUTF8 = UTF8TEXT("Root_OnStreamEvent"), .Pointer = &UTclTestRecorder::execRoot_OnStreamEvent },
+		{ .NameUTF8 = UTF8TEXT("SignIn_OnConnected"), .Pointer = &UTclTestRecorder::execSignIn_OnConnected },
+		{ .NameUTF8 = UTF8TEXT("SignIn_OnFailed"), .Pointer = &UTclTestRecorder::execSignIn_OnFailed },
+		{ .NameUTF8 = UTF8TEXT("SignIn_OnPrompt"), .Pointer = &UTclTestRecorder::execSignIn_OnPrompt },
+		{ .NameUTF8 = UTF8TEXT("Twitch_OnChannelChatMessage"), .Pointer = &UTclTestRecorder::execTwitch_OnChannelChatMessage },
+		{ .NameUTF8 = UTF8TEXT("Twitch_OnChannelFollow"), .Pointer = &UTclTestRecorder::execTwitch_OnChannelFollow },
+		{ .NameUTF8 = UTF8TEXT("Twitch_OnChannelRaid"), .Pointer = &UTclTestRecorder::execTwitch_OnChannelRaid },
+		{ .NameUTF8 = UTF8TEXT("TwitchExtras_OnIncomingRaidEnded"), .Pointer = &UTclTestRecorder::execTwitchExtras_OnIncomingRaidEnded },
 	};
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
+		{ &Z_Construct_UFunction_UTclTestRecorder_Kick_OnChannelFollow, "Kick_OnChannelFollow" }, // 809882381
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnChannelFollowed_Kick, "OnChannelFollowed_Kick" }, // 3077225469
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnChatJoin_Anywhere, "OnChatJoin_Anywhere" }, // 804717981
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnChatJoin_Kick, "OnChatJoin_Kick" }, // 117126539
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnChatJoin_Twitch, "OnChatJoin_Twitch" }, // 702238500
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnCommandsChanged, "OnCommandsChanged" }, // 3120765363
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnConnectionChanged, "OnConnectionChanged" }, // 3429612661
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnConnectionStatusChanged, "OnConnectionStatusChanged" }, // 710874206
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnCustomEvent, "OnCustomEvent" }, // 112917473
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnDefinitionComplete, "OnDefinitionComplete" }, // 101477945
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnDefinitionsChanged, "OnDefinitionsChanged" }, // 2525969180
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnEvent_Anywhere, "OnEvent_Anywhere" }, // 255908351
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnEvent_Kick, "OnEvent_Kick" }, // 87809436
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnEvent_Twitch, "OnEvent_Twitch" }, // 3613495515
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnFollow_Anywhere, "OnFollow_Anywhere" }, // 3140409008
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnFollow_Twitch, "OnFollow_Twitch" }, // 2942826262
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnGetStreams, "OnGetStreams" }, // 1042496529
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnInitialize, "OnInitialize" }, // 3206930652
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnIntValueChangedFromApp, "OnIntValueChangedFromApp" }, // 522356660
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnIntValueCommittedFromApp, "OnIntValueCommittedFromApp" }, // 881453102
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnPermissionNeeded, "OnPermissionNeeded" }, // 898304723
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestFailed, "OnPlatformRequestFailed" }, // 2152510780
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnPlatformRequestSucceeded, "OnPlatformRequestSucceeded" }, // 2979849700
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnRaidEnded_Twitch, "OnRaidEnded_Twitch" }, // 4249465431
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnSignInStateChanged, "OnSignInStateChanged" }, // 1687648363
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnSubscribed, "OnSubscribed" }, // 331950799
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnSubscribedOther, "OnSubscribedOther" }, // 1376145581
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnTimerFired, "OnTimerFired" }, // 3188709641
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnTimerListenerFired, "OnTimerListenerFired" }, // 3958508878
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribed, "OnTimerSubscribed" }, // 2697858598
+		{ &Z_Construct_UFunction_UTclTestRecorder_OnTimerSubscribedOther, "OnTimerSubscribedOther" }, // 3316885430
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnTriggered, "OnTriggered" }, // 1042030362
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnViewerAdded_Actor, "OnViewerAdded_Actor" }, // 3765375741
 		{ &Z_Construct_UFunction_UTclTestRecorder_OnViewerAdded_Viewers, "OnViewerAdded_Viewers" }, // 2775653054
+		{ &Z_Construct_UFunction_UTclTestRecorder_Root_OnChatCommand, "Root_OnChatCommand" }, // 1110704068
+		{ &Z_Construct_UFunction_UTclTestRecorder_Root_OnChatJoin, "Root_OnChatJoin" }, // 2324498812
+		{ &Z_Construct_UFunction_UTclTestRecorder_Root_OnChatMessage, "Root_OnChatMessage" }, // 1409418368
+		{ &Z_Construct_UFunction_UTclTestRecorder_Root_OnFollow, "Root_OnFollow" }, // 1284482727
+		{ &Z_Construct_UFunction_UTclTestRecorder_Root_OnStreamEvent, "Root_OnStreamEvent" }, // 4007712997
+		{ &Z_Construct_UFunction_UTclTestRecorder_SignIn_OnConnected, "SignIn_OnConnected" }, // 1119666743
+		{ &Z_Construct_UFunction_UTclTestRecorder_SignIn_OnFailed, "SignIn_OnFailed" }, // 3633525326
+		{ &Z_Construct_UFunction_UTclTestRecorder_SignIn_OnPrompt, "SignIn_OnPrompt" }, // 2463207628
+		{ &Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelChatMessage, "Twitch_OnChannelChatMessage" }, // 3778826225
+		{ &Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelFollow, "Twitch_OnChannelFollow" }, // 2508304179
+		{ &Z_Construct_UFunction_UTclTestRecorder_Twitch_OnChannelRaid, "Twitch_OnChannelRaid" }, // 1852513312
+		{ &Z_Construct_UFunction_UTclTestRecorder_TwitchExtras_OnIncomingRaidEnded, "TwitchExtras_OnIncomingRaidEnded" }, // 3956129181
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -2124,10 +3764,11 @@ UTclTestControl_Vector4::~UTclTestControl_Vector4() {}
 // ********** End Class UTclTestControl_Vector4 ****************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclTestRecorder, UTclTestRecorder::StaticClass, TEXT("UTclTestRecorder"), &Z_Registration_Info_UClass_UTclTestRecorder, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestRecorder), 206476784U) },
+		{ Z_Construct_UClass_ATclTestTentacle, ATclTestTentacle::StaticClass, TEXT("ATclTestTentacle"), &Z_Registration_Info_UClass_ATclTestTentacle, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATclTestTentacle), 4083302667U) },
+		{ Z_Construct_UClass_UTclTestRecorder, UTclTestRecorder::StaticClass, TEXT("UTclTestRecorder"), &Z_Registration_Info_UClass_UTclTestRecorder, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestRecorder), 800000946U) },
 		{ Z_Construct_UClass_UTclTestControl_Color, UTclTestControl_Color::StaticClass, TEXT("UTclTestControl_Color"), &Z_Registration_Info_UClass_UTclTestControl_Color, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestControl_Color), 1840383574U) },
 		{ Z_Construct_UClass_UTclTestControl_Int, UTclTestControl_Int::StaticClass, TEXT("UTclTestControl_Int"), &Z_Registration_Info_UClass_UTclTestControl_Int, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestControl_Int), 1400416162U) },
 		{ Z_Construct_UClass_UTclTestControl_Number, UTclTestControl_Number::StaticClass, TEXT("UTclTestControl_Number"), &Z_Registration_Info_UClass_UTclTestControl_Number, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestControl_Number), 965125262U) },
@@ -2139,10 +3780,10 @@ struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Ten
 		{ Z_Construct_UClass_UTclTestControl_Vector3, UTclTestControl_Vector3::StaticClass, TEXT("UTclTestControl_Vector3"), &Z_Registration_Info_UClass_UTclTestControl_Vector3, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestControl_Vector3), 2450805071U) },
 		{ Z_Construct_UClass_UTclTestControl_Vector4, UTclTestControl_Vector4::StaticClass, TEXT("UTclTestControl_Vector4"), &Z_Registration_Info_UClass_UTclTestControl_Vector4, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclTestControl_Vector4), 2919117096U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_1837466212{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_1161227019{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Private_Tests_TclTestDoubles_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

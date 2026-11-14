@@ -25,6 +25,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Id;
 
+	/** The command without its prefix (for example `dice` for a `!dice` command), or the phrase for a phrase trigger. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Name;
 
@@ -34,9 +35,14 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	bool bEnabled = false;
 
+	/** What the streamer wrote the command is for, or `null` when they wrote nothing. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Description;
 
+	/**
+	 * What the bot replies with, template variables such as `{user}` and
+	 * `{commands}` still in it, or `null` for a command that only acts.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString ResponseTemplate;
 
@@ -46,18 +52,27 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	ETclBotCommandPermission Permission;
 
+	/** The platforms the command answers on. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TArray<ETclStreamPlatform> Platforms;
 
+	/** How long one viewer waits before using the command again, in seconds. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	int32 UserCooldownSeconds = 0;
 
+	/** How long everyone waits before the command answers again, in seconds. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	int32 GlobalCooldownSeconds = 0;
 
+	/**
+	 * Meant to ignore a viewer chatting in the channel for the first time. It
+	 * has no effect yet: Tentacle does not tell first-time chatters apart, so
+	 * the bot answers them like anyone else.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	bool bIgnoreFirstTimeChatters = false;
 
+	/** How old a viewer's account must be to use the command, in days. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	int32 MinAccountAgeDays = 0;
 

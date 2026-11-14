@@ -36,6 +36,7 @@ UTclCustomEventDefinition* UTclCustomEventDefinition::Parse(UObject* Outer, cons
 			Result->ConditionsMode = StringToETclCustomEventConditionsMode(EnumStr);
 		}
 	}
+	SafeGetBool(JsonObject, TEXT("suppressStreamEvent"), Result->bSuppressStreamEvent, true, TEXT("UTclCustomEventDefinition"));
 	SafeGetString(JsonObject, TEXT("createdAt"), Result->CreatedAt, true, TEXT("UTclCustomEventDefinition"));
 	SafeGetString(JsonObject, TEXT("updatedAt"), Result->UpdatedAt, true, TEXT("UTclCustomEventDefinition"));
 	SafeGetString(JsonObject, TEXT("userId"), Result->UserId, false, TEXT("UTclCustomEventDefinition"));
