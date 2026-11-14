@@ -27,7 +27,7 @@ namespace
 	}
 
 	/** A handler bound to one of the recorder's functions. */
-	FTclCustomEventHandler Handler(UTclTestRecorder* Recorder, FName Function)
+	FTclCustomEventHandler CustomEventHandler(UTclTestRecorder* Recorder, FName Function)
 	{
 		FTclCustomEventHandler Result;
 		Result.BindUFunction(Recorder, Function);
@@ -53,8 +53,8 @@ bool FTclCustomEventsSubscribeTest::RunTest(const FString& Parameters)
 	UTclTestRecorder* Recorder = NewObject<UTclTestRecorder>(Outer);
 	CustomEvents->OnCustomEvent.AddDynamic(Recorder, &UTclTestRecorder::OnCustomEvent);
 
-	const FTclCustomEventHandler Party = Handler(Recorder, GET_FUNCTION_NAME_CHECKED(UTclTestRecorder, OnSubscribed));
-	const FTclCustomEventHandler Quake = Handler(Recorder, GET_FUNCTION_NAME_CHECKED(UTclTestRecorder, OnSubscribedOther));
+	const FTclCustomEventHandler Party = CustomEventHandler(Recorder, GET_FUNCTION_NAME_CHECKED(UTclTestRecorder, OnSubscribed));
+	const FTclCustomEventHandler Quake = CustomEventHandler(Recorder, GET_FUNCTION_NAME_CHECKED(UTclTestRecorder, OnSubscribedOther));
 
 	CustomEvents->Subscribe(TEXT("Demo Party"), Party);
 	CustomEvents->Subscribe(TEXT("Demo Quake"), Quake, true);

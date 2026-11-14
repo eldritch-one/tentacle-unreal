@@ -2,6 +2,9 @@
 
 #include "SpoutContext.h"
 
+// Spout is Windows (DirectX) only, so elsewhere this file compiles to nothing.
+#if TENTACLE_WITH_SPOUT
+
 #include "Windows/AllowWindowsPlatformTypes.h"
 #include <d3d11on12.h>
 #include "Windows/HideWindowsPlatformTypes.h"
@@ -172,3 +175,5 @@ FSpoutContext::ToDXGIFormat(EPixelFormat Format)
 		return DXGI_FORMAT_UNKNOWN;
 	}
 }
+
+#endif // TENTACLE_WITH_SPOUT

@@ -139,11 +139,11 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_ServerShutdown() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclRealtimeEvent_ServerShutdown_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Realtime server shutdown notification.\n\nEmitted when the Tentacle server is performing a graceful shutdown (e.g.\nduring a deployment). `client.realtime` acts on it: once the connection\ncloses it comes straight back when `reconnectImmediately` is true, and waits\nout the usual backoff when it is false. The event still reaches `onEvent`, so\na consumer can show that Tentacle is restarting. */" },
+		{ "Comment", "/** Realtime server shutdown notification.\n\nEmitted when the Tentacle server is performing a graceful shutdown (e.g.\nduring a deployment). Once the connection closes, a client reconnects\nstraight away when `reconnectImmediately` is true, and waits out its usual\nbackoff when it is false. */" },
 		{ "DisplayName", "RealtimeEvent_ServerShutdown" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent_ServerShutdown.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_ServerShutdown.h" },
-		{ "ToolTip", "Realtime server shutdown notification.\n\nEmitted when the Tentacle server is performing a graceful shutdown (e.g.\nduring a deployment). `client.realtime` acts on it: once the connection\ncloses it comes straight back when `reconnectImmediately` is true, and waits\nout the usual backoff when it is false. The event still reaches `onEvent`, so\na consumer can show that Tentacle is restarting." },
+		{ "ToolTip", "Realtime server shutdown notification.\n\nEmitted when the Tentacle server is performing a graceful shutdown (e.g.\nduring a deployment). Once the connection closes, a client reconnects\nstraight away when `reconnectImmediately` is true, and waits out its usual\nbackoff when it is false." },
 	};
 #endif
 #if WITH_METADATA
@@ -194,9 +194,9 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_ServerShutdown() {}
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_ServerShutdown_h_Statics::ClassInfo[] = {
 		{ Z_Construct_UClass_UTclRealtimeEvent_ServerShutdown_Payload, UTclRealtimeEvent_ServerShutdown_Payload::StaticClass, TEXT("UTclRealtimeEvent_ServerShutdown_Payload"), &Z_Registration_Info_UClass_UTclRealtimeEvent_ServerShutdown_Payload, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_ServerShutdown_Payload), 3696122564U) },
-		{ Z_Construct_UClass_UTclRealtimeEvent_ServerShutdown, UTclRealtimeEvent_ServerShutdown::StaticClass, TEXT("UTclRealtimeEvent_ServerShutdown"), &Z_Registration_Info_UClass_UTclRealtimeEvent_ServerShutdown, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_ServerShutdown), 2582894580U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent_ServerShutdown, UTclRealtimeEvent_ServerShutdown::StaticClass, TEXT("UTclRealtimeEvent_ServerShutdown"), &Z_Registration_Info_UClass_UTclRealtimeEvent_ServerShutdown, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_ServerShutdown), 1924899667U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_ServerShutdown_h_2942460087(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_ServerShutdown_h_199719301(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_ServerShutdown_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_ServerShutdown_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

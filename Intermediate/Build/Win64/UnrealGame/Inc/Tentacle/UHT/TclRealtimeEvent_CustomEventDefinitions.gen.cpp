@@ -126,11 +126,11 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_CustomEventDefinitions() 
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. `client.customEvents` keeps the latest one. */" },
+		{ "Comment", "/** Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. */" },
 		{ "DisplayName", "RealtimeEvent_CustomEventDefinitions" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent_CustomEventDefinitions.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_CustomEventDefinitions.h" },
-		{ "ToolTip", "Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. `client.customEvents` keeps the latest one." },
+		{ "ToolTip", "Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed." },
 	};
 #endif
 #if WITH_METADATA
@@ -181,9 +181,9 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_CustomEventDefinitions() 
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo[] = {
 		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions_Payload, UTclRealtimeEvent_CustomEventDefinitions_Payload::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions_Payload"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions_Payload, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions_Payload), 1626625864U) },
-		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions, UTclRealtimeEvent_CustomEventDefinitions::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions), 1203556113U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions, UTclRealtimeEvent_CustomEventDefinitions::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions), 4147581725U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_4121133576(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_2870923627(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

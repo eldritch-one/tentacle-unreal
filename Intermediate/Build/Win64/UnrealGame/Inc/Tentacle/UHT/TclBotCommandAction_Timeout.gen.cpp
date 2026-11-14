@@ -57,7 +57,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommandAction_Timeout() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommandAction_Timeout_Statics::NewProp_DurationSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** How long the timeout lasts, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Timeout.h" },
+		{ "ToolTip", "How long the timeout lasts, in seconds." },
 	};
 #endif
 	const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_UTclBotCommandAction_Timeout_Statics::NewProp_DurationSeconds = { "DurationSeconds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclBotCommandAction_Timeout, DurationSeconds), METADATA_PARAMS(Z_Construct_UClass_UTclBotCommandAction_Timeout_Statics::NewProp_DurationSeconds_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommandAction_Timeout_Statics::NewProp_DurationSeconds_MetaData)) };
@@ -109,9 +111,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommandAction_Timeout() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommandAction_Timeout, UTclBotCommandAction_Timeout::StaticClass, TEXT("UTclBotCommandAction_Timeout"), &Z_Registration_Info_UClass_UTclBotCommandAction_Timeout, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Timeout), 1148631106U) },
+		{ Z_Construct_UClass_UTclBotCommandAction_Timeout, UTclBotCommandAction_Timeout::StaticClass, TEXT("UTclBotCommandAction_Timeout"), &Z_Registration_Info_UClass_UTclBotCommandAction_Timeout, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Timeout), 877647727U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h_367071807(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h_4084591786(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Timeout_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

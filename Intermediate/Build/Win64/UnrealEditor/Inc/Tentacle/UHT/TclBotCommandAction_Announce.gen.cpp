@@ -64,7 +64,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommandAction_Announce() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommandAction_Announce_Statics::NewProp_Color_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The highlight colour; the platform's default when absent. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommandAction_Announce.h" },
+		{ "ToolTip", "The highlight colour; the platform's default when absent." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclBotCommandAction_Announce_Statics::NewProp_Color = { "Color", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclBotCommandAction_Announce, Color), METADATA_PARAMS(Z_Construct_UClass_UTclBotCommandAction_Announce_Statics::NewProp_Color_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommandAction_Announce_Statics::NewProp_Color_MetaData)) };
@@ -109,9 +111,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommandAction_Announce() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommandAction_Announce, UTclBotCommandAction_Announce::StaticClass, TEXT("UTclBotCommandAction_Announce"), &Z_Registration_Info_UClass_UTclBotCommandAction_Announce, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Announce), 3705350480U) },
+		{ Z_Construct_UClass_UTclBotCommandAction_Announce, UTclBotCommandAction_Announce::StaticClass, TEXT("UTclBotCommandAction_Announce"), &Z_Registration_Info_UClass_UTclBotCommandAction_Announce, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommandAction_Announce), 1975029234U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h_4098273448(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h_1229516100(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommandAction_Announce_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

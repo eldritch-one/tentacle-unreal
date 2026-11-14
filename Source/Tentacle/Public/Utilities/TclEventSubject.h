@@ -3,9 +3,9 @@
 #pragma once
 #include "CoreMinimal.h"
 
+// Replaces the TypeScript EventSubject<T> pattern.
 /**
  * Internal C++ multicast event (not Blueprint-visible).
- * Replaces the TypeScript EventSubject<T> pattern.
  *
  * Usage:
  *   TclEventSubject<bool> OnAuthChanged;

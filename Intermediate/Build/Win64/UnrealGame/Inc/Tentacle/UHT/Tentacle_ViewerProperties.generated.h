@@ -18,21 +18,21 @@ enum class ETclViewerPropertyType : uint8;
 #endif
 #define TENTACLE_Tentacle_ViewerProperties_generated_h
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_21_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_22_DELEGATE \
 static inline void FOnInitialLoadComplete_DelegateWrapper(const FMulticastScriptDelegate& OnInitialLoadComplete) \
 { \
 	OnInitialLoadComplete.ProcessMulticastDelegate<UObject>(NULL); \
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_22_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_23_DELEGATE \
 static inline void FOnCollectionsRefreshed_DelegateWrapper(const FMulticastScriptDelegate& OnCollectionsRefreshed) \
 { \
 	OnCollectionsRefreshed.ProcessMulticastDelegate<UObject>(NULL); \
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_23_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_24_DELEGATE \
 struct Tentacle_ViewerProperties_eventOnFetchViewersByPropertyComplete_Parms \
 { \
 	const UTclViewerPropertyCollection* Collection; \
@@ -51,7 +51,7 @@ static inline void FOnFetchViewersByPropertyComplete_DelegateWrapper(const FMult
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_24_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_25_DELEGATE \
 struct Tentacle_ViewerProperties_eventOnViewerPropertyUpdated_Parms \
 { \
 	const UTclViewerPropertyCollection* Collection; \
@@ -70,7 +70,7 @@ static inline void FOnViewerPropertyUpdated_DelegateWrapper(const FMulticastScri
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_25_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_26_DELEGATE \
 struct Tentacle_ViewerProperties_eventOnResetCollectionValuesComplete_Parms \
 { \
 	const UTclViewerPropertyCollection* Collection; \
@@ -85,7 +85,7 @@ static inline void FOnResetCollectionValuesComplete_DelegateWrapper(const FMulti
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_26_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_27_DELEGATE \
 struct Tentacle_ViewerProperties_eventOnResetPropertyValuesComplete_Parms \
 { \
 	const UTclViewerPropertyCollection* Collection; \
@@ -102,10 +102,23 @@ static inline void FOnResetPropertyValuesComplete_DelegateWrapper(const FMultica
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_SPARSE_DATA
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_RPC_WRAPPERS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_RPC_WRAPPERS \
  \
 	DECLARE_FUNCTION(execHandleViewerAdded); \
+	DECLARE_FUNCTION(execDeleteProperty); \
+	DECLARE_FUNCTION(execRenameProperty); \
+	DECLARE_FUNCTION(execSetPropertyDefault_String); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Bool); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Float); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Int); \
+	DECLARE_FUNCTION(execCreateProperty_String); \
+	DECLARE_FUNCTION(execCreateProperty_Bool); \
+	DECLARE_FUNCTION(execCreateProperty_Float); \
+	DECLARE_FUNCTION(execCreateProperty_Int); \
+	DECLARE_FUNCTION(execDeleteCollection); \
+	DECLARE_FUNCTION(execRenameCollection); \
+	DECLARE_FUNCTION(execCreateCollection); \
 	DECLARE_FUNCTION(execResetPropertyValues); \
 	DECLARE_FUNCTION(execResetCollectionValues); \
 	DECLARE_FUNCTION(execFetchViewersByDefinition); \
@@ -113,9 +126,22 @@ static inline void FOnResetPropertyValuesComplete_DelegateWrapper(const FMultica
 	DECLARE_FUNCTION(execFindCollectionByName);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_RPC_WRAPPERS_NO_PURE_DECLS \
  \
 	DECLARE_FUNCTION(execHandleViewerAdded); \
+	DECLARE_FUNCTION(execDeleteProperty); \
+	DECLARE_FUNCTION(execRenameProperty); \
+	DECLARE_FUNCTION(execSetPropertyDefault_String); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Bool); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Float); \
+	DECLARE_FUNCTION(execSetPropertyDefault_Int); \
+	DECLARE_FUNCTION(execCreateProperty_String); \
+	DECLARE_FUNCTION(execCreateProperty_Bool); \
+	DECLARE_FUNCTION(execCreateProperty_Float); \
+	DECLARE_FUNCTION(execCreateProperty_Int); \
+	DECLARE_FUNCTION(execDeleteCollection); \
+	DECLARE_FUNCTION(execRenameCollection); \
+	DECLARE_FUNCTION(execCreateCollection); \
 	DECLARE_FUNCTION(execResetPropertyValues); \
 	DECLARE_FUNCTION(execResetCollectionValues); \
 	DECLARE_FUNCTION(execFetchViewersByDefinition); \
@@ -123,8 +149,8 @@ static inline void FOnResetPropertyValuesComplete_DelegateWrapper(const FMultica
 	DECLARE_FUNCTION(execFindCollectionByName);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_ACCESSORS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_INCLASS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTentacle_ViewerProperties(); \
 	friend struct Z_Construct_UClass_UTentacle_ViewerProperties_Statics; \
@@ -133,7 +159,7 @@ public: \
 	DECLARE_SERIALIZER(UTentacle_ViewerProperties)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_INCLASS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_INCLASS \
 private: \
 	static void StaticRegisterNativesUTentacle_ViewerProperties(); \
 	friend struct Z_Construct_UClass_UTentacle_ViewerProperties_Statics; \
@@ -142,7 +168,7 @@ public: \
 	DECLARE_SERIALIZER(UTentacle_ViewerProperties)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_STANDARD_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTentacle_ViewerProperties(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTentacle_ViewerProperties) \
@@ -156,7 +182,7 @@ public: \
 	NO_API virtual ~UTentacle_ViewerProperties();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_ENHANCED_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTentacle_ViewerProperties(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
 private: \
@@ -170,27 +196,27 @@ public: \
 	NO_API virtual ~UTentacle_ViewerProperties();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_16_PROLOG
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_GENERATED_BODY_LEGACY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_17_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_RPC_WRAPPERS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_INCLASS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_STANDARD_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_GENERATED_BODY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_INCLASS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_19_ENHANCED_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_20_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

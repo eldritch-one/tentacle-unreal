@@ -238,7 +238,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::NewProp_Html_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The message as HTML, each emote an image and the rest of the text escaped, so it is safe to render as markup. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_ChatMessage.h" },
+		{ "ToolTip", "The message as HTML, each emote an image and the rest of the text escaped, so it is safe to render as markup." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::NewProp_Html = { "Html", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Anywhere_ChatMessage, Html), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::NewProp_Html_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::NewProp_Html_MetaData)) };
@@ -315,9 +317,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage, UTclStreamEvent_Anywhere_ChatMessage::StaticClass, TEXT("UTclStreamEvent_Anywhere_ChatMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_ChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_ChatMessage), 302269391U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage, UTclStreamEvent_Anywhere_ChatMessage::StaticClass, TEXT("UTclStreamEvent_Anywhere_ChatMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_ChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_ChatMessage), 1550132814U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_3995742280(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_1702982578(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

@@ -79,7 +79,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType_Twitch::StreamOffline) \
 	op(ETclStreamEventType_Twitch::StreamOnline) \
 	op(ETclStreamEventType_Twitch::UserUpdate) \
-	op(ETclStreamEventType_Twitch::UserWhisperMessage) 
+	op(ETclStreamEventType_Twitch::UserWhisperMessage) \
+	op(ETclStreamEventType_Twitch::ChannelCustomPowerUpRedemptionAdd) 
 
 enum class ETclStreamEventType_Twitch : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_Twitch> { enum { Value = true }; };

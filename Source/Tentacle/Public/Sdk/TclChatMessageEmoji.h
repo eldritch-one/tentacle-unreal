@@ -24,6 +24,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Code;
 
+	/** The emoji's code points in order, as Unicode writes them: uppercase hex, at least four digits (`["2764", "FE0F"]`). */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	TArray<FString> CodePoints;
 

@@ -14,6 +14,7 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 	TENTACLE_API UClass* Z_Construct_UClass_UTclChatMessageUtils();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclChatMessageUtils_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister();
 	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclEmojiImageSet();
 	UPackage* Z_Construct_UPackage__Script_Tentacle();
 // End Cross Module References
@@ -50,6 +51,48 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 		P_FINISH;
 		P_NATIVE_BEGIN;
 		*(TArray<FString>*)Z_Param__Result=UTclChatMessageUtils::GetEmojiCodePoints(Z_Param_Emoji);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclChatMessageUtils::execIsSubscriber_Twitch)
+	{
+		P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Message);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(bool*)Z_Param__Result=UTclChatMessageUtils::IsSubscriber_Twitch(Z_Param_Message);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclChatMessageUtils::execIsVip_Twitch)
+	{
+		P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Message);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(bool*)Z_Param__Result=UTclChatMessageUtils::IsVip_Twitch(Z_Param_Message);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclChatMessageUtils::execIsModerator_Twitch)
+	{
+		P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Message);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(bool*)Z_Param__Result=UTclChatMessageUtils::IsModerator_Twitch(Z_Param_Message);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclChatMessageUtils::execIsBroadcaster_Twitch)
+	{
+		P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Message);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(bool*)Z_Param__Result=UTclChatMessageUtils::IsBroadcaster_Twitch(Z_Param_Message);
+		P_NATIVE_END;
+	}
+	DEFINE_FUNCTION(UTclChatMessageUtils::execHasBadge_Twitch)
+	{
+		P_GET_OBJECT(UTclStreamEvent_Twitch_ChatMessage,Z_Param_Message);
+		P_GET_PROPERTY(FStrProperty,Z_Param_SetId);
+		P_GET_UBOOL(Z_Param_bCaseSensitive);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(bool*)Z_Param__Result=UTclChatMessageUtils::HasBadge_Twitch(Z_Param_Message,Z_Param_SetId,Z_Param_bCaseSensitive);
 		P_NATIVE_END;
 	}
 	DEFINE_FUNCTION(UTclChatMessageUtils::execHasEmotes)
@@ -120,8 +163,13 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 			{ "GetEmojiImageUrl", &UTclChatMessageUtils::execGetEmojiImageUrl },
 			{ "GetEmoteCount", &UTclChatMessageUtils::execGetEmoteCount },
 			{ "GetEmoteCountContaining", &UTclChatMessageUtils::execGetEmoteCountContaining },
+			{ "HasBadge_Twitch", &UTclChatMessageUtils::execHasBadge_Twitch },
 			{ "HasEmojis", &UTclChatMessageUtils::execHasEmojis },
 			{ "HasEmotes", &UTclChatMessageUtils::execHasEmotes },
+			{ "IsBroadcaster_Twitch", &UTclChatMessageUtils::execIsBroadcaster_Twitch },
+			{ "IsModerator_Twitch", &UTclChatMessageUtils::execIsModerator_Twitch },
+			{ "IsSubscriber_Twitch", &UTclChatMessageUtils::execIsSubscriber_Twitch },
+			{ "IsVip_Twitch", &UTclChatMessageUtils::execIsVip_Twitch },
 		};
 		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 	}
@@ -614,6 +662,81 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 		}
 		return ReturnFunction;
 	}
+	struct Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics
+	{
+		struct TclChatMessageUtils_eventHasBadge_Twitch_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Message;
+			FString SetId;
+			bool bCaseSensitive;
+			bool ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_SetId_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_SetId;
+		static void NewProp_bCaseSensitive_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+		static void NewProp_ReturnValue_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventHasBadge_Twitch_Parms, Message), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_Message_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_SetId_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_SetId = { "SetId", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventHasBadge_Twitch_Parms, SetId), METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_SetId_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_SetId_MetaData)) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventHasBadge_Twitch_Parms*)Obj)->bCaseSensitive = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventHasBadge_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(nullptr, 0) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventHasBadge_Twitch_Parms*)Obj)->ReturnValue = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventHasBadge_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_SetId,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_bCaseSensitive,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Chat Message Utils" },
+		{ "Comment", "/** Whether a Twitch chat message wears a badge of this set, such as \"bits\". False for an invalid message. */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "DisplayName", "Has Badge (Twitch)" },
+		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
+		{ "ToolTip", "Whether a Twitch chat message wears a badge of this set, such as \"bits\". False for an invalid message." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclChatMessageUtils, nullptr, "HasBadge_Twitch", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::TclChatMessageUtils_eventHasBadge_Twitch_Parms), Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
 	struct Z_Construct_UFunction_UTclChatMessageUtils_HasEmojis_Statics
 	{
 		struct TclChatMessageUtils_eventHasEmojis_Parms
@@ -718,6 +841,218 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 		}
 		return ReturnFunction;
 	}
+	struct Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics
+	{
+		struct TclChatMessageUtils_eventIsBroadcaster_Twitch_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Message;
+			bool ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
+		static void NewProp_ReturnValue_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventIsBroadcaster_Twitch_Parms, Message), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_Message_MetaData)) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventIsBroadcaster_Twitch_Parms*)Obj)->ReturnValue = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventIsBroadcaster_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Chat Message Utils" },
+		{ "Comment", "/** Whether a Twitch chat message is the broadcaster's. */" },
+		{ "DisplayName", "Is Broadcaster (Twitch)" },
+		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
+		{ "ToolTip", "Whether a Twitch chat message is the broadcaster's." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclChatMessageUtils, nullptr, "IsBroadcaster_Twitch", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::TclChatMessageUtils_eventIsBroadcaster_Twitch_Parms), Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics
+	{
+		struct TclChatMessageUtils_eventIsModerator_Twitch_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Message;
+			bool ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
+		static void NewProp_ReturnValue_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventIsModerator_Twitch_Parms, Message), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_Message_MetaData)) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventIsModerator_Twitch_Parms*)Obj)->ReturnValue = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventIsModerator_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Chat Message Utils" },
+		{ "Comment", "/** Whether a Twitch chat message is a moderator's, Lead Moderators included. */" },
+		{ "DisplayName", "Is Moderator (Twitch)" },
+		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
+		{ "ToolTip", "Whether a Twitch chat message is a moderator's, Lead Moderators included." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclChatMessageUtils, nullptr, "IsModerator_Twitch", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::TclChatMessageUtils_eventIsModerator_Twitch_Parms), Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics
+	{
+		struct TclChatMessageUtils_eventIsSubscriber_Twitch_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Message;
+			bool ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
+		static void NewProp_ReturnValue_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventIsSubscriber_Twitch_Parms, Message), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_Message_MetaData)) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventIsSubscriber_Twitch_Parms*)Obj)->ReturnValue = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventIsSubscriber_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Chat Message Utils" },
+		{ "Comment", "/** Whether a Twitch chat message wears the subscriber or founder badge. */" },
+		{ "DisplayName", "Is Subscriber (Twitch)" },
+		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
+		{ "ToolTip", "Whether a Twitch chat message wears the subscriber or founder badge." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclChatMessageUtils, nullptr, "IsSubscriber_Twitch", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::TclChatMessageUtils_eventIsSubscriber_Twitch_Parms), Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics
+	{
+		struct TclChatMessageUtils_eventIsVip_Twitch_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Message;
+			bool ReturnValue;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
+		static void NewProp_ReturnValue_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclChatMessageUtils_eventIsVip_Twitch_Parms, Message), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_Message_MetaData)) };
+	void Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclChatMessageUtils_eventIsVip_Twitch_Parms*)Obj)->ReturnValue = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclChatMessageUtils_eventIsVip_Twitch_Parms), &Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle|Chat Message Utils" },
+		{ "Comment", "/** Whether a Twitch chat message is a VIP's. */" },
+		{ "DisplayName", "Is Vip (Twitch)" },
+		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
+		{ "ToolTip", "Whether a Twitch chat message is a VIP's." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclChatMessageUtils, nullptr, "IsVip_Twitch", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::TclChatMessageUtils_eventIsVip_Twitch_Parms), Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
 	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclChatMessageUtils);
 	UClass* Z_Construct_UClass_UTclChatMessageUtils_NoRegister()
 	{
@@ -746,15 +1081,20 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 		{ &Z_Construct_UFunction_UTclChatMessageUtils_GetEmojiImageUrl, "GetEmojiImageUrl" }, // 4293334478
 		{ &Z_Construct_UFunction_UTclChatMessageUtils_GetEmoteCount, "GetEmoteCount" }, // 1037367267
 		{ &Z_Construct_UFunction_UTclChatMessageUtils_GetEmoteCountContaining, "GetEmoteCountContaining" }, // 1291505332
+		{ &Z_Construct_UFunction_UTclChatMessageUtils_HasBadge_Twitch, "HasBadge_Twitch" }, // 3829804273
 		{ &Z_Construct_UFunction_UTclChatMessageUtils_HasEmojis, "HasEmojis" }, // 235759206
 		{ &Z_Construct_UFunction_UTclChatMessageUtils_HasEmotes, "HasEmotes" }, // 2689836677
+		{ &Z_Construct_UFunction_UTclChatMessageUtils_IsBroadcaster_Twitch, "IsBroadcaster_Twitch" }, // 1847069405
+		{ &Z_Construct_UFunction_UTclChatMessageUtils_IsModerator_Twitch, "IsModerator_Twitch" }, // 1746278987
+		{ &Z_Construct_UFunction_UTclChatMessageUtils_IsSubscriber_Twitch, "IsSubscriber_Twitch" }, // 4189875892
+		{ &Z_Construct_UFunction_UTclChatMessageUtils_IsVip_Twitch, "IsVip_Twitch" }, // 864558303
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclChatMessageUtils_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * Utility functions for querying emoji/emote counts on the cross-platform\n * \"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\n * which carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.\n */" },
+		{ "Comment", "/**\n * Utility functions for querying emoji/emote counts on the cross-platform\n * \"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\n * which carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.\n * Also reads the roles a Twitch chat message's own badges stand for, as a\n * viewer's Is Moderator (Twitch) and its siblings read the badges they last wore.\n */" },
 		{ "IncludePath", "Utilities/TclChatMessageUtils.h" },
 		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
-		{ "ToolTip", "Utility functions for querying emoji/emote counts on the cross-platform\n\"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\nwhich carries the SDK-normalized $-prefixed fields shared between Twitch and Kick." },
+		{ "ToolTip", "Utility functions for querying emoji/emote counts on the cross-platform\n\"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\nwhich carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.\nAlso reads the roles a Twitch chat message's own badges stand for, as a\nviewer's Is Moderator (Twitch) and its siblings read the badges they last wore." },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclChatMessageUtils_Statics::StaticCppClassTypeInfo = {
@@ -794,9 +1134,9 @@ void EmptyLinkFunctionForGeneratedCodeTclChatMessageUtils() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclChatMessageUtils, UTclChatMessageUtils::StaticClass, TEXT("UTclChatMessageUtils"), &Z_Registration_Info_UClass_UTclChatMessageUtils, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageUtils), 802646214U) },
+		{ Z_Construct_UClass_UTclChatMessageUtils, UTclChatMessageUtils::StaticClass, TEXT("UTclChatMessageUtils"), &Z_Registration_Info_UClass_UTclChatMessageUtils, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageUtils), 647633893U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h_4155096507(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h_2568962030(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

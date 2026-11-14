@@ -2,6 +2,8 @@
 
 #include "Base/Tentacle_Stream.h"
 #include "Base/Tentacle.h"
+#include "Base/Tentacle_Twitch.h"
+#include "Base/Tentacle_TwitchExtras.h"
 #include "Base/TclViewer.h"
 #include "TentacleModule.h"
 #include "Sdk/TclMsg_ServerToClient_StreamChatJoin.h"
@@ -24,6 +26,10 @@
 #include "Serialization/JsonSerializer.h"
 #include "Serialization/JsonWriter.h"
 
+// Deprecated. Every stream message is handled once, by ATentacle, which fires
+// the Tentacle actor's and the platform components' delegates and then this
+// component's, through DispatchDeprecatedEvent / DispatchDeprecatedChatJoin.
+
 // ============================================================================
 // Chat Join
 // ============================================================================
@@ -31,26 +37,24 @@
 void
 UTentacle_Stream::HandleMsg_ChatJoin(UTclMsg_ServerToClient_StreamChatJoin* Msg)
 {
-	tclSoftAssert(Msg);
-
 	auto* Tentacle = GetOwner<ATentacle>();
 	tclSoftAssert(Tentacle);
 
-	UTclViewer* Viewer = nullptr;
-	if (Msg->Viewer)
-	{
-		Viewer = Tentacle->UpsertViewer(Msg->Viewer);
-	}
+	Tentacle->HandleChatJoin(Msg);
+}
 
+void
+UTentacle_Stream::DispatchDeprecatedChatJoin(UTclViewerData* ViewerData, UTclViewer* Viewer)
+{
 	// The ChatJoin message doesn't have a $platform field directly — determine from viewer data
-	if (Msg->Viewer && Msg->Viewer->Twitch)
+	if (ViewerData && ViewerData->Twitch)
 		OnChatJoin_Twitch.Broadcast(Viewer);
-	else if (Msg->Viewer && Msg->Viewer->Kick)
+	else if (ViewerData && ViewerData->Kick)
 		OnChatJoin_Kick.Broadcast(Viewer);
 
 	// The cross-platform view fires after the platform's own delegate, as the
 	// other Anywhere views do, for every join that names a viewer.
-	if (Msg->Viewer)
+	if (ViewerData)
 		OnChatJoin_Anywhere.Broadcast(Viewer);
 }
 
@@ -61,27 +65,20 @@ UTentacle_Stream::HandleMsg_ChatJoin(UTclMsg_ServerToClient_StreamChatJoin* Msg)
 void
 UTentacle_Stream::HandleMsg_Event(UTclMsg_ServerToClient_StreamEvent* Msg)
 {
-	tclSoftAssert(Msg && Msg->Event);
-
-	auto* Event = Msg->Event;
-
-	// Deduplicate
-	if (!EventDedup.TryAdd(Event->Id))
-		return;
-
-	// Upsert viewer if present
 	auto* Tentacle = GetOwner<ATentacle>();
 	tclSoftAssert(Tentacle);
 
-	UTclViewer* Viewer = nullptr;
-	if (Msg->Viewer)
-	{
-		Viewer = Tentacle->UpsertViewer(Msg->Viewer);
-	}
+	Tentacle->HandleStreamEvent(Msg);
+}
+
+void
+UTentacle_Stream::DispatchDeprecatedEvent(UTclStreamEventBase* Event, UTclViewer* Viewer)
+{
+	tclSoftAssert(Event);
 
 	// The catch-alls go first: every event, then every event of its platform.
-	// They come after de-duplication and the viewer upsert, so a replay never
-	// reaches them and the viewer they hand over is the cached one.
+	// De-duplication and the viewer upsert have already happened, so a duplicate
+	// never reaches them and the viewer they hand over is the cached one.
 	OnEvent_Anywhere.Broadcast(Event, Viewer);
 
 	// Dispatch by platform
@@ -484,6 +481,21 @@ UTentacle_Stream::DispatchChatMessage_Anywhere(UTclStreamEvent_Anywhere_ChatMess
 void
 UTentacle_Stream::EndRaid_Twitch()
 {
+	// The Twitch component's Extras own the raid window, and closing it there
+	// closes this copy too (MirrorRaidEnded).
+	auto* Tentacle = GetOwner<ATentacle>();
+	if (Tentacle && Tentacle->Twitch && Tentacle->Twitch->Extras)
+	{
+		Tentacle->Twitch->Extras->EndIncomingRaid();
+		return;
+	}
+
+	MirrorRaidEnded();
+}
+
+void
+UTentacle_Stream::MirrorRaidEnded()
+{
 	bIsTwitchRaidOngoing = false;
 	OnRaidEnded_Twitch.Broadcast();
 }
@@ -607,98 +619,36 @@ UTentacle_Stream::FetchTwitchSubathonSubscriptions()
 // ============================================================================
 // Chat Send
 // ============================================================================
-
-namespace
-{
-	/**
-	 * The wire value for a send target, or an empty string when every connected
-	 * platform is targeted (the field is then omitted from the message).
-	 */
-	FString
-	ChatSendTargetToWire(ETclChatSendTarget Target)
-	{
-		switch (Target)
-		{
-		case ETclChatSendTarget::Twitch: return TEXT("twitch");
-		case ETclChatSendTarget::Kick:   return TEXT("kick");
-		default:                         return FString();
-		}
-	}
-}
+//
+// Deprecated; each forwards to the Tentacle actor, which sends and validates
+// exactly as it always did here.
 
 int32
 UTentacle_Stream::GetChatMessageMaxLength()
 {
-	return ChatMessageMaxLength;
+	return ATentacle::GetChatMessageMaxLength();
 }
 
 void
 UTentacle_Stream::SendChatMessage(const FString& Message, ETclChatSendTarget Target, bool bIsBot)
 {
-	SendChatMessageInternal(Message, Target, bIsBot, FString());
+	auto* Tentacle = GetOwner<ATentacle>();
+	tclSoftAssert(Tentacle);
+
+	Tentacle->SendChatMessageToTarget(Message, Target, bIsBot);
 }
 
 void
 UTentacle_Stream::SendChatMessageToViewer(UTclViewer* Viewer, const FString& Message, ETclChatSendTarget Target, bool bIsBot)
 {
-	if (Viewer == nullptr)
-	{
-		UE_LOG(LogTentacle, Warning, TEXT("Tentacle Stream: Send Chat Message To Viewer needs a viewer; nothing sent."));
-		return;
-	}
+	auto* Tentacle = GetOwner<ATentacle>();
+	tclSoftAssert(Tentacle);
 
-	SendChatMessageInternal(Message, Target, bIsBot, Viewer->GetViewerId());
+	Tentacle->SendChatMessageToViewerOnTarget(Viewer, Message, Target, bIsBot);
 }
 
 FString
 UTentacle_Stream::BuildChatMessagePayload(const FString& Message, ETclChatSendTarget Target, bool bIsBot, const FString& ViewerId)
 {
-	const TSharedRef<FJsonObject> DataObj = MakeShared<FJsonObject>();
-	DataObj->SetStringField(TEXT("message"), Message);
-	DataObj->SetBoolField(TEXT("isBot"), bIsBot);
-
-	// Absent fields carry meaning on the wire: no platform means every connected
-	// platform, and no viewerId means the message mentions nobody.
-	const FString Platform = ChatSendTargetToWire(Target);
-	if (!Platform.IsEmpty())
-	{
-		DataObj->SetStringField(TEXT("platform"), Platform);
-	}
-	if (!ViewerId.IsEmpty())
-	{
-		DataObj->SetStringField(TEXT("viewerId"), ViewerId);
-	}
-
-	const TSharedRef<FJsonObject> MsgObj = MakeShared<FJsonObject>();
-	MsgObj->SetStringField(TEXT("type"), TEXT("Stream_SendChatMessage"));
-	MsgObj->SetObjectField(TEXT("data"), DataObj);
-
-	FString JsonString;
-	const auto Writer = TJsonWriterFactory<TCHAR, TCondensedJsonPrintPolicy<TCHAR>>::Create(&JsonString);
-	FJsonSerializer::Serialize(MsgObj, Writer);
-
-	return JsonString;
-}
-
-void
-UTentacle_Stream::SendChatMessageInternal(const FString& Message, ETclChatSendTarget Target, bool bIsBot, const FString& ViewerId)
-{
-	// Validate here rather than letting Tentacle reject the message: a warning
-	// in the Unreal log is visible to whoever wrote the Blueprint, a rejection
-	// on the far side of the socket is not.
-	if (Message.IsEmpty())
-	{
-		UE_LOG(LogTentacle, Warning, TEXT("Tentacle Stream: Send Chat Message needs a message; nothing sent."));
-		return;
-	}
-	if (Message.Len() > ChatMessageMaxLength)
-	{
-		UE_LOG(LogTentacle, Warning, TEXT("Tentacle Stream: Send Chat Message is %d characters, over the %d limit; nothing sent."), Message.Len(), ChatMessageMaxLength);
-		return;
-	}
-
-	auto* Tentacle = GetOwner<ATentacle>();
-	tclSoftAssert(Tentacle);
-
-	Tentacle->SendMsg(BuildChatMessagePayload(Message, Target, bIsBot, ViewerId));
+	return ATentacle::BuildChatMessagePayload(Message, Target, bIsBot, ViewerId);
 }

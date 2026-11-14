@@ -86,7 +86,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType_NonChat::ChannelSubscriptionRenewal) \
 	op(ETclStreamEventType_NonChat::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType_NonChat::LivestreamStatusUpdated) \
-	op(ETclStreamEventType_NonChat::ModerationBanned) 
+	op(ETclStreamEventType_NonChat::ModerationBanned) \
+	op(ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd) 
 
 enum class ETclStreamEventType_NonChat : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_NonChat> { enum { Value = true }; };

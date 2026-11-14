@@ -104,6 +104,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType() {}
 		{ "ETclStreamEventType::LivestreamMetadataUpdated", (int64)ETclStreamEventType::LivestreamMetadataUpdated },
 		{ "ETclStreamEventType::LivestreamStatusUpdated", (int64)ETclStreamEventType::LivestreamStatusUpdated },
 		{ "ETclStreamEventType::ModerationBanned", (int64)ETclStreamEventType::ModerationBanned },
+		{ "ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd", (int64)ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclStreamEventType_Statics::Enum_MetaDataParams[] = {
@@ -165,6 +166,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType() {}
 		{ "ChannelCheer.Comment", "/** \"channel.cheer\" */" },
 		{ "ChannelCheer.Name", "ETclStreamEventType::ChannelCheer" },
 		{ "ChannelCheer.ToolTip", "\"channel.cheer\"" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Comment", "/** \"channel.custom_power_up_redemption.add\" */" },
+		{ "ChannelCustomPowerUpRedemptionAdd.Name", "ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd" },
+		{ "ChannelCustomPowerUpRedemptionAdd.ToolTip", "\"channel.custom_power_up_redemption.add\"" },
 		{ "ChannelFollow.Comment", "/** \"channel.follow\" */" },
 		{ "ChannelFollow.Name", "ETclStreamEventType::ChannelFollow" },
 		{ "ChannelFollow.ToolTip", "\"channel.follow\"" },
@@ -349,9 +353,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType() {}
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
 	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h_Statics::EnumInfo[] = {
-		{ ETclStreamEventType_StaticEnum, TEXT("ETclStreamEventType"), &Z_Registration_Info_UEnum_ETclStreamEventType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2181458105U) },
+		{ ETclStreamEventType_StaticEnum, TEXT("ETclStreamEventType"), &Z_Registration_Info_UEnum_ETclStreamEventType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2463134203U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h_3412725552(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h_2381749210(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h_Statics::EnumInfo));

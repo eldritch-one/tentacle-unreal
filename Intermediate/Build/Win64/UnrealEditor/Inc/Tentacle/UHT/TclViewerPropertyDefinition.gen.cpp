@@ -104,7 +104,7 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerPropertyDefinition() {}
 		{ "ModuleRelativePath", "Public/Sdk/TclViewerPropertyDefinition.h" },
 	};
 #endif
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type = { "Type", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerPropertyDefinition, Type), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type_MetaData)) }; // 1510640989
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type = { "Type", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerPropertyDefinition, Type), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Type_MetaData)) }; // 3634801412
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclViewerPropertyDefinition_Statics::NewProp_Value_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -173,9 +173,9 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerPropertyDefinition() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyDefinition_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclViewerPropertyDefinition, UTclViewerPropertyDefinition::StaticClass, TEXT("UTclViewerPropertyDefinition"), &Z_Registration_Info_UClass_UTclViewerPropertyDefinition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerPropertyDefinition), 2562173090U) },
+		{ Z_Construct_UClass_UTclViewerPropertyDefinition, UTclViewerPropertyDefinition::StaticClass, TEXT("UTclViewerPropertyDefinition"), &Z_Registration_Info_UClass_UTclViewerPropertyDefinition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerPropertyDefinition), 1024357239U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyDefinition_h_1908669251(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyDefinition_h_2861533317(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyDefinition_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerPropertyDefinition_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

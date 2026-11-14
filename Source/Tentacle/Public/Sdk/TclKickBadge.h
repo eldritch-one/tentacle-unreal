@@ -21,6 +21,11 @@ public:
 	/** Parse from a JSON string. */
 	static UTclKickBadge* ParseFromString(UObject* Outer, const FString& JsonString);
 
+	/**
+	 * Display label, e.g. "Subscriber". Optional: Kick's realtime (Pusher)
+	 * transport delivers some badges as just a `type` (e.g. moderator) with no
+	 * `text`, whereas webhook payloads include it.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Text;
 

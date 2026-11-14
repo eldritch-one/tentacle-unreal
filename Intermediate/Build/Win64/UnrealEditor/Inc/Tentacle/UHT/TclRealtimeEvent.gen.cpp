@@ -38,11 +38,11 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclRealtimeEvent_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Union of all realtime events the tentacle-web package exposes to consumers. */" },
+		{ "Comment", "/** Every kind of realtime event Tentacle hands a client. */" },
 		{ "DisplayName", "RealtimeEvent" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent.h" },
-		{ "ToolTip", "Union of all realtime events the tentacle-web package exposes to consumers." },
+		{ "ToolTip", "Every kind of realtime event Tentacle hands a client." },
 	};
 #endif
 	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclRealtimeEvent_Statics::StaticCppClassTypeInfo = {
@@ -82,9 +82,9 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclRealtimeEvent, UTclRealtimeEvent::StaticClass, TEXT("UTclRealtimeEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent), 2536940188U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent, UTclRealtimeEvent::StaticClass, TEXT("UTclRealtimeEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent), 3672654395U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_1976671455(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_2698487242(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

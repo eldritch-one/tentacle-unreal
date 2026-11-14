@@ -10,6 +10,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 // Cross Module References
 	COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchChatBadge_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclTwitchViewerStanding_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclViewerTwitch();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclViewerTwitch_NoRegister();
 	UPackage* Z_Construct_UPackage__Script_Tentacle();
@@ -28,6 +30,15 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 #if WITH_METADATA
 		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
 #endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Badges_Inner;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Badges_MetaData[];
+#endif
+		static const UECodeGen_Private::FArrayPropertyParams NewProp_Badges;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Standing_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Standing;
 #if WITH_METADATA
 		static const UECodeGen_Private::FMetaDataPairParam NewProp_BroadcasterType_MetaData[];
 #endif
@@ -99,10 +110,31 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 		{ "ToolTip", "Viewer Twitch profile data (as embedded in ViewerMinimalJson)." },
 	};
 #endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges_Inner = { "Badges", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UClass_UTclTwitchChatBadge_NoRegister, METADATA_PARAMS(nullptr, 0) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The badges the viewer last wore in the streamer's Twitch chat: each chat\n\x09 * message replaces them, and Twitch's moderator, VIP, and subscription-end\n\x09 * events keep them current between messages. `null` until the viewer chats\n\x09 * or is given a role. A Shared Chat message from another channel leaves\n\x09 * them as they were. Twitch has no way to ask for someone's badges, so a\n\x09 * badge that is not a role (bits, a hype train, the months subscribed) is\n\x09 * only as current as their last chat message; for roles, read `standing`.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerTwitch.h" },
+		{ "ToolTip", "The badges the viewer last wore in the streamer's Twitch chat: each chat\nmessage replaces them, and Twitch's moderator, VIP, and subscription-end\nevents keep them current between messages. `null` until the viewer chats\nor is given a role. A Shared Chat message from another channel leaves\nthem as they were. Twitch has no way to ask for someone's badges, so a\nbadge that is not a role (bits, a hype train, the months subscribed) is\nonly as current as their last chat message; for roles, read `standing`." },
+	};
+#endif
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges = { "Badges", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerTwitch, Badges), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Standing_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The viewer's standing in the streamer's channel: roles, subscription,\n\x09 * follow, ban, and bits, as Tentacle last learned them from Twitch.\n\x09 * Missing from viewers sent by a Tentacle older than this field.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerTwitch.h" },
+		{ "ToolTip", "The viewer's standing in the streamer's channel: roles, subscription,\nfollow, ban, and bits, as Tentacle last learned them from Twitch.\nMissing from viewers sent by a Tentacle older than this field." },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Standing = { "Standing", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerTwitch, Standing), Z_Construct_UClass_UTclTwitchViewerStanding_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Standing_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Standing_MetaData)) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_BroadcasterType_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The viewer's Twitch broadcaster type: \"partner\", \"affiliate\", or empty for any other channel. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclViewerTwitch.h" },
+		{ "ToolTip", "The viewer's Twitch broadcaster type: \"partner\", \"affiliate\", or empty for any other channel." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_BroadcasterType = { "BroadcasterType", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerTwitch, BroadcasterType), METADATA_PARAMS(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_BroadcasterType_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_BroadcasterType_MetaData)) };
@@ -176,7 +208,9 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Type_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The viewer's Twitch-wide user type: \"staff\", \"admin\", or \"global_mod\" for Twitch staff,\n\x09 * administrators, and global moderators, and empty for everyone else, so it is empty for\n\x09 * almost every viewer. It is not the viewer's role in your channel; for that, read\n\x09 * `standing`.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclViewerTwitch.h" },
+		{ "ToolTip", "The viewer's Twitch-wide user type: \"staff\", \"admin\", or \"global_mod\" for Twitch staff,\nadministrators, and global moderators, and empty for everyone else, so it is empty for\nalmost every viewer. It is not the viewer's role in your channel; for that, read\n`standing`." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Type = { "Type", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerTwitch, Type), METADATA_PARAMS(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Type_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Type_MetaData)) };
@@ -195,6 +229,9 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_ViewerId = { "ViewerId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclViewerTwitch, ViewerId), METADATA_PARAMS(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_ViewerId_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_ViewerId_MetaData)) };
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclViewerTwitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges_Inner,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Badges,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Standing,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_BroadcasterType,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_Color,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclViewerTwitch_Statics::NewProp_CreatedAt,
@@ -246,9 +283,9 @@ void EmptyLinkFunctionForGeneratedCodeTclViewerTwitch() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerTwitch_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclViewerTwitch, UTclViewerTwitch::StaticClass, TEXT("UTclViewerTwitch"), &Z_Registration_Info_UClass_UTclViewerTwitch, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerTwitch), 2841087339U) },
+		{ Z_Construct_UClass_UTclViewerTwitch, UTclViewerTwitch::StaticClass, TEXT("UTclViewerTwitch"), &Z_Registration_Info_UClass_UTclViewerTwitch, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerTwitch), 2201669935U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerTwitch_h_3717566312(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerTwitch_h_1847679925(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerTwitch_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerTwitch_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

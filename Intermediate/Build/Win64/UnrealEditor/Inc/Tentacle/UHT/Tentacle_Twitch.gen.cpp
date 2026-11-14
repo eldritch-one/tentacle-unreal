@@ -1,0 +1,3822 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Tentacle/Public/Base/Tentacle_Twitch.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTentacle_Twitch() {}
+// Cross Module References
+	ENGINE_API UClass* Z_Construct_UClass_UActorComponent();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_AdBreakBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_AutomaticRewardRedemptionAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Ban_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChannelUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignProgress_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignStart_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignStop_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_CharityDonation_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatClear_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatClearUserMessages_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessageDelete_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatSettingsUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Cheer_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Follow_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_GoalBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_GoalEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_GoalProgress_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainProgress_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ModeratorAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ModeratorRemove_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PollBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PollEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PollProgress_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionLock_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionProgress_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Raid_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_RewardAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_RewardRemove_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_RewardUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ShieldModeBegin_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ShieldModeEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ShoutoutCreate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ShoutoutReceive_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_StreamOffline_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_StreamOnline_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionEnd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionGift_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Unban_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_UnbanRequestCreate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_UnbanRequestResolve_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_VipAdd_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_VipRemove_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_WarningAcknowledge_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_WarningSend_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_WhisperMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclViewer_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Twitch();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Twitch_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelAdBreakBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_AdBreakBegin* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelAdBreakBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_AdBreakBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelAdBreakBegin_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "Comment", "// One per event kind, named after its EventSub subscription type's title.\n// Events that identify a viewer pass that viewer alongside the event; events\n// about the channel, a poll or a goal pass the event only.\n" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "One per event kind, named after its EventSub subscription type's title.\nEvents that identify a viewer pass that viewer alongside the event; events\nabout the channel, a poll or a goal pass the event only." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelAdBreakBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelAdBreakBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelBan_Parms
+		{
+			const UTclStreamEvent_Twitch_Ban* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelBan_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Ban_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelBan_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelBan__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelBan_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelBitsUse_Parms
+		{
+			const UTclStreamEvent_Twitch_BitsUse* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelBitsUse_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelBitsUse_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelBitsUse__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelBitsUse_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelChatClear_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatClear* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatClear_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatClear_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelChatClear__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelChatClear_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelChatClearUserMessages_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatClearUserMessages* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatClearUserMessages_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatClearUserMessages_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatClearUserMessages_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelChatClearUserMessages__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelChatClearUserMessages_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelChatMessage_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessage* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatMessage_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatMessage_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelChatMessage__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelChatMessage_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelChatMessageDelete_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatMessageDelete* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatMessageDelete_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessageDelete_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatMessageDelete_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelChatMessageDelete__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelChatMessageDelete_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelChatSettingsUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_ChatSettingsUpdate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelChatSettingsUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChatSettingsUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelChatSettingsUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelChatSettingsUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelCheer_Parms
+		{
+			const UTclStreamEvent_Twitch_Cheer* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelCheer_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Cheer_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelCheer_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelCheer__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelCheer_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelCustomPowerUpRedemptionAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelCustomPowerUpRedemptionAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelCustomPowerUpRedemptionAdd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelCustomPowerUpRedemptionAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelCustomPowerUpRedemptionAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelFollow_Parms
+		{
+			const UTclStreamEvent_Twitch_Follow* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelFollow_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Follow_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelFollow_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelFollow__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelFollow_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelModeratorAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_ModeratorAdd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelModeratorAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ModeratorAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelModeratorAdd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelModeratorAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelModeratorAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelModeratorRemove_Parms
+		{
+			const UTclStreamEvent_Twitch_ModeratorRemove* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelModeratorRemove_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ModeratorRemove_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelModeratorRemove_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelModeratorRemove__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelModeratorRemove_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsAutomaticRewardRedemptionAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_AutomaticRewardRedemptionAdd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsAutomaticRewardRedemptionAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_AutomaticRewardRedemptionAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsAutomaticRewardRedemptionAdd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsAutomaticRewardRedemptionAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsCustomRewardAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_RewardAdd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_RewardAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsCustomRewardAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsCustomRewardAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_RedemptionAdd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionAdd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_RedemptionUpdate* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionUpdate_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRemove_Parms
+		{
+			const UTclStreamEvent_Twitch_RewardRemove* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardRemove_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_RewardRemove_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsCustomRewardRemove__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsCustomRewardRemove_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPointsCustomRewardUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_RewardUpdate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPointsCustomRewardUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_RewardUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPointsCustomRewardUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPointsCustomRewardUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPollBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_PollBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPollBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PollBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPollBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPollBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPollEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_PollEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPollEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PollEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPollEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPollEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPollProgress_Parms
+		{
+			const UTclStreamEvent_Twitch_PollProgress* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPollProgress_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PollProgress_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPollProgress__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPollProgress_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPredictionBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_PredictionBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPredictionBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPredictionBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPredictionBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPredictionEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_PredictionEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPredictionEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPredictionEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPredictionEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPredictionLock_Parms
+		{
+			const UTclStreamEvent_Twitch_PredictionLock* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPredictionLock_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionLock_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPredictionLock__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPredictionLock_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelPredictionProgress_Parms
+		{
+			const UTclStreamEvent_Twitch_PredictionProgress* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelPredictionProgress_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_PredictionProgress_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelPredictionProgress__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelPredictionProgress_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelRaid_Parms
+		{
+			const UTclStreamEvent_Twitch_Raid* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelRaid_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Raid_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelRaid_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelRaid__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelRaid_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSharedChatSessionBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_SharedChatBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSharedChatSessionBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSharedChatSessionBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSharedChatSessionBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSharedChatSessionEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_SharedChatEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSharedChatSessionEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSharedChatSessionEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSharedChatSessionEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSharedChatSessionUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_SharedChatUpdate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSharedChatSessionUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SharedChatUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSharedChatSessionUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSharedChatSessionUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSubscribe_Parms
+		{
+			const UTclStreamEvent_Twitch_Subscription* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscribe_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Subscription_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscribe_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSubscribe__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSubscribe_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSubscriptionEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_SubscriptionEnd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionEnd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSubscriptionEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSubscriptionEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSubscriptionGift_Parms
+		{
+			const UTclStreamEvent_Twitch_SubscriptionGift* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionGift_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionGift_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionGift_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSubscriptionGift__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSubscriptionGift_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSubscriptionMessage_Parms
+		{
+			const UTclStreamEvent_Twitch_SubscriptionMessage* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionMessage_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSubscriptionMessage_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSubscriptionMessage__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSubscriptionMessage_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSuspiciousUserMessage_Parms
+		{
+			const UTclStreamEvent_Twitch_SuspiciousUserMessage* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSuspiciousUserMessage_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserMessage_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSuspiciousUserMessage_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSuspiciousUserMessage__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSuspiciousUserMessage_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelSuspiciousUserUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_SuspiciousUserUpdate* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSuspiciousUserUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_SuspiciousUserUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelSuspiciousUserUpdate_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelSuspiciousUserUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelSuspiciousUserUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelUnban_Parms
+		{
+			const UTclStreamEvent_Twitch_Unban* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnban_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_Unban_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnban_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelUnban__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelUnban_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelUnbanRequestCreate_Parms
+		{
+			const UTclStreamEvent_Twitch_UnbanRequestCreate* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnbanRequestCreate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_UnbanRequestCreate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnbanRequestCreate_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelUnbanRequestCreate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelUnbanRequestCreate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelUnbanRequestResolve_Parms
+		{
+			const UTclStreamEvent_Twitch_UnbanRequestResolve* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnbanRequestResolve_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_UnbanRequestResolve_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUnbanRequestResolve_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelUnbanRequestResolve__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelUnbanRequestResolve_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_ChannelUpdate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ChannelUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelVipAdd_Parms
+		{
+			const UTclStreamEvent_Twitch_VipAdd* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelVipAdd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_VipAdd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelVipAdd_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelVipAdd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelVipAdd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelVipRemove_Parms
+		{
+			const UTclStreamEvent_Twitch_VipRemove* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelVipRemove_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_VipRemove_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelVipRemove_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelVipRemove__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelVipRemove_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelWarningAcknowledgement_Parms
+		{
+			const UTclStreamEvent_Twitch_WarningAcknowledge* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelWarningAcknowledgement_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_WarningAcknowledge_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelWarningAcknowledgement_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelWarningAcknowledgement__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelWarningAcknowledgement_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnChannelWarningSend_Parms
+		{
+			const UTclStreamEvent_Twitch_WarningSend* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelWarningSend_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_WarningSend_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnChannelWarningSend_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnChannelWarningSend__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::Tentacle_Twitch_eventOnChannelWarningSend_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnCharityCampaignProgress_Parms
+		{
+			const UTclStreamEvent_Twitch_CharityCampaignProgress* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnCharityCampaignProgress_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignProgress_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnCharityCampaignProgress__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::Tentacle_Twitch_eventOnCharityCampaignProgress_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnCharityCampaignStart_Parms
+		{
+			const UTclStreamEvent_Twitch_CharityCampaignStart* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnCharityCampaignStart_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignStart_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnCharityCampaignStart__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::Tentacle_Twitch_eventOnCharityCampaignStart_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnCharityCampaignStop_Parms
+		{
+			const UTclStreamEvent_Twitch_CharityCampaignStop* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnCharityCampaignStop_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_CharityCampaignStop_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnCharityCampaignStop__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::Tentacle_Twitch_eventOnCharityCampaignStop_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnCharityDonation_Parms
+		{
+			const UTclStreamEvent_Twitch_CharityDonation* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnCharityDonation_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_CharityDonation_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnCharityDonation_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnCharityDonation__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::Tentacle_Twitch_eventOnCharityDonation_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnGoalBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_GoalBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnGoalBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_GoalBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnGoalBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnGoalBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnGoalEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_GoalEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnGoalEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_GoalEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnGoalEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnGoalEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnGoalProgress_Parms
+		{
+			const UTclStreamEvent_Twitch_GoalProgress* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnGoalProgress_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_GoalProgress_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnGoalProgress__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::Tentacle_Twitch_eventOnGoalProgress_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnHypeTrainBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_HypeTrainBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnHypeTrainBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnHypeTrainBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnHypeTrainBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnHypeTrainEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_HypeTrainEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnHypeTrainEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnHypeTrainEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnHypeTrainEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnHypeTrainProgress_Parms
+		{
+			const UTclStreamEvent_Twitch_HypeTrainProgress* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnHypeTrainProgress_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_HypeTrainProgress_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnHypeTrainProgress__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::Tentacle_Twitch_eventOnHypeTrainProgress_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnShieldModeBegin_Parms
+		{
+			const UTclStreamEvent_Twitch_ShieldModeBegin* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnShieldModeBegin_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ShieldModeBegin_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "Comment", "// The app resolves the acting moderator as the viewer of both shield-mode\n// events, but these shipped without one on the Stream component and every\n// engine follows that shape; read the moderator off the event.\n" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "The app resolves the acting moderator as the viewer of both shield-mode\nevents, but these shipped without one on the Stream component and every\nengine follows that shape; read the moderator off the event." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnShieldModeBegin__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::Tentacle_Twitch_eventOnShieldModeBegin_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnShieldModeEnd_Parms
+		{
+			const UTclStreamEvent_Twitch_ShieldModeEnd* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnShieldModeEnd_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ShieldModeEnd_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnShieldModeEnd__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::Tentacle_Twitch_eventOnShieldModeEnd_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnShoutoutCreate_Parms
+		{
+			const UTclStreamEvent_Twitch_ShoutoutCreate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnShoutoutCreate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ShoutoutCreate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnShoutoutCreate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::Tentacle_Twitch_eventOnShoutoutCreate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnShoutoutReceived_Parms
+		{
+			const UTclStreamEvent_Twitch_ShoutoutReceive* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnShoutoutReceived_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_ShoutoutReceive_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnShoutoutReceived__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::Tentacle_Twitch_eventOnShoutoutReceived_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnStreamOffline_Parms
+		{
+			const UTclStreamEvent_Twitch_StreamOffline* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnStreamOffline_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_StreamOffline_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnStreamOffline__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::Tentacle_Twitch_eventOnStreamOffline_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnStreamOnline_Parms
+		{
+			const UTclStreamEvent_Twitch_StreamOnline* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnStreamOnline_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_StreamOnline_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnStreamOnline__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::Tentacle_Twitch_eventOnStreamOnline_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnUserUpdate_Parms
+		{
+			const UTclStreamEvent_Twitch_UserUpdate* Event;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnUserUpdate_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::NewProp_Event,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnUserUpdate__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::Tentacle_Twitch_eventOnUserUpdate_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	struct Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics
+	{
+		struct Tentacle_Twitch_eventOnWhisperReceived_Parms
+		{
+			const UTclStreamEvent_Twitch_WhisperMessage* Event;
+			UTclViewer* Viewer;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnWhisperReceived_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Twitch_WhisperMessage_NoRegister, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Event_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Event_MetaData)) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventOnWhisperReceived_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Event,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::NewProp_Viewer,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "OnWhisperReceived__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::Tentacle_Twitch_eventOnWhisperReceived_Parms), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	DEFINE_FUNCTION(UTentacle_Twitch::execSendChatMessage)
+	{
+		P_GET_PROPERTY(FStrProperty,Z_Param_Message);
+		P_GET_PROPERTY(FStrProperty,Z_Param_ReplyParentMessageId);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		P_THIS->SendChatMessage(Z_Param_Message,Z_Param_ReplyParentMessageId);
+		P_NATIVE_END;
+	}
+	void UTentacle_Twitch::StaticRegisterNativesUTentacle_Twitch()
+	{
+		UClass* Class = UTentacle_Twitch::StaticClass();
+		static const FNameNativePtrPair Funcs[] = {
+			{ "SendChatMessage", &UTentacle_Twitch::execSendChatMessage },
+		};
+		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
+	}
+	struct Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics
+	{
+		struct Tentacle_Twitch_eventSendChatMessage_Parms
+		{
+			FString Message;
+			FString ReplyParentMessageId;
+		};
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_ReplyParentMessageId_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_ReplyParentMessageId;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventSendChatMessage_Parms, Message), METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_Message_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_ReplyParentMessageId_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_ReplyParentMessageId = { "ReplyParentMessageId", nullptr, (EPropertyFlags)0x0010040000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Twitch_eventSendChatMessage_Parms, ReplyParentMessageId), METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_ReplyParentMessageId_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_ReplyParentMessageId_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_Message,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::NewProp_ReplyParentMessageId,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::Function_MetaDataParams[] = {
+		{ "AdvancedDisplay", "ReplyParentMessageId" },
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/**\n\x09 * Send a message in the broadcaster's Twitch chat, from the broadcaster:\n\x09 * Twitch's Send Chat Message. To send on every connected platform at once,\n\x09 * use the Tentacle actor's Send Chat Message instead.\n\x09 *\n\x09 * Fire-and-forget: nothing is reported back, so a message Twitch drops\n\x09 * surfaces in Tentacle's log rather than in the game. During a shared chat\n\x09 * session the message reaches every channel in the session.\n\x09 *\n\x09 * @param Message              The message. 1-500 characters; anything else is\n\x09 *                             refused with a warning in the log instead of being sent.\n\x09 * @param ReplyParentMessageId The id of the chat message this one replies to\n\x09 *                             (a Twitch chat message's Message Id). Empty for none.\n\x09 */" },
+		{ "CPP_Default_ReplyParentMessageId", "" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Send a message in the broadcaster's Twitch chat, from the broadcaster:\nTwitch's Send Chat Message. To send on every connected platform at once,\nuse the Tentacle actor's Send Chat Message instead.\n\nFire-and-forget: nothing is reported back, so a message Twitch drops\nsurfaces in Tentacle's log rather than in the game. During a shared chat\nsession the message reaches every channel in the session.\n\n@param Message              The message. 1-500 characters; anything else is\n                            refused with a warning in the log instead of being sent.\n@param ReplyParentMessageId The id of the chat message this one replies to\n                            (a Twitch chat message's Message Id). Empty for none." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Twitch, nullptr, "SendChatMessage", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::Tentacle_Twitch_eventSendChatMessage_Parms), Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTentacle_Twitch);
+	UClass* Z_Construct_UClass_UTentacle_Twitch_NoRegister()
+	{
+		return UTentacle_Twitch::StaticClass();
+	}
+	struct Z_Construct_UClass_UTentacle_Twitch_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+		static const FClassFunctionLinkInfo FuncInfo[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Extras_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Extras;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelAdBreakBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelAdBreakBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelBan_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelBan;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelBitsUse_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelBitsUse;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelChatClear_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelChatClear;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelChatClearUserMessages_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelChatClearUserMessages;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelChatMessage_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelChatMessage;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelChatMessageDelete_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelChatMessageDelete;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelChatSettingsUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelChatSettingsUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelCheer_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelCheer;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelCustomPowerUpRedemptionAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelCustomPowerUpRedemptionAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelFollow_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelFollow;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelModeratorAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelModeratorAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelModeratorRemove_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelModeratorRemove;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsAutomaticRewardRedemptionAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsAutomaticRewardRedemptionAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsCustomRewardAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsCustomRewardAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsCustomRewardRedemptionAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsCustomRewardRedemptionAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsCustomRewardRedemptionUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsCustomRewardRedemptionUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsCustomRewardRemove_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsCustomRewardRemove;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPointsCustomRewardUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPointsCustomRewardUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPollBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPollBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPollEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPollEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPollProgress_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPollProgress;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPredictionBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPredictionBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPredictionEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPredictionEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPredictionLock_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPredictionLock;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelPredictionProgress_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelPredictionProgress;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelRaid_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelRaid;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSharedChatSessionBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSharedChatSessionBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSharedChatSessionEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSharedChatSessionEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSharedChatSessionUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSharedChatSessionUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscribe_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscribe;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscriptionEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionGift_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscriptionGift;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSubscriptionMessage_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscriptionMessage;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSuspiciousUserMessage_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSuspiciousUserMessage;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelSuspiciousUserUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSuspiciousUserUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUnban_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelUnban;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUnbanRequestCreate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelUnbanRequestCreate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUnbanRequestResolve_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelUnbanRequestResolve;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelVipAdd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelVipAdd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelVipRemove_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelVipRemove;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelWarningAcknowledgement_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelWarningAcknowledgement;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnChannelWarningSend_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelWarningSend;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignProgress_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnCharityCampaignProgress;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignStart_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnCharityCampaignStart;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityCampaignStop_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnCharityCampaignStop;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnCharityDonation_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnCharityDonation;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnGoalBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnGoalEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnGoalProgress_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnGoalProgress;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnHypeTrainBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnHypeTrainEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnHypeTrainProgress_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnHypeTrainProgress;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnShieldModeBegin_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnShieldModeBegin;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnShieldModeEnd_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnShieldModeEnd;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnShoutoutCreate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnShoutoutCreate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnShoutoutReceived_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnShoutoutReceived;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnStreamOffline_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnStreamOffline;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnStreamOnline_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnStreamOnline;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnUserUpdate_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnUserUpdate;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_OnWhisperReceived_MetaData[];
+#endif
+		static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnWhisperReceived;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTentacle_Twitch_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UActorComponent,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+	const FClassFunctionLinkInfo Z_Construct_UClass_UTentacle_Twitch_Statics::FuncInfo[] = {
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature, "OnChannelAdBreakBegin__DelegateSignature" }, // 3526963670
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature, "OnChannelBan__DelegateSignature" }, // 1001287457
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature, "OnChannelBitsUse__DelegateSignature" }, // 3748413353
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature, "OnChannelChatClear__DelegateSignature" }, // 4204451847
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature, "OnChannelChatClearUserMessages__DelegateSignature" }, // 81153982
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature, "OnChannelChatMessage__DelegateSignature" }, // 1431544208
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature, "OnChannelChatMessageDelete__DelegateSignature" }, // 2457769036
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature, "OnChannelChatSettingsUpdate__DelegateSignature" }, // 3040723780
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature, "OnChannelCheer__DelegateSignature" }, // 1082087259
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature, "OnChannelCustomPowerUpRedemptionAdd__DelegateSignature" }, // 772775104
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature, "OnChannelFollow__DelegateSignature" }, // 578701747
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature, "OnChannelModeratorAdd__DelegateSignature" }, // 991076715
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature, "OnChannelModeratorRemove__DelegateSignature" }, // 2697726486
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature, "OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature" }, // 1430250226
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature, "OnChannelPointsCustomRewardAdd__DelegateSignature" }, // 4124993157
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature, "OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature" }, // 3199503108
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature, "OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature" }, // 2653544856
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature, "OnChannelPointsCustomRewardRemove__DelegateSignature" }, // 1061326491
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature, "OnChannelPointsCustomRewardUpdate__DelegateSignature" }, // 3029411616
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature, "OnChannelPollBegin__DelegateSignature" }, // 342440498
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature, "OnChannelPollEnd__DelegateSignature" }, // 234529707
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature, "OnChannelPollProgress__DelegateSignature" }, // 1513268359
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature, "OnChannelPredictionBegin__DelegateSignature" }, // 1749536655
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature, "OnChannelPredictionEnd__DelegateSignature" }, // 338814433
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature, "OnChannelPredictionLock__DelegateSignature" }, // 1737712850
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature, "OnChannelPredictionProgress__DelegateSignature" }, // 2982287184
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature, "OnChannelRaid__DelegateSignature" }, // 3109813261
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature, "OnChannelSharedChatSessionBegin__DelegateSignature" }, // 3643848898
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature, "OnChannelSharedChatSessionEnd__DelegateSignature" }, // 3459274469
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature, "OnChannelSharedChatSessionUpdate__DelegateSignature" }, // 1648406953
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature, "OnChannelSubscribe__DelegateSignature" }, // 3965651755
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature, "OnChannelSubscriptionEnd__DelegateSignature" }, // 2004185904
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature, "OnChannelSubscriptionGift__DelegateSignature" }, // 1656043539
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature, "OnChannelSubscriptionMessage__DelegateSignature" }, // 930845531
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature, "OnChannelSuspiciousUserMessage__DelegateSignature" }, // 2807928459
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature, "OnChannelSuspiciousUserUpdate__DelegateSignature" }, // 254836364
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature, "OnChannelUnban__DelegateSignature" }, // 343312197
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature, "OnChannelUnbanRequestCreate__DelegateSignature" }, // 2101810507
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature, "OnChannelUnbanRequestResolve__DelegateSignature" }, // 356890466
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature, "OnChannelUpdate__DelegateSignature" }, // 4120807476
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature, "OnChannelVipAdd__DelegateSignature" }, // 1016061683
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature, "OnChannelVipRemove__DelegateSignature" }, // 4290858389
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature, "OnChannelWarningAcknowledgement__DelegateSignature" }, // 1502832198
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature, "OnChannelWarningSend__DelegateSignature" }, // 2047322525
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature, "OnCharityCampaignProgress__DelegateSignature" }, // 3567662544
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature, "OnCharityCampaignStart__DelegateSignature" }, // 2986563287
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature, "OnCharityCampaignStop__DelegateSignature" }, // 1701937069
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature, "OnCharityDonation__DelegateSignature" }, // 1571427143
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature, "OnGoalBegin__DelegateSignature" }, // 3993266696
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature, "OnGoalEnd__DelegateSignature" }, // 2688621807
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature, "OnGoalProgress__DelegateSignature" }, // 1837153381
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature, "OnHypeTrainBegin__DelegateSignature" }, // 512097924
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature, "OnHypeTrainEnd__DelegateSignature" }, // 1879893452
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature, "OnHypeTrainProgress__DelegateSignature" }, // 1974090875
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature, "OnShieldModeBegin__DelegateSignature" }, // 3385954469
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature, "OnShieldModeEnd__DelegateSignature" }, // 3249609055
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature, "OnShoutoutCreate__DelegateSignature" }, // 942102911
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature, "OnShoutoutReceived__DelegateSignature" }, // 826551171
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature, "OnStreamOffline__DelegateSignature" }, // 2885489361
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature, "OnStreamOnline__DelegateSignature" }, // 3808720373
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature, "OnUserUpdate__DelegateSignature" }, // 2451894551
+		{ &Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature, "OnWhisperReceived__DelegateSignature" }, // 3299820461
+		{ &Z_Construct_UFunction_UTentacle_Twitch_SendChatMessage, "SendChatMessage" }, // 1368891324
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Twitch on its own: every Twitch event, one delegate per kind, and the calls\n * that address Twitch alone, each named as Twitch's own documentation names it\n * (EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\n * actor's Twitch component.\n *\n * The Tentacle actor itself carries the cross-platform side, in Tentacle's own\n * words - On Follow for a follow on any platform, the chat command split, the\n * catch-all, Send Chat Message to every connected platform - and those fire\n * around the Twitch delegates here. Listen here for what only Twitch has, or to\n * react to Twitch alone. What Tentacle adds to Twitch lives in Extras.\n */" },
+		{ "IncludePath", "Base/Tentacle_Twitch.h" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Twitch on its own: every Twitch event, one delegate per kind, and the calls\nthat address Twitch alone, each named as Twitch's own documentation names it\n(EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\nactor's Twitch component.\n\nThe Tentacle actor itself carries the cross-platform side, in Tentacle's own\nwords - On Follow for a follow on any platform, the chat command split, the\ncatch-all, Send Chat Message to every connected platform - and those fire\naround the Twitch delegates here. Listen here for what only Twitch has, or to\nreact to Twitch alone. What Tentacle adds to Twitch lives in Extras." },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** What Tentacle adds to Twitch: things Twitch itself does not have, such as the incoming raid window. */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "What Tentacle adds to Twitch: things Twitch itself does not have, such as the incoming raid window." },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras = { "Extras", nullptr, (EPropertyFlags)0x0010000000020015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, Extras), Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelAdBreakBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Ad breaks\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Ad breaks\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelAdBreakBegin = { "OnChannelAdBreakBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelAdBreakBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelAdBreakBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelAdBreakBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelAdBreakBegin_MetaData)) }; // 3526963670
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBan_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Bans and timeouts\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Bans and timeouts\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBan = { "OnChannelBan", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelBan), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBan__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBan_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBan_MetaData)) }; // 1001287457
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBitsUse_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Bits\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Bits\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBitsUse = { "OnChannelBitsUse", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelBitsUse), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelBitsUse__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBitsUse_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBitsUse_MetaData)) }; // 3748413353
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClear_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClear = { "OnChannelChatClear", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelChatClear), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClear__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClear_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClear_MetaData)) }; // 4204451847
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClearUserMessages_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClearUserMessages = { "OnChannelChatClearUserMessages", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelChatClearUserMessages), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatClearUserMessages__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClearUserMessages_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClearUserMessages_MetaData)) }; // 81153982
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessage_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/**\n\x09 * Every Twitch chat message, commands included, as Twitch sends it. The\n\x09 * Tentacle actor splits chat into On Chat Message and On Chat Command, and\n\x09 * fires those right after this.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Every Twitch chat message, commands included, as Twitch sends it. The\nTentacle actor splits chat into On Chat Message and On Chat Command, and\nfires those right after this." },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessage = { "OnChannelChatMessage", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelChatMessage), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessage__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessage_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessage_MetaData)) }; // 1431544208
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessageDelete_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessageDelete = { "OnChannelChatMessageDelete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelChatMessageDelete), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatMessageDelete__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessageDelete_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessageDelete_MetaData)) }; // 2457769036
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatSettingsUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatSettingsUpdate = { "OnChannelChatSettingsUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelChatSettingsUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelChatSettingsUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatSettingsUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatSettingsUpdate_MetaData)) }; // 3040723780
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCheer_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Bits\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Bits\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCheer = { "OnChannelCheer", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelCheer), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCheer__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCheer_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCheer_MetaData)) }; // 1082087259
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCustomPowerUpRedemptionAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/**\n\x09 * A viewer redeeming one of the channel's custom Power-ups, with what they\n\x09 * typed. Twitch sends the same redemption as On Channel Bits Use too.\n\x09 *\n\x09 * Permission required: \"Bits\"\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "A viewer redeeming one of the channel's custom Power-ups, with what they\ntyped. Twitch sends the same redemption as On Channel Bits Use too.\n\nPermission required: \"Bits\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCustomPowerUpRedemptionAdd = { "OnChannelCustomPowerUpRedemptionAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelCustomPowerUpRedemptionAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelCustomPowerUpRedemptionAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCustomPowerUpRedemptionAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCustomPowerUpRedemptionAdd_MetaData)) }; // 772775104
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelFollow_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Follows\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Follows\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelFollow = { "OnChannelFollow", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelFollow), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelFollow__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelFollow_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelFollow_MetaData)) }; // 578701747
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Moderators\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Moderators\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorAdd = { "OnChannelModeratorAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelModeratorAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorAdd_MetaData)) }; // 991076715
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorRemove_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Moderators\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Moderators\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorRemove = { "OnChannelModeratorRemove", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelModeratorRemove), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelModeratorRemove__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorRemove_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorRemove_MetaData)) }; // 2697726486
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsAutomaticRewardRedemptionAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsAutomaticRewardRedemptionAdd = { "OnChannelPointsAutomaticRewardRedemptionAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsAutomaticRewardRedemptionAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsAutomaticRewardRedemptionAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsAutomaticRewardRedemptionAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsAutomaticRewardRedemptionAdd_MetaData)) }; // 1430250226
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardAdd = { "OnChannelPointsCustomRewardAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsCustomRewardAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardAdd_MetaData)) }; // 4124993157
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionAdd = { "OnChannelPointsCustomRewardRedemptionAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsCustomRewardRedemptionAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionAdd_MetaData)) }; // 3199503108
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionUpdate = { "OnChannelPointsCustomRewardRedemptionUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsCustomRewardRedemptionUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRedemptionUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionUpdate_MetaData)) }; // 2653544856
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRemove_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRemove = { "OnChannelPointsCustomRewardRemove", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsCustomRewardRemove), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardRemove__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRemove_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRemove_MetaData)) }; // 1061326491
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Channel Points redemptions\" or \"Channel Points rewards\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardUpdate = { "OnChannelPointsCustomRewardUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPointsCustomRewardUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPointsCustomRewardUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardUpdate_MetaData)) }; // 3029411616
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Polls\" or \"Run polls\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Polls\" or \"Run polls\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollBegin = { "OnChannelPollBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPollBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollBegin_MetaData)) }; // 342440498
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Polls\" or \"Run polls\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Polls\" or \"Run polls\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollEnd = { "OnChannelPollEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPollEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollEnd_MetaData)) }; // 234529707
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollProgress_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Polls\" or \"Run polls\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Polls\" or \"Run polls\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollProgress = { "OnChannelPollProgress", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPollProgress), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPollProgress__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollProgress_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollProgress_MetaData)) }; // 1513268359
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Predictions\" or \"Run predictions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Predictions\" or \"Run predictions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionBegin = { "OnChannelPredictionBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPredictionBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionBegin_MetaData)) }; // 1749536655
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Predictions\" or \"Run predictions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Predictions\" or \"Run predictions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionEnd = { "OnChannelPredictionEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPredictionEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionEnd_MetaData)) }; // 338814433
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionLock_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Predictions\" or \"Run predictions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Predictions\" or \"Run predictions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionLock = { "OnChannelPredictionLock", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPredictionLock), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionLock__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionLock_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionLock_MetaData)) }; // 1737712850
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionProgress_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Predictions\" or \"Run predictions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Predictions\" or \"Run predictions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionProgress = { "OnChannelPredictionProgress", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelPredictionProgress), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelPredictionProgress__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionProgress_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionProgress_MetaData)) }; // 2982287184
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/**\n\x09 * Fires when another channel raids this one. It opens Extras' incoming raid\n\x09 * window (Is Incoming Raid Ongoing) until End Incoming Raid.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Fires when another channel raids this one. It opens Extras' incoming raid\nwindow (Is Incoming Raid Ongoing) until End Incoming Raid." },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid = { "OnChannelRaid", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelRaid), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData)) }; // 3109813261
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionBegin = { "OnChannelSharedChatSessionBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSharedChatSessionBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionBegin_MetaData)) }; // 3643848898
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionEnd = { "OnChannelSharedChatSessionEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSharedChatSessionEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionEnd_MetaData)) }; // 3459274469
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionUpdate = { "OnChannelSharedChatSessionUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSharedChatSessionUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSharedChatSessionUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionUpdate_MetaData)) }; // 1648406953
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscribe_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Subscriptions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Subscriptions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscribe = { "OnChannelSubscribe", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSubscribe), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscribe__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscribe_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscribe_MetaData)) }; // 3965651755
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Subscriptions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Subscriptions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionEnd = { "OnChannelSubscriptionEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSubscriptionEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionEnd_MetaData)) }; // 2004185904
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionGift_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Subscriptions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Subscriptions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionGift = { "OnChannelSubscriptionGift", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSubscriptionGift), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionGift__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionGift_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionGift_MetaData)) }; // 1656043539
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionMessage_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Subscriptions\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Subscriptions\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionMessage = { "OnChannelSubscriptionMessage", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSubscriptionMessage), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSubscriptionMessage__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionMessage_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionMessage_MetaData)) }; // 930845531
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserMessage_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Suspicious users\" or \"Mark suspicious users\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Suspicious users\" or \"Mark suspicious users\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserMessage = { "OnChannelSuspiciousUserMessage", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSuspiciousUserMessage), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserMessage__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserMessage_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserMessage_MetaData)) }; // 2807928459
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Suspicious users\" or \"Mark suspicious users\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Suspicious users\" or \"Mark suspicious users\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserUpdate = { "OnChannelSuspiciousUserUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelSuspiciousUserUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelSuspiciousUserUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserUpdate_MetaData)) }; // 254836364
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnban_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Bans and timeouts\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Bans and timeouts\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnban = { "OnChannelUnban", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelUnban), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnban__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnban_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnban_MetaData)) }; // 343312197
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestCreate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Unban requests\" or \"Resolve unban requests\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Unban requests\" or \"Resolve unban requests\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestCreate = { "OnChannelUnbanRequestCreate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelUnbanRequestCreate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestCreate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestCreate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestCreate_MetaData)) }; // 2101810507
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestResolve_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Unban requests\" or \"Resolve unban requests\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Unban requests\" or \"Resolve unban requests\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestResolve = { "OnChannelUnbanRequestResolve", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelUnbanRequestResolve), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUnbanRequestResolve__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestResolve_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestResolve_MetaData)) }; // 356890466
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUpdate = { "OnChannelUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUpdate_MetaData)) }; // 4120807476
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipAdd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"VIPs\" or \"Manage VIPs\" */" },
+		{ "DisplayName", "On Channel VIP Add" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"VIPs\" or \"Manage VIPs\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipAdd = { "OnChannelVipAdd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelVipAdd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipAdd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipAdd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipAdd_MetaData)) }; // 1016061683
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipRemove_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"VIPs\" or \"Manage VIPs\" */" },
+		{ "DisplayName", "On Channel VIP Remove" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"VIPs\" or \"Manage VIPs\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipRemove = { "OnChannelVipRemove", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelVipRemove), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelVipRemove__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipRemove_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipRemove_MetaData)) }; // 4290858389
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningAcknowledgement_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Warnings\" or \"Moderate chat\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Warnings\" or \"Moderate chat\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningAcknowledgement = { "OnChannelWarningAcknowledgement", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelWarningAcknowledgement), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningAcknowledgement__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningAcknowledgement_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningAcknowledgement_MetaData)) }; // 1502832198
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningSend_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Warnings\" or \"Moderate chat\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Warnings\" or \"Moderate chat\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningSend = { "OnChannelWarningSend", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelWarningSend), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelWarningSend__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningSend_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningSend_MetaData)) }; // 2047322525
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignProgress_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Charity\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Charity\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignProgress = { "OnCharityCampaignProgress", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnCharityCampaignProgress), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignProgress__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignProgress_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignProgress_MetaData)) }; // 3567662544
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStart_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Charity\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Charity\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStart = { "OnCharityCampaignStart", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnCharityCampaignStart), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStart__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStart_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStart_MetaData)) }; // 2986563287
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStop_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Charity\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Charity\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStop = { "OnCharityCampaignStop", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnCharityCampaignStop), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityCampaignStop__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStop_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStop_MetaData)) }; // 1701937069
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityDonation_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Charity\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Charity\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityDonation = { "OnCharityDonation", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnCharityDonation), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnCharityDonation__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityDonation_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityDonation_MetaData)) }; // 1571427143
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Goals\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Goals\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalBegin = { "OnGoalBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnGoalBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalBegin_MetaData)) }; // 3993266696
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Goals\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Goals\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalEnd = { "OnGoalEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnGoalEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalEnd_MetaData)) }; // 2688621807
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalProgress_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Goals\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Goals\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalProgress = { "OnGoalProgress", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnGoalProgress), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnGoalProgress__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalProgress_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalProgress_MetaData)) }; // 1837153381
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Hype Train\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Hype Train\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainBegin = { "OnHypeTrainBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnHypeTrainBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainBegin_MetaData)) }; // 512097924
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Hype Train\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Hype Train\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainEnd = { "OnHypeTrainEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnHypeTrainEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainEnd_MetaData)) }; // 1879893452
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainProgress_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permission required: \"Hype Train\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permission required: \"Hype Train\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainProgress = { "OnHypeTrainProgress", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnHypeTrainProgress), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnHypeTrainProgress__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainProgress_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainProgress_MetaData)) }; // 1974090875
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeBegin_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Shield Mode\" or \"Switch Shield Mode\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Shield Mode\" or \"Switch Shield Mode\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeBegin = { "OnShieldModeBegin", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnShieldModeBegin), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeBegin__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeBegin_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeBegin_MetaData)) }; // 3385954469
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeEnd_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Shield Mode\" or \"Switch Shield Mode\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Shield Mode\" or \"Switch Shield Mode\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeEnd = { "OnShieldModeEnd", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnShieldModeEnd), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShieldModeEnd__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeEnd_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeEnd_MetaData)) }; // 3249609055
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutCreate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Shoutouts\" or \"Send shoutouts\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Shoutouts\" or \"Send shoutouts\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutCreate = { "OnShoutoutCreate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnShoutoutCreate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutCreate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutCreate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutCreate_MetaData)) }; // 942102911
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutReceived_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Shoutouts\" or \"Send shoutouts\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Shoutouts\" or \"Send shoutouts\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutReceived = { "OnShoutoutReceived", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnShoutoutReceived), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnShoutoutReceived__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutReceived_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutReceived_MetaData)) }; // 826551171
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOffline_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOffline = { "OnStreamOffline", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnStreamOffline), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOffline__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOffline_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOffline_MetaData)) }; // 2885489361
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOnline_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOnline = { "OnStreamOnline", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnStreamOnline), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnStreamOnline__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOnline_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOnline_MetaData)) }; // 3808720373
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnUserUpdate_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnUserUpdate = { "OnUserUpdate", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnUserUpdate), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnUserUpdate__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnUserUpdate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnUserUpdate_MetaData)) }; // 2451894551
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnWhisperReceived_MetaData[] = {
+		{ "Category", "Tentacle|Twitch" },
+		{ "Comment", "/** Permissions required: \"Whispers\" or \"Send whispers\" */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
+		{ "ToolTip", "Permissions required: \"Whispers\" or \"Send whispers\"" },
+	};
+#endif
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnWhisperReceived = { "OnWhisperReceived", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnWhisperReceived), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnWhisperReceived__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnWhisperReceived_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnWhisperReceived_MetaData)) }; // 3299820461
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTentacle_Twitch_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelAdBreakBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBan,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelBitsUse,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClear,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatClearUserMessages,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessage,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatMessageDelete,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelChatSettingsUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCheer,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelCustomPowerUpRedemptionAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelFollow,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelModeratorRemove,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsAutomaticRewardRedemptionAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRedemptionUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardRemove,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPointsCustomRewardUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPollProgress,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionLock,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelPredictionProgress,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSharedChatSessionUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscribe,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionGift,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSubscriptionMessage,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserMessage,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelSuspiciousUserUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnban,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestCreate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUnbanRequestResolve,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipAdd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelVipRemove,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningAcknowledgement,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelWarningSend,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignProgress,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStart,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityCampaignStop,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnCharityDonation,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnGoalProgress,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnHypeTrainProgress,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeBegin,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShieldModeEnd,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutCreate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnShoutoutReceived,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOffline,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnStreamOnline,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnUserUpdate,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnWhisperReceived,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTentacle_Twitch_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTentacle_Twitch>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTentacle_Twitch_Statics::ClassParams = {
+		&UTentacle_Twitch::StaticClass,
+		"Engine",
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		FuncInfo,
+		Z_Construct_UClass_UTentacle_Twitch_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		UE_ARRAY_COUNT(FuncInfo),
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::PropPointers),
+		0,
+		0x00B000A4u,
+		METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTentacle_Twitch()
+	{
+		if (!Z_Registration_Info_UClass_UTentacle_Twitch.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTentacle_Twitch.OuterSingleton, Z_Construct_UClass_UTentacle_Twitch_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTentacle_Twitch.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTentacle_Twitch>()
+	{
+		return UTentacle_Twitch::StaticClass();
+	}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTentacle_Twitch);
+	UTentacle_Twitch::~UTentacle_Twitch() {}
+	struct Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTentacle_Twitch, UTentacle_Twitch::StaticClass, TEXT("UTentacle_Twitch"), &Z_Registration_Info_UClass_UTentacle_Twitch, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Twitch), 1552234328U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_1770149902(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

@@ -46,10 +46,10 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_Chat() {}
 		{ "ChatMessageSent.Comment", "/** \"chat.message.sent\" */" },
 		{ "ChatMessageSent.Name", "ETclStreamEventType_Chat::ChatMessageSent" },
 		{ "ChatMessageSent.ToolTip", "\"chat.message.sent\"" },
-		{ "Comment", "/** Chat-message stream event types (both platforms). */" },
+		{ "Comment", "/** Chat-message stream event types (every platform). */" },
 		{ "DisplayName", "StreamEventType_Chat" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_Chat.h" },
-		{ "ToolTip", "Chat-message stream event types (both platforms)." },
+		{ "ToolTip", "Chat-message stream event types (every platform)." },
 	};
 #endif
 	const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Tentacle_ETclStreamEventType_Chat_Statics::EnumParams = {
@@ -77,9 +77,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_Chat() {}
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
 	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo[] = {
-		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 597934940U) },
+		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 788008769U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_2398142468(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_1778935255(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo));

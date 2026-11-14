@@ -1,0 +1,124 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TentacleUncooked/Private/K2Node_TclPlatformRequest.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeK2Node_TclPlatformRequest() {}
+// Cross Module References
+	BLUEPRINTGRAPH_API UClass* Z_Construct_UClass_UK2Node_BaseAsyncTask();
+	TENTACLEUNCOOKED_API UClass* Z_Construct_UClass_UK2Node_TclPlatformRequest();
+	TENTACLEUNCOOKED_API UClass* Z_Construct_UClass_UK2Node_TclPlatformRequest_NoRegister();
+	UPackage* Z_Construct_UPackage__Script_TentacleUncooked();
+// End Cross Module References
+	void UK2Node_TclPlatformRequest::StaticRegisterNativesUK2Node_TclPlatformRequest()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UK2Node_TclPlatformRequest);
+	UClass* Z_Construct_UClass_UK2Node_TclPlatformRequest_NoRegister()
+	{
+		return UK2Node_TclPlatformRequest::StaticClass();
+	}
+	struct Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FNamePropertyParams NewProp_SentFields_Inner;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_SentFields_MetaData[];
+#endif
+		static const UECodeGen_Private::FArrayPropertyParams NewProp_SentFields;
+		static const UECodeGen_Private::FNamePropertyParams NewProp_RuntimeFields_Inner;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_RuntimeFields_MetaData[];
+#endif
+		static const UECodeGen_Private::FArrayPropertyParams NewProp_RuntimeFields;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UK2Node_BaseAsyncTask,
+		(UObject* (*)())Z_Construct_UPackage__Script_TentacleUncooked,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::Class_MetaDataParams[] = {
+		{ "Comment", "/**\n * The Blueprint node for a Twitch or Kick API request (each subclass of\n * UTclPlatformRequestAction): every field of the request is a pin on the node\n * itself, so a request needs no Make node.\n *\n * Features:\n * - A required field is always sent. A field that only wraps others (Twitch's\n *   `data` object on Ban User) is laid out as the fields it holds.\n * - An optional field is not sent until it is set: its pin reads \"Not sent\"\n *   until the user clicks that or wires the pin, and the stop button beside it\n *   leaves it out again. Typing a value into a pin never sends it by itself, so a\n *   value equal to the default (false, 0, an empty string) can still be sent.\n * - An optional field can be set to Decide at Runtime, which gives it a Send pin\n *   whose value, when the request is made, says whether the field goes out.\n * - Collapsing the node hides only the fields that are not sent, so the\n *   collapsed node shows exactly the request.\n * - Compiles to the request's own function through Make nodes that show exactly\n *   the fields sent, whose struct toggles then say what goes out.\n */" },
+		{ "IncludePath", "K2Node_TclPlatformRequest.h" },
+		{ "ModuleRelativePath", "Private/K2Node_TclPlatformRequest.h" },
+		{ "ToolTip", "The Blueprint node for a Twitch or Kick API request (each subclass of\nUTclPlatformRequestAction): every field of the request is a pin on the node\nitself, so a request needs no Make node.\n\nFeatures:\n- A required field is always sent. A field that only wraps others (Twitch's\n  `data` object on Ban User) is laid out as the fields it holds.\n- An optional field is not sent until it is set: its pin reads \"Not sent\"\n  until the user clicks that or wires the pin, and the stop button beside it\n  leaves it out again. Typing a value into a pin never sends it by itself, so a\n  value equal to the default (false, 0, an empty string) can still be sent.\n- An optional field can be set to Decide at Runtime, which gives it a Send pin\n  whose value, when the request is made, says whether the field goes out.\n- Collapsing the node hides only the fields that are not sent, so the\n  collapsed node shows exactly the request.\n- Compiles to the request's own function through Make nodes that show exactly\n  the fields sent, whose struct toggles then say what goes out." },
+	};
+#endif
+	const UECodeGen_Private::FNamePropertyParams Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields_Inner = { "SentFields", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Name, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, METADATA_PARAMS(nullptr, 0) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields_MetaData[] = {
+		{ "Comment", "/** The optional fields the node always sends, by path (`bEmoteMode`, `Data.Reason`). */" },
+		{ "ModuleRelativePath", "Private/K2Node_TclPlatformRequest.h" },
+		{ "ToolTip", "The optional fields the node always sends, by path (`bEmoteMode`, `Data.Reason`)." },
+	};
+#endif
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields = { "SentFields", nullptr, (EPropertyFlags)0x0040000000000000, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UK2Node_TclPlatformRequest, SentFields), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields_MetaData)) };
+	const UECodeGen_Private::FNamePropertyParams Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields_Inner = { "RuntimeFields", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Name, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, METADATA_PARAMS(nullptr, 0) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields_MetaData[] = {
+		{ "Comment", "/** The optional fields whose Send pin decides, by path. */" },
+		{ "ModuleRelativePath", "Private/K2Node_TclPlatformRequest.h" },
+		{ "ToolTip", "The optional fields whose Send pin decides, by path." },
+	};
+#endif
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields = { "RuntimeFields", nullptr, (EPropertyFlags)0x0040000000000000, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UK2Node_TclPlatformRequest, RuntimeFields), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields_Inner,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_SentFields,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields_Inner,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::NewProp_RuntimeFields,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UK2Node_TclPlatformRequest>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::ClassParams = {
+		&UK2Node_TclPlatformRequest::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::PropPointers),
+		0,
+		0x000000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UK2Node_TclPlatformRequest()
+	{
+		if (!Z_Registration_Info_UClass_UK2Node_TclPlatformRequest.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UK2Node_TclPlatformRequest.OuterSingleton, Z_Construct_UClass_UK2Node_TclPlatformRequest_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UK2Node_TclPlatformRequest.OuterSingleton;
+	}
+	template<> TENTACLEUNCOOKED_API UClass* StaticClass<UK2Node_TclPlatformRequest>()
+	{
+		return UK2Node_TclPlatformRequest::StaticClass();
+	}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UK2Node_TclPlatformRequest);
+	UK2Node_TclPlatformRequest::~UK2Node_TclPlatformRequest() {}
+	struct Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_TentacleUncooked_Private_K2Node_TclPlatformRequest_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_TentacleUncooked_Private_K2Node_TclPlatformRequest_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UK2Node_TclPlatformRequest, UK2Node_TclPlatformRequest::StaticClass, TEXT("UK2Node_TclPlatformRequest"), &Z_Registration_Info_UClass_UK2Node_TclPlatformRequest, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UK2Node_TclPlatformRequest), 1256945366U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_TentacleUncooked_Private_K2Node_TclPlatformRequest_h_395749115(TEXT("/Script/TentacleUncooked"),
+		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_TentacleUncooked_Private_K2Node_TclPlatformRequest_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_TentacleUncooked_Private_K2Node_TclPlatformRequest_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

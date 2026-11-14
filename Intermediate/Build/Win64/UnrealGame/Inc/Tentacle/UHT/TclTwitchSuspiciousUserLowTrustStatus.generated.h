@@ -21,7 +21,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define FOREACH_ENUM_ETCLTWITCHSUSPICIOUSUSERLOWTRUSTSTATUS(op) \
 	op(ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment) \
 	op(ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring) \
-	op(ETclTwitchSuspiciousUserLowTrustStatus::Restricted) 
+	op(ETclTwitchSuspiciousUserLowTrustStatus::Restricted) \
+	op(ETclTwitchSuspiciousUserLowTrustStatus::None) 
 
 enum class ETclTwitchSuspiciousUserLowTrustStatus : uint8;
 template<> struct TIsUEnumClass<ETclTwitchSuspiciousUserLowTrustStatus> { enum { Value = true }; };

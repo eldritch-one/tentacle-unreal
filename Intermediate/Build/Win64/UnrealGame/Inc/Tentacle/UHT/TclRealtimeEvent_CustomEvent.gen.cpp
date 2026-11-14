@@ -147,11 +147,11 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_CustomEvent() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclRealtimeEvent_CustomEvent_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Realtime custom event: one of the named events the streamer configured in\nTentacle, fired by a stream event or by the app's own Test button.\n\nSubscribers match on `name`, which is what the streamer types and what every\nTentacle plugin subscribes by; `id` identifies the definition, and is the\nonly stable handle when two definitions share a name. `viewer` is absent for\na custom event that is about nobody. */" },
+		{ "Comment", "/** Realtime custom event: one of the named events the streamer configured in\nTentacle, fired by a stream event or by the app's own Test button.\n\nSubscribers match on `name`, which is what the streamer types; `id`\nidentifies the definition, and is the only stable handle when two\ndefinitions share a name. `viewer` is absent for\na custom event that is about nobody. */" },
 		{ "DisplayName", "RealtimeEvent_CustomEvent" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent_CustomEvent.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_CustomEvent.h" },
-		{ "ToolTip", "Realtime custom event: one of the named events the streamer configured in\nTentacle, fired by a stream event or by the app's own Test button.\n\nSubscribers match on `name`, which is what the streamer types and what every\nTentacle plugin subscribes by; `id` identifies the definition, and is the\nonly stable handle when two definitions share a name. `viewer` is absent for\na custom event that is about nobody." },
+		{ "ToolTip", "Realtime custom event: one of the named events the streamer configured in\nTentacle, fired by a stream event or by the app's own Test button.\n\nSubscribers match on `name`, which is what the streamer types; `id`\nidentifies the definition, and is the only stable handle when two\ndefinitions share a name. `viewer` is absent for\na custom event that is about nobody." },
 	};
 #endif
 #if WITH_METADATA
@@ -202,9 +202,9 @@ void EmptyLinkFunctionForGeneratedCodeTclRealtimeEvent_CustomEvent() {}
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEvent_h_Statics::ClassInfo[] = {
 		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEvent_Payload, UTclRealtimeEvent_CustomEvent_Payload::StaticClass, TEXT("UTclRealtimeEvent_CustomEvent_Payload"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEvent_Payload, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEvent_Payload), 2796787149U) },
-		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEvent, UTclRealtimeEvent_CustomEvent::StaticClass, TEXT("UTclRealtimeEvent_CustomEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEvent), 339625492U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEvent, UTclRealtimeEvent_CustomEvent::StaticClass, TEXT("UTclRealtimeEvent_CustomEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEvent), 2128268052U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEvent_h_2954190270(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEvent_h_4007647363(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEvent_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEvent_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

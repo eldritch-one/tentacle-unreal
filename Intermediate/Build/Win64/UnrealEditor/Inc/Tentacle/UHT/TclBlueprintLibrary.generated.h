@@ -12,10 +12,15 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 class ATentacle;
 class UObject;
 class UTentacle_Bot;
+class UTentacle_Connections;
 class UTentacle_CustomControls;
 class UTentacle_CustomEvents;
+class UTentacle_Kick;
 class UTentacle_Obs;
 class UTentacle_Stream;
+class UTentacle_Timers;
+class UTentacle_Twitch;
+class UTentacle_TwitchExtras;
 class UTentacle_ViewerProperties;
 class UTentacle_Viewers;
 #ifdef TENTACLE_TclBlueprintLibrary_generated_h
@@ -23,33 +28,43 @@ class UTentacle_Viewers;
 #endif
 #define TENTACLE_TclBlueprintLibrary_generated_h
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_SPARSE_DATA
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_RPC_WRAPPERS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_RPC_WRAPPERS \
  \
+	DECLARE_FUNCTION(execGetTentacleConnections); \
+	DECLARE_FUNCTION(execGetTentacleTimers); \
 	DECLARE_FUNCTION(execGetTentacleBot); \
 	DECLARE_FUNCTION(execGetTentacleViewers); \
 	DECLARE_FUNCTION(execGetTentacleCustomControls); \
 	DECLARE_FUNCTION(execGetTentacleCustomEvents); \
 	DECLARE_FUNCTION(execGetTentacleViewerProperties); \
 	DECLARE_FUNCTION(execGetTentacleObs); \
+	DECLARE_FUNCTION(execGetTentacleKick); \
+	DECLARE_FUNCTION(execGetTentacleTwitchExtras); \
+	DECLARE_FUNCTION(execGetTentacleTwitch); \
 	DECLARE_FUNCTION(execGetTentacleStream); \
 	DECLARE_FUNCTION(execGetTentacle);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_RPC_WRAPPERS_NO_PURE_DECLS \
  \
+	DECLARE_FUNCTION(execGetTentacleConnections); \
+	DECLARE_FUNCTION(execGetTentacleTimers); \
 	DECLARE_FUNCTION(execGetTentacleBot); \
 	DECLARE_FUNCTION(execGetTentacleViewers); \
 	DECLARE_FUNCTION(execGetTentacleCustomControls); \
 	DECLARE_FUNCTION(execGetTentacleCustomEvents); \
 	DECLARE_FUNCTION(execGetTentacleViewerProperties); \
 	DECLARE_FUNCTION(execGetTentacleObs); \
+	DECLARE_FUNCTION(execGetTentacleKick); \
+	DECLARE_FUNCTION(execGetTentacleTwitchExtras); \
+	DECLARE_FUNCTION(execGetTentacleTwitch); \
 	DECLARE_FUNCTION(execGetTentacleStream); \
 	DECLARE_FUNCTION(execGetTentacle);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_ACCESSORS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_INCLASS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclBlueprintLibrary(); \
 	friend struct Z_Construct_UClass_UTclBlueprintLibrary_Statics; \
@@ -58,7 +73,7 @@ public: \
 	DECLARE_SERIALIZER(UTclBlueprintLibrary)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_INCLASS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_INCLASS \
 private: \
 	static void StaticRegisterNativesUTclBlueprintLibrary(); \
 	friend struct Z_Construct_UClass_UTclBlueprintLibrary_Statics; \
@@ -67,7 +82,7 @@ public: \
 	DECLARE_SERIALIZER(UTclBlueprintLibrary)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_STANDARD_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclBlueprintLibrary(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclBlueprintLibrary) \
@@ -81,7 +96,7 @@ public: \
 	NO_API virtual ~UTclBlueprintLibrary();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_ENHANCED_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclBlueprintLibrary(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
 private: \
@@ -95,27 +110,27 @@ public: \
 	NO_API virtual ~UTclBlueprintLibrary();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_20_PROLOG
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_GENERATED_BODY_LEGACY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_25_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_RPC_WRAPPERS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_INCLASS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_STANDARD_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_GENERATED_BODY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_INCLASS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_23_ENHANCED_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h_28_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

@@ -174,48 +174,48 @@ template<> TENTACLE_API UClass* StaticClass<class UTclStreamEvent_Twitch_BitsUse
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_ACCESSORS
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_INCLASS_NO_PURE_DECLS \
 private: \
-	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message(); \
-	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_Statics; \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics; \
 public: \
-	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Message, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
-	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Message)
+	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up)
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_INCLASS \
 private: \
-	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message(); \
-	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_Statics; \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics; \
 public: \
-	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Message, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
-	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Message)
+	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up)
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
-	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Message) \
-	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Message); \
-	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Message); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up); \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(UTclStreamEvent_Twitch_BitsUse_Message&&); \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const UTclStreamEvent_Twitch_BitsUse_Message&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up&&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(const UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up&); \
 public: \
-	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Message();
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up();
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_53_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(UTclStreamEvent_Twitch_BitsUse_Message&&); \
-	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const UTclStreamEvent_Twitch_BitsUse_Message&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up&&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up(const UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up&); \
 public: \
-	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Message); \
-	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Message); \
-	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Message) \
-	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Message();
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up();
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_50_PROLOG
@@ -243,13 +243,90 @@ private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
+template<> TENTACLE_API UClass* StaticClass<class UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up>();
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_RPC_WRAPPERS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_RPC_WRAPPERS_NO_PURE_DECLS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_Statics; \
+public: \
+	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Message, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Message)
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_INCLASS \
+private: \
+	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message(); \
+	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_Statics; \
+public: \
+	DECLARE_CLASS(UTclStreamEvent_Twitch_BitsUse_Message, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), NO_API) \
+	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse_Message)
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_STANDARD_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Message) \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Message); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Message); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(UTclStreamEvent_Twitch_BitsUse_Message&&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const UTclStreamEvent_Twitch_BitsUse_Message&); \
+public: \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Message();
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(UTclStreamEvent_Twitch_BitsUse_Message&&); \
+	NO_API UTclStreamEvent_Twitch_BitsUse_Message(const UTclStreamEvent_Twitch_BitsUse_Message&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclStreamEvent_Twitch_BitsUse_Message); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclStreamEvent_Twitch_BitsUse_Message); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse_Message) \
+	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse_Message();
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_68_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_GENERATED_BODY_LEGACY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_STANDARD_CONSTRUCTORS \
+public: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_71_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
 template<> TENTACLE_API UClass* StaticClass<class UTclStreamEvent_Twitch_BitsUse_Message>();
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_SPARSE_DATA
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_RPC_WRAPPERS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_RPC_WRAPPERS_NO_PURE_DECLS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ACCESSORS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_RPC_WRAPPERS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_RPC_WRAPPERS_NO_PURE_DECLS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse(); \
 	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics; \
@@ -258,7 +335,7 @@ public: \
 	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_INCLASS \
 private: \
 	static void StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse(); \
 	friend struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics; \
@@ -267,7 +344,7 @@ public: \
 	DECLARE_SERIALIZER(UTclStreamEvent_Twitch_BitsUse)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_STANDARD_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclStreamEvent_Twitch_BitsUse(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclStreamEvent_Twitch_BitsUse) \
@@ -281,7 +358,7 @@ public: \
 	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ENHANCED_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclStreamEvent_Twitch_BitsUse(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()) : Super(ObjectInitializer) { }; \
 private: \
@@ -295,27 +372,27 @@ public: \
 	NO_API virtual ~UTclStreamEvent_Twitch_BitsUse();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_69_PROLOG
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_GENERATED_BODY_LEGACY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_87_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_RPC_WRAPPERS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_STANDARD_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_GENERATED_BODY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_INCLASS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_72_ENHANCED_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_90_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

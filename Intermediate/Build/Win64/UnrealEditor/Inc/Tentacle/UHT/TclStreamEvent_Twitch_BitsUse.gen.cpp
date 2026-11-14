@@ -12,6 +12,8 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 	COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Base();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_NoRegister();
@@ -210,6 +212,94 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 	}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Twitch_BitsUse_Power_Up);
 	UTclStreamEvent_Twitch_BitsUse_Power_Up::~UTclStreamEvent_Twitch_BitsUse_Power_Up() {}
+	void UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Custom_Power_Up()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up);
+	UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_NoRegister()
+	{
+		return UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Title_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_Title;
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_RewardId_MetaData[];
+#endif
+		static const UECodeGen_Private::FStrPropertyParams NewProp_RewardId;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UObject,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "DisplayName", "StreamEvent_Twitch_BitsUse_Custom_Power_Up" },
+		{ "IncludePath", "Sdk/TclStreamEvent_Twitch_BitsUse.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_Title_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_Title = { "Title", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, Title), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_Title_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_Title_MetaData)) };
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_RewardId_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
+	};
+#endif
+	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_RewardId = { "RewardId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, RewardId), METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_RewardId_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_RewardId_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_Title,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::NewProp_RewardId,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::ClassParams = {
+		&UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up()
+	{
+		if (!Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up.OuterSingleton, Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up>()
+	{
+		return UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::StaticClass();
+	}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up);
+	UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::~UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up() {}
 	void UTclStreamEvent_Twitch_BitsUse_Message::StaticRegisterNativesUTclStreamEvent_Twitch_BitsUse_Message()
 	{
 	}
@@ -352,6 +442,10 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 #endif
 		static const UECodeGen_Private::FObjectPropertyParams NewProp_PowerUp;
 #if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_CustomPowerUp_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_CustomPowerUp;
+#if WITH_METADATA
 		static const UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[];
 #endif
 		static const UECodeGen_Private::FObjectPropertyParams NewProp_Message;
@@ -366,11 +460,11 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Twitch bits use event (cheer, power-up, or combo). */" },
+		{ "Comment", "/** Twitch bits use event (a cheer, a Power-up, or a custom Power-up). */" },
 		{ "DisplayName", "StreamEvent_Twitch_BitsUse" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Twitch_BitsUse.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
-		{ "ToolTip", "Twitch bits use event (cheer, power-up, or combo)." },
+		{ "ToolTip", "Twitch bits use event (a cheer, a Power-up, or a custom Power-up)." },
 	};
 #endif
 #if WITH_METADATA
@@ -437,6 +531,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 #endif
 	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_PowerUp = { "PowerUp", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_BitsUse, PowerUp), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_PowerUp_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_PowerUp_MetaData)) };
 #if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_CustomPowerUp_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The custom Power-up the viewer used, when `type` is `\"custom_power_up\"`. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
+		{ "ToolTip", "The custom Power-up the viewer used, when `type` is `\"custom_power_up\"`." },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_CustomPowerUp = { "CustomPowerUp", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclStreamEvent_Twitch_BitsUse, CustomPowerUp), Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_CustomPowerUp_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_CustomPowerUp_MetaData)) };
+#if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_Message_MetaData[] = {
 		{ "Category", "Tentacle" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Twitch_BitsUse.h" },
@@ -453,6 +556,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_Bits,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_NativeType,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_PowerUp,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_CustomPowerUp,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::NewProp_Message,
 	};
 	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Statics::StaticCppClassTypeInfo = {
@@ -494,10 +598,11 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_BitsUse() {}
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_Statics::ClassInfo[] = {
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote, UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse_Power_Up_Emote), 3071852854U) },
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up, UTclStreamEvent_Twitch_BitsUse_Power_Up::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse_Power_Up"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Power_Up, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse_Power_Up), 2739570583U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse_Custom_Power_Up), 3003124785U) },
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse_Message, UTclStreamEvent_Twitch_BitsUse_Message::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse_Message"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse_Message, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse_Message), 4181008064U) },
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse, UTclStreamEvent_Twitch_BitsUse::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse), 1297924133U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_BitsUse, UTclStreamEvent_Twitch_BitsUse::StaticClass, TEXT("UTclStreamEvent_Twitch_BitsUse"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_BitsUse, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_BitsUse), 3246447088U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_779308358(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_40439643(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_BitsUse_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

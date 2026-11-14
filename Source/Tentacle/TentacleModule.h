@@ -22,4 +22,8 @@ public:
 	{
 		return FModuleManager::Get().IsModuleLoaded("Tentacle");
 	}
+
+private:
+	/** The end-of-PIE hook that stops the embedded core; editor builds only. */
+	FDelegateHandle EndPieHandle;
 };

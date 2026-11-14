@@ -1,0 +1,30 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclPlatformConnectionStatus.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclPlatformConnectionStatus_generated_h
+#error "TclPlatformConnectionStatus.generated.h already included, missing '#pragma once' in TclPlatformConnectionStatus.h"
+#endif
+#define TENTACLE_TclPlatformConnectionStatus_generated_h
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclPlatformConnectionStatus_h
+
+
+#define FOREACH_ENUM_ETCLPLATFORMCONNECTIONSTATUS(op) \
+	op(ETclPlatformConnectionStatus::Disconnected) \
+	op(ETclPlatformConnectionStatus::Connecting) \
+	op(ETclPlatformConnectionStatus::Connected) 
+
+enum class ETclPlatformConnectionStatus : uint8;
+template<> struct TIsUEnumClass<ETclPlatformConnectionStatus> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclPlatformConnectionStatus>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

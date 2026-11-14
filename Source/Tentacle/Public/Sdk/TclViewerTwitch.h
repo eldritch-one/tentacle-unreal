@@ -21,6 +21,27 @@ public:
 	/** Parse from a JSON string. */
 	static UTclViewerTwitch* ParseFromString(UObject* Outer, const FString& JsonString);
 
+	/**
+	 * The badges the viewer last wore in the streamer's Twitch chat: each chat
+	 * message replaces them, and Twitch's moderator, VIP, and subscription-end
+	 * events keep them current between messages. `null` until the viewer chats
+	 * or is given a role. A Shared Chat message from another channel leaves
+	 * them as they were. Twitch has no way to ask for someone's badges, so a
+	 * badge that is not a role (bits, a hype train, the months subscribed) is
+	 * only as current as their last chat message; for roles, read `standing`.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	TArray<UTclTwitchChatBadge*> Badges;
+
+	/**
+	 * The viewer's standing in the streamer's channel: roles, subscription,
+	 * follow, ban, and bits, as Tentacle last learned them from Twitch.
+	 * Missing from viewers sent by a Tentacle older than this field.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	UTclTwitchViewerStanding* Standing = nullptr;
+
+	/** The viewer's Twitch broadcaster type: "partner", "affiliate", or empty for any other channel. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString BroadcasterType;
 
@@ -51,6 +72,12 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString ProfileImageUrl;
 
+	/**
+	 * The viewer's Twitch-wide user type: "staff", "admin", or "global_mod" for Twitch staff,
+	 * administrators, and global moderators, and empty for everyone else, so it is empty for
+	 * almost every viewer. It is not the viewer's role in your channel; for that, read
+	 * `standing`.
+	 */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Type;
 
