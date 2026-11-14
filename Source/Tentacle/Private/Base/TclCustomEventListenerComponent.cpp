@@ -15,12 +15,16 @@ UTclCustomEventListenerComponent::BeginPlay()
 	if (!Tentacle || !Tentacle->CustomEvents) return;
 
 	Tentacle->CustomEvents->OnCustomEvent.AddDynamic(this, &UTclCustomEventListenerComponent::HandleCustomEvent);
+	BoundTentacle = Tentacle;
 }
 
 void
 UTclCustomEventListenerComponent::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
-	auto* Tentacle = UTclCommon::GetActorOfClass<ATentacle>(this);
+	// The actor bound to at BeginPlay rather than whichever one a lookup finds
+	// now, which may already be gone or be another; a lookup only when none was.
+	ATentacle* Tentacle = BoundTentacle.IsExplicitlyNull() ? UTclCommon::GetActorOfClass<ATentacle>(this) : BoundTentacle.Get();
+	BoundTentacle.Reset();
 	if (Tentacle && Tentacle->CustomEvents)
 	{
 		Tentacle->CustomEvents->OnCustomEvent.RemoveDynamic(this, &UTclCustomEventListenerComponent::HandleCustomEvent);

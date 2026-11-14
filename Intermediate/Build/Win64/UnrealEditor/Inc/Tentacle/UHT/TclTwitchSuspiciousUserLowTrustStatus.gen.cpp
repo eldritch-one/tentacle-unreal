@@ -36,22 +36,26 @@ struct Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus_Statics
 		{ "ActiveMonitoring.Name", "ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring" },
 		{ "ActiveMonitoring.ToolTip", "\"active_monitoring\"" },
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Low-trust treatment status of a Twitch suspicious user. */" },
+		{ "Comment", "/** Low-trust treatment status of a Twitch suspicious user: `none` once Twitch stops treating them as suspicious. */" },
 		{ "DisplayName", "TwitchSuspiciousUserLowTrustStatus" },
 		{ "ModuleRelativePath", "Public/Sdk/TclTwitchSuspiciousUserLowTrustStatus.h" },
+		{ "None.Comment", "/** \"none\" */" },
+		{ "None.Name", "ETclTwitchSuspiciousUserLowTrustStatus::None" },
+		{ "None.ToolTip", "\"none\"" },
 		{ "NoTreatment.Comment", "/** \"no_treatment\" */" },
 		{ "NoTreatment.Name", "ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment" },
 		{ "NoTreatment.ToolTip", "\"no_treatment\"" },
 		{ "Restricted.Comment", "/** \"restricted\" */" },
 		{ "Restricted.Name", "ETclTwitchSuspiciousUserLowTrustStatus::Restricted" },
 		{ "Restricted.ToolTip", "\"restricted\"" },
-		{ "ToolTip", "Low-trust treatment status of a Twitch suspicious user." },
+		{ "ToolTip", "Low-trust treatment status of a Twitch suspicious user: `none` once Twitch stops treating them as suspicious." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment", (int64)ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment },
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring", (int64)ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring },
 		{ "ETclTwitchSuspiciousUserLowTrustStatus::Restricted", (int64)ETclTwitchSuspiciousUserLowTrustStatus::Restricted },
+		{ "ETclTwitchSuspiciousUserLowTrustStatus::None", (int64)ETclTwitchSuspiciousUserLowTrustStatus::None },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -78,15 +82,15 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclTwitchSuspiciousUserLowTrustStatus()
 // End Enum ETclTwitchSuspiciousUserLowTrustStatus
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclTwitchSuspiciousUserLowTrustStatus_StaticEnum, TEXT("ETclTwitchSuspiciousUserLowTrustStatus"), &Z_Registration_Info_UEnum_ETclTwitchSuspiciousUserLowTrustStatus, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2237593128U) },
+		{ ETclTwitchSuspiciousUserLowTrustStatus_StaticEnum, TEXT("ETclTwitchSuspiciousUserLowTrustStatus"), &Z_Registration_Info_UEnum_ETclTwitchSuspiciousUserLowTrustStatus, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3987044968U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_2367623399(TEXT("/Script/Tentacle"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_3371913266(TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h_Statics::EnumInfo));
 // End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

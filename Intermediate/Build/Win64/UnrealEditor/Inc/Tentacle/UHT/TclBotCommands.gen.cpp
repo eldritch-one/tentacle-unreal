@@ -39,19 +39,27 @@ struct Z_Construct_UClass_UTclBotCommands_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bBotEnabled_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Whether the bot answers in chat at all. When false, no command answers. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "Whether the bot answers in chat at all. When false, no command answers." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CommandPrefix_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** What a chat message starts with to be read as a command, such as `!`. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "What a chat message starts with to be read as a command, such as `!`." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GlobalCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** The bot-wide cooldown that spaces out every command, in seconds. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "The bot-wide cooldown that spaces out every command, in seconds." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Commands_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Every command and phrase, enabled or not, ordered by name. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclBotCommands.h" },
+		{ "ToolTip", "Every command and phrase, enabled or not, ordered by name." },
 	};
 #endif // WITH_METADATA
 	static void NewProp_bBotEnabled_SetBit(void* Obj);
@@ -122,14 +130,14 @@ UTclBotCommands::~UTclBotCommands() {}
 // End Class UTclBotCommands
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommands, UTclBotCommands::StaticClass, TEXT("UTclBotCommands"), &Z_Registration_Info_UClass_UTclBotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommands), 743855145U) },
+		{ Z_Construct_UClass_UTclBotCommands, UTclBotCommands::StaticClass, TEXT("UTclBotCommands"), &Z_Registration_Info_UClass_UTclBotCommands, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommands), 885985706U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_3647611212(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_1152359703(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommands_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration

@@ -18,6 +18,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTentacle_ViewerProperties();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_ViewerProperties_NoRegister();
 TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclOrderDirection();
 TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclViewerPropertyType();
+TENTACLE_API UFunction* Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature();
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnCollectionsRefreshed__DelegateSignature();
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature();
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnInitialLoadComplete__DelegateSignature();
@@ -117,7 +118,7 @@ const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTe
 const UECodeGen_Private::FArrayPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_Viewers = { "Viewers", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnFetchViewersByPropertyComplete_Parms, Viewers), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Viewers_MetaData), NewProp_Viewers_MetaData) };
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnFetchViewersByPropertyComplete_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_PropertyType_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnFetchViewersByPropertyComplete_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 3731645657
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnFetchViewersByPropertyComplete_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 2577287963
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_Collection,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature_Statics::NewProp_Viewers_Inner,
@@ -192,7 +193,7 @@ const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTe
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnViewerPropertyUpdated_Parms, Viewer), Z_Construct_UClass_UTclViewer_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Viewer_MetaData), NewProp_Viewer_MetaData) };
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnViewerPropertyUpdated_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_PropertyType_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnViewerPropertyUpdated_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 3731645657
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventOnViewerPropertyUpdated_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 2577287963
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_Collection,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature_Statics::NewProp_Viewer,
@@ -355,6 +356,539 @@ void UTentacle_ViewerProperties::FOnResetPropertyValuesComplete_DelegateWrapper(
 }
 // End Delegate FOnResetPropertyValuesComplete
 
+// Begin Class UTentacle_ViewerProperties Function CreateCollection
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics
+{
+	struct Tentacle_ViewerProperties_eventCreateCollection_Parms
+	{
+		FString CollectionName;
+		FScriptDelegate OnComplete;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Create a collection. Configuring viewer properties in Tentacle and shipping\n\x09 * its export is the easier way to give a game the properties it needs; this\n\x09 * is for ones the game decides on as it runs. On Complete runs once with\n\x09 * Success, Name Taken when another collection has the name, or Failed (the\n\x09 * reason is logged).\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Create a collection. Configuring viewer properties in Tentacle and shipping\nits export is the easier way to give a game the properties it needs; this\nis for ones the game decides on as it runs. On Complete runs once with\nSuccess, Name Taken when another collection has the name, or Failed (the\nreason is logged)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateCollection_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateCollection_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::NewProp_OnComplete,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "CreateCollection", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::Tentacle_ViewerProperties_eventCreateCollection_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::Tentacle_ViewerProperties_eventCreateCollection_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execCreateCollection)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->CreateCollection(Z_Param_CollectionName,FTclOnDefinitionComplete(Z_Param_Out_OnComplete));
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function CreateCollection
+
+// Begin Class UTentacle_ViewerProperties Function CreateProperty_Bool
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics
+{
+	struct Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		bool DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Create a boolean property in a collection; see Create Property (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Create a boolean property in a collection; see Create Property (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static void NewProp_DefaultValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+void Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_DefaultValue_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms*)Obj)->DefaultValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_DefaultValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "CreateProperty_Bool", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::Tentacle_ViewerProperties_eventCreateProperty_Bool_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execCreateProperty_Bool)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_UBOOL(Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->CreateProperty_Bool(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function CreateProperty_Bool
+
+// Begin Class UTentacle_ViewerProperties Function CreateProperty_Float
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics
+{
+	struct Tentacle_ViewerProperties_eventCreateProperty_Float_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		double DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Create a floating-point property in a collection; see Create Property (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Create a floating-point property in a collection; see Create Property (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FDoublePropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Float_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Float_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FDoublePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Double, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Float_Parms, DefaultValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Float_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventCreateProperty_Float_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventCreateProperty_Float_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "CreateProperty_Float", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::Tentacle_ViewerProperties_eventCreateProperty_Float_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::Tentacle_ViewerProperties_eventCreateProperty_Float_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execCreateProperty_Float)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FDoubleProperty,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->CreateProperty_Float(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function CreateProperty_Float
+
+// Begin Class UTentacle_ViewerProperties Function CreateProperty_Int
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics
+{
+	struct Tentacle_ViewerProperties_eventCreateProperty_Int_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		int64 DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Create a whole-number property in a collection, which every viewer has at\n\x09 * Default Value until a value of their own is written. On Complete runs once\n\x09 * with Success, Not Found when there is no such collection, Name Taken when\n\x09 * the collection already has a property by that name, or Failed.\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Create a whole-number property in a collection, which every viewer has at\nDefault Value until a value of their own is written. On Complete runs once\nwith Success, Not Found when there is no such collection, Name Taken when\nthe collection already has a property by that name, or Failed." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FInt64PropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Int_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Int_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FInt64PropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int64, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Int_Parms, DefaultValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_Int_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventCreateProperty_Int_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventCreateProperty_Int_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "CreateProperty_Int", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::Tentacle_ViewerProperties_eventCreateProperty_Int_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::Tentacle_ViewerProperties_eventCreateProperty_Int_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execCreateProperty_Int)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FInt64Property,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->CreateProperty_Int(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function CreateProperty_Int
+
+// Begin Class UTentacle_ViewerProperties Function CreateProperty_String
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics
+{
+	struct Tentacle_ViewerProperties_eventCreateProperty_String_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		FString DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Create a string property in a collection; see Create Property (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Create a string property in a collection; see Create Property (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DefaultValue_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_String_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_String_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_String_Parms, DefaultValue), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DefaultValue_MetaData), NewProp_DefaultValue_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventCreateProperty_String_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventCreateProperty_String_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventCreateProperty_String_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "CreateProperty_String", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::Tentacle_ViewerProperties_eventCreateProperty_String_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::Tentacle_ViewerProperties_eventCreateProperty_String_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execCreateProperty_String)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->CreateProperty_String(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function CreateProperty_String
+
+// Begin Class UTentacle_ViewerProperties Function DeleteCollection
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics
+{
+	struct Tentacle_ViewerProperties_eventDeleteCollection_Parms
+	{
+		FString CollectionName;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Delete a collection, its properties, and every viewer's values for them.\n\x09 * On Complete runs once with Success, Not Found, or Failed.\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Delete a collection, its properties, and every viewer's values for them.\nOn Complete runs once with Success, Not Found, or Failed." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventDeleteCollection_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventDeleteCollection_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventDeleteCollection_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventDeleteCollection_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "DeleteCollection", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::Tentacle_ViewerProperties_eventDeleteCollection_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::Tentacle_ViewerProperties_eventDeleteCollection_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execDeleteCollection)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->DeleteCollection(Z_Param_CollectionName,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function DeleteCollection
+
+// Begin Class UTentacle_ViewerProperties Function DeleteProperty
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics
+{
+	struct Tentacle_ViewerProperties_eventDeleteProperty_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Delete a property and every viewer's value for it. On Complete runs once\n\x09 * with Success, Not Found, or Failed.\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Delete a property and every viewer's value for it. On Complete runs once\nwith Success, Not Found, or Failed." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventDeleteProperty_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventDeleteProperty_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventDeleteProperty_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventDeleteProperty_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventDeleteProperty_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "DeleteProperty", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::Tentacle_ViewerProperties_eventDeleteProperty_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::Tentacle_ViewerProperties_eventDeleteProperty_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execDeleteProperty)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->DeleteProperty(Z_Param_CollectionName,Z_Param_PropertyName,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function DeleteProperty
+
 // Begin Class UTentacle_ViewerProperties Function FetchViewersByDefinition
 struct Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics
 {
@@ -391,7 +925,7 @@ struct Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_PropertyType_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 3731645657
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_PropertyType = { "PropertyType", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, PropertyType), Z_Construct_UEnum_Tentacle_ETclViewerPropertyType, METADATA_PARAMS(0, nullptr) }; // 2577287963
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_OrderDirection_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_OrderDirection = { "OrderDirection", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, OrderDirection), Z_Construct_UEnum_Tentacle_ETclOrderDirection, METADATA_PARAMS(0, nullptr) }; // 4101542165
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition_Statics::NewProp_Take = { "Take", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventFetchViewersByDefinition_Parms, Take), METADATA_PARAMS(0, nullptr) };
@@ -606,6 +1140,166 @@ DEFINE_FUNCTION(UTentacle_ViewerProperties::execHandleViewerAdded)
 }
 // End Class UTentacle_ViewerProperties Function HandleViewerAdded
 
+// Begin Class UTentacle_ViewerProperties Function RenameCollection
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics
+{
+	struct Tentacle_ViewerProperties_eventRenameCollection_Parms
+	{
+		FString CollectionName;
+		FString NewName;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Rename a collection. On Complete runs once with Success, Not Found, Name\n\x09 * Taken when another collection has the new name, or Failed.\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Rename a collection. On Complete runs once with Success, Not Found, Name\nTaken when another collection has the new name, or Failed." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_NewName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_NewName;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameCollection_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_NewName = { "NewName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameCollection_Parms, NewName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_NewName_MetaData), NewProp_NewName_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameCollection_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventRenameCollection_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventRenameCollection_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_NewName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "RenameCollection", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::Tentacle_ViewerProperties_eventRenameCollection_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::Tentacle_ViewerProperties_eventRenameCollection_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execRenameCollection)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_NewName);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->RenameCollection(Z_Param_CollectionName,Z_Param_NewName,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function RenameCollection
+
+// Begin Class UTentacle_ViewerProperties Function RenameProperty
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics
+{
+	struct Tentacle_ViewerProperties_eventRenameProperty_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		FString NewName;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Rename a property, keeping every viewer's value for it. On Complete runs\n\x09 * once with Success, Not Found, Name Taken when the collection has another\n\x09 * property by the new name, or Failed.\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Rename a property, keeping every viewer's value for it. On Complete runs\nonce with Success, Not Found, Name Taken when the collection has another\nproperty by the new name, or Failed." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_NewName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_NewName;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameProperty_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameProperty_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_NewName = { "NewName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameProperty_Parms, NewName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_NewName_MetaData), NewProp_NewName_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventRenameProperty_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventRenameProperty_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventRenameProperty_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_NewName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "RenameProperty", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::Tentacle_ViewerProperties_eventRenameProperty_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::Tentacle_ViewerProperties_eventRenameProperty_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execRenameProperty)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_NewName);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->RenameProperty(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_NewName,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function RenameProperty
+
 // Begin Class UTentacle_ViewerProperties Function ResetCollectionValues
 struct Z_Construct_UFunction_UTentacle_ViewerProperties_ResetCollectionValues_Statics
 {
@@ -710,17 +1404,362 @@ DEFINE_FUNCTION(UTentacle_ViewerProperties::execResetPropertyValues)
 }
 // End Class UTentacle_ViewerProperties Function ResetPropertyValues
 
+// Begin Class UTentacle_ViewerProperties Function SetPropertyDefault_Bool
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics
+{
+	struct Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		bool DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Change a boolean property's default; see Set Property Default (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Change a boolean property's default; see Set Property Default (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static void NewProp_DefaultValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+void Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_DefaultValue_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms*)Obj)->DefaultValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_DefaultValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "SetPropertyDefault_Bool", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Bool_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execSetPropertyDefault_Bool)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_UBOOL(Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetPropertyDefault_Bool(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function SetPropertyDefault_Bool
+
+// Begin Class UTentacle_ViewerProperties Function SetPropertyDefault_Float
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics
+{
+	struct Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		double DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Change a floating-point property's default; see Set Property Default (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Change a floating-point property's default; see Set Property Default (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FDoublePropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FDoublePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Double, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms, DefaultValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "SetPropertyDefault_Float", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Float_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execSetPropertyDefault_Float)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FDoubleProperty,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetPropertyDefault_Float(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function SetPropertyDefault_Float
+
+// Begin Class UTentacle_ViewerProperties Function SetPropertyDefault_Int
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics
+{
+	struct Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		int64 DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/**\n\x09 * Change a whole-number property's default, which every viewer without a\n\x09 * value of their own then has. On Complete runs once with Success, Not\n\x09 * Found, or Failed, including when the property is not a whole-number one\n\x09 * (the log says which type it is).\n\x09 */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Change a whole-number property's default, which every viewer without a\nvalue of their own then has. On Complete runs once with Success, Not\nFound, or Failed, including when the property is not a whole-number one\n(the log says which type it is)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FInt64PropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FInt64PropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int64, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms, DefaultValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "SetPropertyDefault_Int", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_Int_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execSetPropertyDefault_Int)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FInt64Property,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetPropertyDefault_Int(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function SetPropertyDefault_Int
+
+// Begin Class UTentacle_ViewerProperties Function SetPropertyDefault_String
+struct Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics
+{
+	struct Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms
+	{
+		FString CollectionName;
+		FString PropertyName;
+		FString DefaultValue;
+		FScriptDelegate OnComplete;
+		bool bCaseSensitive;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "AutoCreateRefTerm", "OnComplete" },
+		{ "Category", "Tentacle|Viewer Properties" },
+		{ "Comment", "/** Change a string property's default; see Set Property Default (Int). */" },
+		{ "CPP_Default_bCaseSensitive", "false" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_ViewerProperties.h" },
+		{ "ToolTip", "Change a string property's default; see Set Property Default (Int)." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CollectionName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_PropertyName_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DefaultValue_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnComplete_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CollectionName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_PropertyName;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_DefaultValue;
+	static const UECodeGen_Private::FDelegatePropertyParams NewProp_OnComplete;
+	static void NewProp_bCaseSensitive_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCaseSensitive;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_CollectionName = { "CollectionName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms, CollectionName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CollectionName_MetaData), NewProp_CollectionName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_PropertyName = { "PropertyName", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms, PropertyName), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_PropertyName_MetaData), NewProp_PropertyName_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_DefaultValue = { "DefaultValue", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms, DefaultValue), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DefaultValue_MetaData), NewProp_DefaultValue_MetaData) };
+const UECodeGen_Private::FDelegatePropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_OnComplete = { "OnComplete", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Delegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms, OnComplete), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnComplete_MetaData), NewProp_OnComplete_MetaData) }; // 1750814170
+void Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_bCaseSensitive_SetBit(void* Obj)
+{
+	((Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms*)Obj)->bCaseSensitive = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_bCaseSensitive = { "bCaseSensitive", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms), &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_bCaseSensitive_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_CollectionName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_PropertyName,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_DefaultValue,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_OnComplete,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::NewProp_bCaseSensitive,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_ViewerProperties, nullptr, "SetPropertyDefault_String", nullptr, nullptr, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::Tentacle_ViewerProperties_eventSetPropertyDefault_String_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTentacle_ViewerProperties::execSetPropertyDefault_String)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_CollectionName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_PropertyName);
+	P_GET_PROPERTY(FStrProperty,Z_Param_DefaultValue);
+	P_GET_PROPERTY_REF(FDelegateProperty,Z_Param_Out_OnComplete);
+	P_GET_UBOOL(Z_Param_bCaseSensitive);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetPropertyDefault_String(Z_Param_CollectionName,Z_Param_PropertyName,Z_Param_DefaultValue,FTclOnDefinitionComplete(Z_Param_Out_OnComplete),Z_Param_bCaseSensitive);
+	P_NATIVE_END;
+}
+// End Class UTentacle_ViewerProperties Function SetPropertyDefault_String
+
 // Begin Class UTentacle_ViewerProperties
 void UTentacle_ViewerProperties::StaticRegisterNativesUTentacle_ViewerProperties()
 {
 	UClass* Class = UTentacle_ViewerProperties::StaticClass();
 	static const FNameNativePtrPair Funcs[] = {
+		{ "CreateCollection", &UTentacle_ViewerProperties::execCreateCollection },
+		{ "CreateProperty_Bool", &UTentacle_ViewerProperties::execCreateProperty_Bool },
+		{ "CreateProperty_Float", &UTentacle_ViewerProperties::execCreateProperty_Float },
+		{ "CreateProperty_Int", &UTentacle_ViewerProperties::execCreateProperty_Int },
+		{ "CreateProperty_String", &UTentacle_ViewerProperties::execCreateProperty_String },
+		{ "DeleteCollection", &UTentacle_ViewerProperties::execDeleteCollection },
+		{ "DeleteProperty", &UTentacle_ViewerProperties::execDeleteProperty },
 		{ "FetchViewersByDefinition", &UTentacle_ViewerProperties::execFetchViewersByDefinition },
 		{ "FindCollectionById", &UTentacle_ViewerProperties::execFindCollectionById },
 		{ "FindCollectionByName", &UTentacle_ViewerProperties::execFindCollectionByName },
 		{ "HandleViewerAdded", &UTentacle_ViewerProperties::execHandleViewerAdded },
+		{ "RenameCollection", &UTentacle_ViewerProperties::execRenameCollection },
+		{ "RenameProperty", &UTentacle_ViewerProperties::execRenameProperty },
 		{ "ResetCollectionValues", &UTentacle_ViewerProperties::execResetCollectionValues },
 		{ "ResetPropertyValues", &UTentacle_ViewerProperties::execResetPropertyValues },
+		{ "SetPropertyDefault_Bool", &UTentacle_ViewerProperties::execSetPropertyDefault_Bool },
+		{ "SetPropertyDefault_Float", &UTentacle_ViewerProperties::execSetPropertyDefault_Float },
+		{ "SetPropertyDefault_Int", &UTentacle_ViewerProperties::execSetPropertyDefault_Int },
+		{ "SetPropertyDefault_String", &UTentacle_ViewerProperties::execSetPropertyDefault_String },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 }
@@ -792,18 +1831,31 @@ struct Z_Construct_UClass_UTentacle_ViewerProperties_Statics
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition, "FetchViewersByDefinition" }, // 379073819
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateCollection, "CreateCollection" }, // 878927655
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Bool, "CreateProperty_Bool" }, // 2375418968
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Float, "CreateProperty_Float" }, // 4063583157
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_Int, "CreateProperty_Int" }, // 2789856397
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_CreateProperty_String, "CreateProperty_String" }, // 2105186407
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteCollection, "DeleteCollection" }, // 2800025865
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_DeleteProperty, "DeleteProperty" }, // 3874189047
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_FetchViewersByDefinition, "FetchViewersByDefinition" }, // 2609372792
 		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_FindCollectionById, "FindCollectionById" }, // 3098073136
 		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_FindCollectionByName, "FindCollectionByName" }, // 1565351270
 		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_HandleViewerAdded, "HandleViewerAdded" }, // 900217773
 		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnCollectionsRefreshed__DelegateSignature, "OnCollectionsRefreshed__DelegateSignature" }, // 1187476972
-		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature, "OnFetchViewersByPropertyComplete__DelegateSignature" }, // 3658145243
+		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature, "OnFetchViewersByPropertyComplete__DelegateSignature" }, // 1936217345
 		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnInitialLoadComplete__DelegateSignature, "OnInitialLoadComplete__DelegateSignature" }, // 2027556206
 		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetCollectionValuesComplete__DelegateSignature, "OnResetCollectionValuesComplete__DelegateSignature" }, // 3363617806
 		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetPropertyValuesComplete__DelegateSignature, "OnResetPropertyValuesComplete__DelegateSignature" }, // 797118538
-		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature, "OnViewerPropertyUpdated__DelegateSignature" }, // 2678421763
+		{ &Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature, "OnViewerPropertyUpdated__DelegateSignature" }, // 576041847
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_RenameCollection, "RenameCollection" }, // 707304422
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_RenameProperty, "RenameProperty" }, // 870156828
 		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_ResetCollectionValues, "ResetCollectionValues" }, // 2881292192
 		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_ResetPropertyValues, "ResetPropertyValues" }, // 1386020643
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Bool, "SetPropertyDefault_Bool" }, // 3010825722
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Float, "SetPropertyDefault_Float" }, // 4265363625
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_Int, "SetPropertyDefault_Int" }, // 734704498
+		{ &Z_Construct_UFunction_UTentacle_ViewerProperties_SetPropertyDefault_String, "SetPropertyDefault_String" }, // 3484144406
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -813,8 +1865,8 @@ struct Z_Construct_UClass_UTentacle_ViewerProperties_Statics
 };
 const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnInitialLoadComplete = { "OnInitialLoadComplete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnInitialLoadComplete), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnInitialLoadComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnInitialLoadComplete_MetaData), NewProp_OnInitialLoadComplete_MetaData) }; // 2027556206
 const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnCollectionsRefreshed = { "OnCollectionsRefreshed", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnCollectionsRefreshed), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnCollectionsRefreshed__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnCollectionsRefreshed_MetaData), NewProp_OnCollectionsRefreshed_MetaData) }; // 1187476972
-const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnFetchViewersByPropertyComplete = { "OnFetchViewersByPropertyComplete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnFetchViewersByPropertyComplete), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnFetchViewersByPropertyComplete_MetaData), NewProp_OnFetchViewersByPropertyComplete_MetaData) }; // 3658145243
-const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnViewerPropertyUpdated = { "OnViewerPropertyUpdated", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnViewerPropertyUpdated), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnViewerPropertyUpdated_MetaData), NewProp_OnViewerPropertyUpdated_MetaData) }; // 2678421763
+const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnFetchViewersByPropertyComplete = { "OnFetchViewersByPropertyComplete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnFetchViewersByPropertyComplete), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnFetchViewersByPropertyComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnFetchViewersByPropertyComplete_MetaData), NewProp_OnFetchViewersByPropertyComplete_MetaData) }; // 1936217345
+const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnViewerPropertyUpdated = { "OnViewerPropertyUpdated", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnViewerPropertyUpdated), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnViewerPropertyUpdated_MetaData), NewProp_OnViewerPropertyUpdated_MetaData) }; // 576041847
 const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnResetCollectionValuesComplete = { "OnResetCollectionValuesComplete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnResetCollectionValuesComplete), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetCollectionValuesComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnResetCollectionValuesComplete_MetaData), NewProp_OnResetCollectionValuesComplete_MetaData) }; // 3363617806
 const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_OnResetPropertyValuesComplete = { "OnResetPropertyValuesComplete", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_ViewerProperties, OnResetPropertyValuesComplete), Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetPropertyValuesComplete__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnResetPropertyValuesComplete_MetaData), NewProp_OnResetPropertyValuesComplete_MetaData) }; // 797118538
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTentacle_ViewerProperties_Statics::NewProp_Collections_Inner = { "Collections", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_UTclViewerPropertyCollection_NoRegister, METADATA_PARAMS(0, nullptr) };
@@ -880,14 +1932,14 @@ UTentacle_ViewerProperties::~UTentacle_ViewerProperties() {}
 // End Class UTentacle_ViewerProperties
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_ViewerProperties, UTentacle_ViewerProperties::StaticClass, TEXT("UTentacle_ViewerProperties"), &Z_Registration_Info_UClass_UTentacle_ViewerProperties, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_ViewerProperties), 2653271987U) },
+		{ Z_Construct_UClass_UTentacle_ViewerProperties, UTentacle_ViewerProperties::StaticClass, TEXT("UTentacle_ViewerProperties"), &Z_Registration_Info_UClass_UTentacle_ViewerProperties, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_ViewerProperties), 3024148675U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_3208575296(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_908576580(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_ViewerProperties_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration

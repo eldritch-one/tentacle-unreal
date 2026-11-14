@@ -44,17 +44,29 @@ struct Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Viewer_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The viewer the event is about, already resolved, so a client needs no\n\x09 * lookup of its own. Absent when the event names no viewer (a channel update)\n\x09 * or the lookup found none.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_StreamEvent.h" },
+		{ "ToolTip", "The viewer the event is about, already resolved, so a client needs no\nlookup of its own. Absent when the event names no viewer (a channel update)\nor the lookup found none." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_TriggeredCustomEventNames_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The custom events this stream event fired, if any, whether or not they\n\x09 * suppress it. Absent when it fired none.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_StreamEvent.h" },
+		{ "ToolTip", "The custom events this stream event fired, if any, whether or not they\nsuppress it. Absent when it fired none." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bSuppressed_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * True when one of the custom events this stream event fired is set to\n\x09 * suppress it. Tentacle decides this once for every client, so a client\n\x09 * applies the same suppression instead of re-running the trigger rules.\n\x09 * Absent when the event is not suppressed.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_StreamEvent.h" },
+		{ "ToolTip", "True when one of the custom events this stream event fired is set to\nsuppress it. Tentacle decides this once for every client, so a client\napplies the same suppression instead of re-running the trigger rules.\nAbsent when the event is not suppressed." },
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Payload;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_TriggeredCustomEventNames_Inner;
 	static const UECodeGen_Private::FArrayPropertyParams NewProp_TriggeredCustomEventNames;
+	static void NewProp_bSuppressed_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bSuppressed;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -66,11 +78,17 @@ const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclRealtimeEv
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclRealtimeEvent_StreamEvent, Viewer), Z_Construct_UClass_UTclViewerData_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Viewer_MetaData), NewProp_Viewer_MetaData) };
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_TriggeredCustomEventNames_Inner = { "TriggeredCustomEventNames", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_TriggeredCustomEventNames = { "TriggeredCustomEventNames", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclRealtimeEvent_StreamEvent, TriggeredCustomEventNames), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_TriggeredCustomEventNames_MetaData), NewProp_TriggeredCustomEventNames_MetaData) };
+void Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_bSuppressed_SetBit(void* Obj)
+{
+	((UTclRealtimeEvent_StreamEvent*)Obj)->bSuppressed = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_bSuppressed = { "bSuppressed", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(UTclRealtimeEvent_StreamEvent), &Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_bSuppressed_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bSuppressed_MetaData), NewProp_bSuppressed_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_Payload,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_Viewer,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_TriggeredCustomEventNames_Inner,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_TriggeredCustomEventNames,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::NewProp_bSuppressed,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::PropPointers) < 2048);
 UObject* (*const Z_Construct_UClass_UTclRealtimeEvent_StreamEvent_Statics::DependentSingletons[])() = {
@@ -111,14 +129,14 @@ UTclRealtimeEvent_StreamEvent::~UTclRealtimeEvent_StreamEvent() {}
 // End Class UTclRealtimeEvent_StreamEvent
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclRealtimeEvent_StreamEvent, UTclRealtimeEvent_StreamEvent::StaticClass, TEXT("UTclRealtimeEvent_StreamEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent_StreamEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_StreamEvent), 3323412575U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent_StreamEvent, UTclRealtimeEvent_StreamEvent::StaticClass, TEXT("UTclRealtimeEvent_StreamEvent"), &Z_Registration_Info_UClass_UTclRealtimeEvent_StreamEvent, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_StreamEvent), 2388055652U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_3613410709(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_932413181(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_StreamEvent_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration

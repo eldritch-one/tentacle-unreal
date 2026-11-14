@@ -16,13 +16,14 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define TENTACLE_TclTwitchSuspiciousUserLowTrustStatus_generated_h
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTwitchSuspiciousUserLowTrustStatus_h
 
 
 #define FOREACH_ENUM_ETCLTWITCHSUSPICIOUSUSERLOWTRUSTSTATUS(op) \
 	op(ETclTwitchSuspiciousUserLowTrustStatus::NoTreatment) \
 	op(ETclTwitchSuspiciousUserLowTrustStatus::ActiveMonitoring) \
-	op(ETclTwitchSuspiciousUserLowTrustStatus::Restricted) 
+	op(ETclTwitchSuspiciousUserLowTrustStatus::Restricted) \
+	op(ETclTwitchSuspiciousUserLowTrustStatus::None) 
 
 enum class ETclTwitchSuspiciousUserLowTrustStatus : uint8;
 template<> struct TIsUEnumClass<ETclTwitchSuspiciousUserLowTrustStatus> { enum { Value = true }; };

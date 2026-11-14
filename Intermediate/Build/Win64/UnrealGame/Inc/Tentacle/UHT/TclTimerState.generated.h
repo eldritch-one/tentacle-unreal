@@ -1,0 +1,31 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclTimerState.h"
+#include "Templates/IsUEnumClass.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ReflectedTypeAccessors.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclTimerState_generated_h
+#error "TclTimerState.generated.h already included, missing '#pragma once' in TclTimerState.h"
+#endif
+#define TENTACLE_TclTimerState_generated_h
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclTimerState_h
+
+
+#define FOREACH_ENUM_ETCLTIMERSTATE(op) \
+	op(ETclTimerState::Stopped) \
+	op(ETclTimerState::Running) \
+	op(ETclTimerState::Paused) 
+
+enum class ETclTimerState : uint8;
+template<> struct TIsUEnumClass<ETclTimerState> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclTimerState>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

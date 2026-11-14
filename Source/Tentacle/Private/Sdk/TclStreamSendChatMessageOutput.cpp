@@ -22,7 +22,8 @@ UTclStreamSendChatMessageOutput* UTclStreamSendChatMessageOutput::Parse(UObject*
 			for (const auto& Elem : *ArrPtr)
 			{
 				if (!IsJsonValueValid(Elem)) continue;
-				Result->SentTo.Add(StringToETclStreamPlatform(Elem->AsString()));
+				ETclStreamPlatform EnumValue;
+				if (TryStringToETclStreamPlatform(Elem->AsString(), EnumValue)) Result->SentTo.Add(EnumValue);
 			}
 		}
 	}

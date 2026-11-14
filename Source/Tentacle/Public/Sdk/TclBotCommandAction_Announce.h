@@ -21,6 +21,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Message;
 
+	/** The highlight colour; the platform's default when absent. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Color;
 

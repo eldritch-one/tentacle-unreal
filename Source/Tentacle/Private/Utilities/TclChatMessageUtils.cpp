@@ -3,8 +3,10 @@
 #include "Utilities/TclChatMessageUtils.h"
 #include "Misc/Parse.h"
 #include "Sdk/TclStreamEvent_Anywhere_ChatMessage.h"
+#include "Sdk/TclStreamEvent_Twitch_ChatMessage.h"
 #include "Sdk/TclChatMessageEmoji.h"
 #include "Sdk/TclChatMessageEmote.h"
+#include "Utilities/TclBadges.h"
 
 // The same rules as tentacle-web's src/emoji.ts and the Unity and Godot
 // plugins, held together by the same table of cases in each one's tests. A
@@ -257,6 +259,36 @@ UTclChatMessageUtils::HasEmotes(const UTclStreamEvent_Anywhere_ChatMessage* Mess
 {
 	if (!IsValid(Message)) return false;
 	return !Message->Emotes.IsEmpty();
+}
+
+bool
+UTclChatMessageUtils::HasBadge_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message, const FString& SetId, bool bCaseSensitive)
+{
+	return IsValid(Message) && TclBadges::AnyTwitch(Message->Badges, { SetId }, bCaseSensitive);
+}
+
+bool
+UTclChatMessageUtils::IsBroadcaster_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message)
+{
+	return IsValid(Message) && TclBadges::AnyTwitch(Message->Badges, TclBadges::TwitchBroadcaster());
+}
+
+bool
+UTclChatMessageUtils::IsModerator_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message)
+{
+	return IsValid(Message) && TclBadges::AnyTwitch(Message->Badges, TclBadges::TwitchModerator());
+}
+
+bool
+UTclChatMessageUtils::IsVip_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message)
+{
+	return IsValid(Message) && TclBadges::AnyTwitch(Message->Badges, TclBadges::TwitchVip());
+}
+
+bool
+UTclChatMessageUtils::IsSubscriber_Twitch(const UTclStreamEvent_Twitch_ChatMessage* Message)
+{
+	return IsValid(Message) && TclBadges::AnyTwitch(Message->Badges, TclBadges::TwitchSubscriber());
 }
 
 TArray<uint32>

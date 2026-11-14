@@ -3,12 +3,17 @@
 #include "TclBlueprintLibrary.h"
 #include "Base/Tentacle.h"
 #include "Base/Tentacle_Stream.h"
+#include "Base/Tentacle_Twitch.h"
+#include "Base/Tentacle_TwitchExtras.h"
+#include "Base/Tentacle_Kick.h"
 #include "Base/Tentacle_Obs.h"
 #include "Base/Tentacle_ViewerProperties.h"
 #include "Base/Tentacle_CustomEvents.h"
 #include "Base/Tentacle_CustomControls.h"
 #include "Base/Tentacle_Viewers.h"
 #include "Base/Tentacle_Bot.h"
+#include "Base/Tentacle_Timers.h"
+#include "Base/Tentacle_Connections.h"
 #include "Utilities/TclCommon.h"
 #include "TentacleModule.h"
 #include "Engine/Engine.h"
@@ -36,6 +41,27 @@ UTclBlueprintLibrary::GetTentacleStream(const UObject* WorldContextObject)
 {
 	const auto Tentacle = GetTentacle(WorldContextObject);
 	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Stream>() : nullptr;
+}
+
+UTentacle_Twitch*
+UTclBlueprintLibrary::GetTentacleTwitch(const UObject* WorldContextObject)
+{
+	const auto Tentacle = GetTentacle(WorldContextObject);
+	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Twitch>() : nullptr;
+}
+
+UTentacle_TwitchExtras*
+UTclBlueprintLibrary::GetTentacleTwitchExtras(const UObject* WorldContextObject)
+{
+	const auto Twitch = GetTentacleTwitch(WorldContextObject);
+	return IsValid(Twitch) ? Twitch->Extras : nullptr;
+}
+
+UTentacle_Kick*
+UTclBlueprintLibrary::GetTentacleKick(const UObject* WorldContextObject)
+{
+	const auto Tentacle = GetTentacle(WorldContextObject);
+	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Kick>() : nullptr;
 }
 
 UTentacle_Obs*
@@ -78,4 +104,18 @@ UTclBlueprintLibrary::GetTentacleBot(const UObject* WorldContextObject)
 {
 	const auto Tentacle = GetTentacle(WorldContextObject);
 	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Bot>() : nullptr;
+}
+
+UTentacle_Timers*
+UTclBlueprintLibrary::GetTentacleTimers(const UObject* WorldContextObject)
+{
+	const auto Tentacle = GetTentacle(WorldContextObject);
+	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Timers>() : nullptr;
+}
+
+UTentacle_Connections*
+UTclBlueprintLibrary::GetTentacleConnections(const UObject* WorldContextObject)
+{
+	const auto Tentacle = GetTentacle(WorldContextObject);
+	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Connections>() : nullptr;
 }

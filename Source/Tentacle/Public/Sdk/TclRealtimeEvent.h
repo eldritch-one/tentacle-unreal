@@ -8,7 +8,7 @@
 #include "TclForwardDeclarations.h"
 #include "TclRealtimeEvent.generated.h"
 
-/** Union of all realtime events the tentacle-web package exposes to consumers. */
+/** Every kind of realtime event Tentacle hands a client. */
 UCLASS(BlueprintType, meta=(DisplayName="RealtimeEvent"))
 class TENTACLE_API UTclRealtimeEvent : public UObject
 {

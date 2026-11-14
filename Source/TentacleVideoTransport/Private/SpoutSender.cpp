@@ -1,6 +1,9 @@
 ﻿// © 2025 Eldritch One. All rights reserved.
 
 #include "SpoutSender.h"
+
+// Spout is Windows (DirectX) only, so elsewhere this file compiles to nothing.
+#if TENTACLE_WITH_SPOUT
 #include "SpoutContext.h"
 
 #include "RenderingThread.h"
@@ -130,3 +133,5 @@ FSpoutSender::SendCurrentFrame()
 		}
 	);
 }
+
+#endif // TENTACLE_WITH_SPOUT

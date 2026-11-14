@@ -110,11 +110,11 @@ struct Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. `client.customEvents` keeps the latest one. */" },
+		{ "Comment", "/** Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. */" },
 		{ "DisplayName", "RealtimeEvent_CustomEventDefinitions" },
 		{ "IncludePath", "Sdk/TclRealtimeEvent_CustomEventDefinitions.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclRealtimeEvent_CustomEventDefinitions.h" },
-		{ "ToolTip", "Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed. `client.customEvents` keeps the latest one." },
+		{ "ToolTip", "Realtime custom event definitions: every custom event the streamer\nconfigured, sent as the connection opens and again whenever one is created,\nchanged or removed." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Payload_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -172,15 +172,15 @@ UTclRealtimeEvent_CustomEventDefinitions::~UTclRealtimeEvent_CustomEventDefiniti
 // End Class UTclRealtimeEvent_CustomEventDefinitions
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions_Payload, UTclRealtimeEvent_CustomEventDefinitions_Payload::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions_Payload"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions_Payload, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions_Payload), 2543906236U) },
-		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions, UTclRealtimeEvent_CustomEventDefinitions::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions), 731848802U) },
+		{ Z_Construct_UClass_UTclRealtimeEvent_CustomEventDefinitions, UTclRealtimeEvent_CustomEventDefinitions::StaticClass, TEXT("UTclRealtimeEvent_CustomEventDefinitions"), &Z_Registration_Info_UClass_UTclRealtimeEvent_CustomEventDefinitions, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclRealtimeEvent_CustomEventDefinitions), 1189240442U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_2467517254(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_2072402629(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclRealtimeEvent_CustomEventDefinitions_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration

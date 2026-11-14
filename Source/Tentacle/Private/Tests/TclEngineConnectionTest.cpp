@@ -67,9 +67,37 @@ bool FTclSidecarEndpointsTest::RunTest(const FString& Parameters)
 }
 
 /**
+ * On Linux the app keeps its data folder where Tauri's data_dir puts it: under
+ * $XDG_DATA_HOME when that is an absolute path, else under ~/.local/share. The
+ * plugin has to look for sidecar.json in the same place.
+ */
+IMPLEMENT_SIMPLE_AUTOMATION_TEST(
+	FTclLinuxDataDirectoryTest,
+	"Tentacle.Engine.FindsTheLinuxDataFolderWhereTheAppKeepsIt",
+	EAutomationTestFlags::EditorContext | EAutomationTestFlags::ProductFilter)
+
+bool FTclLinuxDataDirectoryTest::RunTest(const FString& Parameters)
+{
+	TestEqual(TEXT("no XDG_DATA_HOME"),
+		FTclSidecarEndpoints::LinuxDataDirectory(FString(), TEXT("/home/jane")),
+		FString(TEXT("/home/jane/.local/share/Tentacle")));
+	TestEqual(TEXT("XDG_DATA_HOME set"),
+		FTclSidecarEndpoints::LinuxDataDirectory(TEXT("/data/jane"), TEXT("/home/jane")),
+		FString(TEXT("/data/jane/Tentacle")));
+	TestEqual(TEXT("relative XDG_DATA_HOME is ignored"),
+		FTclSidecarEndpoints::LinuxDataDirectory(TEXT("data"), TEXT("/home/jane")),
+		FString(TEXT("/home/jane/.local/share/Tentacle")));
+	TestEqual(TEXT("no home"),
+		FTclSidecarEndpoints::LinuxDataDirectory(FString(), FString()),
+		FString());
+	return true;
+}
+
+/**
  * Pins the Session_Hello wire contract the sidecar validates before it admits
- * a session: the frame shape, the field set, and the 128-character clamp that
- * turns an over-long label into a truncated one instead of a refused socket.
+ * a session: the frame shape, the field set, the 128-character clamp that
+ * turns an over-long label into a truncated one instead of a refused socket,
+ * and the connection password, sent only when set and never altered.
  */
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(
 	FTclEngineIdentityTest,
@@ -102,6 +130,17 @@ bool FTclEngineIdentityTest::RunTest(const FString& Parameters)
 	TestEqual(TEXT("pluginVersion"), Data->GetStringField(TEXT("pluginVersion")), FString(TEXT("1.1")));
 	TestEqual(TEXT("instanceId"), Data->GetStringField(TEXT("instanceId")), FString(TEXT("abc123")));
 	TestEqual(TEXT("label is trimmed"), Data->GetStringField(TEXT("label")), FString(TEXT("My Game (Editor)")));
+
+	// No password unless Tentacle's user set one: the field is left out.
+	TestFalse(TEXT("no password field without a password"), Data->HasField(TEXT("password")));
+
+	// A password goes out exactly as entered, never trimmed or truncated.
+	{
+		FTclEngineIdentity WithPassword = Identity;
+		WithPassword.Password = TEXT(" hunter2 ") + FString::ChrN(FTclEngineIdentity::MaxFieldLength, TEXT('x'));
+		TestEqual(TEXT("password sent as entered"),
+			WithPassword.ToHelloPayload()->GetStringField(TEXT("password")), WithPassword.Password);
+	}
 
 	// An over-long label is clamped to what the server accepts.
 	{

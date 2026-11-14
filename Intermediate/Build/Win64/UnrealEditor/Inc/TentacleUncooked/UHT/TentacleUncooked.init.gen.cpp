@@ -1,0 +1,29 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTentacleUncooked_init() {}
+	static FPackageRegistrationInfo Z_Registration_Info_UPackage__Script_TentacleUncooked;
+	FORCENOINLINE UPackage* Z_Construct_UPackage__Script_TentacleUncooked()
+	{
+		if (!Z_Registration_Info_UPackage__Script_TentacleUncooked.OuterSingleton)
+		{
+			static const UECodeGen_Private::FPackageParams PackageParams = {
+				"/Script/TentacleUncooked",
+				nullptr,
+				0,
+				PKG_CompiledIn | 0x00000100,
+				0x2F69EEFD,
+				0x5F1E0015,
+				METADATA_PARAMS(0, nullptr)
+			};
+			UECodeGen_Private::ConstructUPackage(Z_Registration_Info_UPackage__Script_TentacleUncooked.OuterSingleton, PackageParams);
+		}
+		return Z_Registration_Info_UPackage__Script_TentacleUncooked.OuterSingleton;
+	}
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_TentacleUncooked(Z_Construct_UPackage__Script_TentacleUncooked, TEXT("/Script/TentacleUncooked"), Z_Registration_Info_UPackage__Script_TentacleUncooked, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x2F69EEFD, 0x5F1E0015));
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
