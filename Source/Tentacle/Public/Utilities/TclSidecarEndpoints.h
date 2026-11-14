@@ -41,11 +41,23 @@ struct TENTACLE_API FTclSidecarEndpoints
 
 	/**
 	 * Tentacle's data folder, where the discovery file and the SQLite database
-	 * live: the Tentacle folder under %APPDATA% on Windows, and under
-	 * ~/Library/Application Support on Mac. Empty when it cannot be resolved.
+	 * live: the Tentacle folder under %APPDATA% on Windows, under
+	 * ~/Library/Application Support on Mac, and on Linux under $XDG_DATA_HOME,
+	 * or ~/.local/share when that is unset (see LinuxDataDirectory). Empty when
+	 * it cannot be resolved.
 	 */
 	static FString
 	DefaultDataDirectory();
+
+	/**
+	 * The Linux data folder, from the XDG_DATA_HOME and HOME environment values
+	 * (either may be empty): $XDG_DATA_HOME/Tentacle when XDG_DATA_HOME is an
+	 * absolute path, as the app resolves it, and ~/.local/share/Tentacle
+	 * otherwise. Empty when neither gives a folder. Compiled on every platform
+	 * so its test runs on every platform.
+	 */
+	static FString
+	LinuxDataDirectory(const FString& XdgDataHome, const FString& Home);
 
 	/**
 	 * Resolve the endpoints, preferring what the sidecar published in

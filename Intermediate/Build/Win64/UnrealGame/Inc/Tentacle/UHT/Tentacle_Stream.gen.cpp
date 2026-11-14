@@ -227,9 +227,9 @@ void EmptyLinkFunctionForGeneratedCodeTentacle_Stream() {}
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::Function_MetaDataParams[] = {
-		{ "Comment", "// Every event\n//\n// Catch-alls that fire ahead of the per-kind delegates: one for every stream\n// event, and one for every event of each platform. They take the events' base\n// classes, so a graph casts to the kind it wants - and still hears about kinds\n// this plugin version has no delegate for yet.\n" },
+		{ "Comment", "// Every event\n" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Every event\n\nCatch-alls that fire ahead of the per-kind delegates: one for every stream\nevent, and one for every event of each platform. They take the events' base\nclasses, so a graph casts to the kind it wants - and still hears about kinds\nthis plugin version has no delegate for yet." },
+		{ "ToolTip", "Every event" },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "OnEvent_Anywhere__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::Tentacle_Stream_eventOnEvent_Anywhere_Parms), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature_Statics::Function_MetaDataParams)) };
@@ -385,9 +385,9 @@ void UTentacle_Stream::FOnEvent_Kick_DelegateWrapper(const FMulticastScriptDeleg
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::Function_MetaDataParams[] = {
-		{ "Comment", "// Stream (anywhere)\n//\n// One delegate per cross-platform event view. Events that identify a\n// specific viewer pass that viewer alongside the event; events that describe\n// the channel itself pass the event only.\n" },
+		{ "Comment", "// Stream (anywhere)\n" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Stream (anywhere)\n\nOne delegate per cross-platform event view. Events that identify a\nspecific viewer pass that viewer alongside the event; events that describe\nthe channel itself pass the event only." },
+		{ "ToolTip", "Stream (anywhere)" },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "OnChatJoin_Anywhere__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::Tentacle_Stream_eventOnChatJoin_Anywhere_Parms), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature_Statics::Function_MetaDataParams)) };
@@ -5487,9 +5487,13 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use End Incoming Raid on the Extras of Tentacle's Twitch component." },
 		{ "DisplayName", "End Raid (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "EndRaid_Twitch", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams)) };
@@ -5511,11 +5515,13 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// --- Subathon fetch methods ---\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Donations (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "--- Subathon fetch methods ---" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonDonations", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams)) };
@@ -5537,9 +5543,13 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Gifted Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonGiftedSubscriptions", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams)) };
@@ -5561,9 +5571,13 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonSubscriptions", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams)) };
@@ -5595,10 +5609,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::Function_MetaDataParams[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * The longest message Send Chat Message and Send Chat Message To Viewer\n\x09 * accept, in characters (500). A longer message is not sent.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use Get Chat Message Max Length on the Tentacle actor. */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Get Chat Message Max Length on the Tentacle actor." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "The longest message Send Chat Message and Send Chat Message To Viewer\naccept, in characters (500). A longer message is not sent." },
+		{ "ToolTip", "Deprecated: use Get Chat Message Max Length on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "GetChatMessageMaxLength", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::Tentacle_Stream_eventGetChatMessageMaxLength_Parms), Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength_Statics::Function_MetaDataParams)) };
@@ -5655,13 +5671,15 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::Function_MetaDataParams[] = {
 		{ "AdvancedDisplay", "Target,bIsBot" },
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Send a chat message to the stream.\n\x09 *\n\x09 * Fire-and-forget: the message is handed to Tentacle, which sends it on\n\x09 * every targeted platform that is connected. Nothing is reported back, so a\n\x09 * send that fails app-side (no account connected, platform outage) surfaces\n\x09 * in Tentacle's log rather than in the game.\n\x09 *\n\x09 * @param Message The chat text. 1-500 characters; anything else is refused\n\x09 *                with a warning in the log instead of being sent.\n\x09 * @param Target  Which platform to send on. Defaults to every connected one.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one\n\x09 *                (Kick). Twitch has no separate bot identity yet, so the\n\x09 *                message comes from the broadcaster account there.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/**\n\x09 * Deprecated: use Send Chat Message on the Tentacle actor for every\n\x09 * connected platform (Target All Connected), or for one platform alone,\n\x09 * Send Chat Message on Tentacle's Twitch component or Post Chat Message on\n\x09 * its Kick component. Still sends exactly as it always has.\n\x09 */" },
 		{ "CPP_Default_bIsBot", "false" },
 		{ "CPP_Default_Target", "AllConnected" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Send Chat Message on the Tentacle actor for every connected platform. For one platform alone, use Send Chat Message on Tentacle's Twitch component or Post Chat Message on its Kick component." },
 		{ "DisplayName", "Send Chat Message" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Send a chat message to the stream.\n\nFire-and-forget: the message is handed to Tentacle, which sends it on\nevery targeted platform that is connected. Nothing is reported back, so a\nsend that fails app-side (no account connected, platform outage) surfaces\nin Tentacle's log rather than in the game.\n\n@param Message The chat text. 1-500 characters; anything else is refused\n               with a warning in the log instead of being sent.\n@param Target  Which platform to send on. Defaults to every connected one.\n@param bIsBot  Send as the bot identity where the platform supports one\n               (Kick). Twitch has no separate bot identity yet, so the\n               message comes from the broadcaster account there." },
+		{ "ToolTip", "Deprecated: use Send Chat Message on the Tentacle actor for every\nconnected platform (Target All Connected), or for one platform alone,\nSend Chat Message on Tentacle's Twitch component or Post Chat Message on\nits Kick component. Still sends exactly as it always has." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "SendChatMessage", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::Tentacle_Stream_eventSendChatMessage_Parms), Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::Function_MetaDataParams)) };
@@ -5722,13 +5740,15 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::Function_MetaDataParams[] = {
 		{ "AdvancedDisplay", "Target,bIsBot" },
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Send a chat message that mentions a specific viewer (\"@name message\").\n\x09 *\n\x09 * The mention uses the viewer's name on each platform, so the message only\n\x09 * reaches platforms where the viewer has an identity.\n\x09 *\n\x09 * @param Viewer  The viewer to mention. Required.\n\x09 * @param Message The chat text, before the mention is prepended. 1-500\n\x09 *                characters.\n\x09 * @param Target  Which platform to send on. Defaults to every connected one.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/**\n\x09 * Deprecated: use Send Chat Message To Viewer on the Tentacle actor, which\n\x09 * mentions the viewer on every connected platform. Still sends exactly as it\n\x09 * always has, a Target of one platform included.\n\x09 */" },
 		{ "CPP_Default_bIsBot", "false" },
 		{ "CPP_Default_Target", "AllConnected" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Use Send Chat Message To Viewer on the Tentacle actor, which mentions the viewer on every connected platform." },
 		{ "DisplayName", "Send Chat Message To Viewer" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Send a chat message that mentions a specific viewer (\"@name message\").\n\nThe mention uses the viewer's name on each platform, so the message only\nreaches platforms where the viewer has an identity.\n\n@param Viewer  The viewer to mention. Required.\n@param Message The chat text, before the mention is prepended. 1-500\n               characters.\n@param Target  Which platform to send on. Defaults to every connected one.\n@param bIsBot  Send as the bot identity where the platform supports one." },
+		{ "ToolTip", "Deprecated: use Send Chat Message To Viewer on the Tentacle actor, which\nmentions the viewer on every connected platform. Still sends exactly as it\nalways has, a Target of one platform included." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "SendChatMessageToViewer", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::Tentacle_Stream_eventSendChatMessageToViewer_Parms), Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::Function_MetaDataParams)) };
@@ -6159,11 +6179,11 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
 	};
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTentacle_Stream_Statics::FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // 2620562120
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 784673401
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 3251914243
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 1335892649
-		{ &Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // 1380033961
+		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // 3337640812
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 3654835247
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 2444122402
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 391351494
+		{ &Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // 2904050772
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAdBreakBegin_Twitch__DelegateSignature, "OnAdBreakBegin_Twitch__DelegateSignature" }, // 3537935654
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature, "OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature" }, // 4106633728
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnBan_Anywhere__DelegateSignature, "OnBan_Anywhere__DelegateSignature" }, // 1697854630
@@ -6185,7 +6205,7 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Anywhere__DelegateSignature, "OnChatCommand_Anywhere__DelegateSignature" }, // 959497498
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Kick__DelegateSignature, "OnChatCommand_Kick__DelegateSignature" }, // 3262458500
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Twitch__DelegateSignature, "OnChatCommand_Twitch__DelegateSignature" }, // 3854803504
-		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, "OnChatJoin_Anywhere__DelegateSignature" }, // 4134416195
+		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, "OnChatJoin_Anywhere__DelegateSignature" }, // 1052425514
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Kick__DelegateSignature, "OnChatJoin_Kick__DelegateSignature" }, // 533510920
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Twitch__DelegateSignature, "OnChatJoin_Twitch__DelegateSignature" }, // 2642059491
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Anywhere__DelegateSignature, "OnChatMessage_Anywhere__DelegateSignature" }, // 3427325294
@@ -6201,7 +6221,7 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatSettingsUpdate_Twitch__DelegateSignature, "OnChatSettingsUpdate_Twitch__DelegateSignature" }, // 2703368550
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnCheer_Twitch__DelegateSignature, "OnCheer_Twitch__DelegateSignature" }, // 1085024779
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnDonation_Anywhere__DelegateSignature, "OnDonation_Anywhere__DelegateSignature" }, // 1719627520
-		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, "OnEvent_Anywhere__DelegateSignature" }, // 2951183118
+		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, "OnEvent_Anywhere__DelegateSignature" }, // 469660007
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Kick__DelegateSignature, "OnEvent_Kick__DelegateSignature" }, // 983345746
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Twitch__DelegateSignature, "OnEvent_Twitch__DelegateSignature" }, // 3570182978
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonDonationsComplete_Twitch__DelegateSignature, "OnFetchSubathonDonationsComplete_Twitch__DelegateSignature" }, // 4169296496
@@ -6262,818 +6282,1202 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningAcknowledge_Twitch__DelegateSignature, "OnWarningAcknowledge_Twitch__DelegateSignature" }, // 1793791079
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningSend_Twitch__DelegateSignature, "OnWarningSend_Twitch__DelegateSignature" }, // 1858635490
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWhisperMessage_Twitch__DelegateSignature, "OnWhisperMessage_Twitch__DelegateSignature" }, // 3077855635
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // 2618488225
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // 4166776527
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // 3075875225
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // 3158004835
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
+		{ "Comment", "/**\n * Deprecated: the stream surface as it shipped in 1.0, with the platform in\n * every name (On Follow (Anywhere), On Cheer (Twitch)).\n *\n * Cross-platform events and chat now live on the Tentacle actor itself (On\n * Follow, Send Chat Message), and each platform's own on its Twitch and Kick\n * components (On Cheer on the Twitch component). Every member here keeps\n * firing and working, after the new ones, so graphs built on it keep running;\n * each one's deprecation message names its replacement.\n */" },
 		{ "IncludePath", "Base/Tentacle_Stream.h" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: the stream surface as it shipped in 1.0, with the platform in\nevery name (On Follow (Anywhere), On Cheer (Twitch)).\n\nCross-platform events and chat now live on the Tentacle actor itself (On\nFollow, Send Chat Message), and each platform's own on its Twitch and Kick\ncomponents (On Cheer on the Twitch component). Every member here keeps\nfiring and working, after the new ones, so graphs built on it keep running;\neach one's deprecation message names its replacement." },
 	};
 #endif
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every stream event, whatever its platform or kind, including\n\x09 * kinds this version of the plugin has no delegate of its own for. Cast\n\x09 * Event to the event class you want to handle.\n\x09 *\n\x09 * For one event this fires first, then On Event (Twitch) or On Event (Kick),\n\x09 * then the event's own delegate (for example On Follow (Twitch)), then its\n\x09 * cross-platform view (for example On Follow (Anywhere)). Viewer is the\n\x09 * viewer the event is about, or null for an event about the channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor." },
 		{ "DisplayName", "On Event (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every stream event, whatever its platform or kind, including\nkinds this version of the plugin has no delegate of its own for. Cast\nEvent to the event class you want to handle.\n\nFor one event this fires first, then On Event (Twitch) or On Event (Kick),\nthen the event's own delegate (for example On Follow (Twitch)), then its\ncross-platform view (for example On Follow (Anywhere)). Viewer is the\nviewer the event is about, or null for an event about the channel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere = { "OnEvent_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere_MetaData)) }; // 2951183118
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere = { "OnEvent_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Anywhere_MetaData)) }; // 469660007
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every Twitch event, whatever its kind, right after On Event\n\x09 * (Anywhere) and before the event's own delegate. Cast Event to the Twitch\n\x09 * event class you want to handle. Viewer is null for an event about the\n\x09 * channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 		{ "DisplayName", "On Event (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every Twitch event, whatever its kind, right after On Event\n(Anywhere) and before the event's own delegate. Cast Event to the Twitch\nevent class you want to handle. Viewer is null for an event about the\nchannel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Twitch = { "OnEvent_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Twitch_MetaData)) }; // 3570182978
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires for every Kick event, whatever its kind, right after On Event\n\x09 * (Anywhere) and before the event's own delegate. Cast Event to the Kick\n\x09 * event class you want to handle. Viewer is null for an event about the\n\x09 * channel itself.\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 		{ "DisplayName", "On Event (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires for every Kick event, whatever its kind, right after On Event\n(Anywhere) and before the event's own delegate. Cast Event to the Kick\nevent class you want to handle. Viewer is null for an event about the\nchannel itself." },
+		{ "ToolTip", "Deprecated: use On Stream Event on the Tentacle actor, and check the event's class for its platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Kick = { "OnEvent_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnEvent_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnEvent_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnEvent_Kick_MetaData)) }; // 983345746
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Fires when a viewer joins chat, on any platform. It fires right after the\n\x09 * platform's own On Chat Join (Twitch) or On Chat Join (Kick).\n\x09 */" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor." },
 		{ "DisplayName", "On Chat Join (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Fires when a viewer joins chat, on any platform. It fires right after the\nplatform's own On Chat Join (Twitch) or On Chat Join (Kick)." },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere = { "OnChatJoin_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere_MetaData)) }; // 4134416195
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere = { "OnChatJoin_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Anywhere_MetaData)) }; // 1052425514
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor." },
 		{ "DisplayName", "On Chat Command (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Anywhere = { "OnChatCommand_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatCommand_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Anywhere_MetaData)) }; // 959497498
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Anywhere = { "OnChatMessage_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessage_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Anywhere_MetaData)) }; // 3427325294
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message With Emojis (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Anywhere = { "OnChatMessageWithEmojis_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmojis_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmojis_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Anywhere_MetaData)) }; // 1719789607
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor." },
 		{ "DisplayName", "On Chat Message With Emotes (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Anywhere = { "OnChatMessageWithEmotes_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmotes_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmotes_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Anywhere_MetaData)) }; // 1058877034
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Ban on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Ban on the Tentacle actor." },
 		{ "DisplayName", "On Ban (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Ban on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Anywhere = { "OnBan_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnBan_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnBan_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Anywhere_MetaData)) }; // 1697854630
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Update on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Update on the Tentacle actor." },
 		{ "DisplayName", "On Channel Update (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Update on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Anywhere = { "OnChannelUpdate_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelUpdate_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelUpdate_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Anywhere_MetaData)) }; // 487737491
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnDonation_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Donation on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Donation on the Tentacle actor." },
 		{ "DisplayName", "On Donation (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Donation on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnDonation_Anywhere = { "OnDonation_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnDonation_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnDonation_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnDonation_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnDonation_Anywhere_MetaData)) }; // 1719627520
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Follow on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Follow on the Tentacle actor." },
 		{ "DisplayName", "On Follow (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Follow on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Anywhere = { "OnFollow_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFollow_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFollow_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Anywhere_MetaData)) }; // 4208476634
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription on the Tentacle actor." },
 		{ "DisplayName", "On Subscription (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Anywhere = { "OnSubscription_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscription_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscription_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Anywhere_MetaData)) }; // 3542352788
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription Gift on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription Gift on the Tentacle actor." },
 		{ "DisplayName", "On Subscription Gift (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription Gift on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Anywhere = { "OnSubscriptionGift_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscriptionGift_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscriptionGift_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Anywhere_MetaData)) }; // 3449918839
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionRenewal_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Subscription Renewal on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Subscription Renewal on the Tentacle actor." },
 		{ "DisplayName", "On Subscription Renewal (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Subscription Renewal on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionRenewal_Anywhere = { "OnSubscriptionRenewal_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscriptionRenewal_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscriptionRenewal_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionRenewal_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionRenewal_Anywhere_MetaData)) }; // 900588502
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemption_Anywhere_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Redemption on the Tentacle actor. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Redemption on the Tentacle actor." },
 		{ "DisplayName", "On Redemption (Anywhere)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Redemption on the Tentacle actor." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemption_Anywhere = { "OnRedemption_Anywhere", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRedemption_Anywhere), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRedemption_Anywhere__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemption_Anywhere_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemption_Anywhere_MetaData)) }; // 1556617240
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Kick\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Command (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Kick" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Kick = { "OnChatCommand_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatCommand_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Kick_MetaData)) }; // 3262458500
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 		{ "DisplayName", "On Chat Join (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Kick = { "OnChatJoin_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Kick_MetaData)) }; // 533510920
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands." },
 		{ "DisplayName", "On Chat Message (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Chat Message on Tentacle's Kick component, which includes commands." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Kick = { "OnChatMessage_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessage_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Kick_MetaData)) }; // 1179332097
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emojis (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Kick = { "OnChatMessageWithEmojis_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmojis_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmojis_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Kick_MetaData)) }; // 2019295095
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emotes (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Kick = { "OnChatMessageWithEmotes_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmotes_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmotes_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Kick_MetaData)) }; // 4096302703
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelFollowed_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Follow on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Follow on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Followed (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Follow on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelFollowed_Kick = { "OnChannelFollowed_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelFollowed_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelFollowed_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelFollowed_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelFollowed_Kick_MetaData)) }; // 2614316949
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelRewardRedemptionUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Reward Redemption Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Reward Redemption Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Reward Redemption Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Reward Redemption Updated on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelRewardRedemptionUpdated_Kick = { "OnChannelRewardRedemptionUpdated_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelRewardRedemptionUpdated_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelRewardRedemptionUpdated_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelRewardRedemptionUpdated_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelRewardRedemptionUpdated_Kick_MetaData)) }; // 4155642180
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionGifts_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Gifts on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Gifts on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription Gifts (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Gifts on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionGifts_Kick = { "OnChannelSubscriptionGifts_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelSubscriptionGifts_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelSubscriptionGifts_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionGifts_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionGifts_Kick_MetaData)) }; // 3778589968
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionNew_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Created on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Created on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription New (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Created on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionNew_Kick = { "OnChannelSubscriptionNew_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelSubscriptionNew_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelSubscriptionNew_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionNew_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionNew_Kick_MetaData)) }; // 3704746739
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionRenewal_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Renewal on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Renewal on Tentacle's Kick component." },
 		{ "DisplayName", "On Channel Subscription Renewal (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Renewal on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionRenewal_Kick = { "OnChannelSubscriptionRenewal_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelSubscriptionRenewal_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelSubscriptionRenewal_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionRenewal_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelSubscriptionRenewal_Kick_MetaData)) }; // 4102227592
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamMetadataUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Livestream Metadata Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Livestream Metadata Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Livestream Metadata Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Livestream Metadata Updated on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamMetadataUpdated_Kick = { "OnLivestreamMetadataUpdated_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnLivestreamMetadataUpdated_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnLivestreamMetadataUpdated_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamMetadataUpdated_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamMetadataUpdated_Kick_MetaData)) }; // 3999463355
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamStatusUpdated_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Livestream Status Updated on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Livestream Status Updated on Tentacle's Kick component." },
 		{ "DisplayName", "On Livestream Status Updated (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Livestream Status Updated on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamStatusUpdated_Kick = { "OnLivestreamStatusUpdated_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnLivestreamStatusUpdated_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnLivestreamStatusUpdated_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamStatusUpdated_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnLivestreamStatusUpdated_Kick_MetaData)) }; // 1453766055
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModerationBanned_Kick_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Moderation Banned on Tentacle's Kick component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Moderation Banned on Tentacle's Kick component." },
 		{ "DisplayName", "On Moderation Banned (Kick)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Moderation Banned on Tentacle's Kick component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModerationBanned_Kick = { "OnModerationBanned_Kick", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnModerationBanned_Kick), Z_Construct_UDelegateFunction_UTentacle_Stream_OnModerationBanned_Kick__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModerationBanned_Kick_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModerationBanned_Kick_MetaData)) }; // 3672508125
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Twitch\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Command on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Command (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Twitch" },
+		{ "ToolTip", "Deprecated: use On Chat Command on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Twitch = { "OnChatCommand_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatCommand_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatCommand_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatCommand_Twitch_MetaData)) }; // 3854803504
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 		{ "DisplayName", "On Chat Join (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Join on the Tentacle actor, and check the viewer's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Twitch = { "OnChatJoin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatJoin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatJoin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatJoin_Twitch_MetaData)) }; // 2642059491
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands." },
 		{ "DisplayName", "On Chat Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message on the Tentacle actor and check the message's platform, or On Channel Chat Message on Tentacle's Twitch component, which includes commands." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Twitch = { "OnChatMessage_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessage_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessage_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessage_Twitch_MetaData)) }; // 104190721
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emojis (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emojis on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Twitch = { "OnChatMessageWithEmojis_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmojis_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmojis_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmojis_Twitch_MetaData)) }; // 3796940518
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 		{ "DisplayName", "On Chat Message With Emotes (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Chat Message With Emotes on the Tentacle actor, and check the message's platform." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Twitch = { "OnChatMessageWithEmotes_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageWithEmotes_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageWithEmotes_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageWithEmotes_Twitch_MetaData)) }; // 849115406
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAdBreakBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Ad Break Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Ad Break Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Ad Break Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Ad Break Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAdBreakBegin_Twitch = { "OnAdBreakBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnAdBreakBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnAdBreakBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAdBreakBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAdBreakBegin_Twitch_MetaData)) }; // 3537935654
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAutomaticRewardRedemptionAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Automatic Reward Redemption Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Automatic Reward Redemption Add on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAutomaticRewardRedemptionAdd_Twitch = { "OnAutomaticRewardRedemptionAdd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnAutomaticRewardRedemptionAdd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAutomaticRewardRedemptionAdd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnAutomaticRewardRedemptionAdd_Twitch_MetaData)) }; // 4106633728
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Ban on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Ban on Tentacle's Twitch component." },
 		{ "DisplayName", "On Ban (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Ban on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Twitch = { "OnBan_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnBan_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnBan_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBan_Twitch_MetaData)) }; // 2880280872
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBitsUse_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Bits Use on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Bits Use on Tentacle's Twitch component." },
 		{ "DisplayName", "On Bits Use (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Bits Use on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBitsUse_Twitch = { "OnBitsUse_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnBitsUse_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnBitsUse_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBitsUse_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnBitsUse_Twitch_MetaData)) }; // 3572899062
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Channel Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Twitch = { "OnChannelUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChannelUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChannelUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChannelUpdate_Twitch_MetaData)) }; // 926160001
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Progress on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignProgress_Twitch = { "OnCharityCampaignProgress_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnCharityCampaignProgress_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnCharityCampaignProgress_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignProgress_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignProgress_Twitch_MetaData)) }; // 2409268173
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStart_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Start on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Start on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Start (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Start on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStart_Twitch = { "OnCharityCampaignStart_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnCharityCampaignStart_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnCharityCampaignStart_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStart_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStart_Twitch_MetaData)) }; // 3774662541
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStop_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Campaign Stop on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Campaign Stop on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Campaign Stop (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Campaign Stop on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStop_Twitch = { "OnCharityCampaignStop_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnCharityCampaignStop_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnCharityCampaignStop_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStop_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityCampaignStop_Twitch_MetaData)) }; // 3040329632
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityDonation_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Charity Donation on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Charity Donation on Tentacle's Twitch component." },
 		{ "DisplayName", "On Charity Donation (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Charity Donation on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityDonation_Twitch = { "OnCharityDonation_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnCharityDonation_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnCharityDonation_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityDonation_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCharityDonation_Twitch_MetaData)) }; // 1520564052
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClear_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Clear on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Clear on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Clear (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Clear on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClear_Twitch = { "OnChatClear_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatClear_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatClear_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClear_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClear_Twitch_MetaData)) }; // 1824070575
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClearUserMessages_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Clear User Messages on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Clear User Messages on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Clear User Messages (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Clear User Messages on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClearUserMessages_Twitch = { "OnChatClearUserMessages_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatClearUserMessages_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatClearUserMessages_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClearUserMessages_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatClearUserMessages_Twitch_MetaData)) }; // 3741123035
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageDelete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Message Delete on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Message Delete on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Message Delete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Message Delete on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageDelete_Twitch = { "OnChatMessageDelete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatMessageDelete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatMessageDelete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageDelete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatMessageDelete_Twitch_MetaData)) }; // 3698762059
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatSettingsUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Chat Settings Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Chat Settings Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Chat Settings Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Chat Settings Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatSettingsUpdate_Twitch = { "OnChatSettingsUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnChatSettingsUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnChatSettingsUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatSettingsUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnChatSettingsUpdate_Twitch_MetaData)) }; // 2703368550
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCheer_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Cheer on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Cheer on Tentacle's Twitch component." },
 		{ "DisplayName", "On Cheer (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Cheer on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCheer_Twitch = { "OnCheer_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnCheer_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnCheer_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCheer_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnCheer_Twitch_MetaData)) }; // 1085024779
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Follow on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Follow on Tentacle's Twitch component." },
 		{ "DisplayName", "On Follow (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Follow on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Twitch = { "OnFollow_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFollow_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFollow_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFollow_Twitch_MetaData)) }; // 998811699
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalBegin_Twitch = { "OnGoalBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnGoalBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnGoalBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalBegin_Twitch_MetaData)) }; // 3155565314
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalEnd_Twitch = { "OnGoalEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnGoalEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnGoalEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalEnd_Twitch_MetaData)) }; // 1249383580
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Goal Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Goal Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Goal Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Goal Progress on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalProgress_Twitch = { "OnGoalProgress_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnGoalProgress_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnGoalProgress_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalProgress_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnGoalProgress_Twitch_MetaData)) }; // 2821339257
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainBegin_Twitch = { "OnHypeTrainBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnHypeTrainBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnHypeTrainBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainBegin_Twitch_MetaData)) }; // 787899453
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainEnd_Twitch = { "OnHypeTrainEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnHypeTrainEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnHypeTrainEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainEnd_Twitch_MetaData)) }; // 2359074422
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Hype Train Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Hype Train Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Hype Train Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Hype Train Progress on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainProgress_Twitch = { "OnHypeTrainProgress_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnHypeTrainProgress_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnHypeTrainProgress_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainProgress_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnHypeTrainProgress_Twitch_MetaData)) }; // 1996606146
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Moderator Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Moderator Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Moderator Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Moderator Add on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorAdd_Twitch = { "OnModeratorAdd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnModeratorAdd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnModeratorAdd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorAdd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorAdd_Twitch_MetaData)) }; // 590591733
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Moderator Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Moderator Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On Moderator Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Moderator Remove on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorRemove_Twitch = { "OnModeratorRemove_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnModeratorRemove_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnModeratorRemove_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorRemove_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnModeratorRemove_Twitch_MetaData)) }; // 2755941995
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollBegin_Twitch = { "OnPollBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPollBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPollBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollBegin_Twitch_MetaData)) }; // 854237414
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollEnd_Twitch = { "OnPollEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPollEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPollEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollEnd_Twitch_MetaData)) }; // 2667537238
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Poll Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Poll Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Poll Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Poll Progress on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollProgress_Twitch = { "OnPollProgress_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPollProgress_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPollProgress_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollProgress_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPollProgress_Twitch_MetaData)) }; // 2891545397
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionBegin_Twitch = { "OnPredictionBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPredictionBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPredictionBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionBegin_Twitch_MetaData)) }; // 1342035534
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionEnd_Twitch = { "OnPredictionEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPredictionEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPredictionEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionEnd_Twitch_MetaData)) }; // 3885305267
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionLock_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Lock on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Lock on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Lock (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Lock on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionLock_Twitch = { "OnPredictionLock_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPredictionLock_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPredictionLock_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionLock_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionLock_Twitch_MetaData)) }; // 2150905116
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionProgress_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Prediction Progress on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Prediction Progress on Tentacle's Twitch component." },
 		{ "DisplayName", "On Prediction Progress (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Prediction Progress on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionProgress_Twitch = { "OnPredictionProgress_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnPredictionProgress_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnPredictionProgress_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionProgress_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnPredictionProgress_Twitch_MetaData)) }; // 867243090
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaid_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Raid on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Raid on Tentacle's Twitch component." },
 		{ "DisplayName", "On Raid (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Raid on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaid_Twitch = { "OnRaid_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRaid_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRaid_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaid_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaid_Twitch_MetaData)) }; // 4220885137
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
 		{ "DisplayName", "On Raid Ended (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch = { "OnRaidEnded_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRaidEnded_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRaidEnded_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData)) }; // 2635334208
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Redemption Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionAdd_Twitch = { "OnRedemptionAdd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRedemptionAdd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRedemptionAdd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionAdd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionAdd_Twitch_MetaData)) }; // 120913266
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Redemption Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Redemption Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionUpdate_Twitch = { "OnRedemptionUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRedemptionUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRedemptionUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRedemptionUpdate_Twitch_MetaData)) }; // 1370027640
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Add on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardAdd_Twitch = { "OnRewardAdd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRewardAdd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRewardAdd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardAdd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardAdd_Twitch_MetaData)) }; // 2765649327
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Remove on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardRemove_Twitch = { "OnRewardRemove_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRewardRemove_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRewardRemove_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardRemove_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardRemove_Twitch_MetaData)) }; // 2847743060
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Points Custom Reward Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Points Custom Reward Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Reward Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Points Custom Reward Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardUpdate_Twitch = { "OnRewardUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRewardUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRewardUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRewardUpdate_Twitch_MetaData)) }; // 1768313783
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatBegin_Twitch = { "OnSharedChatBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSharedChatBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSharedChatBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatBegin_Twitch_MetaData)) }; // 1713590724
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatEnd_Twitch = { "OnSharedChatEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSharedChatEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSharedChatEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatEnd_Twitch_MetaData)) }; // 1446853938
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Shared Chat Session Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Shared Chat Session Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shared Chat Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Shared Chat Session Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatUpdate_Twitch = { "OnSharedChatUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSharedChatUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSharedChatUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSharedChatUpdate_Twitch_MetaData)) }; // 899377492
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeBegin_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shield Mode Begin on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shield Mode Begin on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shield Mode Begin (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shield Mode Begin on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeBegin_Twitch = { "OnShieldModeBegin_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnShieldModeBegin_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnShieldModeBegin_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeBegin_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeBegin_Twitch_MetaData)) }; // 4137700131
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shield Mode End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shield Mode End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shield Mode End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shield Mode End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeEnd_Twitch = { "OnShieldModeEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnShieldModeEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnShieldModeEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShieldModeEnd_Twitch_MetaData)) }; // 2610966497
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutCreate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shoutout Create on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shoutout Create on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shoutout Create (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shoutout Create on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutCreate_Twitch = { "OnShoutoutCreate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnShoutoutCreate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnShoutoutCreate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutCreate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutCreate_Twitch_MetaData)) }; // 2147287688
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutReceive_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Shoutout Received on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Shoutout Received on Tentacle's Twitch component." },
 		{ "DisplayName", "On Shoutout Receive (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Shoutout Received on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutReceive_Twitch = { "OnShoutoutReceive_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnShoutoutReceive_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnShoutoutReceive_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutReceive_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnShoutoutReceive_Twitch_MetaData)) }; // 1936036790
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOffline_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Offline on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Offline on Tentacle's Twitch component." },
 		{ "DisplayName", "On Stream Offline (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Stream Offline on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOffline_Twitch = { "OnStreamOffline_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnStreamOffline_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnStreamOffline_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOffline_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOffline_Twitch_MetaData)) }; // 3403511950
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOnline_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Stream Online on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Stream Online on Tentacle's Twitch component." },
 		{ "DisplayName", "On Stream Online (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Stream Online on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOnline_Twitch = { "OnStreamOnline_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnStreamOnline_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnStreamOnline_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOnline_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnStreamOnline_Twitch_MetaData)) }; // 1404126717
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscribe on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscribe on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscribe on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Twitch = { "OnSubscription_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscription_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscription_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscription_Twitch_MetaData)) }; // 4227423743
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionEnd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription End on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription End on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription End (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription End on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionEnd_Twitch = { "OnSubscriptionEnd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscriptionEnd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscriptionEnd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionEnd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionEnd_Twitch_MetaData)) }; // 3126534966
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Gift on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Gift on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription Gift (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Gift on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Twitch = { "OnSubscriptionGift_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscriptionGift_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscriptionGift_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionGift_Twitch_MetaData)) }; // 3165284916
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Subscription Message on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Subscription Message on Tentacle's Twitch component." },
 		{ "DisplayName", "On Subscription Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Subscription Message on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionMessage_Twitch = { "OnSubscriptionMessage_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSubscriptionMessage_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSubscriptionMessage_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionMessage_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSubscriptionMessage_Twitch_MetaData)) }; // 2509283457
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Suspicious User Message on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Suspicious User Message on Tentacle's Twitch component." },
 		{ "DisplayName", "On Suspicious User Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Suspicious User Message on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserMessage_Twitch = { "OnSuspiciousUserMessage_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSuspiciousUserMessage_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSuspiciousUserMessage_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserMessage_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserMessage_Twitch_MetaData)) }; // 1794032959
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Suspicious User Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Suspicious User Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On Suspicious User Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Suspicious User Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserUpdate_Twitch = { "OnSuspiciousUserUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnSuspiciousUserUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnSuspiciousUserUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnSuspiciousUserUpdate_Twitch_MetaData)) }; // 3453404799
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnban_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnban_Twitch = { "OnUnban_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnUnban_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnUnban_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnban_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnban_Twitch_MetaData)) }; // 2028536720
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestCreate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban Request Create on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban Request Create on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban Request Create (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban Request Create on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestCreate_Twitch = { "OnUnbanRequestCreate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnUnbanRequestCreate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnUnbanRequestCreate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestCreate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestCreate_Twitch_MetaData)) }; // 1295483208
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestResolve_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Unban Request Resolve on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Unban Request Resolve on Tentacle's Twitch component." },
 		{ "DisplayName", "On Unban Request Resolve (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Unban Request Resolve on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestResolve_Twitch = { "OnUnbanRequestResolve_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnUnbanRequestResolve_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnUnbanRequestResolve_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestResolve_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUnbanRequestResolve_Twitch_MetaData)) }; // 488882560
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUserUpdate_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On User Update on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On User Update on Tentacle's Twitch component." },
 		{ "DisplayName", "On User Update (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On User Update on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUserUpdate_Twitch = { "OnUserUpdate_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnUserUpdate_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnUserUpdate_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUserUpdate_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnUserUpdate_Twitch_MetaData)) }; // 30671159
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipAdd_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel VIP Add on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel VIP Add on Tentacle's Twitch component." },
 		{ "DisplayName", "On VIP Add (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel VIP Add on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipAdd_Twitch = { "OnVipAdd_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnVipAdd_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnVipAdd_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipAdd_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipAdd_Twitch_MetaData)) }; // 2456676938
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipRemove_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel VIP Remove on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel VIP Remove on Tentacle's Twitch component." },
 		{ "DisplayName", "On VIP Remove (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel VIP Remove on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipRemove_Twitch = { "OnVipRemove_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnVipRemove_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnVipRemove_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipRemove_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnVipRemove_Twitch_MetaData)) }; // 3545191475
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningAcknowledge_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Warning Acknowledgement on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Warning Acknowledgement on Tentacle's Twitch component." },
 		{ "DisplayName", "On Warning Acknowledge (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Warning Acknowledgement on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningAcknowledge_Twitch = { "OnWarningAcknowledge_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnWarningAcknowledge_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningAcknowledge_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningAcknowledge_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningAcknowledge_Twitch_MetaData)) }; // 1793791079
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningSend_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Channel Warning Send on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Channel Warning Send on Tentacle's Twitch component." },
 		{ "DisplayName", "On Warning Send (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Channel Warning Send on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningSend_Twitch = { "OnWarningSend_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnWarningSend_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningSend_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningSend_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWarningSend_Twitch_MetaData)) }; // 1858635490
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWhisperMessage_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use On Whisper Received on Tentacle's Twitch component. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use On Whisper Received on Tentacle's Twitch component." },
 		{ "DisplayName", "On Whisper Message (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use On Whisper Received on Tentacle's Twitch component." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWhisperMessage_Twitch = { "OnWhisperMessage_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnWhisperMessage_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnWhisperMessage_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWhisperMessage_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnWhisperMessage_Twitch_MetaData)) }; // 3077855635
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "// Subathon\n" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Donations Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Subathon" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch = { "OnFetchSubathonDonationsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonDonationsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonDonationsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData)) }; // 4169296496
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Gifted Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch = { "OnFetchSubathonGiftedSubscriptionsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonGiftedSubscriptionsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonGiftedSubscriptionsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData)) }; // 2586671105
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch = { "OnFetchSubathonSubscriptionsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonSubscriptionsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonSubscriptionsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData)) }; // 1576441724
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_bIsTwitchRaidOngoing_MetaData[] = {
-		{ "Category", "Tentacle|Stream" },
+		{ "Category", "Tentacle|Deprecated" },
+		{ "Comment", "/** Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
+		{ "ToolTip", "Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it." },
 	};
 #endif
 	void Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_bIsTwitchRaidOngoing_SetBit(void* Obj)
@@ -7215,15 +7619,15 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	UTentacle_Stream::UTentacle_Stream(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTentacle_Stream);
 	UTentacle_Stream::~UTentacle_Stream() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Stream, UTentacle_Stream::StaticClass, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 2471759731U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTentacle_Stream, UTentacle_Stream::StaticClass, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 3747403753U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_3228027579(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_1644402251(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

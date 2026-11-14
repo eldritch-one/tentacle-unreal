@@ -1,0 +1,106 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclMsg_ServerToClient_ConnectionsPrompt.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclMsg_ServerToClient_ConnectionsPrompt() {}
+// Cross Module References
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclPlatformConnectionPrompt_NoRegister();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	void UTclMsg_ServerToClient_ConnectionsPrompt::StaticRegisterNativesUTclMsg_ServerToClient_ConnectionsPrompt()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclMsg_ServerToClient_ConnectionsPrompt);
+	UClass* Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_NoRegister()
+	{
+		return UTclMsg_ServerToClient_ConnectionsPrompt::StaticClass();
+	}
+	struct Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_Data_MetaData[];
+#endif
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_Data;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UTclMsg_ServerToClient,
+		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "DisplayName", "Msg_ServerToClient_ConnectionsPrompt" },
+		{ "IncludePath", "Sdk/TclMsg_ServerToClient_ConnectionsPrompt.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ServerToClient_ConnectionsPrompt.h" },
+	};
+#endif
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::NewProp_Data_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ServerToClient_ConnectionsPrompt.h" },
+	};
+#endif
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::NewProp_Data = { "Data", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclMsg_ServerToClient_ConnectionsPrompt, Data), Z_Construct_UClass_UTclPlatformConnectionPrompt_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::NewProp_Data_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::NewProp_Data_MetaData)) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::NewProp_Data,
+	};
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclMsg_ServerToClient_ConnectionsPrompt>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::ClassParams = {
+		&UTclMsg_ServerToClient_ConnectionsPrompt::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::PropPointers,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::PropPointers),
+		0,
+		0x001000A0u,
+		METADATA_PARAMS(Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::Class_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::Class_MetaDataParams))
+	};
+	UClass* Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt()
+	{
+		if (!Z_Registration_Info_UClass_UTclMsg_ServerToClient_ConnectionsPrompt.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclMsg_ServerToClient_ConnectionsPrompt.OuterSingleton, Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UTclMsg_ServerToClient_ConnectionsPrompt.OuterSingleton;
+	}
+	template<> TENTACLE_API UClass* StaticClass<UTclMsg_ServerToClient_ConnectionsPrompt>()
+	{
+		return UTclMsg_ServerToClient_ConnectionsPrompt::StaticClass();
+	}
+	UTclMsg_ServerToClient_ConnectionsPrompt::UTclMsg_ServerToClient_ConnectionsPrompt(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclMsg_ServerToClient_ConnectionsPrompt);
+	UTclMsg_ServerToClient_ConnectionsPrompt::~UTclMsg_ServerToClient_ConnectionsPrompt() {}
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_ConnectionsPrompt_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_ConnectionsPrompt_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclMsg_ServerToClient_ConnectionsPrompt, UTclMsg_ServerToClient_ConnectionsPrompt::StaticClass, TEXT("UTclMsg_ServerToClient_ConnectionsPrompt"), &Z_Registration_Info_UClass_UTclMsg_ServerToClient_ConnectionsPrompt, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ServerToClient_ConnectionsPrompt), 403226192U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_ConnectionsPrompt_h_1896135426(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_ConnectionsPrompt_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ServerToClient_ConnectionsPrompt_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

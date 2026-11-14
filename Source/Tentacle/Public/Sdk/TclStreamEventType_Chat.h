@@ -7,7 +7,7 @@
 #include "CoreMinimal.h"
 #include "TclStreamEventType_Chat.generated.h"
 
-/** Chat-message stream event types (both platforms). */
+/** Chat-message stream event types (every platform). */
 UENUM(BlueprintType, meta=(DisplayName="StreamEventType_Chat"))
 enum class ETclStreamEventType_Chat : uint8
 {

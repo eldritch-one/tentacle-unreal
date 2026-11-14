@@ -18,7 +18,10 @@ UTclCustomControlComponent::BeginPlay()
 
 	auto* Tentacle = UTclCommon::GetActorOfClass<ATentacle>(this);
 	if (Tentacle && Tentacle->CustomControls)
+	{
 		Tentacle->CustomControls->RegisterCustomControl(this);
+		BoundTentacle = Tentacle;
+	}
 
 	// On Initialize promises a registered control with an id, so it fires once
 	// registration is done. It fires with no Tentacle actor in the level too, as
@@ -36,7 +39,11 @@ UTclCustomControlComponent::BeginPlay()
 void
 UTclCustomControlComponent::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
-	auto* Tentacle = UTclCommon::GetActorOfClass<ATentacle>(this);
+	// The actor registered with at BeginPlay rather than whichever one a lookup
+	// finds now, which may already be gone or be another (and the one registered
+	// with would keep this control in its list); a lookup only when none was.
+	ATentacle* Tentacle = BoundTentacle.IsExplicitlyNull() ? UTclCommon::GetActorOfClass<ATentacle>(this) : BoundTentacle.Get();
+	BoundTentacle.Reset();
 	if (Tentacle && Tentacle->CustomControls)
 		Tentacle->CustomControls->UnregisterCustomControl(this);
 

@@ -54,6 +54,11 @@ void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
 #endif
 		static const UECodeGen_Private::FEnumPropertyParams NewProp_ConditionsMode;
 #if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam NewProp_bSuppressStreamEvent_MetaData[];
+#endif
+		static void NewProp_bSuppressStreamEvent_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_bSuppressStreamEvent;
+#if WITH_METADATA
 		static const UECodeGen_Private::FMetaDataPairParam NewProp_CreatedAt_MetaData[];
 #endif
 		static const UECodeGen_Private::FStrPropertyParams NewProp_CreatedAt;
@@ -131,6 +136,19 @@ void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
 #endif
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode = { "ConditionsMode", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclCustomEventDefinition, ConditionsMode), Z_Construct_UEnum_Tentacle_ETclCustomEventConditionsMode, METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode_MetaData)) }; // 173956946
 #if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Whether a stream event that fires this custom event is withheld from your\n\x09 * app's stream events, so it arrives only as this custom event. When false,\n\x09 * the stream event arrives as usual, followed by this custom event.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+		{ "ToolTip", "Whether a stream event that fires this custom event is withheld from your\napp's stream events, so it arrives only as this custom event. When false,\nthe stream event arrives as usual, followed by this custom event." },
+	};
+#endif
+	void Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent_SetBit(void* Obj)
+	{
+		((UTclCustomEventDefinition*)Obj)->bSuppressStreamEvent = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent = { "bSuppressStreamEvent", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(UTclCustomEventDefinition), &Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent_SetBit, METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent_MetaData)) };
+#if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_CreatedAt_MetaData[] = {
 		{ "Category", "Tentacle" },
 		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
@@ -155,7 +173,9 @@ void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * The chat commands that fire this custom event, without the command prefix\n\x09 * (`jump` for `!jump`), in the order its triggers name them. A command counts\n\x09 * when a trigger on a chat message requires the command to be exactly that\n\x09 * word; a condition that only excludes, contains or starts with something is\n\x09 * left out. Listed whether or not the event is enabled.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclCustomEventDefinition.h" },
+		{ "ToolTip", "The chat commands that fire this custom event, without the command prefix\n(`jump` for `!jump`), in the order its triggers name them. A command counts\nwhen a trigger on a chat message requires the command to be exactly that\nword; a condition that only excludes, contains or starts with something is\nleft out. Listed whether or not the event is enabled." },
 	};
 #endif
 	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands = { "ChatCommands", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclCustomEventDefinition, ChatCommands), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ChatCommands_MetaData)) };
@@ -168,6 +188,7 @@ void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_Triggers,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode_Underlying,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_ConditionsMode,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_bSuppressStreamEvent,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_CreatedAt,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UpdatedAt,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclCustomEventDefinition_Statics::NewProp_UserId,
@@ -207,15 +228,15 @@ void EmptyLinkFunctionForGeneratedCodeTclCustomEventDefinition() {}
 	UTclCustomEventDefinition::UTclCustomEventDefinition(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclCustomEventDefinition);
 	UTclCustomEventDefinition::~UTclCustomEventDefinition() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclCustomEventDefinition, UTclCustomEventDefinition::StaticClass, TEXT("UTclCustomEventDefinition"), &Z_Registration_Info_UClass_UTclCustomEventDefinition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclCustomEventDefinition), 3355764898U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclCustomEventDefinition, UTclCustomEventDefinition::StaticClass, TEXT("UTclCustomEventDefinition"), &Z_Registration_Info_UClass_UTclCustomEventDefinition, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclCustomEventDefinition), 2097829150U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_3549051654(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_508361776(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclCustomEventDefinition_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

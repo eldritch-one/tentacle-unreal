@@ -1,0 +1,41 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "UI/TclSignInState.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef TENTACLE_TclSignInState_generated_h
+#error "TclSignInState.generated.h already included, missing '#pragma once' in TclSignInState.h"
+#endif
+#define TENTACLE_TclSignInState_generated_h
+
+#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_42_GENERATED_BODY \
+	friend struct Z_Construct_UScriptStruct_FTclSignInState_Statics; \
+	static class UScriptStruct* StaticStruct();
+
+
+template<> TENTACLE_API UScriptStruct* StaticStruct<struct FTclSignInState>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h
+
+
+#define FOREACH_ENUM_ETCLSIGNINSTAGE(op) \
+	op(ETclSignInStage::Unavailable) \
+	op(ETclSignInStage::Waiting) \
+	op(ETclSignInStage::NotConnected) \
+	op(ETclSignInStage::SigningIn) \
+	op(ETclSignInStage::Connecting) \
+	op(ETclSignInStage::Connected) \
+	op(ETclSignInStage::NeedsReconnect) 
+
+enum class ETclSignInStage : uint8;
+template<> struct TIsUEnumClass<ETclSignInStage> { enum { Value = true }; };
+template<> TENTACLE_API UEnum* StaticEnum<ETclSignInStage>();
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

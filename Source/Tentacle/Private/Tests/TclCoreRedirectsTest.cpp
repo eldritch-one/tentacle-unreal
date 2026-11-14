@@ -8,6 +8,7 @@
 #include "UObject/UnrealType.h"
 #include "Sdk/TclChatMessageEmoji.h"
 #include "Sdk/TclEmojiSkinTone.h"
+#include "Utilities/TclTentacleMode.h"
 
 // The plugin's CoreRedirects (Config/DefaultTentacle.ini) keep a Blueprint that
 // referenced a renamed type or member loading under the new name. These tests
@@ -49,6 +50,23 @@ bool FTclCoreRedirectsEmojiSkinToneTest::RunTest(const FString& Parameters)
 	TestTrue(
 		TEXT("SkinTones holds ETclEmojiSkinTone, the type the redirected Variant pins now carry"),
 		Inner != nullptr && Inner->GetEnum() == StaticEnum<ETclEmojiSkinTone>());
+	return true;
+}
+
+IMPLEMENT_SIMPLE_AUTOMATION_TEST(
+	FTclCoreRedirectsTentacleModeTest,
+	"Tentacle.CoreRedirects.TentacleModePaired",
+	EAutomationTestFlags::EditorContext | EAutomationTestFlags::ProductFilter)
+
+bool FTclCoreRedirectsTentacleModeTest::RunTest(const FString& Parameters)
+{
+	// Until 1.2.0-alpha.3 Paired mode was called App. An actor's saved Editor
+	// Mode or Build Mode, or a Blueprint pin's default, holds the value by name,
+	// which the engine looks up through the enum's value redirects.
+	const UEnum* Mode = StaticEnum<ETclTentacleMode>();
+	TestEqual(TEXT("App resolves to Paired"), Mode->GetValueByNameString(TEXT("App")), static_cast<int64>(ETclTentacleMode::Paired));
+	TestEqual(TEXT("so does its full name"), Mode->GetValueByNameString(TEXT("ETclTentacleMode::App")), static_cast<int64>(ETclTentacleMode::Paired));
+	TestEqual(TEXT("Embedded is unchanged"), Mode->GetValueByNameString(TEXT("Embedded")), static_cast<int64>(ETclTentacleMode::Embedded));
 	return true;
 }
 

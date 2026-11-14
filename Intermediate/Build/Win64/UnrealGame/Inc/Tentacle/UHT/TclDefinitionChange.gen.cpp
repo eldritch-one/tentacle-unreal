@@ -1,0 +1,63 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "../Base/TclDefinitionChange.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeTclDefinitionChange() {}
+// Cross Module References
+	TENTACLE_API UEnum* Z_Construct_UEnum_Tentacle_ETclDefinitionResult();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature();
+	UPackage* Z_Construct_UPackage__Script_Tentacle();
+// End Cross Module References
+	struct Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics
+	{
+		struct _Script_Tentacle_eventTclOnDefinitionComplete_Parms
+		{
+			ETclDefinitionResult Result;
+		};
+		static const UECodeGen_Private::FBytePropertyParams NewProp_Result_Underlying;
+		static const UECodeGen_Private::FEnumPropertyParams NewProp_Result;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+	const UECodeGen_Private::FBytePropertyParams Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::NewProp_Result_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::NewProp_Result = { "Result", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(_Script_Tentacle_eventTclOnDefinitionComplete_Parms, Result), Z_Construct_UEnum_Tentacle_ETclDefinitionResult, METADATA_PARAMS(nullptr, 0) }; // 4155979925
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::NewProp_Result_Underlying,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::NewProp_Result,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::Function_MetaDataParams[] = {
+		{ "Comment", "/**\n * Runs once when a change to the streamer's definitions is done, such as\n * creating or starting a timer, with what it came to: Success, Not Found when\n * nothing has the name it named, Name Taken when another already has the name\n * it asked for, or Failed when Tentacle is not running or refused the change\n * (the reason is logged).\n */" },
+		{ "ModuleRelativePath", "Public/Base/TclDefinitionChange.h" },
+		{ "ToolTip", "Runs once when a change to the streamer's definitions is done, such as\ncreating or starting a timer, with what it came to: Success, Not Found when\nnothing has the name it named, Name Taken when another already has the name\nit asked for, or Failed when Tentacle is not running or refused the change\n(the reason is logged)." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UPackage__Script_Tentacle, nullptr, "TclOnDefinitionComplete__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::_Script_Tentacle_eventTclOnDefinitionComplete_Parms), Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00120000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UDelegateFunction_Tentacle_TclOnDefinitionComplete__DelegateSignature_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
+void FTclOnDefinitionComplete_DelegateWrapper(const FScriptDelegate& TclOnDefinitionComplete, ETclDefinitionResult Result)
+{
+	struct _Script_Tentacle_eventTclOnDefinitionComplete_Parms
+	{
+		ETclDefinitionResult Result;
+	};
+	_Script_Tentacle_eventTclOnDefinitionComplete_Parms Parms;
+	Parms.Result=Result;
+	TclOnDefinitionComplete.ProcessDelegate<UObject>(&Parms);
+}
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

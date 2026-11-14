@@ -132,5 +132,7 @@ enum class ETclStreamEventType_Twitch : uint8
 	/** "user.update" */
 	UserUpdate,
 	/** "user.whisper.message" */
-	UserWhisperMessage
+	UserWhisperMessage,
+	/** "channel.custom_power_up_redemption.add" */
+	ChannelCustomPowerUpRedemptionAdd
 };

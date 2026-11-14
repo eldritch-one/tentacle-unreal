@@ -64,21 +64,27 @@ void EmptyLinkFunctionForGeneratedCodeTclMsg_ClientToServer_StreamSendChatMessag
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Message_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** 1-500 characters. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "1-500 characters." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclMsg_ClientToServer_StreamSendChatMessage, Message), METADATA_PARAMS(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Message_MetaData)) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Platform_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Omit to send to every connected platform. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Omit to send to every connected platform." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclMsg_ClientToServer_StreamSendChatMessage, Platform), METADATA_PARAMS(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Platform_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_Platform_MetaData)) };
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_IsBot_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Send as the bot identity where the platform supports one. Defaults to false. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Send as the bot identity where the platform supports one. Defaults to false." },
 	};
 #endif
 	void Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_IsBot_SetBit(void* Obj)
@@ -89,7 +95,9 @@ void EmptyLinkFunctionForGeneratedCodeTclMsg_ClientToServer_StreamSendChatMessag
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_ViewerId_MetaData[] = {
 		{ "Category", "Tentacle" },
+		{ "Comment", "/** Mention a viewer (`@name message`) using their per-platform name. */" },
 		{ "ModuleRelativePath", "Public/Sdk/TclMsg_ClientToServer_StreamSendChatMessage.h" },
+		{ "ToolTip", "Mention a viewer (`@name message`) using their per-platform name." },
 	};
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_ViewerId = { "ViewerId", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclMsg_ClientToServer_StreamSendChatMessage, ViewerId), METADATA_PARAMS(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_ViewerId_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage_Statics::NewProp_ViewerId_MetaData)) };
@@ -132,15 +140,15 @@ void EmptyLinkFunctionForGeneratedCodeTclMsg_ClientToServer_StreamSendChatMessag
 	UTclMsg_ClientToServer_StreamSendChatMessage::UTclMsg_ClientToServer_StreamSendChatMessage(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclMsg_ClientToServer_StreamSendChatMessage);
 	UTclMsg_ClientToServer_StreamSendChatMessage::~UTclMsg_ClientToServer_StreamSendChatMessage() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, UTclMsg_ClientToServer_StreamSendChatMessage::StaticClass, TEXT("UTclMsg_ClientToServer_StreamSendChatMessage"), &Z_Registration_Info_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ClientToServer_StreamSendChatMessage), 1071486388U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, UTclMsg_ClientToServer_StreamSendChatMessage::StaticClass, TEXT("UTclMsg_ClientToServer_StreamSendChatMessage"), &Z_Registration_Info_UClass_UTclMsg_ClientToServer_StreamSendChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclMsg_ClientToServer_StreamSendChatMessage), 464349155U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_1876382324(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_1njccgdq_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_2221327660(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclMsg_ClientToServer_StreamSendChatMessage_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
