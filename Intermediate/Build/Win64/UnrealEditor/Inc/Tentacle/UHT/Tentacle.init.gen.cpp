@@ -705,7 +705,7 @@ void EmptyLinkFunctionForGeneratedCodeTentacle_init() {}
 				SingletonFuncArray,
 				UE_ARRAY_COUNT(SingletonFuncArray),
 				PKG_CompiledIn | 0x00000000,
-				0x1A7AFA3E,
+				0x00F4212B,
 				0xB31D298F,
 				METADATA_PARAMS(nullptr, 0)
 			};
@@ -713,5 +713,5 @@ void EmptyLinkFunctionForGeneratedCodeTentacle_init() {}
 		}
 		return Z_Registration_Info_UPackage__Script_Tentacle.OuterSingleton;
 	}
-	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Tentacle(Z_Construct_UPackage__Script_Tentacle, TEXT("/Script/Tentacle"), Z_Registration_Info_UPackage__Script_Tentacle, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x1A7AFA3E, 0xB31D298F));
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Tentacle(Z_Construct_UPackage__Script_Tentacle, TEXT("/Script/Tentacle"), Z_Registration_Info_UPackage__Script_Tentacle, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x00F4212B, 0xB31D298F));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
