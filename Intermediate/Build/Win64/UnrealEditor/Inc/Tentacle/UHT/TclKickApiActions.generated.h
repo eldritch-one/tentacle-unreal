@@ -75,139 +75,139 @@ struct FTclKickApiUpdateChannelRewardInput;
 struct FTclKickApiUpdateChannelRewardOutput;
 
 // ********** Begin Delegate FTclKickCreateAdBreakSucceeded ****************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_15_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_15_DELEGATE \
 TENTACLE_API void FTclKickCreateAdBreakSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickCreateAdBreakSucceeded, FTclKickApiCreateAdBreakOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickCreateAdBreakSucceeded ******************************************
 
 // ********** Begin Delegate FTclKickGetAdBreakStatusSucceeded *************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_18_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_18_DELEGATE \
 TENTACLE_API void FTclKickGetAdBreakStatusSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetAdBreakStatusSucceeded, FTclKickApiGetAdBreakStatusOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetAdBreakStatusSucceeded ***************************************
 
 // ********** Begin Delegate FTclKickEnrollInAdsSucceeded ******************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_21_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_21_DELEGATE \
 TENTACLE_API void FTclKickEnrollInAdsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickEnrollInAdsSucceeded, FTclKickApiEnrollInAdsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickEnrollInAdsSucceeded ********************************************
 
 // ********** Begin Delegate FTclKickGetCategoriesSucceeded ****************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_24_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_24_DELEGATE \
 TENTACLE_API void FTclKickGetCategoriesSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetCategoriesSucceeded, FTclKickApiGetCategoriesOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetCategoriesSucceeded ******************************************
 
 // ********** Begin Delegate FTclKickGetChannelRewardsSucceeded ************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_27_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_27_DELEGATE \
 TENTACLE_API void FTclKickGetChannelRewardsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetChannelRewardsSucceeded, FTclKickApiGetChannelRewardsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetChannelRewardsSucceeded **************************************
 
 // ********** Begin Delegate FTclKickCreateChannelRewardSucceeded **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_30_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_30_DELEGATE \
 TENTACLE_API void FTclKickCreateChannelRewardSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickCreateChannelRewardSucceeded, FTclKickApiCreateChannelRewardOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickCreateChannelRewardSucceeded ************************************
 
 // ********** Begin Delegate FTclKickUpdateChannelRewardSucceeded **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_33_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_33_DELEGATE \
 TENTACLE_API void FTclKickUpdateChannelRewardSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickUpdateChannelRewardSucceeded, FTclKickApiUpdateChannelRewardOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickUpdateChannelRewardSucceeded ************************************
 
 // ********** Begin Delegate FTclKickGetChannelRewardRedemptionsSucceeded **************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_36_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_36_DELEGATE \
 TENTACLE_API void FTclKickGetChannelRewardRedemptionsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetChannelRewardRedemptionsSucceeded, FTclKickApiGetChannelRewardRedemptionsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetChannelRewardRedemptionsSucceeded ****************************
 
 // ********** Begin Delegate FTclKickAcceptChannelRewardRedemptionsSucceeded ***********************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_39_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_39_DELEGATE \
 TENTACLE_API void FTclKickAcceptChannelRewardRedemptionsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickAcceptChannelRewardRedemptionsSucceeded, FTclKickApiAcceptChannelRewardRedemptionsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickAcceptChannelRewardRedemptionsSucceeded *************************
 
 // ********** Begin Delegate FTclKickRejectChannelRewardRedemptionsSucceeded ***********************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_42_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_42_DELEGATE \
 TENTACLE_API void FTclKickRejectChannelRewardRedemptionsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickRejectChannelRewardRedemptionsSucceeded, FTclKickApiRejectChannelRewardRedemptionsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickRejectChannelRewardRedemptionsSucceeded *************************
 
 // ********** Begin Delegate FTclKickGetChannelsSucceeded ******************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_45_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_45_DELEGATE \
 TENTACLE_API void FTclKickGetChannelsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetChannelsSucceeded, FTclKickApiGetChannelsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetChannelsSucceeded ********************************************
 
 // ********** Begin Delegate FTclKickGetKicksLeaderboardSucceeded **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_48_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_48_DELEGATE \
 TENTACLE_API void FTclKickGetKicksLeaderboardSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetKicksLeaderboardSucceeded, FTclKickApiGetKicksLeaderboardOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetKicksLeaderboardSucceeded ************************************
 
 // ********** Begin Delegate FTclKickGetLivestreamsSucceeded ***************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_51_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_51_DELEGATE \
 TENTACLE_API void FTclKickGetLivestreamsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetLivestreamsSucceeded, FTclKickApiGetLivestreamsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetLivestreamsSucceeded *****************************************
 
 // ********** Begin Delegate FTclKickGetLivestreamsForUsersSucceeded *******************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_54_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_54_DELEGATE \
 TENTACLE_API void FTclKickGetLivestreamsForUsersSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetLivestreamsForUsersSucceeded, FTclKickApiGetLivestreamsForUsersOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetLivestreamsForUsersSucceeded *********************************
 
 // ********** Begin Delegate FTclKickGetLivestreamsStatsSucceeded **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_57_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_57_DELEGATE \
 TENTACLE_API void FTclKickGetLivestreamsStatsSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetLivestreamsStatsSucceeded, FTclKickApiGetLivestreamsStatsOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetLivestreamsStatsSucceeded ************************************
 
 // ********** Begin Delegate FTclKickPostModerationBansSucceeded ***********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_60_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_60_DELEGATE \
 TENTACLE_API void FTclKickPostModerationBansSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickPostModerationBansSucceeded, FTclKickApiPostModerationBansOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickPostModerationBansSucceeded *************************************
 
 // ********** Begin Delegate FTclKickDeleteModerationBansSucceeded *********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_63_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_63_DELEGATE \
 TENTACLE_API void FTclKickDeleteModerationBansSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickDeleteModerationBansSucceeded, FTclKickApiDeleteModerationBansOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickDeleteModerationBansSucceeded ***********************************
 
 // ********** Begin Delegate FTclKickGetUsersSucceeded *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_66_DELEGATE \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_66_DELEGATE \
 TENTACLE_API void FTclKickGetUsersSucceeded_DelegateWrapper(const FMulticastScriptDelegate& TclKickGetUsersSucceeded, FTclKickApiGetUsersOutput const& Response, int32 StatusCode, const FString& ErrorMessage);
 
 
 // ********** End Delegate FTclKickGetUsersSucceeded ***********************************************
 
 // ********** Begin Class UTclKick_CreateAdBreak ***************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execCreateAdBreak);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_CreateAdBreak_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_CreateAdBreak(); \
 	friend struct Z_Construct_UClass_UTclKick_CreateAdBreak_Statics; \
@@ -218,7 +218,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_CreateAdBreak)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_CreateAdBreak(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -230,13 +230,13 @@ public: \
 	NO_API virtual ~UTclKick_CreateAdBreak();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_69_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_69_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_72_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -246,13 +246,13 @@ class UTclKick_CreateAdBreak;
 // ********** End Class UTclKick_CreateAdBreak *****************************************************
 
 // ********** Begin Class UTclKick_GetAdBreakStatus ************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetAdBreakStatus);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetAdBreakStatus_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetAdBreakStatus(); \
 	friend struct Z_Construct_UClass_UTclKick_GetAdBreakStatus_Statics; \
@@ -263,7 +263,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetAdBreakStatus)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetAdBreakStatus(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -275,13 +275,13 @@ public: \
 	NO_API virtual ~UTclKick_GetAdBreakStatus();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_97_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_97_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_100_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -291,13 +291,13 @@ class UTclKick_GetAdBreakStatus;
 // ********** End Class UTclKick_GetAdBreakStatus **************************************************
 
 // ********** Begin Class UTclKick_EnrollInAds *****************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execEnrollInAds);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_EnrollInAds_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_EnrollInAds(); \
 	friend struct Z_Construct_UClass_UTclKick_EnrollInAds_Statics; \
@@ -308,7 +308,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_EnrollInAds)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_EnrollInAds(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -320,13 +320,13 @@ public: \
 	NO_API virtual ~UTclKick_EnrollInAds();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_124_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_124_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_127_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -336,13 +336,13 @@ class UTclKick_EnrollInAds;
 // ********** End Class UTclKick_EnrollInAds *******************************************************
 
 // ********** Begin Class UTclKick_GetCategories ***************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetCategories);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetCategories_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetCategories(); \
 	friend struct Z_Construct_UClass_UTclKick_GetCategories_Statics; \
@@ -353,7 +353,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetCategories)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetCategories(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -365,13 +365,13 @@ public: \
 	NO_API virtual ~UTclKick_GetCategories();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_151_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_151_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_154_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -381,13 +381,13 @@ class UTclKick_GetCategories;
 // ********** End Class UTclKick_GetCategories *****************************************************
 
 // ********** Begin Class UTclKick_GetChannelRewards ***********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetChannelRewards);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetChannelRewards_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetChannelRewards(); \
 	friend struct Z_Construct_UClass_UTclKick_GetChannelRewards_Statics; \
@@ -398,7 +398,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetChannelRewards)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetChannelRewards(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -410,13 +410,13 @@ public: \
 	NO_API virtual ~UTclKick_GetChannelRewards();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_177_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_177_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_180_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -426,13 +426,13 @@ class UTclKick_GetChannelRewards;
 // ********** End Class UTclKick_GetChannelRewards *************************************************
 
 // ********** Begin Class UTclKick_CreateChannelReward *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execCreateChannelReward);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_CreateChannelReward_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_CreateChannelReward(); \
 	friend struct Z_Construct_UClass_UTclKick_CreateChannelReward_Statics; \
@@ -443,7 +443,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_CreateChannelReward)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_CreateChannelReward(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -455,13 +455,13 @@ public: \
 	NO_API virtual ~UTclKick_CreateChannelReward();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_204_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_204_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_207_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -471,13 +471,13 @@ class UTclKick_CreateChannelReward;
 // ********** End Class UTclKick_CreateChannelReward ***********************************************
 
 // ********** Begin Class UTclKick_UpdateChannelReward *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execUpdateChannelReward);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_UpdateChannelReward_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_UpdateChannelReward(); \
 	friend struct Z_Construct_UClass_UTclKick_UpdateChannelReward_Statics; \
@@ -488,7 +488,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_UpdateChannelReward)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_UpdateChannelReward(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -500,13 +500,13 @@ public: \
 	NO_API virtual ~UTclKick_UpdateChannelReward();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_232_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_232_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_235_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -516,13 +516,13 @@ class UTclKick_UpdateChannelReward;
 // ********** End Class UTclKick_UpdateChannelReward ***********************************************
 
 // ********** Begin Class UTclKick_DeleteChannelReward *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execDeleteChannelReward);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_DeleteChannelReward_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_DeleteChannelReward(); \
 	friend struct Z_Construct_UClass_UTclKick_DeleteChannelReward_Statics; \
@@ -533,7 +533,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_DeleteChannelReward)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_DeleteChannelReward(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -545,13 +545,13 @@ public: \
 	NO_API virtual ~UTclKick_DeleteChannelReward();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_260_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_260_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_263_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -561,13 +561,13 @@ class UTclKick_DeleteChannelReward;
 // ********** End Class UTclKick_DeleteChannelReward ***********************************************
 
 // ********** Begin Class UTclKick_GetChannelRewardRedemptions *************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetChannelRewardRedemptions);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetChannelRewardRedemptions_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetChannelRewardRedemptions(); \
 	friend struct Z_Construct_UClass_UTclKick_GetChannelRewardRedemptions_Statics; \
@@ -578,7 +578,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetChannelRewardRedemptions)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetChannelRewardRedemptions(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -590,13 +590,13 @@ public: \
 	NO_API virtual ~UTclKick_GetChannelRewardRedemptions();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_288_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_288_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_291_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -606,13 +606,13 @@ class UTclKick_GetChannelRewardRedemptions;
 // ********** End Class UTclKick_GetChannelRewardRedemptions ***************************************
 
 // ********** Begin Class UTclKick_AcceptChannelRewardRedemptions **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execAcceptChannelRewardRedemptions);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_AcceptChannelRewardRedemptions_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_AcceptChannelRewardRedemptions(); \
 	friend struct Z_Construct_UClass_UTclKick_AcceptChannelRewardRedemptions_Statics; \
@@ -623,7 +623,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_AcceptChannelRewardRedemptions)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_AcceptChannelRewardRedemptions(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -635,13 +635,13 @@ public: \
 	NO_API virtual ~UTclKick_AcceptChannelRewardRedemptions();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_316_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_316_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_319_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -651,13 +651,13 @@ class UTclKick_AcceptChannelRewardRedemptions;
 // ********** End Class UTclKick_AcceptChannelRewardRedemptions ************************************
 
 // ********** Begin Class UTclKick_RejectChannelRewardRedemptions **********************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execRejectChannelRewardRedemptions);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_RejectChannelRewardRedemptions_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_RejectChannelRewardRedemptions(); \
 	friend struct Z_Construct_UClass_UTclKick_RejectChannelRewardRedemptions_Statics; \
@@ -668,7 +668,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_RejectChannelRewardRedemptions)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_RejectChannelRewardRedemptions(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -680,13 +680,13 @@ public: \
 	NO_API virtual ~UTclKick_RejectChannelRewardRedemptions();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_344_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_344_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_347_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -696,13 +696,13 @@ class UTclKick_RejectChannelRewardRedemptions;
 // ********** End Class UTclKick_RejectChannelRewardRedemptions ************************************
 
 // ********** Begin Class UTclKick_GetChannels *****************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetChannels);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetChannels_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetChannels(); \
 	friend struct Z_Construct_UClass_UTclKick_GetChannels_Statics; \
@@ -713,7 +713,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetChannels)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetChannels(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -725,13 +725,13 @@ public: \
 	NO_API virtual ~UTclKick_GetChannels();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_372_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_372_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_375_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -741,13 +741,13 @@ class UTclKick_GetChannels;
 // ********** End Class UTclKick_GetChannels *******************************************************
 
 // ********** Begin Class UTclKick_PatchChannels ***************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execPatchChannels);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_PatchChannels_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_PatchChannels(); \
 	friend struct Z_Construct_UClass_UTclKick_PatchChannels_Statics; \
@@ -758,7 +758,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_PatchChannels)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_PatchChannels(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -770,13 +770,13 @@ public: \
 	NO_API virtual ~UTclKick_PatchChannels();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_398_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_398_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_401_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -786,13 +786,13 @@ class UTclKick_PatchChannels;
 // ********** End Class UTclKick_PatchChannels *****************************************************
 
 // ********** Begin Class UTclKick_DeleteChatMessage ***********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execDeleteChatMessage);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_DeleteChatMessage_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_DeleteChatMessage(); \
 	friend struct Z_Construct_UClass_UTclKick_DeleteChatMessage_Statics; \
@@ -803,7 +803,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_DeleteChatMessage)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_DeleteChatMessage(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -815,13 +815,13 @@ public: \
 	NO_API virtual ~UTclKick_DeleteChatMessage();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_426_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_426_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_429_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -831,13 +831,13 @@ class UTclKick_DeleteChatMessage;
 // ********** End Class UTclKick_DeleteChatMessage *************************************************
 
 // ********** Begin Class UTclKick_GetKicksLeaderboard *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetKicksLeaderboard);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetKicksLeaderboard_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetKicksLeaderboard(); \
 	friend struct Z_Construct_UClass_UTclKick_GetKicksLeaderboard_Statics; \
@@ -848,7 +848,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetKicksLeaderboard)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetKicksLeaderboard(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -860,13 +860,13 @@ public: \
 	NO_API virtual ~UTclKick_GetKicksLeaderboard();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_454_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_454_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_457_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -876,13 +876,13 @@ class UTclKick_GetKicksLeaderboard;
 // ********** End Class UTclKick_GetKicksLeaderboard ***********************************************
 
 // ********** Begin Class UTclKick_GetLivestreams **************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetLivestreams);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetLivestreams_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetLivestreams(); \
 	friend struct Z_Construct_UClass_UTclKick_GetLivestreams_Statics; \
@@ -893,7 +893,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetLivestreams)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetLivestreams(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -905,13 +905,13 @@ public: \
 	NO_API virtual ~UTclKick_GetLivestreams();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_482_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_482_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_485_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -921,13 +921,13 @@ class UTclKick_GetLivestreams;
 // ********** End Class UTclKick_GetLivestreams ****************************************************
 
 // ********** Begin Class UTclKick_GetLivestreamsForUsers ******************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetLivestreamsForUsers);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetLivestreamsForUsers_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetLivestreamsForUsers(); \
 	friend struct Z_Construct_UClass_UTclKick_GetLivestreamsForUsers_Statics; \
@@ -938,7 +938,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetLivestreamsForUsers)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetLivestreamsForUsers(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -950,13 +950,13 @@ public: \
 	NO_API virtual ~UTclKick_GetLivestreamsForUsers();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_508_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_508_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_511_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -966,13 +966,13 @@ class UTclKick_GetLivestreamsForUsers;
 // ********** End Class UTclKick_GetLivestreamsForUsers ********************************************
 
 // ********** Begin Class UTclKick_GetLivestreamsStats *********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetLivestreamsStats);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetLivestreamsStats_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetLivestreamsStats(); \
 	friend struct Z_Construct_UClass_UTclKick_GetLivestreamsStats_Statics; \
@@ -983,7 +983,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetLivestreamsStats)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetLivestreamsStats(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -995,13 +995,13 @@ public: \
 	NO_API virtual ~UTclKick_GetLivestreamsStats();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_534_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_534_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_537_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -1011,13 +1011,13 @@ class UTclKick_GetLivestreamsStats;
 // ********** End Class UTclKick_GetLivestreamsStats ***********************************************
 
 // ********** Begin Class UTclKick_PostModerationBans **********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execPostModerationBans);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_PostModerationBans_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_PostModerationBans(); \
 	friend struct Z_Construct_UClass_UTclKick_PostModerationBans_Statics; \
@@ -1028,7 +1028,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_PostModerationBans)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_PostModerationBans(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -1040,13 +1040,13 @@ public: \
 	NO_API virtual ~UTclKick_PostModerationBans();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_559_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_559_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_562_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -1056,13 +1056,13 @@ class UTclKick_PostModerationBans;
 // ********** End Class UTclKick_PostModerationBans ************************************************
 
 // ********** Begin Class UTclKick_DeleteModerationBans ********************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execDeleteModerationBans);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_DeleteModerationBans_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_DeleteModerationBans(); \
 	friend struct Z_Construct_UClass_UTclKick_DeleteModerationBans_Statics; \
@@ -1073,7 +1073,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_DeleteModerationBans)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_DeleteModerationBans(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -1085,13 +1085,13 @@ public: \
 	NO_API virtual ~UTclKick_DeleteModerationBans();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_587_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_587_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_590_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -1101,13 +1101,13 @@ class UTclKick_DeleteModerationBans;
 // ********** End Class UTclKick_DeleteModerationBans **********************************************
 
 // ********** Begin Class UTclKick_GetUsers ********************************************************
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execGetUsers);
 
 
 TENTACLE_API UClass* Z_Construct_UClass_UTclKick_GetUsers_NoRegister();
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_INCLASS_NO_PURE_DECLS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTclKick_GetUsers(); \
 	friend struct Z_Construct_UClass_UTclKick_GetUsers_Statics; \
@@ -1118,7 +1118,7 @@ public: \
 	DECLARE_SERIALIZER(UTclKick_GetUsers)
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_ENHANCED_CONSTRUCTORS \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTclKick_GetUsers(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -1130,13 +1130,13 @@ public: \
 	NO_API virtual ~UTclKick_GetUsers();
 
 
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_615_PROLOG
-#define FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_GENERATED_BODY \
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_615_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_INCLASS_NO_PURE_DECLS \
-	FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_ENHANCED_CONSTRUCTORS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h_618_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -1146,6 +1146,6 @@ class UTclKick_GetUsers;
 // ********** End Class UTclKick_GetUsers **********************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_c8dud0qh_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclKickApiActions_h
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
