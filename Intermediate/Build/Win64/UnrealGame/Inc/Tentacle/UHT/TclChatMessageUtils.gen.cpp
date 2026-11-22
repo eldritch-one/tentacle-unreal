@@ -1131,10 +1131,10 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Comment", "/**\n * Utility functions for querying emoji/emote counts on the cross-platform\n * \"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\n * which carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.\n * Also reads the roles a Twitch chat message's own badges stand for, as a\n * viewer's Is Moderator (Twitch) and its siblings read the badges they last wore.\n */" },
+		{ "Comment", "/**\n * Utility functions for querying emoji/emote counts on the cross-platform\n * \"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\n * which carries the SDK-normalized $-prefixed fields shared between Twitch, Kick, and YouTube.\n * Also reads the roles a Twitch chat message's own badges stand for, as a\n * viewer's Is Moderator (Twitch) and its siblings read the badges they last wore.\n */" },
 		{ "IncludePath", "Utilities/TclChatMessageUtils.h" },
 		{ "ModuleRelativePath", "Public/Utilities/TclChatMessageUtils.h" },
-		{ "ToolTip", "Utility functions for querying emoji/emote counts on the cross-platform\n\"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\nwhich carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.\nAlso reads the roles a Twitch chat message's own badges stand for, as a\nviewer's Is Moderator (Twitch) and its siblings read the badges they last wore." },
+		{ "ToolTip", "Utility functions for querying emoji/emote counts on the cross-platform\n\"Anywhere\" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,\nwhich carries the SDK-normalized $-prefixed fields shared between Twitch, Kick, and YouTube.\nAlso reads the roles a Twitch chat message's own badges stand for, as a\nviewer's Is Moderator (Twitch) and its siblings read the badges they last wore." },
 	};
 #endif // WITH_METADATA
 
@@ -1249,14 +1249,14 @@ UTclChatMessageUtils::~UTclChatMessageUtils() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclChatMessageUtils, TEXT("UTclChatMessageUtils"), &Z_Registration_Info_UClass_UTclChatMessageUtils, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageUtils), 601891089U) },
+		{ Z_Construct_UClass_UTclChatMessageUtils, TEXT("UTclChatMessageUtils"), &Z_Registration_Info_UClass_UTclChatMessageUtils, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclChatMessageUtils), 1210169697U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h__Script_Tentacle_75698c7c2a6b6d53abbaf6bd93dfc534d2c00ad8{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclChatMessageUtils_h__Script_Tentacle_3edf50f36315ff435b6c6e854a71311cbbcac715{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

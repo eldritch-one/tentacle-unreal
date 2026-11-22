@@ -63,9 +63,9 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "Category", "Tentacle|Twitch|Extras" },
-		{ "Comment", "/**\n\x09 * Close the incoming raid window: Is Incoming Raid Ongoing goes false and On\n\x09 * Incoming Raid Ended fires. Twitch sends no event when a raid is over, so the\n\x09 * game decides when it is.\n\x09 */" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_TwitchExtras.h" },
-		{ "ToolTip", "Close the incoming raid window: Is Incoming Raid Ongoing goes false and On\nIncoming Raid Ended fires. Twitch sends no event when a raid is over, so the\ngame decides when it is." },
 	};
 #endif // WITH_METADATA
 
@@ -103,22 +103,22 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/**\n * What Tentacle adds to Twitch: things Twitch itself does not have, kept apart\n * so that everything directly on the Twitch component is a Twitch event or call\n * you can look up in Twitch's own documentation. Reached as the Twitch\n * component's Extras.\n *\n * Today that is the incoming raid window. Twitch reports a raid on this channel\n * (On Channel Raid) but never reports it over, so Tentacle keeps a window open\n * from the raid until the game closes it.\n */" },
+		{ "Comment", "/**\n * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\n * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it\n * when your raid sequence ends.\n *\n * What Tentacle adds to Twitch: things Twitch itself does not have, kept apart\n * so that everything directly on the Twitch component is a Twitch event or call\n * you can look up in Twitch's own documentation. Reached as the Twitch\n * component's Extras.\n *\n * Today that is the incoming raid window. Twitch reports a raid on this channel\n * (On Channel Raid) but never reports it over, so Tentacle keeps a window open\n * from the raid until the game closes it.\n */" },
 		{ "IncludePath", "Base/Tentacle_TwitchExtras.h" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_TwitchExtras.h" },
-		{ "ToolTip", "What Tentacle adds to Twitch: things Twitch itself does not have, kept apart\nso that everything directly on the Twitch component is a Twitch event or call\nyou can look up in Twitch's own documentation. Reached as the Twitch\ncomponent's Extras.\n\nToday that is the incoming raid window. Twitch reports a raid on this channel\n(On Channel Raid) but never reports it over, so Tentacle keeps a window open\nfrom the raid until the game closes it." },
+		{ "ToolTip", "Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\nflag, set it in On Channel Raid on Tentacle's Twitch component and clear it\nwhen your raid sequence ends.\n\nWhat Tentacle adds to Twitch: things Twitch itself does not have, kept apart\nso that everything directly on the Twitch component is a Twitch event or call\nyou can look up in Twitch's own documentation. Reached as the Twitch\ncomponent's Extras.\n\nToday that is the incoming raid window. Twitch reports a raid on this channel\n(On Channel Raid) but never reports it over, so Tentacle keeps a window open\nfrom the raid until the game closes it." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnIncomingRaidEnded_MetaData[] = {
 		{ "Category", "Tentacle|Twitch|Extras" },
-		{ "Comment", "/**\n\x09 * Fires when End Incoming Raid closes the incoming raid window. Twitch sends no\n\x09 * event when a raid is over, so the game decides when it is.\n\x09 */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_TwitchExtras.h" },
-		{ "ToolTip", "Fires when End Incoming Raid closes the incoming raid window. Twitch sends no\nevent when a raid is over, so the game decides when it is." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bIsIncomingRaidOngoing_MetaData[] = {
 		{ "Category", "Tentacle|Twitch|Extras" },
-		{ "Comment", "/** True from a raid on this channel (the Twitch component's On Channel Raid) until End Incoming Raid. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_TwitchExtras.h" },
-		{ "ToolTip", "True from a raid on this channel (the Twitch component's On Channel Raid) until End Incoming Raid." },
 	};
 #endif // WITH_METADATA
 
@@ -136,7 +136,7 @@ struct UHT_STATICS
 	};
 	static FTypeConstructFunc* DependentSingletons[];
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_TwitchExtras_EndIncomingRaid, "EndIncomingRaid" }, // 1e212711974315f63441daf6e04f49ad88ae6d1f
+		{ &Z_Construct_UFunction_UTentacle_TwitchExtras_EndIncomingRaid, "EndIncomingRaid" }, // 1b6a4458ef296b044b3337690ca80f6da42f08fe
 		{ &Z_Construct_UDelegateFunction_UTentacle_TwitchExtras_OnIncomingRaidEnded__DelegateSignature, "OnIncomingRaidEnded__DelegateSignature" }, // c461080b1c03873984f020904d21137274d0d12f
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
@@ -223,14 +223,14 @@ UTentacle_TwitchExtras::~UTentacle_TwitchExtras() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_TwitchExtras_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_TwitchExtras_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_TwitchExtras, TEXT("UTentacle_TwitchExtras"), &Z_Registration_Info_UClass_UTentacle_TwitchExtras, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_TwitchExtras), 4212543465U) },
+		{ Z_Construct_UClass_UTentacle_TwitchExtras, TEXT("UTentacle_TwitchExtras"), &Z_Registration_Info_UClass_UTentacle_TwitchExtras, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_TwitchExtras), 2686774203U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_TwitchExtras_h__Script_Tentacle_ec0f59ff4805ef9a733fe160ba6a90a6fd08ece9{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_TwitchExtras_h__Script_Tentacle_7bdbc6e6d55bc64a39042b068f3c057b47929518{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

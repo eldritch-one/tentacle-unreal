@@ -162,11 +162,11 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_Redemption" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_Redemption.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_Redemption.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_RedeemerUserId_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -297,14 +297,14 @@ UTclStreamEvent_Anywhere_Redemption::~UTclStreamEvent_Anywhere_Redemption() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Redemption, TEXT("UTclStreamEvent_Anywhere_Redemption"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Redemption, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Redemption), 3282571283U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Redemption, TEXT("UTclStreamEvent_Anywhere_Redemption"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Redemption, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Redemption), 1429036677U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h__Script_Tentacle_af6ed0e1cc81c8688353983062af5592ab086d5e{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h__Script_Tentacle_d4def8293a8eb04a0ea25b4b48ce9d2b182ffd80{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

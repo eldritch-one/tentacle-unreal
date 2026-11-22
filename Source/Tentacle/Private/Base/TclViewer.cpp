@@ -8,6 +8,7 @@
 #include "Sdk/TclViewerPropertyValue.h"
 #include "Sdk/TclViewerTwitch.h"
 #include "Sdk/TclViewerKick.h"
+#include "Sdk/TclViewerYouTube.h"
 #include "Sdk/TclTwitchViewerBan.h"
 #include "Utilities/TclBadges.h"
 #include "Utilities/TclCommon.h"
@@ -47,6 +48,10 @@ FString UTclViewer::GetUserName() const
 		if (Data->Kick)
 		{
 			return Data->Kick->Username;
+		}
+		if (Data->YouTube)
+		{
+			return Data->YouTube->DisplayName;
 		}
 		return FString::Printf(TEXT("Viewer %s"), *Data->Id);
 	}
@@ -96,7 +101,7 @@ bool UTclViewer::IsBroadcaster() const
 
 bool UTclViewer::IsModerator() const
 {
-	return IsModerator_Twitch() || IsModerator_Kick();
+	return IsModerator_Twitch() || IsModerator_Kick() || IsModerator_YouTube();
 }
 
 bool UTclViewer::IsVip() const
@@ -106,7 +111,7 @@ bool UTclViewer::IsVip() const
 
 bool UTclViewer::IsSubscriber() const
 {
-	return IsSubscriber_Twitch() || IsSubscriber_Kick();
+	return IsSubscriber_Twitch() || IsSubscriber_Kick() || IsSubscriber_YouTube();
 }
 
 // --- Twitch ---
@@ -296,6 +301,48 @@ bool UTclViewer::IsVip_Kick() const
 bool UTclViewer::IsSubscriber_Kick() const
 {
 	return TclBadges::AnyKick(GetBadges_Kick(), TclBadges::KickSubscriber());
+}
+
+// --- YouTube ---
+
+bool UTclViewer::HasYouTubeData() const
+{
+	return Data && Data->YouTube != nullptr;
+}
+
+FString UTclViewer::GetId_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->Id : FString();
+}
+
+FString UTclViewer::GetChannelUrl_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->ChannelUrl : FString();
+}
+
+FString UTclViewer::GetDisplayName_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->DisplayName : FString();
+}
+
+FString UTclViewer::GetProfileImageUrl_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->ProfileImageUrl : FString();
+}
+
+bool UTclViewer::IsVerified_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->bIsVerified : false;
+}
+
+bool UTclViewer::IsModerator_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->bIsChatModerator : false;
+}
+
+bool UTclViewer::IsSubscriber_YouTube() const
+{
+	return (Data && Data->YouTube) ? Data->YouTube->bIsChatSponsor : false;
 }
 
 // --- Mutators ---

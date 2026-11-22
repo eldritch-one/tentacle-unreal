@@ -161,8 +161,8 @@ const UECodeGen_Private::FArrayPropertyParams UHT_STATICS::NewProp_Actions = { "
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_Permission_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_Permission = { "Permission", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Permission), Z_Construct_UEnum_Tentacle_ETclBotCommandPermission, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Permission_MetaData), NewProp_Permission_MetaData) }; // 021df9c38f12e8f775ba45d64f553fa6300582ca
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_Platforms_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(0, nullptr) }; // 7620746a10e1d6e50d51ce865674e802821eafb7
-const UECodeGen_Private::FArrayPropertyParams UHT_STATICS::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platforms_MetaData), NewProp_Platforms_MetaData) }; // 7620746a10e1d6e50d51ce865674e802821eafb7
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(0, nullptr) }; // 5a38ea08a6ec159a3692361721fb23119659d1f4
+const UECodeGen_Private::FArrayPropertyParams UHT_STATICS::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platforms_MetaData), NewProp_Platforms_MetaData) }; // 5a38ea08a6ec159a3692361721fb23119659d1f4
 const UECodeGen_Private::FIntPropertyParams UHT_STATICS::NewProp_UserCooldownSeconds = { "UserCooldownSeconds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, UserCooldownSeconds), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UserCooldownSeconds_MetaData), NewProp_UserCooldownSeconds_MetaData) };
 const UECodeGen_Private::FIntPropertyParams UHT_STATICS::NewProp_GlobalCooldownSeconds = { "GlobalCooldownSeconds", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Int, nullptr, nullptr, 1, STRUCT_OFFSET(UTclBotCommand, GlobalCooldownSeconds), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_GlobalCooldownSeconds_MetaData), NewProp_GlobalCooldownSeconds_MetaData) };
 const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_bIgnoreFirstTimeChatters = { "bIgnoreFirstTimeChatters", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(UTclBotCommand), &UHT_STATICS::NewProp_bIgnoreFirstTimeChatters_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bIgnoreFirstTimeChatters_MetaData), NewProp_bIgnoreFirstTimeChatters_MetaData) };
@@ -252,14 +252,14 @@ UTclBotCommand::~UTclBotCommand() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommand, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 311998225U) },
+		{ Z_Construct_UClass_UTclBotCommand, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 1600601388U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_2f2373c5c0aded4f065c9090eb27cef3b5c78978{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h__Script_Tentacle_d3b719d19e5bdfb1ba9a893e196d43ec26d0cbba{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

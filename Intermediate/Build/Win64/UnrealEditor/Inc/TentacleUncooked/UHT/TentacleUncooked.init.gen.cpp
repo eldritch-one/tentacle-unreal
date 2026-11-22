@@ -18,7 +18,7 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 			nullptr,
 			0,
 			PKG_CompiledIn | 0x00000100,
-			0x0C3C98F6,
+			0xE88927A0,
 			0x5392CA8D,
 			METADATA_PARAMS(0, nullptr)
 		};
@@ -26,5 +26,5 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 	}
 	return Z_Registration_Info_UPackage__Script_TentacleUncooked.OuterSingleton;
 }
-static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_TentacleUncooked(Z_Construct_UPackage__Script_TentacleUncooked, TEXT("/Script/TentacleUncooked"), Z_Registration_Info_UPackage__Script_TentacleUncooked, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x0C3C98F6, 0x5392CA8D));
+static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_TentacleUncooked(Z_Construct_UPackage__Script_TentacleUncooked, TEXT("/Script/TentacleUncooked"), Z_Registration_Info_UPackage__Script_TentacleUncooked, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xE88927A0, 0x5392CA8D));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

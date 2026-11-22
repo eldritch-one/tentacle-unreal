@@ -632,6 +632,60 @@ DEFINE_FUNCTION(UTclViewer::execGetChannelSlug_Kick)
 }
 // ********** End Class UTclViewer Function GetChannelSlug_Kick ************************************
 
+// ********** Begin Class UTclViewer Function GetChannelUrl_YouTube ********************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_GetChannelUrl_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventGetChannelUrl_YouTube_Parms
+	{
+		FString ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "DisplayName", "Get Channel Url (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetChannelUrl_YouTube constinit property declarations *****************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetChannelUrl_YouTube constinit property declarations *******************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetChannelUrl_YouTube Property Definitions ****************************
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetChannelUrl_YouTube_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function GetChannelUrl_YouTube Property Definitions ******************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "GetChannelUrl_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventGetChannelUrl_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventGetChannelUrl_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetChannelUrl_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execGetChannelUrl_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FString*)Z_Param__Result=P_THIS->GetChannelUrl_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function GetChannelUrl_YouTube **********************************
+
 // ********** Begin Class UTclViewer Function GetColor *********************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -916,9 +970,9 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "Category", "Tentacle|Viewer" },
-		{ "Comment", "/**\n\x09 * The viewer's display name, resolved across platforms.\n\x09 * Precedence: Twitch display name first (when set); otherwise falls back to\n\x09 * GetUserName() \xe2\x80\x94 i.e. Twitch name, then Kick username, then \"Viewer <id>\".\n\x09 */" },
+		{ "Comment", "/**\n\x09 * The viewer's display name, resolved across platforms.\n\x09 * Precedence: Twitch display name first (when set); otherwise falls back to\n\x09 * GetUserName() \xe2\x80\x94 i.e. Twitch name, then Kick username, then YouTube display\n\x09 * name, then \"Viewer <id>\".\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
-		{ "ToolTip", "The viewer's display name, resolved across platforms.\nPrecedence: Twitch display name first (when set); otherwise falls back to\nGetUserName() \xe2\x80\x94 i.e. Twitch name, then Kick username, then \"Viewer <id>\"." },
+		{ "ToolTip", "The viewer's display name, resolved across platforms.\nPrecedence: Twitch display name first (when set); otherwise falls back to\nGetUserName() \xe2\x80\x94 i.e. Twitch name, then Kick username, then YouTube display\nname, then \"Viewer <id>\"." },
 	};
 #endif // WITH_METADATA
 
@@ -1010,6 +1064,60 @@ DEFINE_FUNCTION(UTclViewer::execGetDisplayName_Twitch)
 	P_NATIVE_END;
 }
 // ********** End Class UTclViewer Function GetDisplayName_Twitch **********************************
+
+// ********** Begin Class UTclViewer Function GetDisplayName_YouTube *******************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_GetDisplayName_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventGetDisplayName_YouTube_Parms
+	{
+		FString ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "DisplayName", "Get Display Name (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetDisplayName_YouTube constinit property declarations ****************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetDisplayName_YouTube constinit property declarations ******************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetDisplayName_YouTube Property Definitions ***************************
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetDisplayName_YouTube_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function GetDisplayName_YouTube Property Definitions *****************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "GetDisplayName_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventGetDisplayName_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventGetDisplayName_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetDisplayName_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execGetDisplayName_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FString*)Z_Param__Result=P_THIS->GetDisplayName_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function GetDisplayName_YouTube *********************************
 
 // ********** Begin Class UTclViewer Function GetId_Kick *******************************************
 #ifdef UHT_STATICS
@@ -1119,6 +1227,62 @@ DEFINE_FUNCTION(UTclViewer::execGetId_Twitch)
 }
 // ********** End Class UTclViewer Function GetId_Twitch *******************************************
 
+// ********** Begin Class UTclViewer Function GetId_YouTube ****************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_GetId_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventGetId_YouTube_Parms
+	{
+		FString ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** The viewer's YouTube channel id: YouTube names every user by their channel. */" },
+		{ "DisplayName", "Get Id (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "The viewer's YouTube channel id: YouTube names every user by their channel." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetId_YouTube constinit property declarations *************************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetId_YouTube constinit property declarations ***************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetId_YouTube Property Definitions ************************************
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetId_YouTube_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function GetId_YouTube Property Definitions **************************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "GetId_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventGetId_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventGetId_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetId_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execGetId_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FString*)Z_Param__Result=P_THIS->GetId_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function GetId_YouTube ******************************************
+
 // ********** Begin Class UTclViewer Function GetOfflineImageUrl_Twitch ****************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -1226,6 +1390,60 @@ DEFINE_FUNCTION(UTclViewer::execGetProfileImageUrl_Twitch)
 	P_NATIVE_END;
 }
 // ********** End Class UTclViewer Function GetProfileImageUrl_Twitch ******************************
+
+// ********** Begin Class UTclViewer Function GetProfileImageUrl_YouTube ***************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_GetProfileImageUrl_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventGetProfileImageUrl_YouTube_Parms
+	{
+		FString ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "DisplayName", "Get Profile Image Url (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetProfileImageUrl_YouTube constinit property declarations ************
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetProfileImageUrl_YouTube constinit property declarations **************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetProfileImageUrl_YouTube Property Definitions ***********************
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(TclViewer_eventGetProfileImageUrl_YouTube_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function GetProfileImageUrl_YouTube Property Definitions *************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "GetProfileImageUrl_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventGetProfileImageUrl_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventGetProfileImageUrl_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_GetProfileImageUrl_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execGetProfileImageUrl_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FString*)Z_Param__Result=P_THIS->GetProfileImageUrl_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function GetProfileImageUrl_YouTube *****************************
 
 // ********** Begin Class UTclViewer Function GetProfilePicture_Kick *******************************
 #ifdef UHT_STATICS
@@ -1912,9 +2130,9 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "Category", "Tentacle|Viewer" },
-		{ "Comment", "/**\n\x09 * The viewer's account/login name, resolved across platforms.\n\x09 * Precedence: Twitch name first, then Kick username. Falls back to\n\x09 * \"Viewer <id>\" when the viewer has data for neither platform.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * The viewer's account/login name, resolved across platforms.\n\x09 * Precedence: Twitch name first, then Kick username, then YouTube display\n\x09 * name, since YouTube has no login name. Falls back to \"Viewer <id>\" when\n\x09 * the viewer has data for none of them.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
-		{ "ToolTip", "The viewer's account/login name, resolved across platforms.\nPrecedence: Twitch name first, then Kick username. Falls back to\n\"Viewer <id>\" when the viewer has data for neither platform." },
+		{ "ToolTip", "The viewer's account/login name, resolved across platforms.\nPrecedence: Twitch name first, then Kick username, then YouTube display\nname, since YouTube has no login name. Falls back to \"Viewer <id>\" when\nthe viewer has data for none of them." },
 	};
 #endif // WITH_METADATA
 
@@ -2390,6 +2608,65 @@ DEFINE_FUNCTION(UTclViewer::execHasTwitchData)
 }
 // ********** End Class UTclViewer Function HasTwitchData ******************************************
 
+// ********** Begin Class UTclViewer Function HasYouTubeData ***************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_HasYouTubeData_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventHasYouTubeData_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "// --- YouTube ---\n" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "--- YouTube ---" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function HasYouTubeData constinit property declarations ************************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclViewer_eventHasYouTubeData_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function HasYouTubeData constinit property declarations **************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function HasYouTubeData Property Definitions ***********************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventHasYouTubeData_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function HasYouTubeData Property Definitions *************************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "HasYouTubeData", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventHasYouTubeData_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventHasYouTubeData_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_HasYouTubeData(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execHasYouTubeData)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->HasYouTubeData();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function HasYouTubeData *****************************************
+
 // ********** Begin Class UTclViewer Function IsAnonymous_Kick *************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -2819,9 +3096,9 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "Category", "Tentacle|Viewer" },
-		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's chat on any platform, by their\n\x09 * Twitch or Kick badges. The broadcaster is not a moderator; ask Is\n\x09 * Broadcaster as well.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's chat on any platform: by their\n\x09 * Twitch or Kick badges, or on YouTube as of their newest message there. The\n\x09 * broadcaster is not a moderator; ask Is Broadcaster as well.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
-		{ "ToolTip", "Whether the viewer moderates the streamer's chat on any platform, by their\nTwitch or Kick badges. The broadcaster is not a moderator; ask Is\nBroadcaster as well." },
+		{ "ToolTip", "Whether the viewer moderates the streamer's chat on any platform: by their\nTwitch or Kick badges, or on YouTube as of their newest message there. The\nbroadcaster is not a moderator; ask Is Broadcaster as well." },
 	};
 #endif // WITH_METADATA
 
@@ -2984,6 +3261,66 @@ DEFINE_FUNCTION(UTclViewer::execIsModerator_Twitch)
 }
 // ********** End Class UTclViewer Function IsModerator_Twitch *************************************
 
+// ********** Begin Class UTclViewer Function IsModerator_YouTube **********************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_IsModerator_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventIsModerator_YouTube_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer moderates the streamer's YouTube chat, as their newest\n\x09 * message there showed. False until they chat.\n\x09 */" },
+		{ "DisplayName", "Is Moderator (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer moderates the streamer's YouTube chat, as their newest\nmessage there showed. False until they chat." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function IsModerator_YouTube constinit property declarations *******************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclViewer_eventIsModerator_YouTube_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function IsModerator_YouTube constinit property declarations *********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function IsModerator_YouTube Property Definitions ******************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsModerator_YouTube_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function IsModerator_YouTube Property Definitions ********************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "IsModerator_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventIsModerator_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventIsModerator_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsModerator_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execIsModerator_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsModerator_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function IsModerator_YouTube ************************************
+
 // ********** Begin Class UTclViewer Function IsSubscriber *****************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -2998,9 +3335,9 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "Category", "Tentacle|Viewer" },
-		{ "Comment", "/** Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges. */" },
+		{ "Comment", "/**\n\x09 * Whether the viewer subscribes to the streamer on any platform: by their\n\x09 * Twitch or Kick badges, or as a member of the streamer's YouTube channel,\n\x09 * as of their newest message there.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
-		{ "ToolTip", "Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges." },
+		{ "ToolTip", "Whether the viewer subscribes to the streamer on any platform: by their\nTwitch or Kick badges, or as a member of the streamer's YouTube channel,\nas of their newest message there." },
 	};
 #endif // WITH_METADATA
 
@@ -3163,6 +3500,66 @@ DEFINE_FUNCTION(UTclViewer::execIsSubscriber_Twitch)
 }
 // ********** End Class UTclViewer Function IsSubscriber_Twitch ************************************
 
+// ********** Begin Class UTclViewer Function IsSubscriber_YouTube *********************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_IsSubscriber_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventIsSubscriber_YouTube_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/**\n\x09 * Whether the viewer is a member of the streamer's YouTube channel, as their\n\x09 * newest message there showed. False until they chat.\n\x09 */" },
+		{ "DisplayName", "Is Subscriber (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether the viewer is a member of the streamer's YouTube channel, as their\nnewest message there showed. False until they chat." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function IsSubscriber_YouTube constinit property declarations ******************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclViewer_eventIsSubscriber_YouTube_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function IsSubscriber_YouTube constinit property declarations ********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function IsSubscriber_YouTube Property Definitions *****************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsSubscriber_YouTube_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function IsSubscriber_YouTube Property Definitions *******************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "IsSubscriber_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventIsSubscriber_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventIsSubscriber_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsSubscriber_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execIsSubscriber_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsSubscriber_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function IsSubscriber_YouTube ***********************************
+
 // ********** Begin Class UTclViewer Function IsVerified_Kick **************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -3220,6 +3617,66 @@ DEFINE_FUNCTION(UTclViewer::execIsVerified_Kick)
 	P_NATIVE_END;
 }
 // ********** End Class UTclViewer Function IsVerified_Kick ****************************************
+
+// ********** Begin Class UTclViewer Function IsVerified_YouTube ***********************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclViewer_IsVerified_YouTube_Statics
+struct UHT_STATICS
+{
+	struct TclViewer_eventIsVerified_YouTube_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle|Viewer" },
+		{ "Comment", "/** Whether YouTube has verified the viewer's channel. */" },
+		{ "DisplayName", "Is Verified (YouTube)" },
+		{ "ModuleRelativePath", "Public/Base/TclViewer.h" },
+		{ "ToolTip", "Whether YouTube has verified the viewer's channel." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function IsVerified_YouTube constinit property declarations ********************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclViewer_eventIsVerified_YouTube_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function IsVerified_YouTube constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function IsVerified_YouTube Property Definitions *******************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(TclViewer_eventIsVerified_YouTube_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function IsVerified_YouTube Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclViewer, nullptr, "IsVerified_YouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclViewer_eventIsVerified_YouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclViewer_eventIsVerified_YouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclViewer_IsVerified_YouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclViewer::execIsVerified_YouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsVerified_YouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclViewer Function IsVerified_YouTube *************************************
 
 // ********** Begin Class UTclViewer Function IsVip ************************************************
 #ifdef UHT_STATICS
@@ -3993,6 +4450,7 @@ struct UHT_STATICS
 		{ .NameUTF8 = UTF8TEXT("GetBadges_Twitch"), .Pointer = &UTclViewer::execGetBadges_Twitch },
 		{ .NameUTF8 = UTF8TEXT("GetBroadcasterType_Twitch"), .Pointer = &UTclViewer::execGetBroadcasterType_Twitch },
 		{ .NameUTF8 = UTF8TEXT("GetChannelSlug_Kick"), .Pointer = &UTclViewer::execGetChannelSlug_Kick },
+		{ .NameUTF8 = UTF8TEXT("GetChannelUrl_YouTube"), .Pointer = &UTclViewer::execGetChannelUrl_YouTube },
 		{ .NameUTF8 = UTF8TEXT("GetColor"), .Pointer = &UTclViewer::execGetColor },
 		{ .NameUTF8 = UTF8TEXT("GetColor_Kick"), .Pointer = &UTclViewer::execGetColor_Kick },
 		{ .NameUTF8 = UTF8TEXT("GetColor_Twitch"), .Pointer = &UTclViewer::execGetColor_Twitch },
@@ -4000,10 +4458,13 @@ struct UHT_STATICS
 		{ .NameUTF8 = UTF8TEXT("GetDescription_Twitch"), .Pointer = &UTclViewer::execGetDescription_Twitch },
 		{ .NameUTF8 = UTF8TEXT("GetDisplayName"), .Pointer = &UTclViewer::execGetDisplayName },
 		{ .NameUTF8 = UTF8TEXT("GetDisplayName_Twitch"), .Pointer = &UTclViewer::execGetDisplayName_Twitch },
+		{ .NameUTF8 = UTF8TEXT("GetDisplayName_YouTube"), .Pointer = &UTclViewer::execGetDisplayName_YouTube },
 		{ .NameUTF8 = UTF8TEXT("GetId_Kick"), .Pointer = &UTclViewer::execGetId_Kick },
 		{ .NameUTF8 = UTF8TEXT("GetId_Twitch"), .Pointer = &UTclViewer::execGetId_Twitch },
+		{ .NameUTF8 = UTF8TEXT("GetId_YouTube"), .Pointer = &UTclViewer::execGetId_YouTube },
 		{ .NameUTF8 = UTF8TEXT("GetOfflineImageUrl_Twitch"), .Pointer = &UTclViewer::execGetOfflineImageUrl_Twitch },
 		{ .NameUTF8 = UTF8TEXT("GetProfileImageUrl_Twitch"), .Pointer = &UTclViewer::execGetProfileImageUrl_Twitch },
+		{ .NameUTF8 = UTF8TEXT("GetProfileImageUrl_YouTube"), .Pointer = &UTclViewer::execGetProfileImageUrl_YouTube },
 		{ .NameUTF8 = UTF8TEXT("GetProfilePicture_Kick"), .Pointer = &UTclViewer::execGetProfilePicture_Kick },
 		{ .NameUTF8 = UTF8TEXT("GetProperty_Bool"), .Pointer = &UTclViewer::execGetProperty_Bool },
 		{ .NameUTF8 = UTF8TEXT("GetProperty_Float"), .Pointer = &UTclViewer::execGetProperty_Float },
@@ -4021,6 +4482,7 @@ struct UHT_STATICS
 		{ .NameUTF8 = UTF8TEXT("HasBadge_Twitch"), .Pointer = &UTclViewer::execHasBadge_Twitch },
 		{ .NameUTF8 = UTF8TEXT("HasKickData"), .Pointer = &UTclViewer::execHasKickData },
 		{ .NameUTF8 = UTF8TEXT("HasTwitchData"), .Pointer = &UTclViewer::execHasTwitchData },
+		{ .NameUTF8 = UTF8TEXT("HasYouTubeData"), .Pointer = &UTclViewer::execHasYouTubeData },
 		{ .NameUTF8 = UTF8TEXT("IsAnonymous_Kick"), .Pointer = &UTclViewer::execIsAnonymous_Kick },
 		{ .NameUTF8 = UTF8TEXT("IsBanned_Twitch"), .Pointer = &UTclViewer::execIsBanned_Twitch },
 		{ .NameUTF8 = UTF8TEXT("IsBroadcaster"), .Pointer = &UTclViewer::execIsBroadcaster },
@@ -4031,10 +4493,13 @@ struct UHT_STATICS
 		{ .NameUTF8 = UTF8TEXT("IsModerator"), .Pointer = &UTclViewer::execIsModerator },
 		{ .NameUTF8 = UTF8TEXT("IsModerator_Kick"), .Pointer = &UTclViewer::execIsModerator_Kick },
 		{ .NameUTF8 = UTF8TEXT("IsModerator_Twitch"), .Pointer = &UTclViewer::execIsModerator_Twitch },
+		{ .NameUTF8 = UTF8TEXT("IsModerator_YouTube"), .Pointer = &UTclViewer::execIsModerator_YouTube },
 		{ .NameUTF8 = UTF8TEXT("IsSubscriber"), .Pointer = &UTclViewer::execIsSubscriber },
 		{ .NameUTF8 = UTF8TEXT("IsSubscriber_Kick"), .Pointer = &UTclViewer::execIsSubscriber_Kick },
 		{ .NameUTF8 = UTF8TEXT("IsSubscriber_Twitch"), .Pointer = &UTclViewer::execIsSubscriber_Twitch },
+		{ .NameUTF8 = UTF8TEXT("IsSubscriber_YouTube"), .Pointer = &UTclViewer::execIsSubscriber_YouTube },
 		{ .NameUTF8 = UTF8TEXT("IsVerified_Kick"), .Pointer = &UTclViewer::execIsVerified_Kick },
+		{ .NameUTF8 = UTF8TEXT("IsVerified_YouTube"), .Pointer = &UTclViewer::execIsVerified_YouTube },
 		{ .NameUTF8 = UTF8TEXT("IsVip"), .Pointer = &UTclViewer::execIsVip },
 		{ .NameUTF8 = UTF8TEXT("IsVip_Kick"), .Pointer = &UTclViewer::execIsVip_Kick },
 		{ .NameUTF8 = UTF8TEXT("IsVip_Twitch"), .Pointer = &UTclViewer::execIsVip_Twitch },
@@ -4053,17 +4518,21 @@ struct UHT_STATICS
 		{ &Z_Construct_UFunction_UTclViewer_GetBadges_Twitch, "GetBadges_Twitch" }, // f63cfbafea60571899f0d1d6210b54eb0205558d
 		{ &Z_Construct_UFunction_UTclViewer_GetBroadcasterType_Twitch, "GetBroadcasterType_Twitch" }, // aa7aced908aed905fe45c231393eae4554ac156a
 		{ &Z_Construct_UFunction_UTclViewer_GetChannelSlug_Kick, "GetChannelSlug_Kick" }, // f2e523f768f783ada5be70939c1e3f8ac5883263
+		{ &Z_Construct_UFunction_UTclViewer_GetChannelUrl_YouTube, "GetChannelUrl_YouTube" }, // 1ecf481280e323ec559448fc12cbfc1a768d47d5
 		{ &Z_Construct_UFunction_UTclViewer_GetColor, "GetColor" }, // 585132008f145e2c8cb710e673ee6ab4ea4257a6
 		{ &Z_Construct_UFunction_UTclViewer_GetColor_Kick, "GetColor_Kick" }, // 05b82225f79036462fdd81cc76138c35e6690e33
 		{ &Z_Construct_UFunction_UTclViewer_GetColor_Twitch, "GetColor_Twitch" }, // fe0572b1bffe38a812d44b1dbeed5b284c230a0c
 		{ &Z_Construct_UFunction_UTclViewer_GetCreatedAt, "GetCreatedAt" }, // 5016e1ba59ef71db0ed2239076c07fde8d5c97c3
 		{ &Z_Construct_UFunction_UTclViewer_GetDescription_Twitch, "GetDescription_Twitch" }, // 257c358d1fa8886d7689a586d6522b3215b1c189
-		{ &Z_Construct_UFunction_UTclViewer_GetDisplayName, "GetDisplayName" }, // cd4d9ba623c84f46e639a9d678111584faefe673
+		{ &Z_Construct_UFunction_UTclViewer_GetDisplayName, "GetDisplayName" }, // 35bf44c804e3470a977df7a50e6c76fa2ea71af1
 		{ &Z_Construct_UFunction_UTclViewer_GetDisplayName_Twitch, "GetDisplayName_Twitch" }, // 829cb7d230a5c9e119cda23b6b034a03d8f99e72
+		{ &Z_Construct_UFunction_UTclViewer_GetDisplayName_YouTube, "GetDisplayName_YouTube" }, // 867b8a3da8274b32b6f8a670d5d16c0d5dcaaeee
 		{ &Z_Construct_UFunction_UTclViewer_GetId_Kick, "GetId_Kick" }, // 58e86531564370b45ba38e58aae232f23cfd916e
 		{ &Z_Construct_UFunction_UTclViewer_GetId_Twitch, "GetId_Twitch" }, // 11c1ba2ac3ea7d9d386ef67ed40bcf1bfef39beb
+		{ &Z_Construct_UFunction_UTclViewer_GetId_YouTube, "GetId_YouTube" }, // 51d3486400e8b961e60bc95f1842d7dd3f6ee2da
 		{ &Z_Construct_UFunction_UTclViewer_GetOfflineImageUrl_Twitch, "GetOfflineImageUrl_Twitch" }, // 65c49218684b284d0dd7d6ea72863dc6669b3110
 		{ &Z_Construct_UFunction_UTclViewer_GetProfileImageUrl_Twitch, "GetProfileImageUrl_Twitch" }, // 9fa21addcefcb8c245d01ae582e93b0a5170a105
+		{ &Z_Construct_UFunction_UTclViewer_GetProfileImageUrl_YouTube, "GetProfileImageUrl_YouTube" }, // 66e28c128d6d12bc2a277f71f7379b6453244e92
 		{ &Z_Construct_UFunction_UTclViewer_GetProfilePicture_Kick, "GetProfilePicture_Kick" }, // 9e3ab00565b9eb071ed0effa3af485fde1e9a818
 		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Bool, "GetProperty_Bool" }, // f635b107992a52da171eaba0df228d27788aa7a8
 		{ &Z_Construct_UFunction_UTclViewer_GetProperty_Float, "GetProperty_Float" }, // 92f8784fe71db4bbbc9933b706c22b5177c21e60
@@ -4073,7 +4542,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UFunction_UTclViewer_GetStanding_Twitch, "GetStanding_Twitch" }, // 1aa2ee44e56271895592de01f71c6a101ac3a8de
 		{ &Z_Construct_UFunction_UTclViewer_GetType_Twitch, "GetType_Twitch" }, // b251ecaaec3f118b4a8103b2ff6e1ccae0fc82ca
 		{ &Z_Construct_UFunction_UTclViewer_GetUpdatedAt, "GetUpdatedAt" }, // e2b18b63ec8b1942d07e20d9092827fcdb6846b9
-		{ &Z_Construct_UFunction_UTclViewer_GetUserName, "GetUserName" }, // 6907dde42e1a616c2febff077b130501da35adee
+		{ &Z_Construct_UFunction_UTclViewer_GetUserName, "GetUserName" }, // 95b5e159988f802ef9303c46460231157fb59c95
 		{ &Z_Construct_UFunction_UTclViewer_GetUserName_Kick, "GetUserName_Kick" }, // bc4e77a22b0970c70b6aa84e8265f4804fc28f20
 		{ &Z_Construct_UFunction_UTclViewer_GetUserName_Twitch, "GetUserName_Twitch" }, // 5dafdf25364c3ae977f66b2633a3c8fd6a55a050
 		{ &Z_Construct_UFunction_UTclViewer_GetViewerId, "GetViewerId" }, // d1fd7a6419c8003fe10de30a823814c05a80a5c8
@@ -4081,6 +4550,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UFunction_UTclViewer_HasBadge_Twitch, "HasBadge_Twitch" }, // 99c8b6497de72aa8613860f6f8d61a6d6c333660
 		{ &Z_Construct_UFunction_UTclViewer_HasKickData, "HasKickData" }, // 3e91afb618c83d53f8408e5f55e26c5e197ad950
 		{ &Z_Construct_UFunction_UTclViewer_HasTwitchData, "HasTwitchData" }, // a4196e1316875d5e9095b279ed57a1a8e8df9adf
+		{ &Z_Construct_UFunction_UTclViewer_HasYouTubeData, "HasYouTubeData" }, // 38548d366a4beaec3d68ef5dfd98695b4a408877
 		{ &Z_Construct_UFunction_UTclViewer_IsAnonymous_Kick, "IsAnonymous_Kick" }, // 800417016494f6c582f9c5dd9a73be4141c7629c
 		{ &Z_Construct_UFunction_UTclViewer_IsBanned_Twitch, "IsBanned_Twitch" }, // fd7018b70e0ca7d76934e3a92136361dbd94f852
 		{ &Z_Construct_UFunction_UTclViewer_IsBroadcaster, "IsBroadcaster" }, // 791fe41718e0f6b26657958653e341eac8c4ab7e
@@ -4088,13 +4558,16 @@ struct UHT_STATICS
 		{ &Z_Construct_UFunction_UTclViewer_IsBroadcaster_Twitch, "IsBroadcaster_Twitch" }, // 54f1e33380f9f39aa35f3893d9ad59d54544c9cb
 		{ &Z_Construct_UFunction_UTclViewer_IsFollower_Twitch, "IsFollower_Twitch" }, // 651f5fd94d893c431840fe36269134dc36efa85f
 		{ &Z_Construct_UFunction_UTclViewer_IsKnownBot_Twitch, "IsKnownBot_Twitch" }, // 7cf4f04f66374f279964e857c66c8b2077e3b25e
-		{ &Z_Construct_UFunction_UTclViewer_IsModerator, "IsModerator" }, // 7babfeb36b88748424d281df1b2d7eb9245433c2
+		{ &Z_Construct_UFunction_UTclViewer_IsModerator, "IsModerator" }, // 1a9bc7cf2f4f9718c01acaf3ea9e62b7554a30b1
 		{ &Z_Construct_UFunction_UTclViewer_IsModerator_Kick, "IsModerator_Kick" }, // d8b3bcdf1b9c8a121a253ea89020b562ba5198de
 		{ &Z_Construct_UFunction_UTclViewer_IsModerator_Twitch, "IsModerator_Twitch" }, // 36437949e814e97354dbc57ed52abb6158fbbc26
-		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber, "IsSubscriber" }, // 7cc7fac3f3410af808246c103661ff8ceb0e170d
+		{ &Z_Construct_UFunction_UTclViewer_IsModerator_YouTube, "IsModerator_YouTube" }, // 6c48c2ac7020100a6c347f7d5ee251c0c0248af4
+		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber, "IsSubscriber" }, // 6d896395c22e0212d5fa29976f79c60a0ad3875f
 		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber_Kick, "IsSubscriber_Kick" }, // 7058ee5d5952649ee493c5f121028b2287dada35
 		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber_Twitch, "IsSubscriber_Twitch" }, // d707572233789a4838f6ea546835486c95e5f067
+		{ &Z_Construct_UFunction_UTclViewer_IsSubscriber_YouTube, "IsSubscriber_YouTube" }, // 39c87ad2f9f6f9ba050a24c3c6567ad0d8e3a70c
 		{ &Z_Construct_UFunction_UTclViewer_IsVerified_Kick, "IsVerified_Kick" }, // 52f24b230a674ed55abcb11ab413978bdc563abf
+		{ &Z_Construct_UFunction_UTclViewer_IsVerified_YouTube, "IsVerified_YouTube" }, // 88b4a30232e5b10d04133250937e986eb1f2f920
 		{ &Z_Construct_UFunction_UTclViewer_IsVip, "IsVip" }, // c336feb6e480b8856acc7446b446b7232b89c9ae
 		{ &Z_Construct_UFunction_UTclViewer_IsVip_Kick, "IsVip_Kick" }, // 91246243e4d3bb4fb537f6bc10b88d2fef8e9b33
 		{ &Z_Construct_UFunction_UTclViewer_IsVip_Twitch, "IsVip_Twitch" }, // b059121b23a0f1f3504e319d708a97766d9513d8
@@ -4191,7 +4664,7 @@ UTclViewer::~UTclViewer() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
@@ -4202,10 +4675,10 @@ struct UHT_STATICS
 		{ Z_Construct_UScriptStruct_FTclViewerPropertyEntry, Z_Construct_UScriptStruct_FTclViewerPropertyEntry_Statics::NewStructOps, TEXT("TclViewerPropertyEntry"),&Z_Registration_Info_UScriptStruct_FTclViewerPropertyEntry, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclViewerPropertyEntry), 3787437203U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclViewer, TEXT("UTclViewer"), &Z_Registration_Info_UClass_UTclViewer, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewer), 3623978849U) },
+		{ Z_Construct_UClass_UTclViewer, TEXT("UTclViewer"), &Z_Registration_Info_UClass_UTclViewer, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewer), 555531779U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h__Script_Tentacle_4e1d93eb1eec8d6df0bb0beedb2617812753e1a9{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclViewer_h__Script_Tentacle_2ab77a662b0368d7ba46dafa6a5481697f3f67d1{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	UHT_STATICS::ScriptStructInfo, UE_ARRAY_COUNT(UHT_STATICS::ScriptStructInfo),

@@ -17,16 +17,17 @@ class UTclPlatformConnectionResult;
 // Message is On Failed's.
 /**
  * Called as a Sign In node moves on. Url is the sign-in page and User Code the
- * code Twitch's page asks for, on On Prompt. Message says why signing in did
- * not connect, on On Failed.
+ * code Twitch's or Google's page asks for, on On Prompt. Message says why
+ * signing in did not connect, on On Failed.
  */
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FTclSignInEvent, const FString&, Url, const FString&, UserCode, const FString&, Message);
 
 /**
- * Signs the player in to Twitch or Kick in one node, as the Connections
- * widget's button does: it asks Tentacle to connect the platform, opens the
- * sign-in page in the player's browser, and ends at On Connected or On Failed.
- * On Prompt fires as the page opens, with the code to show for Twitch.
+ * Signs the player in to Twitch, Kick, or YouTube in one node, as the
+ * Connections widget's button does: it asks Tentacle to connect the platform,
+ * opens the sign-in page in the player's browser, and ends at On Connected or
+ * On Failed. On Prompt fires as the page opens, with the code to show for
+ * Twitch or YouTube.
  *
  * Only Tentacle embedded in the game signs players in; with the Tentacle app,
  * the node fails at once. Signing in to the same platform again ends this node
@@ -39,7 +40,7 @@ class TENTACLE_API UTclSignInAction : public UBlueprintAsyncActionBase
 	GENERATED_BODY()
 
 public:
-	/** Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch. */
+	/** Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch or YouTube. */
 	UPROPERTY(BlueprintAssignable)
 	FTclSignInEvent OnPrompt;
 

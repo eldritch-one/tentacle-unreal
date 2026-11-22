@@ -24,6 +24,7 @@ TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSu
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionGifts__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionRenewal__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateSignature(ETypeConstructPhase);
+TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamMetadataUpdated__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamStatusUpdated__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnModerationBanned__DelegateSignature(ETypeConstructPhase);
@@ -34,6 +35,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscription
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionNew(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionRenewal(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChatMessage(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_KicksGifted(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_LivestreamMetadataUpdated(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_LivestreamStatusUpdated(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ModerationBanned(ETypeConstructPhase);
@@ -356,6 +358,58 @@ UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateS
 #undef UHT_STATICS
 // ********** End Delegate FOnChatMessage **********************************************************
 
+// ********** Begin Delegate FOnKicksGifted ********************************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature_Statics
+struct UHT_STATICS
+{
+	struct Tentacle_Kick_eventOnKicksGifted_Parms
+	{
+		const UTclStreamEvent_Kick_KicksGifted* Event;
+		UTclViewer* Viewer;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Kick.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Event_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Delegate FOnKicksGifted constinit property declarations ************************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Event;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Viewer;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Delegate FOnKicksGifted constinit property declarations **************************
+	static const UECodeGen_Private::FDelegateFunctionParams FuncParams;
+};
+
+// ********** Begin Delegate FOnKicksGifted Property Definitions ***********************************
+const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Event = { "Event", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Kick_eventOnKicksGifted_Parms, Event), Z_Construct_UClass_UTclStreamEvent_Kick_KicksGifted, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Event_MetaData), NewProp_Event_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Viewer = { "Viewer", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_Kick_eventOnKicksGifted_Parms, Viewer), Z_Construct_UClass_UTclViewer, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Event,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Viewer,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Delegate FOnKicksGifted Property Definitions *************************************
+const UECodeGen_Private::FDelegateFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTentacle_Kick, nullptr, "OnKicksGifted__DelegateSignature", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::Tentacle_Kick_eventOnKicksGifted_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::Tentacle_Kick_eventOnKicksGifted_Parms) < MAX_uint16);
+UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUDelegateFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+// ********** End Delegate FOnKicksGifted **********************************************************
+
 // ********** Begin Delegate FOnLivestreamMetadataUpdated ******************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -625,6 +679,12 @@ struct UHT_STATICS
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Kick.h" },
 		{ "ToolTip", "Every Kick chat message, commands included, as Kick sends it. The Tentacle\nactor splits chat into On Chat Message and On Chat Command, and fires those\nright after this." },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnKicksGifted_MetaData[] = {
+		{ "Category", "Tentacle|Kick" },
+		{ "Comment", "/**\n\x09 * A viewer sending the streamer Kicks, Kick's own currency. The Tentacle\n\x09 * actor's On Donation fires right after this.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle_Kick.h" },
+		{ "ToolTip", "A viewer sending the streamer Kicks, Kick's own currency. The Tentacle\nactor's On Donation fires right after this." },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnLivestreamMetadataUpdated_MetaData[] = {
 		{ "Category", "Tentacle|Kick" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Kick.h" },
@@ -646,6 +706,7 @@ struct UHT_STATICS
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscriptionGifts;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChannelSubscriptionRenewal;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnChatMessage;
+	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnKicksGifted;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnLivestreamMetadataUpdated;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnLivestreamStatusUpdated;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnModerationBanned;
@@ -662,6 +723,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionGifts__DelegateSignature, "OnChannelSubscriptionGifts__DelegateSignature" }, // afe2e297ea087d2da2d3de94dc42d2bd59c80fe4
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionRenewal__DelegateSignature, "OnChannelSubscriptionRenewal__DelegateSignature" }, // 010759ad5a849262be2650b9dc9f6f3f35ecc9b6
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateSignature, "OnChatMessage__DelegateSignature" }, // 96618cac2cad9cdecc28557a234c0a643f2558c7
+		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature, "OnKicksGifted__DelegateSignature" }, // 1b06f24f320d97328f8fe41374c0c8e55beb901a
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamMetadataUpdated__DelegateSignature, "OnLivestreamMetadataUpdated__DelegateSignature" }, // 20d2560950a96cec9e55e17d09bf95180719f24a
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamStatusUpdated__DelegateSignature, "OnLivestreamStatusUpdated__DelegateSignature" }, // bacab73d0a123d89b939bb5df13336b3907adc86
 		{ &Z_Construct_UDelegateFunction_UTentacle_Kick_OnModerationBanned__DelegateSignature, "OnModerationBanned__DelegateSignature" }, // bc5256cc0c2902141e145048e8a8398e48c000cd
@@ -681,6 +743,7 @@ const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_O
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChannelSubscriptionGifts = { "OnChannelSubscriptionGifts", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnChannelSubscriptionGifts), Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionGifts__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChannelSubscriptionGifts_MetaData), NewProp_OnChannelSubscriptionGifts_MetaData) }; // afe2e297ea087d2da2d3de94dc42d2bd59c80fe4
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChannelSubscriptionRenewal = { "OnChannelSubscriptionRenewal", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnChannelSubscriptionRenewal), Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionRenewal__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChannelSubscriptionRenewal_MetaData), NewProp_OnChannelSubscriptionRenewal_MetaData) }; // 010759ad5a849262be2650b9dc9f6f3f35ecc9b6
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnChatMessage = { "OnChatMessage", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnChatMessage), Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnChatMessage_MetaData), NewProp_OnChatMessage_MetaData) }; // 96618cac2cad9cdecc28557a234c0a643f2558c7
+const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnKicksGifted = { "OnKicksGifted", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnKicksGifted), Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnKicksGifted_MetaData), NewProp_OnKicksGifted_MetaData) }; // 1b06f24f320d97328f8fe41374c0c8e55beb901a
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnLivestreamMetadataUpdated = { "OnLivestreamMetadataUpdated", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnLivestreamMetadataUpdated), Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamMetadataUpdated__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnLivestreamMetadataUpdated_MetaData), NewProp_OnLivestreamMetadataUpdated_MetaData) }; // 20d2560950a96cec9e55e17d09bf95180719f24a
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnLivestreamStatusUpdated = { "OnLivestreamStatusUpdated", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnLivestreamStatusUpdated), Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamStatusUpdated__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnLivestreamStatusUpdated_MetaData), NewProp_OnLivestreamStatusUpdated_MetaData) }; // bacab73d0a123d89b939bb5df13336b3907adc86
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnModerationBanned = { "OnModerationBanned", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(UTentacle_Kick, OnModerationBanned), Z_Construct_UDelegateFunction_UTentacle_Kick_OnModerationBanned__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnModerationBanned_MetaData), NewProp_OnModerationBanned_MetaData) }; // bc5256cc0c2902141e145048e8a8398e48c000cd
@@ -691,6 +754,7 @@ const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] 
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnChannelSubscriptionGifts,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnChannelSubscriptionRenewal,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnChatMessage,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnKicksGifted,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnLivestreamMetadataUpdated,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnLivestreamStatusUpdated,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnModerationBanned,
@@ -765,14 +829,14 @@ UTentacle_Kick::~UTentacle_Kick() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Kick_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Kick_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Kick, TEXT("UTentacle_Kick"), &Z_Registration_Info_UClass_UTentacle_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Kick), 764836560U) },
+		{ Z_Construct_UClass_UTentacle_Kick, TEXT("UTentacle_Kick"), &Z_Registration_Info_UClass_UTentacle_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Kick), 652898488U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Kick_h__Script_Tentacle_1870cbab14188032f6830e836a1f50efbbf1ef49{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Kick_h__Script_Tentacle_7439655e76d7c77727f2eb4552ab101f0738aee3{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

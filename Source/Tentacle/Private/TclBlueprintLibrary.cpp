@@ -6,6 +6,7 @@
 #include "Base/Tentacle_Twitch.h"
 #include "Base/Tentacle_TwitchExtras.h"
 #include "Base/Tentacle_Kick.h"
+#include "Base/Tentacle_YouTube.h"
 #include "Base/Tentacle_Obs.h"
 #include "Base/Tentacle_ViewerProperties.h"
 #include "Base/Tentacle_CustomEvents.h"
@@ -53,8 +54,11 @@ UTclBlueprintLibrary::GetTentacleTwitch(const UObject* WorldContextObject)
 UTentacle_TwitchExtras*
 UTclBlueprintLibrary::GetTentacleTwitchExtras(const UObject* WorldContextObject)
 {
+	// Extras is deprecated (ELD-425), as this node is, but keeps working until 1.4.0.
+	PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	const auto Twitch = GetTentacleTwitch(WorldContextObject);
 	return IsValid(Twitch) ? Twitch->Extras : nullptr;
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
 }
 
 UTentacle_Kick*
@@ -62,6 +66,13 @@ UTclBlueprintLibrary::GetTentacleKick(const UObject* WorldContextObject)
 {
 	const auto Tentacle = GetTentacle(WorldContextObject);
 	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_Kick>() : nullptr;
+}
+
+UTentacle_YouTube*
+UTclBlueprintLibrary::GetTentacleYouTube(const UObject* WorldContextObject)
+{
+	const auto Tentacle = GetTentacle(WorldContextObject);
+	return IsValid(Tentacle) ? Tentacle->FindComponentByClass<UTentacle_YouTube>() : nullptr;
 }
 
 UTentacle_Obs*

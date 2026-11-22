@@ -21,6 +21,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTclViewerMinimal(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewerKick(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewerMinimal(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclViewerTwitch(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTclViewerYouTube(ETypeConstructPhase);
 // ********** End Same Module References ***********************************************************
 #define UHT_STRUCT_BASE(INIT) UE::CodeGen::ConstInit::TCompiledInObjectPtr<const FStructBaseChain>(UE::Private::AsStructBaseChain(INIT))
 
@@ -56,6 +57,10 @@ struct UHT_STATICS
 		{ "Category", "Tentacle" },
 		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_YouTube_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UpdatedAt_MetaData[] = {
 		{ "Category", "Tentacle" },
 		{ "ModuleRelativePath", "Public/Sdk/TclViewerMinimal.h" },
@@ -67,6 +72,7 @@ struct UHT_STATICS
 	static const UECodeGen_Private::FStrPropertyParams NewProp_Id;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Kick;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Twitch;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_YouTube;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_UpdatedAt;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 // ********** End Class UTclViewerMinimal constinit property declarations **************************
@@ -82,12 +88,14 @@ const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_CreatedAt = { "
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_Id = { "Id", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Id), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Id_MetaData), NewProp_Id_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Kick = { "Kick", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Kick), Z_Construct_UClass_UTclViewerKick, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Kick_MetaData), NewProp_Kick_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Twitch = { "Twitch", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, Twitch), Z_Construct_UClass_UTclViewerTwitch, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Twitch_MetaData), NewProp_Twitch_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_YouTube = { "YouTube", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, YouTube), Z_Construct_UClass_UTclViewerYouTube, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_YouTube_MetaData), NewProp_YouTube_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_UpdatedAt = { "UpdatedAt", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(UTclViewerMinimal, UpdatedAt), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_UpdatedAt_MetaData), NewProp_UpdatedAt_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_CreatedAt,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Id,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Kick,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Twitch,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_YouTube,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_UpdatedAt,
 };
 static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
@@ -155,14 +163,14 @@ UTclViewerMinimal::~UTclViewerMinimal() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclViewerMinimal, TEXT("UTclViewerMinimal"), &Z_Registration_Info_UClass_UTclViewerMinimal, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerMinimal), 1093962783U) },
+		{ Z_Construct_UClass_UTclViewerMinimal, TEXT("UTclViewerMinimal"), &Z_Registration_Info_UClass_UTclViewerMinimal, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclViewerMinimal), 3407005467U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h__Script_Tentacle_960e1e71c88ffbc517183095a2e4cc8dabc7d88d{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclViewerMinimal_h__Script_Tentacle_c5b84cc522a39f6191e835a194aef9e2521e4f8c{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

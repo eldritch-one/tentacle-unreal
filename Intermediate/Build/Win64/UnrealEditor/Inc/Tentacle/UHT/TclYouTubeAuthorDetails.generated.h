@@ -1,0 +1,62 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Sdk/TclYouTubeAuthorDetails.h"
+
+#ifdef TENTACLE_TclYouTubeAuthorDetails_generated_h
+#error "TclYouTubeAuthorDetails.generated.h already included, missing '#pragma once' in TclYouTubeAuthorDetails.h"
+#endif
+#define TENTACLE_TclYouTubeAuthorDetails_generated_h
+
+#include "UObject/ObjectMacros.h"
+#include "UObject/ReflectedTypeAccessors.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+// ********** Begin Class UTclYouTubeAuthorDetails *************************************************
+struct Z_Construct_UClass_UTclYouTubeAuthorDetails_Statics;
+TENTACLE_API UClass* Z_Construct_UClass_UTclYouTubeAuthorDetails(ETypeConstructPhase);
+
+#define FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_15_INCLASS_NO_PURE_DECLS \
+private: \
+	friend struct ::Z_Construct_UClass_UTclYouTubeAuthorDetails_Statics; \
+	friend TENTACLE_API UClass* ::Z_Construct_UClass_UTclYouTubeAuthorDetails(ETypeConstructPhase); \
+public: \
+	DECLARE_CLASS2(UTclYouTubeAuthorDetails, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/Tentacle"), Z_Construct_UClass_UTclYouTubeAuthorDetails) \
+	DECLARE_SERIALIZER(UTclYouTubeAuthorDetails)
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_15_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UTclYouTubeAuthorDetails(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+	/** Deleted move- and copy-constructors, should never be used */ \
+	UTclYouTubeAuthorDetails(UTclYouTubeAuthorDetails&&) = delete; \
+	UTclYouTubeAuthorDetails(const UTclYouTubeAuthorDetails&) = delete; \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UTclYouTubeAuthorDetails); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UTclYouTubeAuthorDetails); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTclYouTubeAuthorDetails) \
+	NO_API virtual ~UTclYouTubeAuthorDetails();
+
+
+#define FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_12_PROLOG
+#define FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_15_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h_15_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+class UTclYouTubeAuthorDetails;
+
+// ********** End Class UTclYouTubeAuthorDetails ***************************************************
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclYouTubeAuthorDetails_h
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

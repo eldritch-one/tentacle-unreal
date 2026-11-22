@@ -52,8 +52,11 @@ struct UHT_STATICS
 		{ "ChatMessageSent.Comment", "/** \"chat.message.sent\" */" },
 		{ "ChatMessageSent.Name", "ETclStreamEventType_Kick::ChatMessageSent" },
 		{ "ChatMessageSent.ToolTip", "\"chat.message.sent\"" },
-		{ "Comment", "/** Kick event type, named as Kick names its webhook events.\n\nGifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed\ndoes not carry them. */" },
+		{ "Comment", "/** Kick event type, named as Kick names its webhook events. */" },
 		{ "DisplayName", "StreamEventType_Kick" },
+		{ "KicksGifted.Comment", "/** \"kicks.gifted\" */" },
+		{ "KicksGifted.Name", "ETclStreamEventType_Kick::KicksGifted" },
+		{ "KicksGifted.ToolTip", "\"kicks.gifted\"" },
 		{ "LivestreamMetadataUpdated.Comment", "/** \"livestream.metadata.updated\" */" },
 		{ "LivestreamMetadataUpdated.Name", "ETclStreamEventType_Kick::LivestreamMetadataUpdated" },
 		{ "LivestreamMetadataUpdated.ToolTip", "\"livestream.metadata.updated\"" },
@@ -64,7 +67,7 @@ struct UHT_STATICS
 		{ "ModerationBanned.Name", "ETclStreamEventType_Kick::ModerationBanned" },
 		{ "ModerationBanned.ToolTip", "\"moderation.banned\"" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_Kick.h" },
-		{ "ToolTip", "Kick event type, named as Kick names its webhook events.\n\nGifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed\ndoes not carry them." },
+		{ "ToolTip", "Kick event type, named as Kick names its webhook events." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
@@ -77,6 +80,7 @@ struct UHT_STATICS
 		{ "ETclStreamEventType_Kick::LivestreamMetadataUpdated", (int64)ETclStreamEventType_Kick::LivestreamMetadataUpdated },
 		{ "ETclStreamEventType_Kick::LivestreamStatusUpdated", (int64)ETclStreamEventType_Kick::LivestreamStatusUpdated },
 		{ "ETclStreamEventType_Kick::ModerationBanned", (int64)ETclStreamEventType_Kick::ModerationBanned },
+		{ "ETclStreamEventType_Kick::KicksGifted", (int64)ETclStreamEventType_Kick::KicksGifted },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 }; // struct UHT_STATICS 
@@ -117,14 +121,14 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick(ETypeConstructPhase P
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick, TEXT("ETclStreamEventType_Kick"), &ZRIE_ETclStreamEventType_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 4092725713U) },
+		{ Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick, TEXT("ETclStreamEventType_Kick"), &ZRIE_ETclStreamEventType_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3209139U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_8500ffed72c71989b453e3a77d8e0a80fb477c45{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_cfba9f738fad4ab5b7e4e4c42e18e3149437b905{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,

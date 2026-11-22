@@ -7,6 +7,7 @@
 #include "UObject/GeneratedCppIncludes.h"
 #include "Base/Tentacle.h"
 #include "Base/TclPermissionPolicy.h"
+#include "Utilities/TclDataStatus.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compiled with !UE_WITH_CONSTINIT_UOBJECT");
@@ -28,6 +29,7 @@ TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWit
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmotes__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnChatMessage__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__DelegateSignature(ETypeConstructPhase);
+TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnDonation__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnFollow__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnRedemption__DelegateSignature(ETypeConstructPhase);
@@ -36,6 +38,7 @@ TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnSubscriptionGi
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnSubscriptionRenewal__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnSubscription__DelegateSignature(ETypeConstructPhase);
 TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnViewerAdded__DelegateSignature(ETypeConstructPhase);
+TENTACLE_API UScriptStruct* Z_Construct_UScriptStruct_FTclDataStatus(ETypeConstructPhase);
 TENTACLE_API UScriptStruct* Z_Construct_UScriptStruct_FTclPermissionPolicy(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_ATentacle(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTclSettings(ETypeConstructPhase);
@@ -63,6 +66,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Timers(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Twitch(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_ViewerProperties(ETypeConstructPhase);
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Viewers(ETypeConstructPhase);
+TENTACLE_API UClass* Z_Construct_UClass_UTentacle_YouTube(ETypeConstructPhase);
 // ********** End Same Module References ***********************************************************
 #define UHT_STRUCT_BASE(INIT) UE::CodeGen::ConstInit::TCompiledInObjectPtr<const FStructBaseChain>(UE::Private::AsStructBaseChain(INIT))
 
@@ -161,6 +165,54 @@ UFunction* Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__De
 }
 #undef UHT_STATICS
 // ********** End Delegate FOnConnectionStatusChanged **********************************************
+
+// ********** Begin Delegate FOnDataStatusChanged **************************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature_Statics
+struct UHT_STATICS
+{
+	struct Tentacle_eventOnDataStatusChanged_Parms
+	{
+		FTclDataStatus DataStatus;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DataStatus_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Delegate FOnDataStatusChanged constinit property declarations ******************
+	static const UECodeGen_Private::FStructPropertyParams NewProp_DataStatus;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Delegate FOnDataStatusChanged constinit property declarations ********************
+	static const UECodeGen_Private::FDelegateFunctionParams FuncParams;
+};
+
+// ********** Begin Delegate FOnDataStatusChanged Property Definitions *****************************
+const UECodeGen_Private::FStructPropertyParams UHT_STATICS::NewProp_DataStatus = { "DataStatus", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_eventOnDataStatusChanged_Parms, DataStatus), Z_Construct_UScriptStruct_FTclDataStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DataStatus_MetaData), NewProp_DataStatus_MetaData) }; // b451b9e6de94382516a16fda1d5a3674630ebe10
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_DataStatus,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Delegate FOnDataStatusChanged Property Definitions *******************************
+const UECodeGen_Private::FDelegateFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_ATentacle, nullptr, "OnDataStatusChanged__DelegateSignature", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::Tentacle_eventOnDataStatusChanged_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00530000, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::Tentacle_eventOnDataStatusChanged_Parms) < MAX_uint16);
+UFunction* Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUDelegateFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+// ********** End Delegate FOnDataStatusChanged ****************************************************
 
 // ********** Begin Delegate FOnStreamEvent ********************************************************
 #ifdef UHT_STATICS
@@ -1187,6 +1239,61 @@ DEFINE_FUNCTION(ATentacle::execGetChatMessageMaxLength)
 }
 // ********** End Class ATentacle Function GetChatMessageMaxLength *********************************
 
+// ********** Begin Class ATentacle Function GetDataStatus *****************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_ATentacle_GetDataStatus_Statics
+struct UHT_STATICS
+{
+	struct Tentacle_eventGetDataStatus_Parms
+	{
+		FTclDataStatus ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Whether what Tentacle keeps (sign-ins, viewers, and their values)\n\x09 * outlasts this run. Temporary means Tentacle couldn't use the data in its\n\x09 * folder (a newer version of Tentacle last used it, or it couldn't be\n\x09 * opened): it still runs, but nothing is saved this session, and the reason\n\x09 * is in the log. Not Reported until a session opens, or when the Tentacle\n\x09 * it connects to doesn't say; in Paired mode it describes the Tentacle app's\n\x09 * data.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "Whether what Tentacle keeps (sign-ins, viewers, and their values)\noutlasts this run. Temporary means Tentacle couldn't use the data in its\nfolder (a newer version of Tentacle last used it, or it couldn't be\nopened): it still runs, but nothing is saved this session, and the reason\nis in the log. Not Reported until a session opens, or when the Tentacle\nit connects to doesn't say; in Paired mode it describes the Tentacle app's\ndata." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetDataStatus constinit property declarations *************************
+	static const UECodeGen_Private::FStructPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetDataStatus constinit property declarations ***************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetDataStatus Property Definitions ************************************
+const UECodeGen_Private::FStructPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Struct, nullptr, nullptr, 1, STRUCT_OFFSET(Tentacle_eventGetDataStatus_Parms, ReturnValue), Z_Construct_UScriptStruct_FTclDataStatus, METADATA_PARAMS(0, nullptr) }; // b451b9e6de94382516a16fda1d5a3674630ebe10
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function GetDataStatus Property Definitions **************************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_ATentacle, nullptr, "GetDataStatus", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::Tentacle_eventGetDataStatus_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::Tentacle_eventGetDataStatus_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ATentacle_GetDataStatus(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(ATentacle::execGetDataStatus)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FTclDataStatus*)Z_Param__Result=P_THIS->GetDataStatus();
+	P_NATIVE_END;
+}
+// ********** End Class ATentacle Function GetDataStatus *******************************************
+
 // ********** Begin Class ATentacle Function IsConnected *******************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -1245,6 +1352,65 @@ DEFINE_FUNCTION(ATentacle::execIsConnected)
 	P_NATIVE_END;
 }
 // ********** End Class ATentacle Function IsConnected *********************************************
+
+// ********** Begin Class ATentacle Function IsDataTemporary ***************************************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_ATentacle_IsDataTemporary_Statics
+struct UHT_STATICS
+{
+	struct Tentacle_eventIsDataTemporary_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** True when nothing Tentacle keeps will be saved this session: Get Data Status is Temporary. */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "True when nothing Tentacle keeps will be saved this session: Get Data Status is Temporary." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function IsDataTemporary constinit property declarations ***********************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((Tentacle_eventIsDataTemporary_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function IsDataTemporary constinit property declarations *************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function IsDataTemporary Property Definitions **********************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(Tentacle_eventIsDataTemporary_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function IsDataTemporary Property Definitions ************************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_ATentacle, nullptr, "IsDataTemporary", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::Tentacle_eventIsDataTemporary_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::Tentacle_eventIsDataTemporary_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ATentacle_IsDataTemporary(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(ATentacle::execIsDataTemporary)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsDataTemporary();
+	P_NATIVE_END;
+}
+// ********** End Class ATentacle Function IsDataTemporary *****************************************
 
 // ********** Begin Class ATentacle Function IsEmbedded ********************************************
 #ifdef UHT_STATICS
@@ -1321,10 +1487,10 @@ struct UHT_STATICS
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "AdvancedDisplay", "bIsBot" },
 		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/**\n\x09 * Send a chat message to every connected platform. To send on one platform\n\x09 * alone, with that platform's own options, use Send Chat Message on the\n\x09 * Twitch component or Post Chat Message on the Kick component instead.\n\x09 *\n\x09 * Fire-and-forget: the message is handed to Tentacle, which sends it on\n\x09 * every platform that is connected. Nothing is reported back, so a send\n\x09 * that fails app-side (no account connected, platform outage) surfaces in\n\x09 * Tentacle's log rather than in the game.\n\x09 *\n\x09 * @param Message The chat text. 1-500 characters; anything else is refused\n\x09 *                with a warning in the log instead of being sent.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one\n\x09 *                (Kick). Twitch has no separate bot identity yet, so the\n\x09 *                message comes from the broadcaster account there.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * Send a chat message to every connected platform. To send on one platform\n\x09 * alone, with that platform's own options, use Send Chat Message on the\n\x09 * Twitch or YouTube component or Post Chat Message on the Kick component\n\x09 * instead.\n\x09 *\n\x09 * Fire-and-forget: the message is handed to Tentacle, which sends it on\n\x09 * every platform that is connected. Nothing is reported back, so a send\n\x09 * that fails app-side (no account connected, platform outage) surfaces in\n\x09 * Tentacle's log rather than in the game.\n\x09 *\n\x09 * @param Message The chat text. 1-500 characters; anything else is refused\n\x09 *                with a warning in the log instead of being sent.\n\x09 * @param bIsBot  Send as the bot identity where the platform supports one\n\x09 *                (Kick). Twitch has no separate bot identity yet, and\n\x09 *                YouTube has none, so the message comes from the\n\x09 *                broadcaster account there.\n\x09 */" },
 		{ "CPP_Default_bIsBot", "false" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
-		{ "ToolTip", "Send a chat message to every connected platform. To send on one platform\nalone, with that platform's own options, use Send Chat Message on the\nTwitch component or Post Chat Message on the Kick component instead.\n\nFire-and-forget: the message is handed to Tentacle, which sends it on\nevery platform that is connected. Nothing is reported back, so a send\nthat fails app-side (no account connected, platform outage) surfaces in\nTentacle's log rather than in the game.\n\n@param Message The chat text. 1-500 characters; anything else is refused\n               with a warning in the log instead of being sent.\n@param bIsBot  Send as the bot identity where the platform supports one\n               (Kick). Twitch has no separate bot identity yet, so the\n               message comes from the broadcaster account there." },
+		{ "ToolTip", "Send a chat message to every connected platform. To send on one platform\nalone, with that platform's own options, use Send Chat Message on the\nTwitch or YouTube component or Post Chat Message on the Kick component\ninstead.\n\nFire-and-forget: the message is handed to Tentacle, which sends it on\nevery platform that is connected. Nothing is reported back, so a send\nthat fails app-side (no account connected, platform outage) surfaces in\nTentacle's log rather than in the game.\n\n@param Message The chat text. 1-500 characters; anything else is refused\n               with a warning in the log instead of being sent.\n@param bIsBot  Send as the bot identity where the platform supports one\n               (Kick). Twitch has no separate bot identity yet, and\n               YouTube has none, so the message comes from the\n               broadcaster account there." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
 		{ "NativeConst", "" },
@@ -1459,10 +1625,10 @@ struct UHT_STATICS
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
-		{ "Comment", "/**\n * Core Tentacle actor. Owns all subsystem components, manages viewer state,\n * holds the connection to the Tentacle app, and routes messages.\n *\n * Stream events and chat that work across platforms live on the actor itself\n * (On Follow, On Chat Message, Send Chat Message); each platform's own live on\n * its Twitch and Kick components.\n *\n * Tentacle hosts the engine WebSocket listener and this actor dials in, so\n * several games (an editor PIE session next to a packaged build) can be\n * connected at once and the game never opens a listening socket.\n */" },
+		{ "Comment", "/**\n * Core Tentacle actor. Owns all subsystem components, manages viewer state,\n * holds the connection to the Tentacle app, and routes messages.\n *\n * Stream events and chat that work across platforms live on the actor itself\n * (On Follow, On Chat Message, Send Chat Message); each platform's own live on\n * its Twitch, Kick, and YouTube components.\n *\n * Tentacle hosts the engine WebSocket listener and this actor dials in, so\n * several games (an editor PIE session next to a packaged build) can be\n * connected at once and the game never opens a listening socket.\n */" },
 		{ "IncludePath", "Base/Tentacle.h" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
-		{ "ToolTip", "Core Tentacle actor. Owns all subsystem components, manages viewer state,\nholds the connection to the Tentacle app, and routes messages.\n\nStream events and chat that work across platforms live on the actor itself\n(On Follow, On Chat Message, Send Chat Message); each platform's own live on\nits Twitch and Kick components.\n\nTentacle hosts the engine WebSocket listener and this actor dials in, so\nseveral games (an editor PIE session next to a packaged build) can be\nconnected at once and the game never opens a listening socket." },
+		{ "ToolTip", "Core Tentacle actor. Owns all subsystem components, manages viewer state,\nholds the connection to the Tentacle app, and routes messages.\n\nStream events and chat that work across platforms live on the actor itself\n(On Follow, On Chat Message, Send Chat Message); each platform's own live on\nits Twitch, Kick, and YouTube components.\n\nTentacle hosts the engine WebSocket listener and this actor dials in, so\nseveral games (an editor PIE session next to a packaged build) can be\nconnected at once and the game never opens a listening socket." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnStreamEvent_MetaData[] = {
 		{ "Category", "Tentacle|Stream" },
@@ -1514,9 +1680,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnDonation_MetaData[] = {
 		{ "Category", "Tentacle|Stream" },
-		{ "Comment", "/** A viewer donated, on any platform (bits on Twitch). Permission required on Twitch: \"Bits\" */" },
+		{ "Comment", "/** A viewer donated, on any platform (bits on Twitch, Super Chats and Super Stickers on YouTube). Permission required on Twitch: \"Bits\" */" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
-		{ "ToolTip", "A viewer donated, on any platform (bits on Twitch). Permission required on Twitch: \"Bits\"" },
+		{ "ToolTip", "A viewer donated, on any platform (bits on Twitch, Super Chats and Super Stickers on YouTube). Permission required on Twitch: \"Bits\"" },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnFollow_MetaData[] = {
 		{ "Category", "Tentacle|Stream" },
@@ -1558,6 +1724,12 @@ struct UHT_STATICS
 		{ "Category", "Tentacle" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OnDataStatusChanged_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/**\n\x09 * Fires when Get Data Status changes, as a session with Tentacle opens:\n\x09 * after On Connection Status Changed. A temporary status is also written to\n\x09 * the log as a warning.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "Fires when Get Data Status changes, as a session with Tentacle opens:\nafter On Connection Status Changed. A temporary status is also written to\nthe log as a warning." },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Twitch_MetaData[] = {
 		{ "Category", "Tentacle" },
 		{ "Comment", "/** Twitch on its own: every Twitch event, one delegate per kind, and the calls that address Twitch alone. */" },
@@ -1571,6 +1743,13 @@ struct UHT_STATICS
 		{ "EditInline", "true" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
 		{ "ToolTip", "Kick on its own: every Kick event, one delegate per kind, and the calls that address Kick alone." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_YouTube_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** YouTube on its own: every YouTube event, one delegate per kind, and the calls that address YouTube alone. */" },
+		{ "EditInline", "true" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "YouTube on its own: every YouTube event, one delegate per kind, and the calls that address YouTube alone." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Stream_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -1624,10 +1803,10 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Connections_MetaData[] = {
 		{ "Category", "Tentacle" },
-		{ "Comment", "/**\n\x09 * Signing the player in to Twitch and Kick from the game, and each\n\x09 * platform's connection. Only answered when Tentacle runs Embedded; the\n\x09 * Tentacle app has its own sign-in.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * Signing the player in to Twitch, Kick, and YouTube from the game, and each\n\x09 * platform's connection. Only answered when Tentacle runs Embedded; the\n\x09 * Tentacle app has its own sign-in.\n\x09 */" },
 		{ "EditInline", "true" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
-		{ "ToolTip", "Signing the player in to Twitch and Kick from the game, and each\nplatform's connection. Only answered when Tentacle runs Embedded; the\nTentacle app has its own sign-in." },
+		{ "ToolTip", "Signing the player in to Twitch, Kick, and YouTube from the game, and each\nplatform's connection. Only answered when Tentacle runs Embedded; the\nTentacle app has its own sign-in." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Settings_MetaData[] = {
 		{ "Comment", "// --- Settings & HTTP ---\n" },
@@ -1698,6 +1877,18 @@ struct UHT_STATICS
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
 		{ "ToolTip", "Embedded mode: the address of your Kick sign-in server, which holds your\nKick app's client secret and finishes and renews sign-ins with it. Empty\nuses Tentacle's." },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_YouTubeClientId_MetaData[] = {
+		{ "Category", "Tentacle|Embedded" },
+		{ "Comment", "/**\n\x09 * Embedded mode: the client ID of your own Google app, to sign the player in\n\x09 * to YouTube with. Tentacle has no Google app of its own, because Google gives\n\x09 * each app one daily quota, so a player can sign in to YouTube only with this\n\x09 * or with a Google app they set up themselves. Google asks for the app's\n\x09 * client secret too, so set YouTube Client Secret as well: one without the\n\x09 * other refuses YouTube sign-ins.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "Embedded mode: the client ID of your own Google app, to sign the player in\nto YouTube with. Tentacle has no Google app of its own, because Google gives\neach app one daily quota, so a player can sign in to YouTube only with this\nor with a Google app they set up themselves. Google asks for the app's\nclient secret too, so set YouTube Client Secret as well: one without the\nother refuses YouTube sign-ins." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_YouTubeClientSecret_MetaData[] = {
+		{ "Category", "Tentacle|Embedded" },
+		{ "Comment", "/**\n\x09 * Embedded mode: the client secret of the Google app YouTube Client Id names.\n\x09 * Google treats a device's secret as public, so it ships in the game like the\n\x09 * client ID.\n\x09 */" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "Embedded mode: the client secret of the Google app YouTube Client Id names.\nGoogle treats a device's secret as public, so it ships in the game like the\nclient ID." },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ConfigDirectory_MetaData[] = {
 		{ "Category", "Tentacle|Embedded" },
 		{ "Comment", "/**\n\x09 * Embedded mode: the folder Tentacle reads the game's config files from, the\n\x09 * timers, custom events, viewer properties, and bot commands the Tentacle\n\x09 * app's Data > Export writes there. Relative to the project folder\n\x09 * unless it is a full path. Every .json file in it is applied each time\n\x09 * Tentacle starts: what the files name is brought in line with them, what\n\x09 * they stop naming is removed (a viewer property is kept, with its values),\n\x09 * and what the game creates itself is never touched. The default folder ships inside a packaged\n\x09 * game with no setup. A folder of your own must be under Content and listed\n\x09 * in Project Settings > Packaging > Additional Non-Asset Directories to\n\x09 * Package.\n\x09 */" },
@@ -1706,9 +1897,9 @@ struct UHT_STATICS
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bCustomPermissions_MetaData[] = {
 		{ "Category", "Tentacle|Embedded" },
-		{ "Comment", "/**\n\x09 * Embedded mode: ask Twitch and Kick only for the permissions in Twitch\n\x09 * Permissions and Kick Permissions, rather than for everything Tentacle can\n\x09 * use, with the player choosing what to turn off. Chat is always asked for.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * Embedded mode: ask Twitch, Kick, and YouTube only for the permissions in\n\x09 * Twitch Permissions, Kick Permissions, and YouTube Permissions, rather than\n\x09 * for everything Tentacle can use, with the player choosing what to turn off.\n\x09 * Chat is always asked for.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
-		{ "ToolTip", "Embedded mode: ask Twitch and Kick only for the permissions in Twitch\nPermissions and Kick Permissions, rather than for everything Tentacle can\nuse, with the player choosing what to turn off. Chat is always asked for." },
+		{ "ToolTip", "Embedded mode: ask Twitch, Kick, and YouTube only for the permissions in\nTwitch Permissions, Kick Permissions, and YouTube Permissions, rather than\nfor everything Tentacle can use, with the player choosing what to turn off.\nChat is always asked for." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_TwitchPermissions_MetaData[] = {
 		{ "Category", "Tentacle|Embedded" },
@@ -1723,6 +1914,13 @@ struct UHT_STATICS
 		{ "EditCondition", "bCustomPermissions" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
 		{ "ToolTip", "Embedded mode: what a Kick sign-in asks for, with Custom Permissions on." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_YouTubePermissions_MetaData[] = {
+		{ "Category", "Tentacle|Embedded" },
+		{ "Comment", "/** Embedded mode: what a YouTube sign-in asks for, with Custom Permissions on. */" },
+		{ "EditCondition", "bCustomPermissions" },
+		{ "ModuleRelativePath", "Public/Base/Tentacle.h" },
+		{ "ToolTip", "Embedded mode: what a YouTube sign-in asks for, with Custom Permissions on." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_SessionId_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -1759,8 +1957,10 @@ struct UHT_STATICS
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnSubscriptionRenewal;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnViewerAdded;
 	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnConnectionStatusChanged;
+	static const UECodeGen_Private::FMulticastDelegatePropertyParams NewProp_OnDataStatusChanged;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Twitch;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Kick;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_YouTube;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Stream;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Obs;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_ViewerProperties;
@@ -1788,6 +1988,8 @@ struct UHT_STATICS
 	static const UECodeGen_Private::FStrPropertyParams NewProp_TwitchClientId;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_KickClientId;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_KickSignInServerUrl;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_YouTubeClientId;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_YouTubeClientSecret;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_ConfigDirectory;
 	static void NewProp_bCustomPermissions_SetBit(void* Obj)
 	{
@@ -1796,6 +1998,7 @@ struct UHT_STATICS
 	static const UECodeGen_Private::FBoolPropertyParams NewProp_bCustomPermissions;
 	static const UECodeGen_Private::FStructPropertyParams NewProp_TwitchPermissions;
 	static const UECodeGen_Private::FStructPropertyParams NewProp_KickPermissions;
+	static const UECodeGen_Private::FStructPropertyParams NewProp_YouTubePermissions;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_SessionId;
 	static const UECodeGen_Private::FBytePropertyParams NewProp_ConnectionStatus_Underlying;
 	static const UECodeGen_Private::FEnumPropertyParams NewProp_ConnectionStatus;
@@ -1813,7 +2016,9 @@ struct UHT_STATICS
 		{ .NameUTF8 = UTF8TEXT("Disconnect"), .Pointer = &ATentacle::execDisconnect },
 		{ .NameUTF8 = UTF8TEXT("FindViewerById"), .Pointer = &ATentacle::execFindViewerById },
 		{ .NameUTF8 = UTF8TEXT("GetChatMessageMaxLength"), .Pointer = &ATentacle::execGetChatMessageMaxLength },
+		{ .NameUTF8 = UTF8TEXT("GetDataStatus"), .Pointer = &ATentacle::execGetDataStatus },
 		{ .NameUTF8 = UTF8TEXT("IsConnected"), .Pointer = &ATentacle::execIsConnected },
+		{ .NameUTF8 = UTF8TEXT("IsDataTemporary"), .Pointer = &ATentacle::execIsDataTemporary },
 		{ .NameUTF8 = UTF8TEXT("IsEmbedded"), .Pointer = &ATentacle::execIsEmbedded },
 		{ .NameUTF8 = UTF8TEXT("SendChatMessage"), .Pointer = &ATentacle::execSendChatMessage },
 		{ .NameUTF8 = UTF8TEXT("SendChatMessageToViewer"), .Pointer = &ATentacle::execSendChatMessageToViewer },
@@ -1826,7 +2031,9 @@ struct UHT_STATICS
 		{ &Z_Construct_UFunction_ATentacle_Disconnect, "Disconnect" }, // 3acf8df518d9a8919c56246e873f9f0f7d629cda
 		{ &Z_Construct_UFunction_ATentacle_FindViewerById, "FindViewerById" }, // 6fd43b0f5017abdbb312c20d25df80d54506921f
 		{ &Z_Construct_UFunction_ATentacle_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // 566d904e762264c30e85ee4c6a728766e74a090e
+		{ &Z_Construct_UFunction_ATentacle_GetDataStatus, "GetDataStatus" }, // fbd75de23c529b6ba145be12a3b5c261382cb0f1
 		{ &Z_Construct_UFunction_ATentacle_IsConnected, "IsConnected" }, // 4a4485f65a8245f2be6dde130f510a5b99181327
+		{ &Z_Construct_UFunction_ATentacle_IsDataTemporary, "IsDataTemporary" }, // 71a88a6562cf5981971c6d264a1cff594820473f
 		{ &Z_Construct_UFunction_ATentacle_IsEmbedded, "IsEmbedded" }, // 2b52c96a7379cb20fd05bacd0f51fd4884f0f857
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnBan__DelegateSignature, "OnBan__DelegateSignature" }, // e1626a4c3b691c3ba549c1b154bd31ed3ddd1d24
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnChannelUpdate__DelegateSignature, "OnChannelUpdate__DelegateSignature" }, // 2ce2a789a306144461cecbb34b69eb3c2fae0336
@@ -1836,6 +2043,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmojis__DelegateSignature, "OnChatMessageWithEmojis__DelegateSignature" }, // 80403a1b02516940cdb59c0ceb80d3d0918828fe
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmotes__DelegateSignature, "OnChatMessageWithEmotes__DelegateSignature" }, // c4ac0a2f1ff51fbaa630c077d9e18b92ff45683e
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__DelegateSignature, "OnConnectionStatusChanged__DelegateSignature" }, // a29aff3a12a8c308618c793e43658a1dc126f308
+		{ &Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature, "OnDataStatusChanged__DelegateSignature" }, // 19735c70da0c69b8efef2cdaa2e23b8ac105a664
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnDonation__DelegateSignature, "OnDonation__DelegateSignature" }, // 6bc9bfd9df284d8a923a8887a43a290b9c76acf5
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnFollow__DelegateSignature, "OnFollow__DelegateSignature" }, // 27332026a5a206fbc6c27481c45c40175fd9737d
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnRedemption__DelegateSignature, "OnRedemption__DelegateSignature" }, // 845a3ec91a60dc9909918f96ce015b63b957700d
@@ -1844,7 +2052,7 @@ struct UHT_STATICS
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnSubscriptionGift__DelegateSignature, "OnSubscriptionGift__DelegateSignature" }, // c1836c6e391505915a780715a066ef53350a3f8b
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnSubscriptionRenewal__DelegateSignature, "OnSubscriptionRenewal__DelegateSignature" }, // fc4b8662175c4fc3961df697bbe58d0e3b8fb9c3
 		{ &Z_Construct_UDelegateFunction_ATentacle_OnViewerAdded__DelegateSignature, "OnViewerAdded__DelegateSignature" }, // 036b5b79df6ebe78f667f961143547939681a2ff
-		{ &Z_Construct_UFunction_ATentacle_SendChatMessage, "SendChatMessage" }, // 9f416b902e93726a4e6ca9e6f275ef8c01e3d626
+		{ &Z_Construct_UFunction_ATentacle_SendChatMessage, "SendChatMessage" }, // 3141e633c4247ab71814f8c516bb570bbad715c5
 		{ &Z_Construct_UFunction_ATentacle_SendChatMessageToViewer, "SendChatMessageToViewer" }, // 6043f9f8b83d68b011299db662b4f7c893fa70f3
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
@@ -1871,8 +2079,10 @@ const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_O
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnSubscriptionRenewal = { "OnSubscriptionRenewal", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, OnSubscriptionRenewal), Z_Construct_UDelegateFunction_ATentacle_OnSubscriptionRenewal__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnSubscriptionRenewal_MetaData), NewProp_OnSubscriptionRenewal_MetaData) }; // fc4b8662175c4fc3961df697bbe58d0e3b8fb9c3
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnViewerAdded = { "OnViewerAdded", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, OnViewerAdded), Z_Construct_UDelegateFunction_ATentacle_OnViewerAdded__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnViewerAdded_MetaData), NewProp_OnViewerAdded_MetaData) }; // 036b5b79df6ebe78f667f961143547939681a2ff
 const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnConnectionStatusChanged = { "OnConnectionStatusChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, OnConnectionStatusChanged), Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnConnectionStatusChanged_MetaData), NewProp_OnConnectionStatusChanged_MetaData) }; // a29aff3a12a8c308618c793e43658a1dc126f308
+const UECodeGen_Private::FMulticastDelegatePropertyParams UHT_STATICS::NewProp_OnDataStatusChanged = { "OnDataStatusChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, OnDataStatusChanged), Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnDataStatusChanged_MetaData), NewProp_OnDataStatusChanged_MetaData) }; // 19735c70da0c69b8efef2cdaa2e23b8ac105a664
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Twitch = { "Twitch", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, Twitch), Z_Construct_UClass_UTentacle_Twitch, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Twitch_MetaData), NewProp_Twitch_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Kick = { "Kick", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, Kick), Z_Construct_UClass_UTentacle_Kick, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Kick_MetaData), NewProp_Kick_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_YouTube = { "YouTube", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, YouTube), Z_Construct_UClass_UTentacle_YouTube, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_YouTube_MetaData), NewProp_YouTube_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Stream = { "Stream", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, Stream), Z_Construct_UClass_UTentacle_Stream, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Stream_MetaData), NewProp_Stream_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_Obs = { "Obs", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, Obs), Z_Construct_UClass_UTentacle_Obs, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Obs_MetaData), NewProp_Obs_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams UHT_STATICS::NewProp_ViewerProperties = { "ViewerProperties", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, ViewerProperties), Z_Construct_UClass_UTentacle_ViewerProperties, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ViewerProperties_MetaData), NewProp_ViewerProperties_MetaData) };
@@ -1889,17 +2099,20 @@ const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_SessionLabel = 
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ConnectionPassword = { "ConnectionPassword", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, ConnectionPassword), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ConnectionPassword_MetaData), NewProp_ConnectionPassword_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_DataDirectoryOverride = { "DataDirectoryOverride", nullptr, (EPropertyFlags)0x0010040000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, DataDirectoryOverride), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DataDirectoryOverride_MetaData), NewProp_DataDirectoryOverride_MetaData) };
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_EditorMode_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_EditorMode = { "EditorMode", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, EditorMode), Z_Construct_UEnum_Tentacle_ETclTentacleMode, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_EditorMode_MetaData), NewProp_EditorMode_MetaData) }; // 5109b3d8bfcf4c3b9431174ffdd9fedc41adc25f
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_EditorMode = { "EditorMode", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, EditorMode), Z_Construct_UEnum_Tentacle_ETclTentacleMode, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_EditorMode_MetaData), NewProp_EditorMode_MetaData) }; // 7feb017b7b7d68a8e8eb7521d2781729dddde99f
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_BuildMode_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_BuildMode = { "BuildMode", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, BuildMode), Z_Construct_UEnum_Tentacle_ETclTentacleMode, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BuildMode_MetaData), NewProp_BuildMode_MetaData) }; // 5109b3d8bfcf4c3b9431174ffdd9fedc41adc25f
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_BuildMode = { "BuildMode", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, BuildMode), Z_Construct_UEnum_Tentacle_ETclTentacleMode, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BuildMode_MetaData), NewProp_BuildMode_MetaData) }; // 7feb017b7b7d68a8e8eb7521d2781729dddde99f
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_EmbeddedDataDirectory = { "EmbeddedDataDirectory", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, EmbeddedDataDirectory), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_EmbeddedDataDirectory_MetaData), NewProp_EmbeddedDataDirectory_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_TwitchClientId = { "TwitchClientId", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, TwitchClientId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_TwitchClientId_MetaData), NewProp_TwitchClientId_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_KickClientId = { "KickClientId", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, KickClientId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_KickClientId_MetaData), NewProp_KickClientId_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_KickSignInServerUrl = { "KickSignInServerUrl", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, KickSignInServerUrl), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_KickSignInServerUrl_MetaData), NewProp_KickSignInServerUrl_MetaData) };
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_YouTubeClientId = { "YouTubeClientId", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, YouTubeClientId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_YouTubeClientId_MetaData), NewProp_YouTubeClientId_MetaData) };
+const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_YouTubeClientSecret = { "YouTubeClientSecret", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, YouTubeClientSecret), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_YouTubeClientSecret_MetaData), NewProp_YouTubeClientSecret_MetaData) };
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_ConfigDirectory = { "ConfigDirectory", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, ConfigDirectory), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ConfigDirectory_MetaData), NewProp_ConfigDirectory_MetaData) };
 const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_bCustomPermissions = { "bCustomPermissions", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(ATentacle), &UHT_STATICS::NewProp_bCustomPermissions_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bCustomPermissions_MetaData), NewProp_bCustomPermissions_MetaData) };
 const UECodeGen_Private::FStructPropertyParams UHT_STATICS::NewProp_TwitchPermissions = { "TwitchPermissions", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Struct, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, TwitchPermissions), Z_Construct_UScriptStruct_FTclPermissionPolicy, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_TwitchPermissions_MetaData), NewProp_TwitchPermissions_MetaData) }; // cdab89ed9a648fb3fbccbe3ee359a328b898111c
 const UECodeGen_Private::FStructPropertyParams UHT_STATICS::NewProp_KickPermissions = { "KickPermissions", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Struct, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, KickPermissions), Z_Construct_UScriptStruct_FTclPermissionPolicy, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_KickPermissions_MetaData), NewProp_KickPermissions_MetaData) }; // cdab89ed9a648fb3fbccbe3ee359a328b898111c
+const UECodeGen_Private::FStructPropertyParams UHT_STATICS::NewProp_YouTubePermissions = { "YouTubePermissions", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Struct, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, YouTubePermissions), Z_Construct_UScriptStruct_FTclPermissionPolicy, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_YouTubePermissions_MetaData), NewProp_YouTubePermissions_MetaData) }; // cdab89ed9a648fb3fbccbe3ee359a328b898111c
 const UECodeGen_Private::FStrPropertyParams UHT_STATICS::NewProp_SessionId = { "SessionId", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Str, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, SessionId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SessionId_MetaData), NewProp_SessionId_MetaData) };
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_ConnectionStatus_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_ConnectionStatus = { "ConnectionStatus", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(ATentacle, ConnectionStatus), Z_Construct_UEnum_Tentacle_ETclConnectionStatus, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ConnectionStatus_MetaData), NewProp_ConnectionStatus_MetaData) }; // d3d731bcd7d05321fb88c4d50460488ade438021
@@ -1921,8 +2134,10 @@ const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] 
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnSubscriptionRenewal,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnViewerAdded,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnConnectionStatusChanged,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_OnDataStatusChanged,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Twitch,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Kick,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_YouTube,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Stream,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Obs,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ViewerProperties,
@@ -1946,10 +2161,13 @@ const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] 
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_TwitchClientId,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_KickClientId,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_KickSignInServerUrl,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_YouTubeClientId,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_YouTubeClientSecret,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ConfigDirectory,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_bCustomPermissions,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_TwitchPermissions,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_KickPermissions,
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_YouTubePermissions,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_SessionId,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ConnectionStatus_Underlying,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ConnectionStatus,
@@ -2024,14 +2242,14 @@ ATentacle::~ATentacle() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ATentacle, TEXT("ATentacle"), &Z_Registration_Info_UClass_ATentacle, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATentacle), 2966557728U) },
+		{ Z_Construct_UClass_ATentacle, TEXT("ATentacle"), &Z_Registration_Info_UClass_ATentacle, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATentacle), 3003143626U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h__Script_Tentacle_a03778c3ad1626efc5e4878533e5a39c6db3b95f{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h__Script_Tentacle_00a340d187ca615549c665043902a56276aa71e6{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

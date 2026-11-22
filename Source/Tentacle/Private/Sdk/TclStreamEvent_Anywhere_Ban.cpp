@@ -6,6 +6,7 @@
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_Ban.h"
 #include "TclStreamEvent_Kick_ModerationBanned.h"
+#include "TclStreamEvent_YouTube_UserBanned.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Anywhere_Ban* UTclStreamEvent_Anywhere_Ban::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -64,6 +65,24 @@ UTclStreamEvent_Kick_ModerationBanned* UTclStreamEvent_Anywhere_Ban::GetKickEven
 	}
 	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
 	UTclStreamEvent_Kick_ModerationBanned* Typed = Cast<UTclStreamEvent_Kick_ModerationBanned>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_YouTube_UserBanned* UTclStreamEvent_Anywhere_Ban::GetYouTubeEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::YouTube)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_Ban::GetYouTubeEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_YouTube_UserBanned* Typed = Cast<UTclStreamEvent_YouTube_UserBanned>(Event);
 	bSuccess = (Typed != nullptr);
 	return Typed;
 }

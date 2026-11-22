@@ -17,8 +17,8 @@
  * opens the sign-in page, Cancel abandons a sign-in in progress, and Disconnect
  * signs the account out. The first Text Block inside it reads the label, unless
  * Set Label is off, and the button is disabled while it cannot be pressed. On
- * Sign In State Changed hands you the whole state, the status line and
- * Twitch's code included, to show wherever you like.
+ * Sign In State Changed hands you the whole state, the status line and the
+ * code for Twitch or YouTube included, to show wherever you like.
  *
  * Only Tentacle embedded in the game signs players in; with the Tentacle app the
  * button stays disabled. For a button of your own, use Create Sign In

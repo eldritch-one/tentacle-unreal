@@ -32,11 +32,11 @@ struct UHT_STATICS
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Base fields shared by all stream events (Twitch and Kick). */" },
+		{ "Comment", "/** Base fields shared by all stream events (every platform). */" },
 		{ "DisplayName", "StreamEventBase" },
 		{ "IncludePath", "Sdk/TclStreamEventBase.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventBase.h" },
-		{ "ToolTip", "Base fields shared by all stream events (Twitch and Kick)." },
+		{ "ToolTip", "Base fields shared by all stream events (every platform)." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CreatedAt_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -146,14 +146,14 @@ UTclStreamEventBase::~UTclStreamEventBase() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventBase_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventBase_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEventBase, TEXT("UTclStreamEventBase"), &Z_Registration_Info_UClass_UTclStreamEventBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEventBase), 2731976949U) },
+		{ Z_Construct_UClass_UTclStreamEventBase, TEXT("UTclStreamEventBase"), &Z_Registration_Info_UClass_UTclStreamEventBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEventBase), 1966070371U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventBase_h__Script_Tentacle_a05e8637892ec11e03fd891087f0986dbf12b561{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventBase_h__Script_Tentacle_34d0b74149ed91e1751e25638c8e4231258ecba4{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

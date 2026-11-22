@@ -4,6 +4,10 @@
 #include "Base/Tentacle.h"
 #include "Base/Tentacle_Stream.h"
 
+// Every member here is deprecated (ELD-425) and goes in 1.4.0 (ELD-426); until
+// then they keep working, so the plugin's own uses of them are not warnings.
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
 void
 UTentacle_TwitchExtras::BeginIncomingRaid()
 {
@@ -22,3 +26,5 @@ UTentacle_TwitchExtras::EndIncomingRaid()
 	if (Tentacle && Tentacle->Stream)
 		Tentacle->Stream->MirrorRaidEnded();
 }
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

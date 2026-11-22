@@ -13,6 +13,23 @@
 #include "Sdk/TclStreamEvent_Anywhere_ChatMessage.h"
 #include "Sdk/TclStreamEvent_Twitch_ChatMessage.h"
 #include "Sdk/TclStreamEvent_Twitch_Raid.h"
+#include "Sdk/TclStreamEvent_Anywhere_Ban.h"
+#include "Sdk/TclStreamEvent_Anywhere_Donation.h"
+#include "Sdk/TclStreamEvent_Anywhere_Subscription.h"
+#include "Sdk/TclStreamEvent_Anywhere_SubscriptionGift.h"
+#include "Sdk/TclStreamEvent_Anywhere_SubscriptionRenewal.h"
+#include "Sdk/TclStreamEvent_YouTube_ChatEnded.h"
+#include "Sdk/TclStreamEvent_YouTube_GiftMembershipReceived.h"
+#include "Sdk/TclStreamEvent_YouTube_MemberMilestoneChat.h"
+#include "Sdk/TclStreamEvent_YouTube_MembershipGifting.h"
+#include "Sdk/TclStreamEvent_YouTube_MessageDeleted.h"
+#include "Sdk/TclStreamEvent_YouTube_NewSponsor.h"
+#include "Sdk/TclStreamEvent_YouTube_SponsorOnlyModeEnded.h"
+#include "Sdk/TclStreamEvent_YouTube_SponsorOnlyModeStarted.h"
+#include "Sdk/TclStreamEvent_YouTube_SuperChat.h"
+#include "Sdk/TclStreamEvent_YouTube_SuperSticker.h"
+#include "Sdk/TclStreamEvent_YouTube_TextMessage.h"
+#include "Sdk/TclStreamEvent_YouTube_UserBanned.h"
 #include "Sdk/TclPlatformPermissionNeeded.h"
 #include "Sdk/TclPlatformConnection.h"
 #include "Utilities/TclEnumUtils.h"
@@ -76,11 +93,28 @@ void UTclTestRecorder::Root_OnFollow(const UTclStreamEvent_Anywhere_Follow* Even
 void UTclTestRecorder::Root_OnChatJoin(UTclViewer* Viewer) { Record(TEXT("Root_OnChatJoin"), nullptr, Viewer); }
 void UTclTestRecorder::Root_OnChatMessage(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer) { Record(TEXT("Root_OnChatMessage"), ChatMessage, Viewer); }
 void UTclTestRecorder::Root_OnChatCommand(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer) { Record(TEXT("Root_OnChatCommand"), ChatMessage, Viewer); }
+void UTclTestRecorder::Root_OnBan(const UTclStreamEvent_Anywhere_Ban* Event, UTclViewer* Viewer) { Record(TEXT("Root_OnBan"), Event, Viewer); }
+void UTclTestRecorder::Root_OnDonation(const UTclStreamEvent_Anywhere_Donation* Event, UTclViewer* Viewer) { Record(TEXT("Root_OnDonation"), Event, Viewer); }
+void UTclTestRecorder::Root_OnSubscription(const UTclStreamEvent_Anywhere_Subscription* Event, UTclViewer* Viewer) { Record(TEXT("Root_OnSubscription"), Event, Viewer); }
+void UTclTestRecorder::Root_OnSubscriptionGift(const UTclStreamEvent_Anywhere_SubscriptionGift* Event, UTclViewer* Viewer) { Record(TEXT("Root_OnSubscriptionGift"), Event, Viewer); }
+void UTclTestRecorder::Root_OnSubscriptionRenewal(const UTclStreamEvent_Anywhere_SubscriptionRenewal* Event, UTclViewer* Viewer) { Record(TEXT("Root_OnSubscriptionRenewal"), Event, Viewer); }
 void UTclTestRecorder::Twitch_OnChannelFollow(const UTclStreamEvent_Twitch_Follow* Event, UTclViewer* Viewer) { Record(TEXT("Twitch_OnChannelFollow"), Event, Viewer); }
 void UTclTestRecorder::Twitch_OnChannelChatMessage(const UTclStreamEvent_Twitch_ChatMessage* Event, UTclViewer* Viewer) { Record(TEXT("Twitch_OnChannelChatMessage"), Event, Viewer); }
 void UTclTestRecorder::Twitch_OnChannelRaid(const UTclStreamEvent_Twitch_Raid* Event, UTclViewer* Viewer) { Record(TEXT("Twitch_OnChannelRaid"), Event, Viewer); }
 void UTclTestRecorder::TwitchExtras_OnIncomingRaidEnded() { Record(TEXT("TwitchExtras_OnIncomingRaidEnded"), nullptr, nullptr); }
 void UTclTestRecorder::Kick_OnChannelFollow(const UTclStreamEvent_Kick_ChannelFollowed* Event, UTclViewer* Viewer) { Record(TEXT("Kick_OnChannelFollow"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnChatEnded(const UTclStreamEvent_YouTube_ChatEnded* Event) { Record(TEXT("YouTube_OnChatEnded"), Event, nullptr); }
+void UTclTestRecorder::YouTube_OnGiftMembershipReceived(const UTclStreamEvent_YouTube_GiftMembershipReceived* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnGiftMembershipReceived"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnMemberMilestoneChat(const UTclStreamEvent_YouTube_MemberMilestoneChat* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnMemberMilestoneChat"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnMembershipGifting(const UTclStreamEvent_YouTube_MembershipGifting* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnMembershipGifting"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnMessageDeleted(const UTclStreamEvent_YouTube_MessageDeleted* Event) { Record(TEXT("YouTube_OnMessageDeleted"), Event, nullptr); }
+void UTclTestRecorder::YouTube_OnNewSponsor(const UTclStreamEvent_YouTube_NewSponsor* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnNewSponsor"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnSponsorOnlyModeEnded(const UTclStreamEvent_YouTube_SponsorOnlyModeEnded* Event) { Record(TEXT("YouTube_OnSponsorOnlyModeEnded"), Event, nullptr); }
+void UTclTestRecorder::YouTube_OnSponsorOnlyModeStarted(const UTclStreamEvent_YouTube_SponsorOnlyModeStarted* Event) { Record(TEXT("YouTube_OnSponsorOnlyModeStarted"), Event, nullptr); }
+void UTclTestRecorder::YouTube_OnSuperChat(const UTclStreamEvent_YouTube_SuperChat* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnSuperChat"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnSuperSticker(const UTclStreamEvent_YouTube_SuperSticker* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnSuperSticker"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnTextMessage(const UTclStreamEvent_YouTube_TextMessage* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnTextMessage"), Event, Viewer); }
+void UTclTestRecorder::YouTube_OnUserBanned(const UTclStreamEvent_YouTube_UserBanned* Event, UTclViewer* Viewer) { Record(TEXT("YouTube_OnUserBanned"), Event, Viewer); }
 void UTclTestRecorder::OnViewerAdded_Actor(const UTclViewer* Viewer) { Record(TEXT("OnViewerAdded_Actor"), nullptr, Viewer); }
 void UTclTestRecorder::OnViewerAdded_Viewers(const UTclViewer* Viewer) { Record(TEXT("OnViewerAdded_Viewers"), nullptr, Viewer); }
 void UTclTestRecorder::OnCustomEvent(const UTclCustomEvent* Event, UTclViewer* Viewer) { Record(TEXT("OnCustomEvent"), Event, Viewer, Event ? Event->Name : FString()); }
@@ -98,6 +132,11 @@ void UTclTestRecorder::OnIntValueChangedFromApp(int32 NewValue, int32 OldValue) 
 void UTclTestRecorder::OnIntValueCommittedFromApp(int32 NewValue) { Record(TEXT("OnValueCommittedFromApp"), nullptr, nullptr, FString::FromInt(NewValue)); }
 void UTclTestRecorder::OnDefinitionComplete(ETclDefinitionResult Result) { Record(TEXT("OnDefinitionComplete"), nullptr, nullptr, UEnum::GetValueAsString(Result)); }
 void UTclTestRecorder::OnConnectionStatusChanged(ETclConnectionStatus ConnectionStatus) { Record(TEXT("OnConnectionStatusChanged"), nullptr, nullptr, UEnum::GetValueAsString(ConnectionStatus)); }
+void UTclTestRecorder::OnDataStatusChanged(const FTclDataStatus& DataStatus)
+{
+	Record(TEXT("OnDataStatusChanged"), nullptr, nullptr,
+		FString::Printf(TEXT("%s|%s|%s"), *UEnum::GetValueAsString(DataStatus.State), *UEnum::GetValueAsString(DataStatus.Reason), *DataStatus.DataFolder));
+}
 
 void UTclTestRecorder::OnGetStreams(const FTclTwitchApiGetStreamsOutput& Response, int32 StatusCode, const FString& ErrorMessage)
 {

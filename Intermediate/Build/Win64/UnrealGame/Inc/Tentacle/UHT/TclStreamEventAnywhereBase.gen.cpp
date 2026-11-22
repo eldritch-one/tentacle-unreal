@@ -141,6 +141,65 @@ DEFINE_FUNCTION(UTclStreamEventAnywhereBase::execIsFromTwitch)
 }
 // ********** End Class UTclStreamEventAnywhereBase Function IsFromTwitch **************************
 
+// ********** Begin Class UTclStreamEventAnywhereBase Function IsFromYouTube ***********************
+#ifdef UHT_STATICS
+#error UHT_STATICS already defined
+#endif
+#define UHT_STATICS Z_Construct_UFunction_UTclStreamEventAnywhereBase_IsFromYouTube_Statics
+struct UHT_STATICS
+{
+	struct TclStreamEventAnywhereBase_eventIsFromYouTube_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Type_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** True when this event came from YouTube. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventAnywhereBase.h" },
+		{ "ToolTip", "True when this event came from YouTube." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function IsFromYouTube constinit property declarations *************************
+	static void NewProp_ReturnValue_SetBit(void* Obj)
+	{
+		((TclStreamEventAnywhereBase_eventIsFromYouTube_Parms*)Obj)->ReturnValue = 1;
+	}
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function IsFromYouTube constinit property declarations ***************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function IsFromYouTube Property Definitions ************************************
+const UECodeGen_Private::FBoolPropertyParams UHT_STATICS::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, nullptr, nullptr, 1, sizeof(bool), sizeof(TclStreamEventAnywhereBase_eventIsFromYouTube_Parms), &UHT_STATICS::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(UHT_STATICS::PropPointers) < 2048);
+// ********** End Function IsFromYouTube Property Definitions **************************************
+const UECodeGen_Private::FFunctionParams UHT_STATICS::FuncParams = { { (FTypeConstructFunc*)Z_Construct_UClass_UTclStreamEventAnywhereBase, nullptr, "IsFromYouTube", UHT_STATICS::PropPointers, UE_ARRAY_COUNT(UHT_STATICS::PropPointers), DataSizeOf<UHT_STATICS::TclStreamEventAnywhereBase_eventIsFromYouTube_Parms>(), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(UHT_STATICS::Type_MetaData), UHT_STATICS::Type_MetaData)},  };
+static_assert(sizeof(UHT_STATICS::TclStreamEventAnywhereBase_eventIsFromYouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclStreamEventAnywhereBase_IsFromYouTube(ETypeConstructPhase Phase)
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, UHT_STATICS::FuncParams);
+	}
+	return ReturnFunction;
+}
+#undef UHT_STATICS
+DEFINE_FUNCTION(UTclStreamEventAnywhereBase::execIsFromYouTube)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsFromYouTube();
+	P_NATIVE_END;
+}
+// ********** End Class UTclStreamEventAnywhereBase Function IsFromYouTube *************************
+
 // ********** Begin Class UTclStreamEventAnywhereBase **********************************************
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
@@ -171,11 +230,13 @@ struct UHT_STATICS
 	static constexpr UE::CodeGen::FClassNativeFunction Funcs[] = {
 		{ .NameUTF8 = UTF8TEXT("IsFromKick"), .Pointer = &UTclStreamEventAnywhereBase::execIsFromKick },
 		{ .NameUTF8 = UTF8TEXT("IsFromTwitch"), .Pointer = &UTclStreamEventAnywhereBase::execIsFromTwitch },
+		{ .NameUTF8 = UTF8TEXT("IsFromYouTube"), .Pointer = &UTclStreamEventAnywhereBase::execIsFromYouTube },
 	};
 	static FTypeConstructFunc* DependentSingletons[];
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclStreamEventAnywhereBase_IsFromKick, "IsFromKick" }, // ebff7eae2949fdba8efe9fdecd8bfd9dec202fb3
 		{ &Z_Construct_UFunction_UTclStreamEventAnywhereBase_IsFromTwitch, "IsFromTwitch" }, // 4551ec4851260c5a70f60922482ccb55755f3506
+		{ &Z_Construct_UFunction_UTclStreamEventAnywhereBase_IsFromYouTube, "IsFromYouTube" }, // cde2c6f1511efbc880204fbdfda01b2a0b822c70
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -186,7 +247,7 @@ struct UHT_STATICS
 
 // ********** Begin Class UTclStreamEventAnywhereBase Property Definitions *************************
 const UECodeGen_Private::FBytePropertyParams UHT_STATICS::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEventAnywhereBase, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 7620746a10e1d6e50d51ce865674e802821eafb7
+const UECodeGen_Private::FEnumPropertyParams UHT_STATICS::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEventAnywhereBase, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 5a38ea08a6ec159a3692361721fb23119659d1f4
 const UECodeGen_Private::FPropertyParamsBase* const UHT_STATICS::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Platform_Underlying,
 	(const UECodeGen_Private::FPropertyParamsBase*)&UHT_STATICS::NewProp_Platform,
@@ -261,14 +322,14 @@ UTclStreamEventAnywhereBase::~UTclStreamEventAnywhereBase() {}
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEventAnywhereBase, TEXT("UTclStreamEventAnywhereBase"), &Z_Registration_Info_UClass_UTclStreamEventAnywhereBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEventAnywhereBase), 431192088U) },
+		{ Z_Construct_UClass_UTclStreamEventAnywhereBase, TEXT("UTclStreamEventAnywhereBase"), &Z_Registration_Info_UClass_UTclStreamEventAnywhereBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEventAnywhereBase), 2054091620U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h__Script_Tentacle_beb906f94f51ec5875ef01f2d2637508410cddde{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h__Script_Tentacle_a5580eeaadd8a617b45949777fe25a63da5416c2{
 	TEXT("/Script/Tentacle"),
 	UHT_STATICS::ClassInfo, UE_ARRAY_COUNT(UHT_STATICS::ClassInfo),
 	nullptr, 0,

@@ -44,11 +44,15 @@ struct UHT_STATICS
 		{ "Twitch.Comment", "/** \"twitch\" */" },
 		{ "Twitch.Name", "ETclStreamPlatform::Twitch" },
 		{ "Twitch.ToolTip", "\"twitch\"" },
+		{ "YouTube.Comment", "/** \"youtube\" */" },
+		{ "YouTube.Name", "ETclStreamPlatform::YouTube" },
+		{ "YouTube.ToolTip", "\"youtube\"" },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "ETclStreamPlatform::Twitch", (int64)ETclStreamPlatform::Twitch },
 		{ "ETclStreamPlatform::Kick", (int64)ETclStreamPlatform::Kick },
+		{ "ETclStreamPlatform::YouTube", (int64)ETclStreamPlatform::YouTube },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 }; // struct UHT_STATICS 
@@ -89,14 +93,14 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamPlatform(ETypeConstructPhase Phase)
 #ifdef UHT_STATICS
 #error UHT_STATICS already defined
 #endif
-#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h__Script_Tentacle_Statics
+#define UHT_STATICS Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h__Script_Tentacle_Statics
 struct UHT_STATICS
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ Z_Construct_UEnum_Tentacle_ETclStreamPlatform, TEXT("ETclStreamPlatform"), &ZRIE_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1981838442U) },
+		{ Z_Construct_UEnum_Tentacle_ETclStreamPlatform, TEXT("ETclStreamPlatform"), &ZRIE_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1513679368U) },
 	};
 }; // UHT_STATICS 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h__Script_Tentacle_b5148606b322a7364af65ffdf68e1b7ea6f38b92{
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_8_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h__Script_Tentacle_305112363e3b15f052c09d2233b635d6a44d646d{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
