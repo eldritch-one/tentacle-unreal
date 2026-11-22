@@ -15,9 +15,18 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChatMessage_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_ChatMessage_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_TextMessage_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEventAnywhereBase();
 	UPackage* Z_Construct_UPackage__Script_Tentacle();
 // End Cross Module References
+	DEFINE_FUNCTION(UTclStreamEvent_Anywhere_ChatMessage::execGetYouTubeEvent)
+	{
+		P_GET_UBOOL_REF(Z_Param_Out_bSuccess);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTclStreamEvent_YouTube_TextMessage**)Z_Param__Result=P_THIS->GetYouTubeEvent(Z_Param_Out_bSuccess);
+		P_NATIVE_END;
+	}
 	DEFINE_FUNCTION(UTclStreamEvent_Anywhere_ChatMessage::execGetKickEvent)
 	{
 		P_GET_UBOOL_REF(Z_Param_Out_bSuccess);
@@ -40,6 +49,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 		static const FNameNativePtrPair Funcs[] = {
 			{ "GetKickEvent", &UTclStreamEvent_Anywhere_ChatMessage::execGetKickEvent },
 			{ "GetTwitchEvent", &UTclStreamEvent_Anywhere_ChatMessage::execGetTwitchEvent },
+			{ "GetYouTubeEvent", &UTclStreamEvent_Anywhere_ChatMessage::execGetYouTubeEvent },
 		};
 		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 	}
@@ -131,6 +141,50 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 		}
 		return ReturnFunction;
 	}
+	struct Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics
+	{
+		struct TclStreamEvent_Anywhere_ChatMessage_eventGetYouTubeEvent_Parms
+		{
+			bool bSuccess;
+			UTclStreamEvent_YouTube_TextMessage* ReturnValue;
+		};
+		static void NewProp_bSuccess_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_bSuccess;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+	void Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit(void* Obj)
+	{
+		((TclStreamEvent_Anywhere_ChatMessage_eventGetYouTubeEvent_Parms*)Obj)->bSuccess = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_bSuccess = { "bSuccess", nullptr, (EPropertyFlags)0x0010000000000180, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclStreamEvent_Anywhere_ChatMessage_eventGetYouTubeEvent_Parms), &Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclStreamEvent_Anywhere_ChatMessage_eventGetYouTubeEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_YouTube_TextMessage_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_bSuccess,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_ChatMessage.h" },
+		{ "ToolTip", "Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage, nullptr, "GetYouTubeEvent", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::TclStreamEvent_Anywhere_ChatMessage_eventGetYouTubeEvent_Parms), Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54420401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
 	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamEvent_Anywhere_ChatMessage);
 	UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_NoRegister()
 	{
@@ -191,15 +245,16 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetKickEvent, "GetKickEvent" }, // 2455581387
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetTwitchEvent, "GetTwitchEvent" }, // 2348235027
+		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_ChatMessage_GetYouTubeEvent, "GetYouTubeEvent" }, // 3314951873
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of ChatMessage events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of ChatMessage events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_ChatMessage" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_ChatMessage.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_ChatMessage.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of ChatMessage events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of ChatMessage events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 #endif
 #if WITH_METADATA
@@ -317,9 +372,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_ChatMessage() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage, UTclStreamEvent_Anywhere_ChatMessage::StaticClass, TEXT("UTclStreamEvent_Anywhere_ChatMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_ChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_ChatMessage), 1550132814U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_ChatMessage, UTclStreamEvent_Anywhere_ChatMessage::StaticClass, TEXT("UTclStreamEvent_Anywhere_ChatMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_ChatMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_ChatMessage), 551574931U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_1702982578(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_3278449801(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

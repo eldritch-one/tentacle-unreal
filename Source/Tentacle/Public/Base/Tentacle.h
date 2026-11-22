@@ -4,6 +4,7 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "Utilities/TclConnectionStatus.h"
+#include "Utilities/TclDataStatus.h"
 #include "Utilities/TclEmbeddedOptions.h"
 #include "Utilities/TclEngineConnection.h"
 #include "Utilities/TclSidecarEndpoints.h"
@@ -27,6 +28,7 @@
 class UTentacle_Stream;
 class UTentacle_Twitch;
 class UTentacle_Kick;
+class UTentacle_YouTube;
 class UTentacle_Obs;
 class UTentacle_ViewerProperties;
 class UTentacle_CustomEvents;
@@ -47,7 +49,7 @@ class UTclMsg_ServerToClient_StreamEvent;
  *
  * Stream events and chat that work across platforms live on the actor itself
  * (On Follow, On Chat Message, Send Chat Message); each platform's own live on
- * its Twitch and Kick components.
+ * its Twitch, Kick, and YouTube components.
  *
  * Tentacle hosts the engine WebSocket listener and this actor dials in, so
  * several games (an editor PIE session next to a packaged build) can be
@@ -60,6 +62,7 @@ class TENTACLE_API ATentacle : public AActor
 
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnViewerAdded, const UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnConnectionStatusChanged, ETclConnectionStatus, ConnectionStatus);
+	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnDataStatusChanged, const FTclDataStatus&, DataStatus);
 	DECLARE_MULTICAST_DELEGATE_OneParam(FOnSendMsg, const FString& /*JsonString*/);
 
 	// Stream, across platforms. Events that identify a viewer pass that viewer
@@ -131,7 +134,7 @@ public:
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream")
 	FOnChannelUpdate OnChannelUpdate;
 
-	/** A viewer donated, on any platform (bits on Twitch). Permission required on Twitch: "Bits" */
+	/** A viewer donated, on any platform (bits on Twitch, Super Chats and Super Stickers on YouTube). Permission required on Twitch: "Bits" */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Stream")
 	FOnDonation OnDonation;
 
@@ -158,6 +161,8 @@ public:
 	/**
 	 * The longest message Send Chat Message and Send Chat Message To Viewer
 	 * accept, in characters. Twitch and Kick both cap a chat message at 500.
+	 * YouTube's live chat takes 200, so a longer message reaches every other
+	 * connected platform but not YouTube.
 	 */
 	static constexpr int32 ChatMessageMaxLength = 500;
 
@@ -171,7 +176,8 @@ public:
 	/**
 	 * Send a chat message to every connected platform. To send on one platform
 	 * alone, with that platform's own options, use Send Chat Message on the
-	 * Twitch component or Post Chat Message on the Kick component instead.
+	 * Twitch or YouTube component or Post Chat Message on the Kick component
+	 * instead.
 	 *
 	 * Fire-and-forget: the message is handed to Tentacle, which sends it on
 	 * every platform that is connected. Nothing is reported back, so a send
@@ -181,8 +187,9 @@ public:
 	 * @param Message The chat text. 1-500 characters; anything else is refused
 	 *                with a warning in the log instead of being sent.
 	 * @param bIsBot  Send as the bot identity where the platform supports one
-	 *                (Kick). Twitch has no separate bot identity yet, so the
-	 *                message comes from the broadcaster account there.
+	 *                (Kick). Twitch has no separate bot identity yet, and
+	 *                YouTube has none, so the message comes from the
+	 *                broadcaster account there.
 	 */
 	UFUNCTION(BlueprintCallable, Category="Tentacle|Stream", meta=(AdvancedDisplay="bIsBot"))
 	void SendChatMessage(const FString& Message, bool bIsBot = false);
@@ -252,6 +259,15 @@ public:
 	OnConnectionStatusChanged;
 
 	/**
+	 * Fires when Get Data Status changes, as a session with Tentacle opens:
+	 * after On Connection Status Changed. A temporary status is also written to
+	 * the log as a warning.
+	 */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle")
+	FOnDataStatusChanged
+	OnDataStatusChanged;
+
+	/**
 	 * Fires with every message this actor hands to Tentacle, as it is handed
 	 * over and whether or not a session is open to carry it. C++ only; for
 	 * logging or inspecting what a game sends.
@@ -267,6 +283,10 @@ public:
 	/** Kick on its own: every Kick event, one delegate per kind, and the calls that address Kick alone. */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Tentacle")
 	UTentacle_Kick* Kick;
+
+	/** YouTube on its own: every YouTube event, one delegate per kind, and the calls that address YouTube alone. */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Tentacle")
+	UTentacle_YouTube* YouTube;
 
 	/**
 	 * Deprecated. Cross-platform stream events and chat now live on the Tentacle
@@ -304,7 +324,7 @@ public:
 	UTentacle_Timers* Timers;
 
 	/**
-	 * Signing the player in to Twitch and Kick from the game, and each
+	 * Signing the player in to Twitch, Kick, and YouTube from the game, and each
 	 * platform's connection. Only answered when Tentacle runs Embedded; the
 	 * Tentacle app has its own sign-in.
 	 */
@@ -411,6 +431,25 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded")
 	FString KickSignInServerUrl;
 
+	/**
+	 * Embedded mode: the client ID of your own Google app, to sign the player in
+	 * to YouTube with. Tentacle has no Google app of its own, because Google gives
+	 * each app one daily quota, so a player can sign in to YouTube only with this
+	 * or with a Google app they set up themselves. Google asks for the app's
+	 * client secret too, so set YouTube Client Secret as well: one without the
+	 * other refuses YouTube sign-ins.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded")
+	FString YouTubeClientId;
+
+	/**
+	 * Embedded mode: the client secret of the Google app YouTube Client Id names.
+	 * Google treats a device's secret as public, so it ships in the game like the
+	 * client ID.
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded")
+	FString YouTubeClientSecret;
+
 	// The default is ENGINE_CONFIG_FOLDERS.unreal in
 	// packages/common/src/general/config-export.ts, where the Tentacle app
 	// exports to, and the folder Tentacle.Build.cs stages; the app's
@@ -431,9 +470,10 @@ public:
 	FString ConfigDirectory = TEXT("Config/Tentacle");
 
 	/**
-	 * Embedded mode: ask Twitch and Kick only for the permissions in Twitch
-	 * Permissions and Kick Permissions, rather than for everything Tentacle can
-	 * use, with the player choosing what to turn off. Chat is always asked for.
+	 * Embedded mode: ask Twitch, Kick, and YouTube only for the permissions in
+	 * Twitch Permissions, Kick Permissions, and YouTube Permissions, rather than
+	 * for everything Tentacle can use, with the player choosing what to turn off.
+	 * Chat is always asked for.
 	 */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded")
 	bool bCustomPermissions = false;
@@ -445,6 +485,10 @@ public:
 	/** Embedded mode: what a Kick sign-in asks for, with Custom Permissions on. */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded", meta=(EditCondition="bCustomPermissions"))
 	FTclPermissionPolicy KickPermissions;
+
+	/** Embedded mode: what a YouTube sign-in asks for, with Custom Permissions on. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Tentacle|Embedded", meta=(EditCondition="bCustomPermissions"))
+	FTclPermissionPolicy YouTubePermissions;
 
 	/** The id Tentacle assigned to this session. Empty while disconnected. */
 	UPROPERTY(BlueprintReadOnly, Category="Tentacle")
@@ -481,6 +525,32 @@ public:
 	UFUNCTION(BlueprintPure, Category="Tentacle")
 	bool
 	IsEmbedded() const;
+
+	/**
+	 * Whether what Tentacle keeps (sign-ins, viewers, and their values)
+	 * outlasts this run. Temporary means Tentacle couldn't use the data in its
+	 * folder (a newer version of Tentacle last used it, or it couldn't be
+	 * opened): it still runs, but nothing is saved this session, and the reason
+	 * is in the log. Not Reported until a session opens, or when the Tentacle
+	 * it connects to doesn't say; in Paired mode it describes the Tentacle app's
+	 * data.
+	 */
+	UFUNCTION(BlueprintPure, Category="Tentacle")
+	FTclDataStatus
+	GetDataStatus() const;
+
+	/** True when nothing Tentacle keeps will be saved this session: Get Data Status is Temporary. */
+	UFUNCTION(BlueprintPure, Category="Tentacle")
+	bool
+	IsDataTemporary() const;
+
+	/**
+	 * Takes the status a session's welcome carried: keeps it, writes a
+	 * temporary one to the log, and fires On Data Status Changed, when it
+	 * differs from the last one.
+	 */
+	void
+	ApplyDataStatus(const FTclDataStatus& NewStatus);
 
 	// --- Viewer Management ---
 	//
@@ -637,6 +707,12 @@ private:
 
 	void SetConnectionStatus(ETclConnectionStatus NewStatus);
 	void HandleMsg(const TSharedPtr<FJsonObject>& MsgJson);
+
+	/** What the last welcome said about Tentacle's data (ApplyDataStatus). */
+	FTclDataStatus DataStatus;
+
+	/** Writes a temporary DataStatus to the log and fires On Data Status Changed. */
+	void AnnounceDataStatus();
 
 	void InitializeSubsystems();
 	void PostInitializeSubsystems();

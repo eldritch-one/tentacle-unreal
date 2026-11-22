@@ -20,7 +20,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 #define FOREACH_ENUM_ETCLSTREAMPLATFORM(op) \
 	op(ETclStreamPlatform::Twitch) \
-	op(ETclStreamPlatform::Kick) 
+	op(ETclStreamPlatform::Kick) \
+	op(ETclStreamPlatform::YouTube) 
 
 enum class ETclStreamPlatform : uint8;
 template<> struct TIsUEnumClass<ETclStreamPlatform> { enum { Value = true }; };

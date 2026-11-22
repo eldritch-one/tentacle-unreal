@@ -60,11 +60,11 @@ void EmptyLinkFunctionForGeneratedCodeTclKickSimpleUser() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclKickSimpleUser_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Simplified Kick user from redemption events\n(different shape from standard event user, no $platform). */" },
+		{ "Comment", "/** Simplified Kick user from redemption and Kicks gifted events\n(different shape from standard event user, no $platform). */" },
 		{ "DisplayName", "KickSimpleUser" },
 		{ "IncludePath", "Sdk/TclKickSimpleUser.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclKickSimpleUser.h" },
-		{ "ToolTip", "Simplified Kick user from redemption events\n(different shape from standard event user, no $platform)." },
+		{ "ToolTip", "Simplified Kick user from redemption and Kicks gifted events\n(different shape from standard event user, no $platform)." },
 	};
 #endif
 #if WITH_METADATA
@@ -150,9 +150,9 @@ void EmptyLinkFunctionForGeneratedCodeTclKickSimpleUser() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclKickSimpleUser, UTclKickSimpleUser::StaticClass, TEXT("UTclKickSimpleUser"), &Z_Registration_Info_UClass_UTclKickSimpleUser, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickSimpleUser), 2388920110U) },
+		{ Z_Construct_UClass_UTclKickSimpleUser, UTclKickSimpleUser::StaticClass, TEXT("UTclKickSimpleUser"), &Z_Registration_Info_UClass_UTclKickSimpleUser, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickSimpleUser), 919407543U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h_423405124(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h_2410243073(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

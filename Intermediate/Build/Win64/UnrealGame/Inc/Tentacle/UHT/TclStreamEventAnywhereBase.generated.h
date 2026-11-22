@@ -17,12 +17,14 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h_15_SPARSE_DATA
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h_15_RPC_WRAPPERS \
  \
+	DECLARE_FUNCTION(execIsFromYouTube); \
 	DECLARE_FUNCTION(execIsFromKick); \
 	DECLARE_FUNCTION(execIsFromTwitch);
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventAnywhereBase_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
  \
+	DECLARE_FUNCTION(execIsFromYouTube); \
 	DECLARE_FUNCTION(execIsFromKick); \
 	DECLARE_FUNCTION(execIsFromTwitch);
 

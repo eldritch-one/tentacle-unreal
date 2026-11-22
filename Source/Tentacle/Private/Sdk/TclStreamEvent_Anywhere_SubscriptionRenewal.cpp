@@ -6,6 +6,7 @@
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_SubscriptionMessage.h"
 #include "TclStreamEvent_Kick_ChannelSubscriptionRenewal.h"
+#include "TclStreamEvent_YouTube_MemberMilestoneChat.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Anywhere_SubscriptionRenewal* UTclStreamEvent_Anywhere_SubscriptionRenewal::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -63,6 +64,24 @@ UTclStreamEvent_Kick_ChannelSubscriptionRenewal* UTclStreamEvent_Anywhere_Subscr
 	}
 	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
 	UTclStreamEvent_Kick_ChannelSubscriptionRenewal* Typed = Cast<UTclStreamEvent_Kick_ChannelSubscriptionRenewal>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_YouTube_MemberMilestoneChat* UTclStreamEvent_Anywhere_SubscriptionRenewal::GetYouTubeEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::YouTube)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_SubscriptionRenewal::GetYouTubeEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_YouTube_MemberMilestoneChat* Typed = Cast<UTclStreamEvent_YouTube_MemberMilestoneChat>(Event);
 	bSuccess = (Typed != nullptr);
 	return Typed;
 }

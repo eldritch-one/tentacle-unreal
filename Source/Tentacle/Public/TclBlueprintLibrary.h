@@ -10,6 +10,7 @@ class UTentacle_Stream;
 class UTentacle_Twitch;
 class UTentacle_TwitchExtras;
 class UTentacle_Kick;
+class UTentacle_YouTube;
 class UTentacle_Obs;
 class UTentacle_ViewerProperties;
 class UTentacle_CustomEvents;
@@ -46,8 +47,20 @@ public:
 	static UTentacle_Twitch*
 	GetTentacleTwitch(const UObject* WorldContextObject);
 
-	/** What Tentacle adds to Twitch (the incoming raid window), or null when the level has no Tentacle actor. */
-	UFUNCTION(BlueprintPure, Category="Tentacle", meta=(CompactNodeTitle="Tentacle Twitch Extras", WorldContext="WorldContextObject", DefaultToSelf="WorldContextObject"))
+	// Deprecated with the Extras it returns (ELD-425), and removed in 1.4.0
+	// (ELD-426). UE_DEPRECATED's first argument is Tentacle's version, not the
+	// engine's.
+
+	/**
+	 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own
+	 * flag, set it in On Channel Raid on Get Tentacle Twitch and clear it when your
+	 * raid sequence ends.
+	 *
+	 * What Tentacle adds to Twitch (the incoming raid window), or null when the
+	 * level has no Tentacle actor.
+	 */
+	UE_DEPRECATED(1.3, "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in OnChannelRaid on GetTentacleTwitch and clear it when your raid sequence ends.")
+	UFUNCTION(BlueprintPure, Category="Tentacle", meta=(CompactNodeTitle="Tentacle Twitch Extras", WorldContext="WorldContextObject", DefaultToSelf="WorldContextObject", DeprecatedFunction, DeprecationMessage="Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Get Tentacle Twitch and clear it when your raid sequence ends."))
 	static UTentacle_TwitchExtras*
 	GetTentacleTwitchExtras(const UObject* WorldContextObject);
 
@@ -55,6 +68,11 @@ public:
 	UFUNCTION(BlueprintPure, Category="Tentacle", meta=(CompactNodeTitle="Tentacle Kick", WorldContext="WorldContextObject", DefaultToSelf="WorldContextObject"))
 	static UTentacle_Kick*
 	GetTentacleKick(const UObject* WorldContextObject);
+
+	/** The Tentacle actor's YouTube component: every YouTube event and call, or null when the level has no Tentacle actor. */
+	UFUNCTION(BlueprintPure, Category="Tentacle", meta=(CompactNodeTitle="Tentacle YouTube", WorldContext="WorldContextObject", DefaultToSelf="WorldContextObject"))
+	static UTentacle_YouTube*
+	GetTentacleYouTube(const UObject* WorldContextObject);
 
 	UFUNCTION(BlueprintPure, Category="Tentacle", meta=(CompactNodeTitle="Tentacle OBS", WorldContext="WorldContextObject", DefaultToSelf="WorldContextObject"))
 	static UTentacle_Obs*

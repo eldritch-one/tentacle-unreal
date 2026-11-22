@@ -21,7 +21,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define FOREACH_ENUM_ETCLCHATSENDTARGET(op) \
 	op(ETclChatSendTarget::AllConnected) \
 	op(ETclChatSendTarget::Twitch) \
-	op(ETclChatSendTarget::Kick) 
+	op(ETclChatSendTarget::Kick) \
+	op(ETclChatSendTarget::YouTube) 
 
 enum class ETclChatSendTarget : uint8;
 template<> struct TIsUEnumClass<ETclChatSendTarget> { enum { Value = true }; };

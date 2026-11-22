@@ -492,8 +492,16 @@ public:
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Raid (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Channel Raid on Tentacle's Twitch component."))
 	FOnRaid_Twitch OnRaid_Twitch;
 
-	/** Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component. */
-	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Raid Ended (Twitch)", DeprecatedProperty, DeprecationMessage="Use On Incoming Raid Ended on the Extras of Tentacle's Twitch component."))
+	// The raid window's copies here (this event, End Raid, and Is Twitch Raid
+	// Ongoing) go with Twitch's Extras in 1.4.0 (ELD-426), ahead of the rest of
+	// this component, so their messages name the replacement rather than Extras.
+
+	/**
+	 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own
+	 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it
+	 * when your raid sequence ends.
+	 */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Raid Ended (Twitch)", DeprecatedProperty, DeprecationMessage="Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends."))
 	FOnRaidEnded_Twitch OnRaidEnded_Twitch;
 
 	/** Deprecated: use On Channel Points Custom Reward Redemption Add on Tentacle's Twitch component. */
@@ -618,15 +626,15 @@ public:
 	// unfinished (the start date and goals are fixed presets in the app). They
 	// are deprecated here along with the rest of the component.
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Donations Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonDonationsComplete_Twitch OnFetchSubathonDonationsComplete_Twitch;
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Gifted Subscriptions Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonGiftedSubscriptionsComplete_Twitch OnFetchSubathonGiftedSubscriptionsComplete_Twitch;
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Deprecated", meta=(DisplayName="On Fetch Subathon Subscriptions Complete (Twitch)", DeprecatedProperty, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	FOnFetchSubathonSubscriptionsComplete_Twitch OnFetchSubathonSubscriptionsComplete_Twitch;
 
@@ -657,24 +665,34 @@ public:
 
 	// --- Subathon fetch methods ---
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Donations (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonDonations();
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Gifted Subscriptions (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonGiftedSubscriptions();
 
-	/** Deprecated, and internal only: subathon stats do not work yet. */
+	/** Deprecated: internal only, as subathon stats do not work yet. */
 	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="Fetch Subathon Subscriptions (Twitch)", DeprecatedFunction, DeprecationMessage="Subathon stats are internal only and do not work yet."))
 	void FetchTwitchSubathonSubscriptions();
 
-	/** Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too. */
-	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="End Raid (Twitch)", DeprecatedFunction, DeprecationMessage="Use End Incoming Raid on the Extras of Tentacle's Twitch component."))
+	/**
+	 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own
+	 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it
+	 * when your raid sequence ends. Ends the raid on the Twitch component's Extras
+	 * too.
+	 */
+	UFUNCTION(BlueprintCallable, Category="Tentacle|Deprecated", meta=(DisplayName="End Raid (Twitch)", DeprecatedFunction, DeprecationMessage="Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends."))
 	void EndRaid_Twitch();
 
-	/** Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it. */
-	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Deprecated", meta=(DeprecatedProperty, DeprecationMessage="Use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component."))
+	/**
+	 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own
+	 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it
+	 * when your raid sequence ends. Kept in step with the Twitch component's
+	 * Extras.
+	 */
+	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Deprecated", meta=(DeprecatedProperty, DeprecationMessage="Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends."))
 	bool bIsTwitchRaidOngoing = false;
 
 	// --- Chat send methods ---

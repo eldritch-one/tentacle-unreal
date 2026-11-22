@@ -6,6 +6,7 @@
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_Subscription.h"
 #include "TclStreamEvent_Kick_ChannelSubscriptionNew.h"
+#include "TclStreamEvent_YouTube_NewSponsor.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Anywhere_Subscription* UTclStreamEvent_Anywhere_Subscription::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -63,6 +64,24 @@ UTclStreamEvent_Kick_ChannelSubscriptionNew* UTclStreamEvent_Anywhere_Subscripti
 	}
 	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
 	UTclStreamEvent_Kick_ChannelSubscriptionNew* Typed = Cast<UTclStreamEvent_Kick_ChannelSubscriptionNew>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_YouTube_NewSponsor* UTclStreamEvent_Anywhere_Subscription::GetYouTubeEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::YouTube)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_Subscription::GetYouTubeEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_YouTube_NewSponsor* Typed = Cast<UTclStreamEvent_YouTube_NewSponsor>(Event);
 	bSuccess = (Typed != nullptr);
 	return Typed;
 }

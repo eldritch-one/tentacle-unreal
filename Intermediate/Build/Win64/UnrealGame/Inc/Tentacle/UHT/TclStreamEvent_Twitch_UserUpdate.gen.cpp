@@ -164,9 +164,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_UserUpdate() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate, UTclStreamEvent_Twitch_UserUpdate::StaticClass, TEXT("UTclStreamEvent_Twitch_UserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_UserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_UserUpdate), 3576459489U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_UserUpdate, UTclStreamEvent_Twitch_UserUpdate::StaticClass, TEXT("UTclStreamEvent_Twitch_UserUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_UserUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_UserUpdate), 1902231275U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h_127964391(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h_2317826253(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_UserUpdate_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

@@ -14,5 +14,7 @@ enum class ETclStreamEventType_Chat : uint8
 	/** "channel.chat.message" */
 	ChannelChatMessage,
 	/** "chat.message.sent" */
-	ChatMessageSent
+	ChatMessageSent,
+	/** "textMessageEvent" */
+	TextMessageEvent
 };

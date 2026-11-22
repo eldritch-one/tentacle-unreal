@@ -176,11 +176,11 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Redemption() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Anywhere_Redemption_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_Redemption" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_Redemption.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_Redemption.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of Redemption events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 #endif
 #if WITH_METADATA
@@ -262,9 +262,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Redemption() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Redemption, UTclStreamEvent_Anywhere_Redemption::StaticClass, TEXT("UTclStreamEvent_Anywhere_Redemption"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Redemption, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Redemption), 642803502U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Redemption, UTclStreamEvent_Anywhere_Redemption::StaticClass, TEXT("UTclStreamEvent_Anywhere_Redemption"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Redemption, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Redemption), 134265605U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h_3306647916(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h_3308742827(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Redemption_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

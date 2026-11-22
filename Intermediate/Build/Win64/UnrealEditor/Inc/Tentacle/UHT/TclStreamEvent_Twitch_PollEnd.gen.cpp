@@ -210,9 +210,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Twitch_PollEnd() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_PollEnd_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_PollEnd, UTclStreamEvent_Twitch_PollEnd::StaticClass, TEXT("UTclStreamEvent_Twitch_PollEnd"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_PollEnd, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_PollEnd), 3005021942U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_PollEnd, UTclStreamEvent_Twitch_PollEnd::StaticClass, TEXT("UTclStreamEvent_Twitch_PollEnd"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_PollEnd, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_PollEnd), 3238960422U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_PollEnd_h_2108218749(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_PollEnd_h_1798703640(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_PollEnd_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_PollEnd_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

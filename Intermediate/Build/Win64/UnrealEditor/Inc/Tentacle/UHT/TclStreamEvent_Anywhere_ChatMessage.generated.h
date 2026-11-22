@@ -11,6 +11,7 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 class UTclStreamEvent_Kick_ChatMessage;
 class UTclStreamEvent_Twitch_ChatMessage;
+class UTclStreamEvent_YouTube_TextMessage;
 #ifdef TENTACLE_TclStreamEvent_Anywhere_ChatMessage_generated_h
 #error "TclStreamEvent_Anywhere_ChatMessage.generated.h already included, missing '#pragma once' in TclStreamEvent_Anywhere_ChatMessage.h"
 #endif
@@ -19,12 +20,14 @@ class UTclStreamEvent_Twitch_ChatMessage;
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_15_SPARSE_DATA
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_15_RPC_WRAPPERS \
  \
+	DECLARE_FUNCTION(execGetYouTubeEvent); \
 	DECLARE_FUNCTION(execGetKickEvent); \
 	DECLARE_FUNCTION(execGetTwitchEvent);
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_ChatMessage_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
  \
+	DECLARE_FUNCTION(execGetYouTubeEvent); \
 	DECLARE_FUNCTION(execGetKickEvent); \
 	DECLARE_FUNCTION(execGetTwitchEvent);
 

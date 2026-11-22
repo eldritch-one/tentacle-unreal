@@ -52,6 +52,49 @@ namespace TclTest
 			*Id, *Id, *Name);
 	}
 
+	/** A viewer payload with a YouTube profile, a moderator or a member as their newest message showed. */
+	inline FString YouTubeViewerJson(const FString& Id, const FString& Name, bool bIsChatModerator = false, bool bIsChatSponsor = false)
+	{
+		return FString::Printf(
+			TEXT("{\"id\":\"%s\",\"createdAt\":\"2026-01-01T00:00:00Z\",\"updatedAt\":\"2026-01-01T00:00:00Z\",\"properties\":{},")
+			TEXT("\"youtube\":{\"id\":\"UC-%s\",\"viewerId\":\"%s\",\"channelUrl\":\"https://www.youtube.com/channel/UC-%s\",\"displayName\":\"%s\",")
+			TEXT("\"profileImageUrl\":\"https://yt3.ggpht.com/%s\",\"isVerified\":true,\"isChatModerator\":%s,\"isChatSponsor\":%s,")
+			TEXT("\"createdAt\":\"2026-01-01T00:00:00Z\",\"updatedAt\":\"2026-01-01T00:00:00Z\"}}"),
+			*Id, *Id, *Id, *Id, *Name, *Id, bIsChatModerator ? TEXT("true") : TEXT("false"), bIsChatSponsor ? TEXT("true") : TEXT("false"));
+	}
+
+	/**
+	 * A YouTube live chat message of Type (`textMessageEvent`, say). SnippetJson
+	 * is what the type adds to the snippet and ViewJson the `$` fields its
+	 * cross-platform view reads, each already JSON, ending without a comma.
+	 */
+	inline FString YouTubeEventJson(const FString& Type, const FString& EventId, const FString& SnippetJson = FString(), const FString& ViewJson = FString())
+	{
+		return FString::Printf(
+			TEXT("{\"$platform\":\"youtube\",\"$type\":\"%s\",\"$id\":\"%s\",\"$createdAt\":\"2026-01-01T00:00:00Z\",\"$kind\":\"%s\",\"$viewerId\":null,%s")
+			TEXT("\"id\":\"%s\",\"snippet\":{\"liveChatId\":\"chat-1\",\"authorChannelId\":\"UC-viewer\",\"publishedAt\":\"2026-01-01T00:00:00Z\",")
+			TEXT("\"hasDisplayContent\":true,\"type\":\"%s\"%s},\"authorDetails\":{\"channelId\":\"UC-viewer\",")
+			TEXT("\"channelUrl\":\"https://www.youtube.com/channel/UC-viewer\",\"displayName\":\"Deadsun\",\"profileImageUrl\":\"\",\"isVerified\":false,")
+			TEXT("\"isChatOwner\":false,\"isChatSponsor\":false,\"isChatModerator\":false}}"),
+			*Type, *EventId, *Type, *(ViewJson.IsEmpty() ? FString() : ViewJson + TEXT(",")), *EventId, *Type,
+			*(SnippetJson.IsEmpty() ? FString() : TEXT(",") + SnippetJson));
+	}
+
+	/**
+	 * A YouTube chat message (textMessageEvent). An empty Command is a plain
+	 * message; anything else is a command the app classified, without its prefix.
+	 */
+	inline FString YouTubeTextMessageEventJson(const FString& EventId, const FString& Text, const FString& Command = FString())
+	{
+		const FString CommandJson = Command.IsEmpty() ? TEXT("null") : FString::Printf(TEXT("\"%s\""), *Command);
+		return YouTubeEventJson(TEXT("textMessageEvent"), EventId,
+			FString::Printf(TEXT("\"textMessageDetails\":{\"messageText\":\"%s\"}"), *Text),
+			FString::Printf(
+				TEXT("\"$command\":%s,\"$commandArgs\":[],\"$emojis\":{},\"$emotes\":{},\"$html\":\"%s\",\"$text\":\"%s\",")
+				TEXT("\"$senderUserId\":\"UC-viewer\",\"$senderUserName\":\"Deadsun\""),
+				*CommandJson, *Text, *Text));
+	}
+
 	/** A Twitch follow event (channel.follow), with the fields its Anywhere view reads. */
 	inline FString TwitchFollowEventJson(const FString& EventId, const FString& ViewerId)
 	{
@@ -212,6 +255,12 @@ namespace TclTest
 	inline FString TwitchConnectionsPromptJson()
 	{
 		return TEXT("{\"platform\":\"twitch\",\"url\":\"https://www.twitch.tv/activate?device-code=ABCD\",\"userCode\":\"ABCD\",\"expiresInSeconds\":1800}");
+	}
+
+	/** Google's sign-in page and code for YouTube, as Connections_Prompt carries them. */
+	inline FString YouTubeConnectionsPromptJson()
+	{
+		return TEXT("{\"platform\":\"youtube\",\"url\":\"https://www.google.com/device\",\"userCode\":\"WXYZ-ABCD\",\"expiresInSeconds\":1800}");
 	}
 
 	/** Twitch's connection with the account Streamer signed in, as Connections_Status carries it. */

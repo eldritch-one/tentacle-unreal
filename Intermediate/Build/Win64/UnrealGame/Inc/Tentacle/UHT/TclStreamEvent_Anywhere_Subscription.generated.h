@@ -11,6 +11,7 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 class UTclStreamEvent_Kick_ChannelSubscriptionNew;
 class UTclStreamEvent_Twitch_Subscription;
+class UTclStreamEvent_YouTube_NewSponsor;
 #ifdef TENTACLE_TclStreamEvent_Anywhere_Subscription_generated_h
 #error "TclStreamEvent_Anywhere_Subscription.generated.h already included, missing '#pragma once' in TclStreamEvent_Anywhere_Subscription.h"
 #endif
@@ -19,12 +20,14 @@ class UTclStreamEvent_Twitch_Subscription;
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Subscription_h_15_SPARSE_DATA
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Subscription_h_15_RPC_WRAPPERS \
  \
+	DECLARE_FUNCTION(execGetYouTubeEvent); \
 	DECLARE_FUNCTION(execGetKickEvent); \
 	DECLARE_FUNCTION(execGetTwitchEvent);
 
 
 #define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Subscription_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
  \
+	DECLARE_FUNCTION(execGetYouTubeEvent); \
 	DECLARE_FUNCTION(execGetKickEvent); \
 	DECLARE_FUNCTION(execGetTwitchEvent);
 

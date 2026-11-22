@@ -74,6 +74,49 @@ bool FTclSignInTest::RunTest(const FString& Parameters)
 }
 
 /**
+ * YouTube signs in as Twitch does, with a code the player enters on Google's
+ * page; a game with no Google app of its own hears why it cannot.
+ */
+IMPLEMENT_SIMPLE_AUTOMATION_TEST(
+	FTclSignInYouTubeTest,
+	"Tentacle.SignIn.SignsInToYouTubeWithACodeOnGooglesPage",
+	EAutomationTestFlags::EditorContext | EAutomationTestFlags::ProductFilter)
+
+bool FTclSignInYouTubeTest::RunTest(const FString& Parameters)
+{
+	TclTest::FWorld World;
+	if (!TestNotNull(TEXT("test world"), World.Get())) return false;
+	ATentacle* Tentacle = TclTest::SpawnTentacle(World.Get(), ETclTentacleMode::Embedded);
+	TclTest::FSentMessages Sent(Tentacle);
+	UTclTestRecorder* Recorder = NewObject<UTclTestRecorder>();
+	TArray<FString> Opened;
+
+	StartSignIn(World.Get(), ETclStreamPlatform::YouTube, true, Recorder, Opened);
+	TestEqual(TEXT("it asks Tentacle to connect"), Sent.Type(0), FString(TEXT("Connections_Connect")));
+	TestEqual(TEXT("YouTube"), TclTest::StringField(Sent.Data(0), TEXT("platform")), FString(TEXT("youtube")));
+
+	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_Prompt"), TclTest::TwitchConnectionsPromptJson());
+	TestEqual(TEXT("Twitch's prompt is not its own"), Recorder->Calls.Num(), 0);
+
+	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_Prompt"), TclTest::YouTubeConnectionsPromptJson());
+	TestEqual(TEXT("it opens Google's page"), FString::Join(Opened, TEXT(" ")), FString(TEXT("https://www.google.com/device")));
+	const FTclRecordedCall* Prompt = Recorder->Find(TEXT("OnPrompt"));
+	if (TestNotNull(TEXT("On Prompt fires"), Prompt))
+		TestEqual(TEXT("with the page and the code to enter there"), Prompt->Detail, FString(TEXT("https://www.google.com/device|WXYZ-ABCD|")));
+
+	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_Result"), TEXT("{\"platform\":\"youtube\",\"outcome\":\"connected\"}"));
+	TestEqual(TEXT("On Connected fires"), Recorder->Names(), TArray<FString>{ TEXT("OnPrompt"), TEXT("OnConnected") });
+
+	UTclTestRecorder* NoApp = NewObject<UTclTestRecorder>();
+	StartSignIn(World.Get(), ETclStreamPlatform::YouTube, true, NoApp, Opened);
+	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_Result"), TEXT("{\"platform\":\"youtube\",\"outcome\":\"error\",\"message\":\"Signing in to YouTube needs your own Google app's client ID and client secret.\"}"));
+	const FTclRecordedCall* Failed = NoApp->Find(TEXT("OnFailed"));
+	if (TestNotNull(TEXT("with no Google app it fails"), Failed))
+		TestEqual(TEXT("saying what it needs"), Failed->Detail, FString(TEXT("||Sign-in failed: Signing in to YouTube needs your own Google app's client ID and client secret.")));
+	return true;
+}
+
+/**
  * A Disconnect made before Tentacle has connected waits for the session, so the
  * player is not quietly left signed in: the latest for each platform goes out
  * once, and a later Connect for the platform cancels it.
@@ -247,7 +290,7 @@ bool FTclSignInNotEmbeddedTest::RunTest(const FString& Parameters)
 		StartSignIn(World.Get(), ETclStreamPlatform::Twitch, true, Recorder, Opened);
 		const FTclRecordedCall* Failed = Recorder->Find(TEXT("OnFailed"));
 		if (TestNotNull(TEXT("in Paired mode it fails"), Failed))
-			TestEqual(TEXT("saying the app connects them"), Failed->Detail, FString(TEXT("||Twitch and Kick connect through the Tentacle app")));
+			TestEqual(TEXT("saying the app connects them"), Failed->Detail, FString(TEXT("||Twitch, Kick, and YouTube connect through the Tentacle app")));
 		TestEqual(TEXT("and asks Tentacle for nothing"), Sent.Num(), 0);
 	}
 	{

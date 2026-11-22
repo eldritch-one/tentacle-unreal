@@ -130,6 +130,12 @@ bool FTclPermissionsNeededTest::RunTest(const FString& Parameters)
 		EAutomationExpectedErrorFlags::Contains, 1);
 	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_PermissionNeeded"), TEXT(
 		"{\"platform\":\"kick\",\"permissions\":[],\"permissionNames\":[],\"request\":\"Post Chat Message\"}"));
+
+	AddExpectedError(
+		TEXT("Tentacle: Send Chat Message needs the \"Chat\" permission on YouTube, which this account hasn't allowed\\. Sign in to YouTube again with it turned on\\."),
+		EAutomationExpectedErrorFlags::Contains, 1);
+	TclTest::ReceiveConnectionsMessage(Tentacle, TEXT("Connections_PermissionNeeded"), TEXT(
+		"{\"platform\":\"youtube\",\"permissions\":[\"chat\"],\"permissionNames\":[\"Chat\"],\"request\":\"Send Chat Message\"}"));
 	return true;
 }
 
@@ -210,10 +216,18 @@ bool FTclPermissionsEmbeddedOptionsTest::RunTest(const FString& Parameters)
 	TestEqual(TEXT("Twitch's optional"), Ids(Twitch, TEXT("optional")), TArray<FString>{ TEXT("polls") });
 	TestTrue(TEXT("Kick's, empty"), Kick.IsValid() && Kick->HasField(TEXT("optional")) && Ids(Kick, TEXT("optional")).IsEmpty());
 
+	Options.YouTubePermissions.Optional = { ETclPlatformPermission::Subscriptions };
+	const TSharedPtr<FJsonObject> YouTube = TclTest::ObjectField(TclTest::ObjectField(TclTest::ParseObject(Options.ToConfigJson()), TEXT("permissions")), TEXT("youtube"));
+	TestEqual(TEXT("YouTube's optional"), Ids(YouTube, TEXT("optional")), TArray<FString>{ TEXT("subscriptions") });
+	TestTrue(TEXT("YouTube's required, empty"), YouTube.IsValid() && YouTube->HasField(TEXT("required")) && Ids(YouTube, TEXT("required")).IsEmpty());
+
 	FTclEmbeddedOptions Other = Options;
 	TestTrue(TEXT("equal options"), Other == Options);
 	Other.KickPermissions.Optional = { ETclPlatformPermission::ModerateChat };
 	TestTrue(TEXT("a changed policy"), Other != Options);
+	Other = Options;
+	Other.YouTubePermissions.Required = { ETclPlatformPermission::Bans };
+	TestTrue(TEXT("a changed YouTube policy"), Other != Options);
 	return true;
 }
 

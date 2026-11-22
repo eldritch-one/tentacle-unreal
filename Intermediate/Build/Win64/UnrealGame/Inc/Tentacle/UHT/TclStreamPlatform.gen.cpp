@@ -36,6 +36,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamPlatform() {}
 	const UECodeGen_Private::FEnumeratorParam Z_Construct_UEnum_Tentacle_ETclStreamPlatform_Statics::Enumerators[] = {
 		{ "ETclStreamPlatform::Twitch", (int64)ETclStreamPlatform::Twitch },
 		{ "ETclStreamPlatform::Kick", (int64)ETclStreamPlatform::Kick },
+		{ "ETclStreamPlatform::YouTube", (int64)ETclStreamPlatform::YouTube },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclStreamPlatform_Statics::Enum_MetaDataParams[] = {
@@ -50,6 +51,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamPlatform() {}
 		{ "Twitch.Comment", "/** \"twitch\" */" },
 		{ "Twitch.Name", "ETclStreamPlatform::Twitch" },
 		{ "Twitch.ToolTip", "\"twitch\"" },
+		{ "YouTube.Comment", "/** \"youtube\" */" },
+		{ "YouTube.Name", "ETclStreamPlatform::YouTube" },
+		{ "YouTube.ToolTip", "\"youtube\"" },
 	};
 #endif
 	const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Tentacle_ETclStreamPlatform_Statics::EnumParams = {
@@ -77,9 +81,9 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamPlatform() {}
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
 	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo[] = {
-		{ ETclStreamPlatform_StaticEnum, TEXT("ETclStreamPlatform"), &Z_Registration_Info_UEnum_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2249568314U) },
+		{ ETclStreamPlatform_StaticEnum, TEXT("ETclStreamPlatform"), &Z_Registration_Info_UEnum_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1427332255U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_2011116552(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_4133129141(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo));

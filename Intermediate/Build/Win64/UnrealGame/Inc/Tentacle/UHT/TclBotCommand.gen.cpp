@@ -179,7 +179,7 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 #endif
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Permission = { "Permission", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclBotCommand, Permission), Z_Construct_UEnum_Tentacle_ETclBotCommandPermission, METADATA_PARAMS(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Permission_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Permission_MetaData)) }; // 1584535628
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -188,7 +188,7 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 		{ "ToolTip", "The platforms the command answers on." },
 	};
 #endif
-	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclBotCommand, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData)) }; // 2249568314
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclBotCommand, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclBotCommand_Statics::NewProp_Platforms_MetaData)) }; // 1427332255
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclBotCommand_Statics::NewProp_UserCooldownSeconds_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -286,9 +286,9 @@ void EmptyLinkFunctionForGeneratedCodeTclBotCommand() {}
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
 	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBotCommand, UTclBotCommand::StaticClass, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 2636487833U) },
+		{ Z_Construct_UClass_UTclBotCommand, UTclBotCommand::StaticClass, TEXT("UTclBotCommand"), &Z_Registration_Info_UClass_UTclBotCommand, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBotCommand), 434773064U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_325948801(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_2255067687(TEXT("/Script/Tentacle"),
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclBotCommand_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);

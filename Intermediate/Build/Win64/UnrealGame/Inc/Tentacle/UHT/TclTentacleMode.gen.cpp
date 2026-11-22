@@ -41,9 +41,9 @@ void EmptyLinkFunctionForGeneratedCodeTclTentacleMode() {}
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclTentacleMode_Statics::Enum_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
 		{ "Comment", "/** Where the game finds Tentacle. */" },
-		{ "Embedded.Comment", "/**\n\x09 * Tentacle running inside the game itself, with no app. The game signs the\n\x09 * player in to Twitch and Kick (see the Connections component), and ships\n\x09 * its config as files exported from the Tentacle app.\n\x09 */" },
+		{ "Embedded.Comment", "/**\n\x09 * Tentacle running inside the game itself, with no app. The game signs the\n\x09 * player in to Twitch, Kick, and YouTube (see the Connections component), and\n\x09 * ships its config as files exported from the Tentacle app.\n\x09 */" },
 		{ "Embedded.Name", "ETclTentacleMode::Embedded" },
-		{ "Embedded.ToolTip", "Tentacle running inside the game itself, with no app. The game signs the\nplayer in to Twitch and Kick (see the Connections component), and ships\nits config as files exported from the Tentacle app." },
+		{ "Embedded.ToolTip", "Tentacle running inside the game itself, with no app. The game signs the\nplayer in to Twitch, Kick, and YouTube (see the Connections component), and\nships its config as files exported from the Tentacle app." },
 		{ "ModuleRelativePath", "Public/Utilities/TclTentacleMode.h" },
 		{ "Paired.Comment", "/** Paired with the Tentacle app running on this machine, which the streamer signs in to. */" },
 		{ "Paired.Name", "ETclTentacleMode::Paired" },
@@ -76,9 +76,9 @@ void EmptyLinkFunctionForGeneratedCodeTclTentacleMode() {}
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
 	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclTentacleMode_h_Statics::EnumInfo[] = {
-		{ ETclTentacleMode_StaticEnum, TEXT("ETclTentacleMode"), &Z_Registration_Info_UEnum_ETclTentacleMode, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 431991204U) },
+		{ ETclTentacleMode_StaticEnum, TEXT("ETclTentacleMode"), &Z_Registration_Info_UEnum_ETclTentacleMode, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 507494219U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclTentacleMode_h_2840736989(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclTentacleMode_h_3664810008(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
 		Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclTentacleMode_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Utilities_TclTentacleMode_h_Statics::EnumInfo));

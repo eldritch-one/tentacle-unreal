@@ -11,7 +11,10 @@
 
 UTentacle_Twitch::UTentacle_Twitch()
 {
+	// Extras is deprecated (ELD-425) but keeps working until 1.4.0.
+	PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	Extras = CreateDefaultSubobject<UTentacle_TwitchExtras>(TEXT("Extras"));
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
 }
 
 // ============================================================================
@@ -144,9 +147,12 @@ UTentacle_Twitch::DispatchEvent(UTclStreamEvent_Twitch_Base* Event, UTclViewer* 
 	}
 	else if (auto* Raid = Cast<UTclStreamEvent_Twitch_Raid>(Event))
 	{
-		// Opened first, so a handler already sees the window open.
+		// Opened first, so a handler already sees the window open. Extras is
+		// deprecated (ELD-425) but keeps working until 1.4.0.
+		PRAGMA_DISABLE_DEPRECATION_WARNINGS
 		if (Extras)
 			Extras->BeginIncomingRaid();
+		PRAGMA_ENABLE_DEPRECATION_WARNINGS
 		OnChannelRaid.Broadcast(Raid, Viewer);
 	}
 	else if (auto* SharedChatBegin = Cast<UTclStreamEvent_Twitch_SharedChatBegin>(Event))

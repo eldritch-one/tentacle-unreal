@@ -21,12 +21,13 @@ class UTclStreamEvent_Anywhere_SubscriptionRenewal;
 class UTclStreamEventBase;
 class UTclViewer;
 enum class ETclConnectionStatus : uint8;
+struct FTclDataStatus;
 #ifdef TENTACLE_Tentacle_generated_h
 #error "Tentacle.generated.h already included, missing '#pragma once' in Tentacle.h"
 #endif
 #define TENTACLE_Tentacle_generated_h
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_63_DELEGATE \
 struct Tentacle_eventOnViewerAdded_Parms \
 { \
 	const UTclViewer* Viewer; \
@@ -39,7 +40,7 @@ static inline void FOnViewerAdded_DelegateWrapper(const FMulticastScriptDelegate
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_62_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_64_DELEGATE \
 struct Tentacle_eventOnConnectionStatusChanged_Parms \
 { \
 	ETclConnectionStatus ConnectionStatus; \
@@ -52,7 +53,20 @@ static inline void FOnConnectionStatusChanged_DelegateWrapper(const FMulticastSc
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_67_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_65_DELEGATE \
+struct Tentacle_eventOnDataStatusChanged_Parms \
+{ \
+	FTclDataStatus DataStatus; \
+}; \
+static inline void FOnDataStatusChanged_DelegateWrapper(const FMulticastScriptDelegate& OnDataStatusChanged, FTclDataStatus const& DataStatus) \
+{ \
+	Tentacle_eventOnDataStatusChanged_Parms Parms; \
+	Parms.DataStatus=DataStatus; \
+	OnDataStatusChanged.ProcessMulticastDelegate<UObject>(&Parms); \
+}
+
+
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_70_DELEGATE \
 struct Tentacle_eventOnStreamEvent_Parms \
 { \
 	const UTclStreamEventBase* Event; \
@@ -67,7 +81,7 @@ static inline void FOnStreamEvent_DelegateWrapper(const FMulticastScriptDelegate
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_68_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_71_DELEGATE \
 struct Tentacle_eventOnChatJoin_Parms \
 { \
 	UTclViewer* Viewer; \
@@ -80,7 +94,7 @@ static inline void FOnChatJoin_DelegateWrapper(const FMulticastScriptDelegate& O
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_69_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_72_DELEGATE \
 struct Tentacle_eventOnChatCommand_Parms \
 { \
 	const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage; \
@@ -95,7 +109,7 @@ static inline void FOnChatCommand_DelegateWrapper(const FMulticastScriptDelegate
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_70_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_73_DELEGATE \
 struct Tentacle_eventOnChatMessage_Parms \
 { \
 	const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage; \
@@ -110,7 +124,7 @@ static inline void FOnChatMessage_DelegateWrapper(const FMulticastScriptDelegate
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_71_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_74_DELEGATE \
 struct Tentacle_eventOnChatMessageWithEmojis_Parms \
 { \
 	const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage; \
@@ -125,7 +139,7 @@ static inline void FOnChatMessageWithEmojis_DelegateWrapper(const FMulticastScri
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_72_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_75_DELEGATE \
 struct Tentacle_eventOnChatMessageWithEmotes_Parms \
 { \
 	const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage; \
@@ -140,7 +154,7 @@ static inline void FOnChatMessageWithEmotes_DelegateWrapper(const FMulticastScri
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_73_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_76_DELEGATE \
 struct Tentacle_eventOnBan_Parms \
 { \
 	const UTclStreamEvent_Anywhere_Ban* Event; \
@@ -155,7 +169,7 @@ static inline void FOnBan_DelegateWrapper(const FMulticastScriptDelegate& OnBan,
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_74_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_77_DELEGATE \
 struct Tentacle_eventOnChannelUpdate_Parms \
 { \
 	const UTclStreamEvent_Anywhere_ChannelUpdate* Event; \
@@ -168,7 +182,7 @@ static inline void FOnChannelUpdate_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_75_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_78_DELEGATE \
 struct Tentacle_eventOnDonation_Parms \
 { \
 	const UTclStreamEvent_Anywhere_Donation* Event; \
@@ -183,7 +197,7 @@ static inline void FOnDonation_DelegateWrapper(const FMulticastScriptDelegate& O
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_76_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_79_DELEGATE \
 struct Tentacle_eventOnFollow_Parms \
 { \
 	const UTclStreamEvent_Anywhere_Follow* Event; \
@@ -198,7 +212,7 @@ static inline void FOnFollow_DelegateWrapper(const FMulticastScriptDelegate& OnF
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_77_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_80_DELEGATE \
 struct Tentacle_eventOnRedemption_Parms \
 { \
 	const UTclStreamEvent_Anywhere_Redemption* Event; \
@@ -213,7 +227,7 @@ static inline void FOnRedemption_DelegateWrapper(const FMulticastScriptDelegate&
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_78_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_81_DELEGATE \
 struct Tentacle_eventOnSubscription_Parms \
 { \
 	const UTclStreamEvent_Anywhere_Subscription* Event; \
@@ -228,7 +242,7 @@ static inline void FOnSubscription_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_79_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_82_DELEGATE \
 struct Tentacle_eventOnSubscriptionGift_Parms \
 { \
 	const UTclStreamEvent_Anywhere_SubscriptionGift* Event; \
@@ -243,7 +257,7 @@ static inline void FOnSubscriptionGift_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_80_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_83_DELEGATE \
 struct Tentacle_eventOnSubscriptionRenewal_Parms \
 { \
 	const UTclStreamEvent_Anywhere_SubscriptionRenewal* Event; \
@@ -258,14 +272,16 @@ static inline void FOnSubscriptionRenewal_DelegateWrapper(const FMulticastScript
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_SPARSE_DATA
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_RPC_WRAPPERS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_RPC_WRAPPERS \
  \
 	DECLARE_FUNCTION(execDisconnect); \
 	DECLARE_FUNCTION(execConnect); \
 	DECLARE_FUNCTION(execDestroyAllViewers); \
 	DECLARE_FUNCTION(execDestroyViewer); \
 	DECLARE_FUNCTION(execFindViewerById); \
+	DECLARE_FUNCTION(execIsDataTemporary); \
+	DECLARE_FUNCTION(execGetDataStatus); \
 	DECLARE_FUNCTION(execIsEmbedded); \
 	DECLARE_FUNCTION(execIsConnected); \
 	DECLARE_FUNCTION(execSendChatMessageToViewer); \
@@ -273,13 +289,15 @@ static inline void FOnSubscriptionRenewal_DelegateWrapper(const FMulticastScript
 	DECLARE_FUNCTION(execGetChatMessageMaxLength);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_RPC_WRAPPERS_NO_PURE_DECLS \
  \
 	DECLARE_FUNCTION(execDisconnect); \
 	DECLARE_FUNCTION(execConnect); \
 	DECLARE_FUNCTION(execDestroyAllViewers); \
 	DECLARE_FUNCTION(execDestroyViewer); \
 	DECLARE_FUNCTION(execFindViewerById); \
+	DECLARE_FUNCTION(execIsDataTemporary); \
+	DECLARE_FUNCTION(execGetDataStatus); \
 	DECLARE_FUNCTION(execIsEmbedded); \
 	DECLARE_FUNCTION(execIsConnected); \
 	DECLARE_FUNCTION(execSendChatMessageToViewer); \
@@ -287,8 +305,8 @@ static inline void FOnSubscriptionRenewal_DelegateWrapper(const FMulticastScript
 	DECLARE_FUNCTION(execGetChatMessageMaxLength);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_ACCESSORS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_INCLASS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesATentacle(); \
 	friend struct Z_Construct_UClass_ATentacle_Statics; \
@@ -297,7 +315,7 @@ public: \
 	DECLARE_SERIALIZER(ATentacle)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_INCLASS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_INCLASS \
 private: \
 	static void StaticRegisterNativesATentacle(); \
 	friend struct Z_Construct_UClass_ATentacle_Statics; \
@@ -306,7 +324,7 @@ public: \
 	DECLARE_SERIALIZER(ATentacle)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_STANDARD_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API ATentacle(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(ATentacle) \
@@ -320,7 +338,7 @@ public: \
 	NO_API virtual ~ATentacle();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_ENHANCED_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	NO_API ATentacle(ATentacle&&); \
@@ -332,27 +350,27 @@ public: \
 	NO_API virtual ~ATentacle();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_56_PROLOG
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_GENERATED_BODY_LEGACY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_58_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_RPC_WRAPPERS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_INCLASS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_STANDARD_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_GENERATED_BODY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_INCLASS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_59_ENHANCED_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_h_61_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

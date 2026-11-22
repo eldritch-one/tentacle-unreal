@@ -27,7 +27,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType_Kick::ChatMessageSent) \
 	op(ETclStreamEventType_Kick::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType_Kick::LivestreamStatusUpdated) \
-	op(ETclStreamEventType_Kick::ModerationBanned) 
+	op(ETclStreamEventType_Kick::ModerationBanned) \
+	op(ETclStreamEventType_Kick::KicksGifted) 
 
 enum class ETclStreamEventType_Kick : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_Kick> { enum { Value = true }; };

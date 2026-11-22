@@ -20,7 +20,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE_CHAT(op) \
 	op(ETclStreamEventType_Chat::ChannelChatMessage) \
-	op(ETclStreamEventType_Chat::ChatMessageSent) 
+	op(ETclStreamEventType_Chat::ChatMessageSent) \
+	op(ETclStreamEventType_Chat::TextMessageEvent) 
 
 enum class ETclStreamEventType_Chat : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_Chat> { enum { Value = true }; };

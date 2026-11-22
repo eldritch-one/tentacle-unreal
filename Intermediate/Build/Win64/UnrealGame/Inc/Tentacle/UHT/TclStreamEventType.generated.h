@@ -89,7 +89,20 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType::LivestreamStatusUpdated) \
 	op(ETclStreamEventType::ModerationBanned) \
-	op(ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd) 
+	op(ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd) \
+	op(ETclStreamEventType::ChatEndedEvent) \
+	op(ETclStreamEventType::GiftMembershipReceivedEvent) \
+	op(ETclStreamEventType::MemberMilestoneChatEvent) \
+	op(ETclStreamEventType::MembershipGiftingEvent) \
+	op(ETclStreamEventType::MessageDeletedEvent) \
+	op(ETclStreamEventType::NewSponsorEvent) \
+	op(ETclStreamEventType::SponsorOnlyModeEndedEvent) \
+	op(ETclStreamEventType::SponsorOnlyModeStartedEvent) \
+	op(ETclStreamEventType::SuperChatEvent) \
+	op(ETclStreamEventType::SuperStickerEvent) \
+	op(ETclStreamEventType::TextMessageEvent) \
+	op(ETclStreamEventType::UserBannedEvent) \
+	op(ETclStreamEventType::KicksGifted) 
 
 enum class ETclStreamEventType : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType> { enum { Value = true }; };

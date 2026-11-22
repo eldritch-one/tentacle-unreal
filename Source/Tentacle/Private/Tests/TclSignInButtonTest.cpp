@@ -41,9 +41,9 @@ bool FTclSignInStateTest::RunTest(const FString& Parameters)
 	using EStage = ETclSignInStage;
 	const ETclStreamPlatform Twitch = ETclStreamPlatform::Twitch;
 
-	const FTclSignInState App = FTclSignInState::Describe(Twitch, TEXT("Twitch and Kick connect through the Tentacle app"), nullptr, nullptr, 0.0, nullptr);
+	const FTclSignInState App = FTclSignInState::Describe(Twitch, TEXT("Twitch, Kick, and YouTube connect through the Tentacle app"), nullptr, nullptr, 0.0, nullptr);
 	TestTrue(TEXT("with the app, unavailable"), App.Stage == EStage::Unavailable);
-	TestEqual(TEXT("saying why"), App.Status, FString(TEXT("Twitch and Kick connect through the Tentacle app")));
+	TestEqual(TEXT("saying why"), App.Status, FString(TEXT("Twitch, Kick, and YouTube connect through the Tentacle app")));
 	TestEqual(TEXT("still reading Connect"), App.Label, FString(TEXT("Connect")));
 	TestFalse(TEXT("and not pressable"), App.bCanPress);
 	TestEqual(TEXT("for Twitch"), App.Title, FString(TEXT("Twitch")));
@@ -93,6 +93,13 @@ bool FTclSignInStateTest::RunTest(const FString& Parameters)
 	TestTrue(TEXT("needs the player again"), Expired.Stage == EStage::NeedsReconnect);
 	TestEqual(TEXT("saying so"), Expired.Status, FString(TEXT("Streamer needs to sign in again")));
 	TestEqual(TEXT("offering to sign in again"), Expired.Label, FString(TEXT("Sign in again")));
+
+	UTclPlatformConnectionPrompt* Google = UTclPlatformConnectionPrompt::ParseFromString(GetTransientPackage(), TclTest::YouTubeConnectionsPromptJson());
+	const FTclSignInState YouTube = FTclSignInState::Describe(ETclStreamPlatform::YouTube, FString(), nullptr, Google, 125.0, nullptr);
+	TestEqual(TEXT("YouTube's title"), YouTube.Title, FString(TEXT("YouTube")));
+	TestTrue(TEXT("signing in"), YouTube.Stage == EStage::SigningIn);
+	TestEqual(TEXT("with the code to enter on Google's page"), YouTube.UserCode, FString(TEXT("WXYZ-ABCD")));
+	TestEqual(TEXT("and the page"), YouTube.Url, FString(TEXT("https://www.google.com/device")));
 	return true;
 }
 
@@ -294,7 +301,7 @@ bool FTclSignInButtonAppModeTest::RunTest(const FString& Parameters)
 	const FTclSignInState State = Button->GetSignInState();
 	TestTrue(TEXT("unavailable"), State.Stage == ETclSignInStage::Unavailable);
 	TestEqual(TEXT("for Kick"), State.Title, FString(TEXT("Kick")));
-	TestEqual(TEXT("the note"), State.Status, FString(TEXT("Twitch and Kick connect through the Tentacle app")));
+	TestEqual(TEXT("the note"), State.Status, FString(TEXT("Twitch, Kick, and YouTube connect through the Tentacle app")));
 	TestFalse(TEXT("disabled"), Button->GetIsEnabled());
 	Button->GetSignInController()->Press();
 	TestEqual(TEXT("and a press sends nothing"), Sent.Num(), 0);
@@ -335,7 +342,7 @@ bool FTclSignInButtonSwitchTest::RunTest(const FString& Parameters)
 	Tentacle->EditorMode = Tentacle->BuildMode = ETclTentacleMode::Paired;
 	Check();
 	TestTrue(TEXT("Paired again: unavailable"), Button->GetSignInState().Stage == ETclSignInStage::Unavailable);
-	TestEqual(TEXT("saying why"), Button->GetSignInState().Status, FString(TEXT("Twitch and Kick connect through the Tentacle app")));
+	TestEqual(TEXT("saying why"), Button->GetSignInState().Status, FString(TEXT("Twitch, Kick, and YouTube connect through the Tentacle app")));
 	TestFalse(TEXT("and disabled"), Button->GetIsEnabled());
 	Button->GetSignInController()->Stop();
 	return true;

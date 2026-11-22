@@ -4,6 +4,7 @@
 #include "Base/Tentacle_Stream.h"
 #include "Base/Tentacle_Twitch.h"
 #include "Base/Tentacle_Kick.h"
+#include "Base/Tentacle_YouTube.h"
 #include "Base/Tentacle_Obs.h"
 #include "Base/Tentacle_ViewerProperties.h"
 #include "Base/Tentacle_CustomEvents.h"
@@ -79,6 +80,7 @@ ATentacle::ATentacle()
 
 	Twitch = CreateDefaultSubobject<UTentacle_Twitch>(TEXT("Twitch"));
 	Kick = CreateDefaultSubobject<UTentacle_Kick>(TEXT("Kick"));
+	YouTube = CreateDefaultSubobject<UTentacle_YouTube>(TEXT("YouTube"));
 	Stream = CreateDefaultSubobject<UTentacle_Stream>(TEXT("Stream"));
 	Obs =CreateDefaultSubobject<UTentacle_Obs>(TEXT("Obs"));
 	ViewerProperties = CreateDefaultSubobject<UTentacle_ViewerProperties>(TEXT("ViewerProperties"));
@@ -354,7 +356,19 @@ ATentacle::StartEngineConnection()
 	Connection->OnSessionOpened.BindLambda([this, bEmbedded](const FString& NewSessionId)
 	{
 		SessionId = NewSessionId;
+		// The welcome's data status is kept before the connection status changes,
+		// so those handlers read it, and announced after.
+		const FTclDataStatus PreviousDataStatus = DataStatus;
+		DataStatus = Connection->GetDataStatus();
 		SetConnectionStatus(ETclConnectionStatus::Connected);
+		if (DataStatus != PreviousDataStatus)
+			AnnounceDataStatus();
+
+		// After the status change above, whose handlers may still Connect a
+		// platform and so cancel its Disconnect. A session with the app, finishing
+		// after the game moved to Embedded mode, is not where they are going.
+		if (bEmbedded)
+			Connections->SendHeldDisconnects();
 
 		// After the status change above, whose handlers may still Connect a
 		// platform and so cancel its Disconnect. A session with the app, finishing
@@ -395,10 +409,13 @@ ATentacle::BuildEmbeddedOptions() const
 	Options.TwitchClientId = TwitchClientId;
 	Options.KickClientId = KickClientId;
 	Options.KickSignInServerUrl = KickSignInServerUrl;
+	Options.YouTubeClientId = YouTubeClientId;
+	Options.YouTubeClientSecret = YouTubeClientSecret;
 	Options.ConfigFiles = FTclConfigFiles::Read(FTclConfigFiles::Resolve(ConfigDirectory));
 	Options.bCustomPermissions = bCustomPermissions;
 	Options.TwitchPermissions = TwitchPermissions;
 	Options.KickPermissions = KickPermissions;
+	Options.YouTubePermissions = YouTubePermissions;
 	return Options;
 }
 
@@ -439,6 +456,44 @@ bool
 ATentacle::IsConnected() const
 {
 	return ConnectionStatus == ETclConnectionStatus::Connected;
+}
+
+FTclDataStatus
+ATentacle::GetDataStatus() const
+{
+	return DataStatus;
+}
+
+bool
+ATentacle::IsDataTemporary() const
+{
+	return DataStatus.IsTemporary();
+}
+
+void
+ATentacle::ApplyDataStatus(const FTclDataStatus& NewStatus)
+{
+	if (NewStatus == DataStatus)
+		return;
+
+	DataStatus = NewStatus;
+	AnnounceDataStatus();
+}
+
+void
+ATentacle::AnnounceDataStatus()
+{
+	// ELD-451: the core logs it too, but in its own log file, which a game's
+	// developer rarely reads. A core started without a data folder on purpose
+	// is only worth an info line, as in the core.
+	if (DataStatus.IsTemporary())
+	{
+		if (DataStatus.Reason == ETclDataTemporaryReason::NoDataFolder)
+			UTclCommon::Info(DataStatus.Message);
+		else
+			UTclCommon::Warn(DataStatus.Message);
+	}
+	OnDataStatusChanged.Broadcast(DataStatus);
 }
 
 void
@@ -589,6 +644,11 @@ ATentacle::HandleStreamEvent(UTclMsg_ServerToClient_StreamEvent* Msg)
 		if (Kick)
 			Kick->DispatchEvent(KickEvent, Viewer);
 	}
+	else if (auto* YouTubeEvent = Cast<UTclStreamEvent_YouTube_Base>(Event))
+	{
+		if (YouTube)
+			YouTube->DispatchEvent(YouTubeEvent, Viewer);
+	}
 
 	// The deprecated Stream component fires last, in its original order.
 	if (Stream)
@@ -643,6 +703,7 @@ namespace
 		{
 		case ETclChatSendTarget::Twitch: return TEXT("twitch");
 		case ETclChatSendTarget::Kick:   return TEXT("kick");
+		case ETclChatSendTarget::YouTube: return TEXT("youtube");
 		default:                         return FString();
 		}
 	}

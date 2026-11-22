@@ -77,7 +77,7 @@ class UTclViewer;
 #endif
 #define TENTACLE_Tentacle_Twitch_generated_h
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_94_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_95_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelAdBreakBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_AdBreakBegin* Event; \
@@ -92,7 +92,7 @@ static inline void FOnChannelAdBreakBegin_DelegateWrapper(const FMulticastScript
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_95_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_96_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelBan_Parms \
 { \
 	const UTclStreamEvent_Twitch_Ban* Event; \
@@ -107,7 +107,7 @@ static inline void FOnChannelBan_DelegateWrapper(const FMulticastScriptDelegate&
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_96_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_97_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelBitsUse_Parms \
 { \
 	const UTclStreamEvent_Twitch_BitsUse* Event; \
@@ -122,7 +122,7 @@ static inline void FOnChannelBitsUse_DelegateWrapper(const FMulticastScriptDeleg
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_97_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_98_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelChatClear_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChatClear* Event; \
@@ -135,7 +135,7 @@ static inline void FOnChannelChatClear_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_98_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_99_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelChatClearUserMessages_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChatClearUserMessages* Event; \
@@ -150,7 +150,7 @@ static inline void FOnChannelChatClearUserMessages_DelegateWrapper(const FMultic
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_99_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_100_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelChatMessage_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChatMessage* Event; \
@@ -165,7 +165,7 @@ static inline void FOnChannelChatMessage_DelegateWrapper(const FMulticastScriptD
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_100_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_101_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelChatMessageDelete_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChatMessageDelete* Event; \
@@ -180,7 +180,7 @@ static inline void FOnChannelChatMessageDelete_DelegateWrapper(const FMulticastS
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_101_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_102_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelChatSettingsUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChatSettingsUpdate* Event; \
@@ -193,7 +193,7 @@ static inline void FOnChannelChatSettingsUpdate_DelegateWrapper(const FMulticast
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_102_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_103_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelCheer_Parms \
 { \
 	const UTclStreamEvent_Twitch_Cheer* Event; \
@@ -208,7 +208,7 @@ static inline void FOnChannelCheer_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_103_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_104_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelCustomPowerUpRedemptionAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_CustomPowerUpRedemptionAdd* Event; \
@@ -223,7 +223,7 @@ static inline void FOnChannelCustomPowerUpRedemptionAdd_DelegateWrapper(const FM
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_104_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_105_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelFollow_Parms \
 { \
 	const UTclStreamEvent_Twitch_Follow* Event; \
@@ -238,7 +238,7 @@ static inline void FOnChannelFollow_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_105_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_106_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelModeratorAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_ModeratorAdd* Event; \
@@ -253,7 +253,7 @@ static inline void FOnChannelModeratorAdd_DelegateWrapper(const FMulticastScript
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_106_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_107_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelModeratorRemove_Parms \
 { \
 	const UTclStreamEvent_Twitch_ModeratorRemove* Event; \
@@ -268,7 +268,7 @@ static inline void FOnChannelModeratorRemove_DelegateWrapper(const FMulticastScr
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_107_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_108_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsAutomaticRewardRedemptionAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_AutomaticRewardRedemptionAdd* Event; \
@@ -283,7 +283,7 @@ static inline void FOnChannelPointsAutomaticRewardRedemptionAdd_DelegateWrapper(
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_108_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_109_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsCustomRewardAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_RewardAdd* Event; \
@@ -296,7 +296,7 @@ static inline void FOnChannelPointsCustomRewardAdd_DelegateWrapper(const FMultic
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_109_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_110_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_RedemptionAdd* Event; \
@@ -311,7 +311,7 @@ static inline void FOnChannelPointsCustomRewardRedemptionAdd_DelegateWrapper(con
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_110_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_111_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRedemptionUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_RedemptionUpdate* Event; \
@@ -326,7 +326,7 @@ static inline void FOnChannelPointsCustomRewardRedemptionUpdate_DelegateWrapper(
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_111_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_112_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsCustomRewardRemove_Parms \
 { \
 	const UTclStreamEvent_Twitch_RewardRemove* Event; \
@@ -339,7 +339,7 @@ static inline void FOnChannelPointsCustomRewardRemove_DelegateWrapper(const FMul
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_112_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_113_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPointsCustomRewardUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_RewardUpdate* Event; \
@@ -352,7 +352,7 @@ static inline void FOnChannelPointsCustomRewardUpdate_DelegateWrapper(const FMul
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_113_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_114_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPollBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_PollBegin* Event; \
@@ -365,7 +365,7 @@ static inline void FOnChannelPollBegin_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_114_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_115_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPollEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_PollEnd* Event; \
@@ -378,7 +378,7 @@ static inline void FOnChannelPollEnd_DelegateWrapper(const FMulticastScriptDeleg
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_115_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_116_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPollProgress_Parms \
 { \
 	const UTclStreamEvent_Twitch_PollProgress* Event; \
@@ -391,7 +391,7 @@ static inline void FOnChannelPollProgress_DelegateWrapper(const FMulticastScript
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_116_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_117_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPredictionBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_PredictionBegin* Event; \
@@ -404,7 +404,7 @@ static inline void FOnChannelPredictionBegin_DelegateWrapper(const FMulticastScr
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_117_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_118_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPredictionEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_PredictionEnd* Event; \
@@ -417,7 +417,7 @@ static inline void FOnChannelPredictionEnd_DelegateWrapper(const FMulticastScrip
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_118_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_119_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPredictionLock_Parms \
 { \
 	const UTclStreamEvent_Twitch_PredictionLock* Event; \
@@ -430,7 +430,7 @@ static inline void FOnChannelPredictionLock_DelegateWrapper(const FMulticastScri
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_119_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_120_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelPredictionProgress_Parms \
 { \
 	const UTclStreamEvent_Twitch_PredictionProgress* Event; \
@@ -443,7 +443,7 @@ static inline void FOnChannelPredictionProgress_DelegateWrapper(const FMulticast
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_120_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_121_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelRaid_Parms \
 { \
 	const UTclStreamEvent_Twitch_Raid* Event; \
@@ -458,7 +458,7 @@ static inline void FOnChannelRaid_DelegateWrapper(const FMulticastScriptDelegate
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_121_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_122_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSharedChatSessionBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_SharedChatBegin* Event; \
@@ -471,7 +471,7 @@ static inline void FOnChannelSharedChatSessionBegin_DelegateWrapper(const FMulti
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_122_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_123_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSharedChatSessionEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_SharedChatEnd* Event; \
@@ -484,7 +484,7 @@ static inline void FOnChannelSharedChatSessionEnd_DelegateWrapper(const FMultica
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_123_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_124_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSharedChatSessionUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_SharedChatUpdate* Event; \
@@ -497,7 +497,7 @@ static inline void FOnChannelSharedChatSessionUpdate_DelegateWrapper(const FMult
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_124_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_125_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSubscribe_Parms \
 { \
 	const UTclStreamEvent_Twitch_Subscription* Event; \
@@ -512,7 +512,7 @@ static inline void FOnChannelSubscribe_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_125_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_126_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSubscriptionEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_SubscriptionEnd* Event; \
@@ -527,7 +527,7 @@ static inline void FOnChannelSubscriptionEnd_DelegateWrapper(const FMulticastScr
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_126_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_127_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSubscriptionGift_Parms \
 { \
 	const UTclStreamEvent_Twitch_SubscriptionGift* Event; \
@@ -542,7 +542,7 @@ static inline void FOnChannelSubscriptionGift_DelegateWrapper(const FMulticastSc
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_127_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_128_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSubscriptionMessage_Parms \
 { \
 	const UTclStreamEvent_Twitch_SubscriptionMessage* Event; \
@@ -557,7 +557,7 @@ static inline void FOnChannelSubscriptionMessage_DelegateWrapper(const FMulticas
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_128_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_129_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSuspiciousUserMessage_Parms \
 { \
 	const UTclStreamEvent_Twitch_SuspiciousUserMessage* Event; \
@@ -572,7 +572,7 @@ static inline void FOnChannelSuspiciousUserMessage_DelegateWrapper(const FMultic
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_129_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_130_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelSuspiciousUserUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_SuspiciousUserUpdate* Event; \
@@ -587,7 +587,7 @@ static inline void FOnChannelSuspiciousUserUpdate_DelegateWrapper(const FMultica
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_130_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_131_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelUnban_Parms \
 { \
 	const UTclStreamEvent_Twitch_Unban* Event; \
@@ -602,7 +602,7 @@ static inline void FOnChannelUnban_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_131_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_132_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelUnbanRequestCreate_Parms \
 { \
 	const UTclStreamEvent_Twitch_UnbanRequestCreate* Event; \
@@ -617,7 +617,7 @@ static inline void FOnChannelUnbanRequestCreate_DelegateWrapper(const FMulticast
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_132_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_133_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelUnbanRequestResolve_Parms \
 { \
 	const UTclStreamEvent_Twitch_UnbanRequestResolve* Event; \
@@ -632,7 +632,7 @@ static inline void FOnChannelUnbanRequestResolve_DelegateWrapper(const FMulticas
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_133_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_134_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_ChannelUpdate* Event; \
@@ -645,7 +645,7 @@ static inline void FOnChannelUpdate_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_134_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_135_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelVipAdd_Parms \
 { \
 	const UTclStreamEvent_Twitch_VipAdd* Event; \
@@ -660,7 +660,7 @@ static inline void FOnChannelVipAdd_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_135_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_136_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelVipRemove_Parms \
 { \
 	const UTclStreamEvent_Twitch_VipRemove* Event; \
@@ -675,7 +675,7 @@ static inline void FOnChannelVipRemove_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_136_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_137_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelWarningAcknowledgement_Parms \
 { \
 	const UTclStreamEvent_Twitch_WarningAcknowledge* Event; \
@@ -690,7 +690,7 @@ static inline void FOnChannelWarningAcknowledgement_DelegateWrapper(const FMulti
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_137_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_138_DELEGATE \
 struct Tentacle_Twitch_eventOnChannelWarningSend_Parms \
 { \
 	const UTclStreamEvent_Twitch_WarningSend* Event; \
@@ -705,7 +705,7 @@ static inline void FOnChannelWarningSend_DelegateWrapper(const FMulticastScriptD
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_138_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_139_DELEGATE \
 struct Tentacle_Twitch_eventOnCharityCampaignProgress_Parms \
 { \
 	const UTclStreamEvent_Twitch_CharityCampaignProgress* Event; \
@@ -718,7 +718,7 @@ static inline void FOnCharityCampaignProgress_DelegateWrapper(const FMulticastSc
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_139_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_140_DELEGATE \
 struct Tentacle_Twitch_eventOnCharityCampaignStart_Parms \
 { \
 	const UTclStreamEvent_Twitch_CharityCampaignStart* Event; \
@@ -731,7 +731,7 @@ static inline void FOnCharityCampaignStart_DelegateWrapper(const FMulticastScrip
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_140_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_141_DELEGATE \
 struct Tentacle_Twitch_eventOnCharityCampaignStop_Parms \
 { \
 	const UTclStreamEvent_Twitch_CharityCampaignStop* Event; \
@@ -744,7 +744,7 @@ static inline void FOnCharityCampaignStop_DelegateWrapper(const FMulticastScript
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_141_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_142_DELEGATE \
 struct Tentacle_Twitch_eventOnCharityDonation_Parms \
 { \
 	const UTclStreamEvent_Twitch_CharityDonation* Event; \
@@ -759,7 +759,7 @@ static inline void FOnCharityDonation_DelegateWrapper(const FMulticastScriptDele
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_142_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_143_DELEGATE \
 struct Tentacle_Twitch_eventOnGoalBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_GoalBegin* Event; \
@@ -772,7 +772,7 @@ static inline void FOnGoalBegin_DelegateWrapper(const FMulticastScriptDelegate& 
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_143_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_144_DELEGATE \
 struct Tentacle_Twitch_eventOnGoalEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_GoalEnd* Event; \
@@ -785,7 +785,7 @@ static inline void FOnGoalEnd_DelegateWrapper(const FMulticastScriptDelegate& On
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_144_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_145_DELEGATE \
 struct Tentacle_Twitch_eventOnGoalProgress_Parms \
 { \
 	const UTclStreamEvent_Twitch_GoalProgress* Event; \
@@ -798,7 +798,7 @@ static inline void FOnGoalProgress_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_145_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_146_DELEGATE \
 struct Tentacle_Twitch_eventOnHypeTrainBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_HypeTrainBegin* Event; \
@@ -811,7 +811,7 @@ static inline void FOnHypeTrainBegin_DelegateWrapper(const FMulticastScriptDeleg
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_146_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_147_DELEGATE \
 struct Tentacle_Twitch_eventOnHypeTrainEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_HypeTrainEnd* Event; \
@@ -824,7 +824,7 @@ static inline void FOnHypeTrainEnd_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_147_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_148_DELEGATE \
 struct Tentacle_Twitch_eventOnHypeTrainProgress_Parms \
 { \
 	const UTclStreamEvent_Twitch_HypeTrainProgress* Event; \
@@ -837,7 +837,7 @@ static inline void FOnHypeTrainProgress_DelegateWrapper(const FMulticastScriptDe
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_151_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_152_DELEGATE \
 struct Tentacle_Twitch_eventOnShieldModeBegin_Parms \
 { \
 	const UTclStreamEvent_Twitch_ShieldModeBegin* Event; \
@@ -850,7 +850,7 @@ static inline void FOnShieldModeBegin_DelegateWrapper(const FMulticastScriptDele
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_152_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_153_DELEGATE \
 struct Tentacle_Twitch_eventOnShieldModeEnd_Parms \
 { \
 	const UTclStreamEvent_Twitch_ShieldModeEnd* Event; \
@@ -863,7 +863,7 @@ static inline void FOnShieldModeEnd_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_153_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_154_DELEGATE \
 struct Tentacle_Twitch_eventOnShoutoutCreate_Parms \
 { \
 	const UTclStreamEvent_Twitch_ShoutoutCreate* Event; \
@@ -876,7 +876,7 @@ static inline void FOnShoutoutCreate_DelegateWrapper(const FMulticastScriptDeleg
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_154_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_155_DELEGATE \
 struct Tentacle_Twitch_eventOnShoutoutReceived_Parms \
 { \
 	const UTclStreamEvent_Twitch_ShoutoutReceive* Event; \
@@ -889,7 +889,7 @@ static inline void FOnShoutoutReceived_DelegateWrapper(const FMulticastScriptDel
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_155_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_156_DELEGATE \
 struct Tentacle_Twitch_eventOnStreamOffline_Parms \
 { \
 	const UTclStreamEvent_Twitch_StreamOffline* Event; \
@@ -902,7 +902,7 @@ static inline void FOnStreamOffline_DelegateWrapper(const FMulticastScriptDelega
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_156_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_157_DELEGATE \
 struct Tentacle_Twitch_eventOnStreamOnline_Parms \
 { \
 	const UTclStreamEvent_Twitch_StreamOnline* Event; \
@@ -915,7 +915,7 @@ static inline void FOnStreamOnline_DelegateWrapper(const FMulticastScriptDelegat
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_157_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_158_DELEGATE \
 struct Tentacle_Twitch_eventOnUserUpdate_Parms \
 { \
 	const UTclStreamEvent_Twitch_UserUpdate* Event; \
@@ -928,7 +928,7 @@ static inline void FOnUserUpdate_DelegateWrapper(const FMulticastScriptDelegate&
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_158_DELEGATE \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_159_DELEGATE \
 struct Tentacle_Twitch_eventOnWhisperReceived_Parms \
 { \
 	const UTclStreamEvent_Twitch_WhisperMessage* Event; \
@@ -943,19 +943,19 @@ static inline void FOnWhisperReceived_DelegateWrapper(const FMulticastScriptDele
 }
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_SPARSE_DATA
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_RPC_WRAPPERS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_SPARSE_DATA
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_RPC_WRAPPERS \
  \
 	DECLARE_FUNCTION(execSendChatMessage);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_RPC_WRAPPERS_NO_PURE_DECLS \
  \
 	DECLARE_FUNCTION(execSendChatMessage);
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_ACCESSORS
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_INCLASS_NO_PURE_DECLS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_ACCESSORS
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUTentacle_Twitch(); \
 	friend struct Z_Construct_UClass_UTentacle_Twitch_Statics; \
@@ -964,7 +964,7 @@ public: \
 	DECLARE_SERIALIZER(UTentacle_Twitch)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_INCLASS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_INCLASS \
 private: \
 	static void StaticRegisterNativesUTentacle_Twitch(); \
 	friend struct Z_Construct_UClass_UTentacle_Twitch_Statics; \
@@ -973,7 +973,7 @@ public: \
 	DECLARE_SERIALIZER(UTentacle_Twitch)
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_STANDARD_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UTentacle_Twitch(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UTentacle_Twitch) \
@@ -987,7 +987,7 @@ public: \
 	NO_API virtual ~UTentacle_Twitch();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_ENHANCED_CONSTRUCTORS \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	NO_API UTentacle_Twitch(UTentacle_Twitch&&); \
@@ -999,27 +999,27 @@ public: \
 	NO_API virtual ~UTentacle_Twitch();
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_86_PROLOG
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_GENERATED_BODY_LEGACY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_87_PROLOG
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_RPC_WRAPPERS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_INCLASS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_STANDARD_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_RPC_WRAPPERS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_INCLASS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_GENERATED_BODY \
+#define FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_SPARSE_DATA \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_ACCESSORS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_INCLASS_NO_PURE_DECLS \
-	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_89_ENHANCED_CONSTRUCTORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_SPARSE_DATA \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_ACCESSORS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_INCLASS_NO_PURE_DECLS \
+	FID_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_90_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

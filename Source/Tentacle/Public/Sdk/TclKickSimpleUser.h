@@ -8,7 +8,7 @@
 #include "TclForwardDeclarations.h"
 #include "TclKickSimpleUser.generated.h"
 
-/** Simplified Kick user from redemption events
+/** Simplified Kick user from redemption and Kicks gifted events
 (different shape from standard event user, no $platform). */
 UCLASS(BlueprintType, meta=(DisplayName="KickSimpleUser"))
 class TENTACLE_API UTclKickSimpleUser : public UObject

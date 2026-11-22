@@ -13,7 +13,7 @@ class UTclStreamEvent_Twitch_ChatMessage;
 /**
  * Utility functions for querying emoji/emote counts on the cross-platform
  * "Anywhere" view of chat-message events. Operates on UTclStreamEvent_Anywhere_ChatMessage,
- * which carries the SDK-normalized $-prefixed fields shared between Twitch and Kick.
+ * which carries the SDK-normalized $-prefixed fields shared between Twitch, Kick, and YouTube.
  * Also reads the roles a Twitch chat message's own badges stand for, as a
  * viewer's Is Moderator (Twitch) and its siblings read the badges they last wore.
  */
