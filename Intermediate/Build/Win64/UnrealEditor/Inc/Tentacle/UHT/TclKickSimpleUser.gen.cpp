@@ -53,11 +53,11 @@ struct Z_Construct_UClass_UTclKickSimpleUser_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Simplified Kick user from redemption events\n(different shape from standard event user, no $platform). */" },
+		{ "Comment", "/** Simplified Kick user from redemption and Kicks gifted events\n(different shape from standard event user, no $platform). */" },
 		{ "DisplayName", "KickSimpleUser" },
 		{ "IncludePath", "Sdk/TclKickSimpleUser.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclKickSimpleUser.h" },
-		{ "ToolTip", "Simplified Kick user from redemption events\n(different shape from standard event user, no $platform)." },
+		{ "ToolTip", "Simplified Kick user from redemption and Kicks gifted events\n(different shape from standard event user, no $platform)." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserId_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -153,15 +153,15 @@ UTclKickSimpleUser::~UTclKickSimpleUser() {}
 // ********** End Class UTclKickSimpleUser *********************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclKickSimpleUser, UTclKickSimpleUser::StaticClass, TEXT("UTclKickSimpleUser"), &Z_Registration_Info_UClass_UTclKickSimpleUser, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickSimpleUser), 403886780U) },
+		{ Z_Construct_UClass_UTclKickSimpleUser, UTclKickSimpleUser::StaticClass, TEXT("UTclKickSimpleUser"), &Z_Registration_Info_UClass_UTclKickSimpleUser, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclKickSimpleUser), 1706795822U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_2492917123{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_1930782756{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclKickSimpleUser_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

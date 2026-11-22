@@ -11,10 +11,11 @@
 #include "Sdk/TclViewerData.h"
 // Every concrete UTclStreamEvent_Twitch_* / UTclStreamEvent_Kick_* class the
 // dispatchers cast to is pulled in by Base/Tentacle_Stream.h, which needs them
-// for its delegate declarations. Only the two platform bases (used for the
+// for its delegate declarations. Only the platform bases (used for the
 // first-level platform test) are named here.
 #include "Sdk/TclStreamEvent_Twitch_Base.h"
 #include "Sdk/TclStreamEvent_Kick_Base.h"
+#include "Sdk/TclStreamEvent_YouTube_Base.h"
 #include "Sdk/TclHttpClient.h"
 #include "Sdk/TclSubathonStats_Subscriptions.h"
 #include "Sdk/TclSubathonStats_Donations.h"
@@ -75,6 +76,12 @@ void
 UTentacle_Stream::DispatchDeprecatedEvent(UTclStreamEventBase* Event, UTclViewer* Viewer)
 {
 	tclSoftAssert(Event);
+
+	// This component predates YouTube and has no surface for it, its catch-all
+	// included: a game that wants YouTube uses the Tentacle actor and its YouTube
+	// component, and a graph built on this one keeps seeing only what it always saw.
+	if (Event->IsA<UTclStreamEvent_YouTube_Base>())
+		return;
 
 	// The catch-alls go first: every event, then every event of its platform.
 	// De-duplication and the viewer upsert have already happened, so a duplicate
@@ -482,13 +489,16 @@ void
 UTentacle_Stream::EndRaid_Twitch()
 {
 	// The Twitch component's Extras own the raid window, and closing it there
-	// closes this copy too (MirrorRaidEnded).
+	// closes this copy too (MirrorRaidEnded). Both are deprecated (ELD-425) but
+	// keep working until 1.4.0.
 	auto* Tentacle = GetOwner<ATentacle>();
+	PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	if (Tentacle && Tentacle->Twitch && Tentacle->Twitch->Extras)
 	{
 		Tentacle->Twitch->Extras->EndIncomingRaid();
 		return;
 	}
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 	MirrorRaidEnded();
 }

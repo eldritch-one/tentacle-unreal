@@ -81,7 +81,8 @@ class UTentacle_TwitchExtras;
  * words - On Follow for a follow on any platform, the chat command split, the
  * catch-all, Send Chat Message to every connected platform - and those fire
  * around the Twitch delegates here. Listen here for what only Twitch has, or to
- * react to Twitch alone. What Tentacle adds to Twitch lives in Extras.
+ * react to Twitch alone. What Tentacle adds to Twitch lives in Extras, which is
+ * deprecated and removed in 1.4.0.
  */
 UCLASS(BlueprintType)
 class TENTACLE_API UTentacle_Twitch : public UActorComponent
@@ -160,8 +161,19 @@ class TENTACLE_API UTentacle_Twitch : public UActorComponent
 public:
 	UTentacle_Twitch();
 
-	/** What Tentacle adds to Twitch: things Twitch itself does not have, such as the incoming raid window. */
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Tentacle|Twitch")
+	// Deprecated with everything on it (ELD-425), and removed in 1.4.0 (ELD-426),
+	// after which Tentacle adds nothing to Twitch's surface. UE_DEPRECATED's first
+	// argument is Tentacle's version, not the engine's.
+
+	/**
+	 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own
+	 * flag, set it in On Channel Raid and clear it when your raid sequence ends.
+	 *
+	 * What Tentacle adds to Twitch: things Twitch itself does not have, such as the
+	 * incoming raid window.
+	 */
+	UE_DEPRECATED(1.3, "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in OnChannelRaid and clear it when your raid sequence ends.")
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Tentacle|Twitch", meta=(DeprecatedProperty, DeprecationMessage="Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid and clear it when your raid sequence ends."))
 	UTentacle_TwitchExtras* Extras;
 
 	// One per event kind
@@ -276,8 +288,11 @@ public:
 	FOnChannelPredictionProgress OnChannelPredictionProgress;
 
 	/**
-	 * Fires when another channel raids this one. It opens Extras' incoming raid
-	 * window (Is Incoming Raid Ongoing) until End Incoming Raid.
+	 * Fires when another channel raids this one. Twitch sends no event when a raid
+	 * is over, so to know whether one is under way, keep a flag of your own: set it
+	 * here and clear it when your raid sequence ends. The raid also opens the
+	 * deprecated Extras' incoming raid window (Is Incoming Raid Ongoing), already
+	 * open when this fires.
 	 */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Twitch")
 	FOnChannelRaid OnChannelRaid;

@@ -8,7 +8,7 @@
 #include "TclStreamEventAnywhereBase.h"
 #include "TclStreamEvent_Anywhere_SubscriptionRenewal.generated.h"
 
-/** Cross-platform "Anywhere" view of SubscriptionRenewal events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */
+/** Cross-platform "Anywhere" view of SubscriptionRenewal events. Carries the $-prefixed normalized fields shared by every platform's variants. */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Anywhere_SubscriptionRenewal"))
 class TENTACLE_API UTclStreamEvent_Anywhere_SubscriptionRenewal : public UTclStreamEventAnywhereBase
 {
@@ -31,5 +31,9 @@ public:
 	/** Returns the Kick variant of this event, or nullptr if Platform != Kick or reconstruction fails. */
 	UFUNCTION(BlueprintCallable, Category = "Tentacle")
 	UTclStreamEvent_Kick_ChannelSubscriptionRenewal* GetKickEvent(bool& bSuccess) const;
+
+	/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */
+	UFUNCTION(BlueprintCallable, Category = "Tentacle")
+	UTclStreamEvent_YouTube_MemberMilestoneChat* GetYouTubeEvent(bool& bSuccess) const;
 
 };

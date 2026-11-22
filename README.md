@@ -2,7 +2,7 @@
 
 The Tentacle plugin for Unreal Engine 5.7, as each release's `Tentacle_<version>_Unreal_5.7_Win64.zip` on https://www.tentacle.live/download ships it.
 
-Every version is a tag, `v<version>-ue5.7`; this one is `v1.2.1-ue5.7`. `ue5.7` is the newest stable version for this engine, and `all-releases-ue5.7` holds every version in the order they were published.
+Every version is a tag, `v<version>-ue5.7`; this one is `v1.3.0-alpha.1-ue5.7`. `ue5.7` is the newest stable version for this engine, and `all-releases-ue5.7` holds every version in the order they were published.
 
 ## Install this version
 
@@ -12,8 +12,8 @@ As a shallow submodule in your project's `Plugins/Tentacle`, from the project's 
 git submodule add --depth 1 https://github.com/eldritch-one/tentacle-unreal.git Plugins/Tentacle
 git config -f .gitmodules submodule.Plugins/Tentacle.shallow true
 git config -f .gitmodules submodule.Plugins/Tentacle.ignore dirty
-git -C Plugins/Tentacle fetch --depth 1 origin tag v1.2.1-ue5.7
-git -C Plugins/Tentacle checkout v1.2.1-ue5.7
+git -C Plugins/Tentacle fetch --depth 1 origin tag v1.3.0-alpha.1-ue5.7
+git -C Plugins/Tentacle checkout v1.3.0-alpha.1-ue5.7
 git add .gitmodules Plugins/Tentacle
 ```
 
@@ -22,12 +22,12 @@ The submodule starts on `main`, which holds only a README, and the tag's checkou
 Or without a submodule:
 
 ```sh
-git clone --depth 1 --branch v1.2.1-ue5.7 https://github.com/eldritch-one/tentacle-unreal.git Plugins/Tentacle
+git clone --depth 1 --branch v1.3.0-alpha.1-ue5.7 https://github.com/eldritch-one/tentacle-unreal.git Plugins/Tentacle
 ```
 
 ## Switch version, or go back
 
-Close the editor, then fetch the tag of the version you want and check it out, with `<version>` replaced by that version (this one is `1.2.1`); going back to an earlier version is the same. Then commit the project, so the submodule records it:
+Close the editor, then fetch the tag of the version you want and check it out, with `<version>` replaced by that version (this one is `1.3.0-alpha.1`); going back to an earlier version is the same. Then commit the project, so the submodule records it:
 
 ```sh
 git -C Plugins/Tentacle fetch --depth 1 origin tag v<version>-ue5.7

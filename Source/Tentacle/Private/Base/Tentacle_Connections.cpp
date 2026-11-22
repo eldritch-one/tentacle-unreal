@@ -16,6 +16,7 @@
 #include "Sdk/TclJsonInternal.h"
 #include "Base/Tentacle_Twitch.h"
 #include "TentacleModule.h"
+#include "UI/TclConnectionsWidgetRow.h"
 #include "Utilities/TclCommon.h"
 #include "Utilities/TclEnumUtils.h"
 #include "Dom/JsonObject.h"
@@ -224,13 +225,13 @@ FString
 UTentacle_Connections::PermissionNeededMessage(const UTclPlatformPermissionNeeded* Needed)
 {
 	// Tentacle's core and the other plugins word it the same way.
-	const TCHAR* Platform = Needed->Platform == ETclStreamPlatform::Kick ? TEXT("Kick") : TEXT("Twitch");
+	const FString Platform = FTclConnectionsWidgetRow::PlatformName(Needed->Platform);
 	const TArray<FString>& Names = Needed->PermissionNames;
 	if (Names.Num() == 0)
-		return FString::Printf(TEXT("%s needs a %s permission this account hasn't allowed."), *Needed->Request, Platform);
+		return FString::Printf(TEXT("%s needs a %s permission this account hasn't allowed."), *Needed->Request, *Platform);
 
 	return FString::Printf(TEXT("%s needs the %s permission on %s, which this account hasn't allowed. Sign in to %s again with %s turned on."),
-		*Needed->Request, *QuotedNames(Names), Platform, Platform, Names.Num() > 1 ? TEXT("one of them") : TEXT("it"));
+		*Needed->Request, *QuotedNames(Names), *Platform, *Platform, Names.Num() > 1 ? TEXT("one of them") : TEXT("it"));
 }
 
 void

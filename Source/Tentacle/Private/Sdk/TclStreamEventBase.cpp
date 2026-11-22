@@ -5,6 +5,7 @@
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_Base.h"
 #include "TclStreamEvent_Kick_Base.h"
+#include "TclStreamEvent_YouTube_Base.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEventBase* UTclStreamEventBase::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -22,6 +23,8 @@ UTclStreamEventBase* UTclStreamEventBase::Parse(UObject* Outer, const TSharedPtr
 			return UTclStreamEvent_Twitch_Base::Parse(Outer, JsonObject);
 		else if (Discriminant == TEXT("kick"))
 			return UTclStreamEvent_Kick_Base::Parse(Outer, JsonObject);
+		else if (Discriminant == TEXT("youtube"))
+			return UTclStreamEvent_YouTube_Base::Parse(Outer, JsonObject);
 	}
 
 	UTclStreamEventBase* Result = NewObject<UTclStreamEventBase>(Outer);

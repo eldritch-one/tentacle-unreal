@@ -16,6 +16,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGif
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ChannelSubscriptionGifts_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionGift_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_MembershipGifting_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEventAnywhereBase();
 UPackage* Z_Construct_UPackage__Script_Tentacle();
 // ********** End Cross Module References **********************************************************
@@ -146,6 +147,69 @@ DEFINE_FUNCTION(UTclStreamEvent_Anywhere_SubscriptionGift::execGetTwitchEvent)
 }
 // ********** End Class UTclStreamEvent_Anywhere_SubscriptionGift Function GetTwitchEvent **********
 
+// ********** Begin Class UTclStreamEvent_Anywhere_SubscriptionGift Function GetYouTubeEvent *******
+struct Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics
+{
+	struct TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms
+	{
+		bool bSuccess;
+		UTclStreamEvent_YouTube_MembershipGifting* ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_SubscriptionGift.h" },
+		{ "ToolTip", "Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails." },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetYouTubeEvent constinit property declarations ***********************
+	static void NewProp_bSuccess_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bSuccess;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetYouTubeEvent constinit property declarations *************************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetYouTubeEvent Property Definitions **********************************
+void Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit(void* Obj)
+{
+	((TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms*)Obj)->bSuccess = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_bSuccess = { "bSuccess", nullptr, (EPropertyFlags)0x0010000000000180, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms), &Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_YouTube_MembershipGifting_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_bSuccess,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::PropPointers) < 2048);
+// ********** End Function GetYouTubeEvent Property Definitions ************************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift, nullptr, "GetYouTubeEvent", 	Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54420401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::TclStreamEvent_Anywhere_SubscriptionGift_eventGetYouTubeEvent_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclStreamEvent_Anywhere_SubscriptionGift::execGetYouTubeEvent)
+{
+	P_GET_UBOOL_REF(Z_Param_Out_bSuccess);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(UTclStreamEvent_YouTube_MembershipGifting**)Z_Param__Result=P_THIS->GetYouTubeEvent(Z_Param_Out_bSuccess);
+	P_NATIVE_END;
+}
+// ********** End Class UTclStreamEvent_Anywhere_SubscriptionGift Function GetYouTubeEvent *********
+
 // ********** Begin Class UTclStreamEvent_Anywhere_SubscriptionGift ********************************
 FClassRegistrationInfo Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_SubscriptionGift;
 UClass* UTclStreamEvent_Anywhere_SubscriptionGift::GetPrivateStaticClass()
@@ -181,11 +245,11 @@ struct Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of SubscriptionGift events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of SubscriptionGift events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_SubscriptionGift" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_SubscriptionGift.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_SubscriptionGift.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of SubscriptionGift events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of SubscriptionGift events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GifterUserId_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -210,11 +274,13 @@ struct Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift_Statics
 	static constexpr UE::CodeGen::FClassNativeFunction Funcs[] = {
 		{ .NameUTF8 = UTF8TEXT("GetKickEvent"), .Pointer = &UTclStreamEvent_Anywhere_SubscriptionGift::execGetKickEvent },
 		{ .NameUTF8 = UTF8TEXT("GetTwitchEvent"), .Pointer = &UTclStreamEvent_Anywhere_SubscriptionGift::execGetTwitchEvent },
+		{ .NameUTF8 = UTF8TEXT("GetYouTubeEvent"), .Pointer = &UTclStreamEvent_Anywhere_SubscriptionGift::execGetYouTubeEvent },
 	};
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetKickEvent, "GetKickEvent" }, // 150969089
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetTwitchEvent, "GetTwitchEvent" }, // 4027481305
+		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_SubscriptionGift_GetYouTubeEvent, "GetYouTubeEvent" }, // 1294197961
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -273,15 +339,15 @@ UTclStreamEvent_Anywhere_SubscriptionGift::~UTclStreamEvent_Anywhere_Subscriptio
 // ********** End Class UTclStreamEvent_Anywhere_SubscriptionGift **********************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift, UTclStreamEvent_Anywhere_SubscriptionGift::StaticClass, TEXT("UTclStreamEvent_Anywhere_SubscriptionGift"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_SubscriptionGift, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_SubscriptionGift), 3178967999U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_SubscriptionGift, UTclStreamEvent_Anywhere_SubscriptionGift::StaticClass, TEXT("UTclStreamEvent_Anywhere_SubscriptionGift"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_SubscriptionGift, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_SubscriptionGift), 1803223364U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_2123752180{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_423283940{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_SubscriptionGift_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

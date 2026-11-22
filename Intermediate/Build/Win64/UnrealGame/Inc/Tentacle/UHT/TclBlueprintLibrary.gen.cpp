@@ -29,6 +29,7 @@ TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Twitch_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_ViewerProperties_NoRegister();
 TENTACLE_API UClass* Z_Construct_UClass_UTentacle_Viewers_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTentacle_YouTube_NoRegister();
 UPackage* Z_Construct_UPackage__Script_Tentacle();
 // ********** End Cross Module References **********************************************************
 
@@ -704,11 +705,11 @@ struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras_Static
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
 		{ "Category", "Tentacle" },
-		{ "Comment", "/** What Tentacle adds to Twitch (the incoming raid window), or null when the level has no Tentacle actor. */" },
 		{ "CompactNodeTitle", "Tentacle Twitch Extras" },
 		{ "DefaultToSelf", "WorldContextObject" },
+		{ "DeprecatedFunction", "" },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Get Tentacle Twitch and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
-		{ "ToolTip", "What Tentacle adds to Twitch (the incoming raid window), or null when the level has no Tentacle actor." },
 		{ "WorldContext", "WorldContextObject" },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[] = {
@@ -889,6 +890,73 @@ DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleViewers)
 }
 // ********** End Class UTclBlueprintLibrary Function GetTentacleViewers ***************************
 
+// ********** Begin Class UTclBlueprintLibrary Function GetTentacleYouTube *************************
+struct Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics
+{
+	struct TclBlueprintLibrary_eventGetTentacleYouTube_Parms
+	{
+		const UObject* WorldContextObject;
+		UTentacle_YouTube* ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** The Tentacle actor's YouTube component: every YouTube event and call, or null when the level has no Tentacle actor. */" },
+		{ "CompactNodeTitle", "Tentacle YouTube" },
+		{ "DefaultToSelf", "WorldContextObject" },
+		{ "ModuleRelativePath", "Public/TclBlueprintLibrary.h" },
+		{ "ToolTip", "The Tentacle actor's YouTube component: every YouTube event and call, or null when the level has no Tentacle actor." },
+		{ "WorldContext", "WorldContextObject" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_WorldContextObject_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+#endif // WITH_METADATA
+
+// ********** Begin Function GetTentacleYouTube constinit property declarations ********************
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_WorldContextObject;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+// ********** End Function GetTentacleYouTube constinit property declarations **********************
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+
+// ********** Begin Function GetTentacleYouTube Property Definitions *******************************
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000082, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleYouTube_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_WorldContextObject_MetaData), NewProp_WorldContextObject_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000080588, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclBlueprintLibrary_eventGetTentacleYouTube_Parms, ReturnValue), Z_Construct_UClass_UTentacle_YouTube_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ReturnValue_MetaData), NewProp_ReturnValue_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::NewProp_WorldContextObject,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::PropPointers) < 2048);
+// ********** End Function GetTentacleYouTube Property Definitions *********************************
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclBlueprintLibrary, nullptr, "GetTentacleYouTube", 	Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::PropPointers, 
+	UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::PropPointers), 
+sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::TclBlueprintLibrary_eventGetTentacleYouTube_Parms),
+RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x14022401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::TclBlueprintLibrary_eventGetTentacleYouTube_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclBlueprintLibrary::execGetTentacleYouTube)
+{
+	P_GET_OBJECT(UObject,Z_Param_WorldContextObject);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(UTentacle_YouTube**)Z_Param__Result=UTclBlueprintLibrary::GetTentacleYouTube(Z_Param_WorldContextObject);
+	P_NATIVE_END;
+}
+// ********** End Class UTclBlueprintLibrary Function GetTentacleYouTube ***************************
+
 // ********** Begin Class UTclBlueprintLibrary *****************************************************
 FClassRegistrationInfo Z_Registration_Info_UClass_UTclBlueprintLibrary;
 UClass* UTclBlueprintLibrary::GetPrivateStaticClass()
@@ -946,6 +1014,7 @@ struct Z_Construct_UClass_UTclBlueprintLibrary_Statics
 		{ .NameUTF8 = UTF8TEXT("GetTentacleTwitchExtras"), .Pointer = &UTclBlueprintLibrary::execGetTentacleTwitchExtras },
 		{ .NameUTF8 = UTF8TEXT("GetTentacleViewerProperties"), .Pointer = &UTclBlueprintLibrary::execGetTentacleViewerProperties },
 		{ .NameUTF8 = UTF8TEXT("GetTentacleViewers"), .Pointer = &UTclBlueprintLibrary::execGetTentacleViewers },
+		{ .NameUTF8 = UTF8TEXT("GetTentacleYouTube"), .Pointer = &UTclBlueprintLibrary::execGetTentacleYouTube },
 	};
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
@@ -959,9 +1028,10 @@ struct Z_Construct_UClass_UTclBlueprintLibrary_Statics
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleStream, "GetTentacleStream" }, // 499330407
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTimers, "GetTentacleTimers" }, // 3173234507
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitch, "GetTentacleTwitch" }, // 1444799991
-		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras, "GetTentacleTwitchExtras" }, // 393768517
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleTwitchExtras, "GetTentacleTwitchExtras" }, // 774399457
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleViewerProperties, "GetTentacleViewerProperties" }, // 2247933248
 		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleViewers, "GetTentacleViewers" }, // 3872986256
+		{ &Z_Construct_UFunction_UTclBlueprintLibrary_GetTentacleYouTube, "GetTentacleYouTube" }, // 3067141673
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -1008,15 +1078,15 @@ UTclBlueprintLibrary::~UTclBlueprintLibrary() {}
 // ********** End Class UTclBlueprintLibrary *******************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclBlueprintLibrary, UTclBlueprintLibrary::StaticClass, TEXT("UTclBlueprintLibrary"), &Z_Registration_Info_UClass_UTclBlueprintLibrary, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBlueprintLibrary), 830243624U) },
+		{ Z_Construct_UClass_UTclBlueprintLibrary, UTclBlueprintLibrary::StaticClass, TEXT("UTclBlueprintLibrary"), &Z_Registration_Info_UClass_UTclBlueprintLibrary, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclBlueprintLibrary), 3102991465U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_3729292577{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_1449737751{
 	TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_TclBlueprintLibrary_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

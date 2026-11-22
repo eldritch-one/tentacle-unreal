@@ -36,7 +36,7 @@ UTclConnectionsWidgetRowView::HandleSecondaryClicked()
 UTclConnectionsWidget::UTclConnectionsWidget(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)
 {
-	Platforms = { ETclStreamPlatform::Twitch, ETclStreamPlatform::Kick };
+	Platforms = { ETclStreamPlatform::Twitch, ETclStreamPlatform::Kick, ETclStreamPlatform::YouTube };
 	OpenUrl = [](const FString& Url) { FPlatformProcess::LaunchURL(*Url, nullptr, nullptr); };
 	Clock = []() { return FPlatformTime::Seconds(); };
 }
@@ -72,7 +72,8 @@ UTclConnectionsWidget::BuildTree()
 
 		UTextBlock* Title = MakeText(Name + TEXT("Title"), TextColor, FontSize, true);
 		Title->SetText(FText::FromString(Name));
-		Title->SetMinDesiredWidth(FontSize * 4.f);
+		// Wide enough for the longest name, so every row's status starts in line.
+		Title->SetMinDesiredWidth(FontSize * 5.f);
 		UHorizontalBoxSlot* TitleSlot = Line->AddChildToHorizontalBox(Title);
 		TitleSlot->SetVerticalAlignment(VAlign_Center);
 		TitleSlot->SetPadding(FMargin(0.f, 0.f, 12.f, 0.f));
@@ -174,7 +175,7 @@ UTclConnectionsWidget::FollowMode()
 		StopFollowingConnections();
 		ShowNote(Followed == nullptr
 			? TEXT("Add a Tentacle actor to the level to sign in here")
-			: TEXT("Twitch and Kick connect through the Tentacle app"));
+			: TEXT("Twitch, Kick, and YouTube connect through the Tentacle app"));
 		return;
 	}
 	if (Connections != nullptr)

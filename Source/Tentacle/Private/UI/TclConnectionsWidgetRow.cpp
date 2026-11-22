@@ -75,7 +75,12 @@ FTclConnectionsWidgetRow::Describe(
 FString
 FTclConnectionsWidgetRow::PlatformName(ETclStreamPlatform Platform)
 {
-	return Platform == ETclStreamPlatform::Kick ? TEXT("Kick") : TEXT("Twitch");
+	switch (Platform)
+	{
+	case ETclStreamPlatform::Kick:    return TEXT("Kick");
+	case ETclStreamPlatform::YouTube: return TEXT("YouTube");
+	default:                          return TEXT("Twitch");
+	}
 }
 
 FString

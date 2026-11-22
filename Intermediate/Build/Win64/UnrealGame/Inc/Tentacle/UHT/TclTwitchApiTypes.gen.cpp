@@ -35456,7 +35456,7 @@ UScriptStruct* Z_Construct_UScriptStruct_FTclTwitchApiSendWhisperInput()
 // ********** End ScriptStruct FTclTwitchApiSendWhisperInput ***************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics
 {
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
 		{ FTclTwitchApiCommercial::StaticStruct, Z_Construct_UScriptStruct_FTclTwitchApiCommercial_Statics::NewStructOps, TEXT("TclTwitchApiCommercial"),&Z_Registration_Info_UScriptStruct_FTclTwitchApiCommercial, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclTwitchApiCommercial), 3620479681U) },
@@ -35765,11 +35765,11 @@ struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Ten
 		{ FTclTwitchApiDeleteVideosOutput::StaticStruct, Z_Construct_UScriptStruct_FTclTwitchApiDeleteVideosOutput_Statics::NewStructOps, TEXT("TclTwitchApiDeleteVideosOutput"),&Z_Registration_Info_UScriptStruct_FTclTwitchApiDeleteVideosOutput, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclTwitchApiDeleteVideosOutput), 2767424838U) },
 		{ FTclTwitchApiSendWhisperInput::StaticStruct, Z_Construct_UScriptStruct_FTclTwitchApiSendWhisperInput_Statics::NewStructOps, TEXT("TclTwitchApiSendWhisperInput"),&Z_Registration_Info_UScriptStruct_FTclTwitchApiSendWhisperInput, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclTwitchApiSendWhisperInput), 526139380U) },
 	};
-}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_341365980{
+}; // Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_341365980{
 	TEXT("/Script/Tentacle"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_7_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_PlatformApi_TclTwitchApiTypes_h__Script_Tentacle_Statics::ScriptStructInfo),
 	nullptr, 0,
 };
 // ********** End Registration *********************************************************************

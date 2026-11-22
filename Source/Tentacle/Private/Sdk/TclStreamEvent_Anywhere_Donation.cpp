@@ -5,6 +5,8 @@
 #include "TclStreamEvent_Anywhere_Donation.h"
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_Cheer.h"
+#include "TclStreamEvent_Kick_KicksGifted.h"
+#include "TclStreamEvent_YouTube_Base.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Anywhere_Donation* UTclStreamEvent_Anywhere_Donation::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -46,6 +48,42 @@ UTclStreamEvent_Twitch_Cheer* UTclStreamEvent_Anywhere_Donation::GetTwitchEvent(
 	}
 	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
 	UTclStreamEvent_Twitch_Cheer* Typed = Cast<UTclStreamEvent_Twitch_Cheer>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_Kick_KicksGifted* UTclStreamEvent_Anywhere_Donation::GetKickEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::Kick)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_Donation::GetKickEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_Kick_KicksGifted* Typed = Cast<UTclStreamEvent_Kick_KicksGifted>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_YouTube_Base* UTclStreamEvent_Anywhere_Donation::GetYouTubeEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::YouTube)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_Donation::GetYouTubeEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_YouTube_Base* Typed = Cast<UTclStreamEvent_YouTube_Base>(Event);
 	bSuccess = (Typed != nullptr);
 	return Typed;
 }

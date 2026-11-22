@@ -15,6 +15,7 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmojis__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmotes__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnDonation__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnFollow__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_ATentacle_OnRedemption__DelegateSignature();
@@ -177,6 +178,7 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionGifts__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionRenewal__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamMetadataUpdated__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamStatusUpdated__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Kick_OnModerationBanned__DelegateSignature();
@@ -350,6 +352,18 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetPropertyValuesComplete__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature();
 	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_Viewers_OnViewerAdded__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnChatEnded__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnGiftMembershipReceived__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMemberMilestoneChat__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMembershipGifting__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMessageDeleted__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnNewSponsor__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSponsorOnlyModeEnded__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSponsorOnlyModeStarted__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSuperChat__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSuperSticker__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnTextMessage__DelegateSignature();
+	TENTACLE_API UFunction* Z_Construct_UDelegateFunction_UTentacle_YouTube_OnUserBanned__DelegateSignature();
 	static FPackageRegistrationInfo Z_Registration_Info_UPackage__Script_Tentacle;
 	FORCENOINLINE UPackage* Z_Construct_UPackage__Script_Tentacle()
 	{
@@ -364,6 +378,7 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmojis__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnChatMessageWithEmotes__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnConnectionStatusChanged__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnDataStatusChanged__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnDonation__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnFollow__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_ATentacle_OnRedemption__DelegateSignature,
@@ -526,6 +541,7 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionGifts__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnChannelSubscriptionRenewal__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnChatMessage__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnKicksGifted__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamMetadataUpdated__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnLivestreamStatusUpdated__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Kick_OnModerationBanned__DelegateSignature,
@@ -699,19 +715,31 @@ static_assert(!UE_WITH_CONSTINIT_UOBJECT, "This generated code can only be compi
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnResetPropertyValuesComplete__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_ViewerProperties_OnViewerPropertyUpdated__DelegateSignature,
 			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_Viewers_OnViewerAdded__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnChatEnded__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnGiftMembershipReceived__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMemberMilestoneChat__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMembershipGifting__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnMessageDeleted__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnNewSponsor__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSponsorOnlyModeEnded__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSponsorOnlyModeStarted__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSuperChat__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnSuperSticker__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnTextMessage__DelegateSignature,
+			(UObject* (*)())Z_Construct_UDelegateFunction_UTentacle_YouTube_OnUserBanned__DelegateSignature,
 		};
 		static const UECodeGen_Private::FPackageParams PackageParams = {
 			"/Script/Tentacle",
 			SingletonFuncArray,
 			UE_ARRAY_COUNT(SingletonFuncArray),
 			PKG_CompiledIn | 0x00000000,
-			0x2C0156D8,
-			0xE499ADC9,
+			0x4DFE40B7,
+			0x60F52F06,
 			METADATA_PARAMS(0, nullptr)
 		};
 		UECodeGen_Private::ConstructUPackage(Z_Registration_Info_UPackage__Script_Tentacle.OuterSingleton, PackageParams);
 	}
 	return Z_Registration_Info_UPackage__Script_Tentacle.OuterSingleton;
 }
-static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Tentacle(Z_Construct_UPackage__Script_Tentacle, TEXT("/Script/Tentacle"), Z_Registration_Info_UPackage__Script_Tentacle, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x2C0156D8, 0xE499ADC9));
+static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_Tentacle(Z_Construct_UPackage__Script_Tentacle, TEXT("/Script/Tentacle"), Z_Registration_Info_UPackage__Script_Tentacle, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x4DFE40B7, 0x60F52F06));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

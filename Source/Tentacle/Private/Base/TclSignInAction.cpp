@@ -56,7 +56,7 @@ UTclSignInAction::Activate()
 	}
 	if (!Tentacle->IsEmbedded())
 	{
-		Fail(TEXT("Twitch and Kick connect through the Tentacle app"));
+		Fail(TEXT("Twitch, Kick, and YouTube connect through the Tentacle app"));
 		return;
 	}
 
