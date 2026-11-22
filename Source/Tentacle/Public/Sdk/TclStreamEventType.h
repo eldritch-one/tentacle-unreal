@@ -152,5 +152,31 @@ enum class ETclStreamEventType : uint8
 	/** "moderation.banned" */
 	ModerationBanned,
 	/** "channel.custom_power_up_redemption.add" */
-	ChannelCustomPowerUpRedemptionAdd
+	ChannelCustomPowerUpRedemptionAdd,
+	/** "chatEndedEvent" */
+	ChatEndedEvent,
+	/** "giftMembershipReceivedEvent" */
+	GiftMembershipReceivedEvent,
+	/** "memberMilestoneChatEvent" */
+	MemberMilestoneChatEvent,
+	/** "membershipGiftingEvent" */
+	MembershipGiftingEvent,
+	/** "messageDeletedEvent" */
+	MessageDeletedEvent,
+	/** "newSponsorEvent" */
+	NewSponsorEvent,
+	/** "sponsorOnlyModeEndedEvent" */
+	SponsorOnlyModeEndedEvent,
+	/** "sponsorOnlyModeStartedEvent" */
+	SponsorOnlyModeStartedEvent,
+	/** "superChatEvent" */
+	SuperChatEvent,
+	/** "superStickerEvent" */
+	SuperStickerEvent,
+	/** "textMessageEvent" */
+	TextMessageEvent,
+	/** "userBannedEvent" */
+	UserBannedEvent,
+	/** "kicks.gifted" */
+	KicksGifted
 };

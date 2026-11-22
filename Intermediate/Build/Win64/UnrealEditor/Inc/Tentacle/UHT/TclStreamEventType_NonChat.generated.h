@@ -16,7 +16,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define TENTACLE_TclStreamEventType_NonChat_generated_h
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h
 
 
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE_NONCHAT(op) \
@@ -88,7 +88,19 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType_NonChat::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType_NonChat::LivestreamStatusUpdated) \
 	op(ETclStreamEventType_NonChat::ModerationBanned) \
-	op(ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd) 
+	op(ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd) \
+	op(ETclStreamEventType_NonChat::ChatEndedEvent) \
+	op(ETclStreamEventType_NonChat::GiftMembershipReceivedEvent) \
+	op(ETclStreamEventType_NonChat::MemberMilestoneChatEvent) \
+	op(ETclStreamEventType_NonChat::MembershipGiftingEvent) \
+	op(ETclStreamEventType_NonChat::MessageDeletedEvent) \
+	op(ETclStreamEventType_NonChat::NewSponsorEvent) \
+	op(ETclStreamEventType_NonChat::SponsorOnlyModeEndedEvent) \
+	op(ETclStreamEventType_NonChat::SponsorOnlyModeStartedEvent) \
+	op(ETclStreamEventType_NonChat::SuperChatEvent) \
+	op(ETclStreamEventType_NonChat::SuperStickerEvent) \
+	op(ETclStreamEventType_NonChat::UserBannedEvent) \
+	op(ETclStreamEventType_NonChat::KicksGifted) 
 
 enum class ETclStreamEventType_NonChat : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_NonChat> { enum { Value = true }; };

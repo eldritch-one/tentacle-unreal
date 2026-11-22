@@ -16,12 +16,13 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define TENTACLE_TclStreamEventType_Chat_generated_h
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h
 
 
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE_CHAT(op) \
 	op(ETclStreamEventType_Chat::ChannelChatMessage) \
-	op(ETclStreamEventType_Chat::ChatMessageSent) 
+	op(ETclStreamEventType_Chat::ChatMessageSent) \
+	op(ETclStreamEventType_Chat::TextMessageEvent) 
 
 enum class ETclStreamEventType_Chat : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_Chat> { enum { Value = true }; };

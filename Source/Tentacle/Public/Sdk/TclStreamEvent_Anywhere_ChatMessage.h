@@ -8,7 +8,7 @@
 #include "TclStreamEventAnywhereBase.h"
 #include "TclStreamEvent_Anywhere_ChatMessage.generated.h"
 
-/** Cross-platform "Anywhere" view of ChatMessage events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */
+/** Cross-platform "Anywhere" view of ChatMessage events. Carries the $-prefixed normalized fields shared by every platform's variants. */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Anywhere_ChatMessage"))
 class TENTACLE_API UTclStreamEvent_Anywhere_ChatMessage : public UTclStreamEventAnywhereBase
 {
@@ -50,5 +50,9 @@ public:
 	/** Returns the Kick variant of this event, or nullptr if Platform != Kick or reconstruction fails. */
 	UFUNCTION(BlueprintCallable, Category = "Tentacle")
 	UTclStreamEvent_Kick_ChatMessage* GetKickEvent(bool& bSuccess) const;
+
+	/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */
+	UFUNCTION(BlueprintCallable, Category = "Tentacle")
+	UTclStreamEvent_YouTube_TextMessage* GetYouTubeEvent(bool& bSuccess) const;
 
 };

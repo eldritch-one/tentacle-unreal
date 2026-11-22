@@ -137,9 +137,9 @@ struct Z_Construct_UScriptStruct_FTclSignInState_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Title_MetaData[] = {
 		{ "Category", "Tentacle|Connections" },
-		{ "Comment", "/** The platform's name: Twitch or Kick. */" },
+		{ "Comment", "/** The platform's name: Twitch, Kick, or YouTube. */" },
 		{ "ModuleRelativePath", "Public/UI/TclSignInState.h" },
-		{ "ToolTip", "The platform's name: Twitch or Kick." },
+		{ "ToolTip", "The platform's name: Twitch, Kick, or YouTube." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Status_MetaData[] = {
 		{ "Category", "Tentacle|Connections" },
@@ -149,15 +149,15 @@ struct Z_Construct_UScriptStruct_FTclSignInState_Statics
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Detail_MetaData[] = {
 		{ "Category", "Tentacle|Connections" },
-		{ "Comment", "/**\n\x09 * A second line, or empty: Twitch's code and the time left while signing in,\n\x09 * why the last sign-in failed, or that signing in again allows newer features.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * A second line, or empty: the code for Twitch or YouTube and the time left\n\x09 * while signing in, why the last sign-in failed, or that signing in again\n\x09 * allows newer features.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/UI/TclSignInState.h" },
-		{ "ToolTip", "A second line, or empty: Twitch's code and the time left while signing in,\nwhy the last sign-in failed, or that signing in again allows newer features." },
+		{ "ToolTip", "A second line, or empty: the code for Twitch or YouTube and the time left\nwhile signing in, why the last sign-in failed, or that signing in again\nallows newer features." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_UserCode_MetaData[] = {
 		{ "Category", "Tentacle|Connections" },
-		{ "Comment", "/** While signing in to Twitch, the code to show the player in case the page asks for it. Empty otherwise. */" },
+		{ "Comment", "/** While signing in to Twitch or YouTube, the code to show the player in case the page asks for it. Empty otherwise. */" },
 		{ "ModuleRelativePath", "Public/UI/TclSignInState.h" },
-		{ "ToolTip", "While signing in to Twitch, the code to show the player in case the page asks for it. Empty otherwise." },
+		{ "ToolTip", "While signing in to Twitch or YouTube, the code to show the player in case the page asks for it. Empty otherwise." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Url_MetaData[] = {
 		{ "Category", "Tentacle|Connections" },
@@ -207,7 +207,7 @@ struct Z_Construct_UScriptStruct_FTclSignInState_Statics
 	static const UECodeGen_Private::FStructParams StructParams;
 };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(FTclSignInState, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 161040531
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(FTclSignInState, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 3521323660
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Stage_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FEnumPropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Stage = { "Stage", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(FTclSignInState, Stage), Z_Construct_UEnum_Tentacle_ETclSignInStage, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Stage_MetaData), NewProp_Stage_MetaData) }; // 4156298558
 const UECodeGen_Private::FStrPropertyParams Z_Construct_UScriptStruct_FTclSignInState_Statics::NewProp_Label = { "Label", nullptr, (EPropertyFlags)0x0010000000000014, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(FTclSignInState, Label), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Label_MetaData), NewProp_Label_MetaData) };
@@ -267,18 +267,18 @@ UScriptStruct* Z_Construct_UScriptStruct_FTclSignInState()
 // End ScriptStruct FTclSignInState
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
 		{ ETclSignInStage_StaticEnum, TEXT("ETclSignInStage"), &Z_Registration_Info_UEnum_ETclSignInStage, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 4156298558U) },
 	};
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
-		{ FTclSignInState::StaticStruct, Z_Construct_UScriptStruct_FTclSignInState_Statics::NewStructOps, TEXT("TclSignInState"), &Z_Registration_Info_UScriptStruct_TclSignInState, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclSignInState), 241687392U) },
+		{ FTclSignInState::StaticStruct, Z_Construct_UScriptStruct_FTclSignInState_Statics::NewStructOps, TEXT("TclSignInState"), &Z_Registration_Info_UScriptStruct_TclSignInState, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTclSignInState), 108362004U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_3067687228(TEXT("/Script/Tentacle"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_2658293599(TEXT("/Script/Tentacle"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::ScriptStructInfo),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInState_h_Statics::EnumInfo));
 // End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

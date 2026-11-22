@@ -14,5 +14,7 @@ enum class ETclStreamPlatform : uint8
 	/** "twitch" */
 	Twitch,
 	/** "kick" */
-	Kick
+	Kick,
+	/** "youtube" */
+	YouTube
 };

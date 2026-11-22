@@ -29,6 +29,10 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Tentacle")
 	bool IsFromKick() const;
 
+	/** True when this event came from YouTube. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle")
+	bool IsFromYouTube() const;
+
 	/** Raw JSON payload retained from Parse. Not exposed to Blueprint. */
 	TSharedPtr<FJsonObject> Data;
 

@@ -35,6 +35,16 @@ struct TENTACLE_API FTclEmbeddedOptions
 	FString KickSignInServerUrl;
 
 	/**
+	 * The client ID of your own Google app to sign in to YouTube with, set with
+	 * YouTubeClientSecret. Tentacle has no Google app of its own, so with neither
+	 * set the player signs in through one they set up, or not at all.
+	 */
+	FString YouTubeClientId;
+
+	/** The client secret of the Google app YouTubeClientId names. */
+	FString YouTubeClientSecret;
+
+	/**
 	 * The text of each config file the game ships, as the Tentacle app exports
 	 * them (Timers, Custom Events, Viewer Properties, or Bot), applied when
 	 * Tentacle starts. The Tentacle actor reads them from its ConfigDirectory.
@@ -42,9 +52,9 @@ struct TENTACLE_API FTclEmbeddedOptions
 	TArray<FString> ConfigFiles;
 
 	/**
-	 * Whether TwitchPermissions and KickPermissions decide what a sign-in may ask
-	 * for. Off, a sign-in may ask for everything Tentacle can use, with the
-	 * player choosing what to turn off.
+	 * Whether TwitchPermissions, KickPermissions, and YouTubePermissions decide
+	 * what a sign-in may ask for. Off, a sign-in may ask for everything Tentacle
+	 * can use, with the player choosing what to turn off.
 	 */
 	bool bCustomPermissions = false;
 
@@ -53,6 +63,9 @@ struct TENTACLE_API FTclEmbeddedOptions
 
 	/** What a Kick sign-in may ask for, with bCustomPermissions on. */
 	FTclPermissionPolicy KickPermissions;
+
+	/** What a YouTube sign-in may ask for, with bCustomPermissions on. */
+	FTclPermissionPolicy YouTubePermissions;
 
 	/** These options as the JSON the core starts from. */
 	FString ToConfigJson() const;
@@ -63,10 +76,13 @@ struct TENTACLE_API FTclEmbeddedOptions
 			&& TwitchClientId == Other.TwitchClientId
 			&& KickClientId == Other.KickClientId
 			&& KickSignInServerUrl == Other.KickSignInServerUrl
+			&& YouTubeClientId == Other.YouTubeClientId
+			&& YouTubeClientSecret == Other.YouTubeClientSecret
 			&& ConfigFiles == Other.ConfigFiles
 			&& bCustomPermissions == Other.bCustomPermissions
 			&& TwitchPermissions == Other.TwitchPermissions
-			&& KickPermissions == Other.KickPermissions;
+			&& KickPermissions == Other.KickPermissions
+			&& YouTubePermissions == Other.YouTubePermissions;
 	}
 
 	bool operator!=(const FTclEmbeddedOptions& Other) const { return !(*this == Other); }

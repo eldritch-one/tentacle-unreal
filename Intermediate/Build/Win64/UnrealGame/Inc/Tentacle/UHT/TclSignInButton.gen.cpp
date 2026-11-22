@@ -84,7 +84,7 @@ struct Z_Construct_UFunction_UTclSignInButton_GetSignInState_Statics
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInButton_GetSignInState_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclSignInButton_eventGetSignInState_Parms, ReturnValue), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(0, nullptr) }; // 241687392
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInButton_GetSignInState_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclSignInButton_eventGetSignInState_Parms, ReturnValue), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(0, nullptr) }; // 108362004
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclSignInButton_GetSignInState_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclSignInButton_GetSignInState_Statics::NewProp_ReturnValue,
 };
@@ -157,7 +157,7 @@ struct Z_Construct_UFunction_UTclSignInButton_HandleStateChanged_Statics
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInButton_HandleStateChanged_Statics::NewProp_State = { "State", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclSignInButton_eventHandleStateChanged_Parms, State), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_State_MetaData), NewProp_State_MetaData) }; // 241687392
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInButton_HandleStateChanged_Statics::NewProp_State = { "State", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclSignInButton_eventHandleStateChanged_Parms, State), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_State_MetaData), NewProp_State_MetaData) }; // 108362004
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclSignInButton_HandleStateChanged_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclSignInButton_HandleStateChanged_Statics::NewProp_State,
 };
@@ -204,11 +204,11 @@ struct Z_Construct_UClass_UTclSignInButton_Statics
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * A button that signs the player in to one platform, with no look of its own:\n * style it like any Button and put what you like inside it.\n *\n * A click does what the button's state says: Connect signs the player in and\n * opens the sign-in page, Cancel abandons a sign-in in progress, and Disconnect\n * signs the account out. The first Text Block inside it reads the label, unless\n * Set Label is off, and the button is disabled while it cannot be pressed. On\n * Sign In State Changed hands you the whole state, the status line and\n * Twitch's code included, to show wherever you like.\n *\n * Only Tentacle embedded in the game signs players in; with the Tentacle app the\n * button stays disabled. For a button of your own, use Create Sign In\n * Controller instead.\n */" },
+		{ "Comment", "/**\n * A button that signs the player in to one platform, with no look of its own:\n * style it like any Button and put what you like inside it.\n *\n * A click does what the button's state says: Connect signs the player in and\n * opens the sign-in page, Cancel abandons a sign-in in progress, and Disconnect\n * signs the account out. The first Text Block inside it reads the label, unless\n * Set Label is off, and the button is disabled while it cannot be pressed. On\n * Sign In State Changed hands you the whole state, the status line and the\n * code for Twitch or YouTube included, to show wherever you like.\n *\n * Only Tentacle embedded in the game signs players in; with the Tentacle app the\n * button stays disabled. For a button of your own, use Create Sign In\n * Controller instead.\n */" },
 		{ "DisplayName", "Tentacle Sign In Button" },
 		{ "IncludePath", "UI/TclSignInButton.h" },
 		{ "ModuleRelativePath", "Public/UI/TclSignInButton.h" },
-		{ "ToolTip", "A button that signs the player in to one platform, with no look of its own:\nstyle it like any Button and put what you like inside it.\n\nA click does what the button's state says: Connect signs the player in and\nopens the sign-in page, Cancel abandons a sign-in in progress, and Disconnect\nsigns the account out. The first Text Block inside it reads the label, unless\nSet Label is off, and the button is disabled while it cannot be pressed. On\nSign In State Changed hands you the whole state, the status line and\nTwitch's code included, to show wherever you like.\n\nOnly Tentacle embedded in the game signs players in; with the Tentacle app the\nbutton stays disabled. For a button of your own, use Create Sign In\nController instead." },
+		{ "ToolTip", "A button that signs the player in to one platform, with no look of its own:\nstyle it like any Button and put what you like inside it.\n\nA click does what the button's state says: Connect signs the player in and\nopens the sign-in page, Cancel abandons a sign-in in progress, and Disconnect\nsigns the account out. The first Text Block inside it reads the label, unless\nSet Label is off, and the button is disabled while it cannot be pressed. On\nSign In State Changed hands you the whole state, the status line and the\ncode for Twitch or YouTube included, to show wherever you like.\n\nOnly Tentacle embedded in the game signs players in; with the Tentacle app the\nbutton stays disabled. For a button of your own, use Create Sign In\nController instead." },
 	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Platform_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -258,9 +258,9 @@ struct Z_Construct_UClass_UTclSignInButton_Statics
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclSignInButton_GetSignInController, "GetSignInController" }, // 3593180023
-		{ &Z_Construct_UFunction_UTclSignInButton_GetSignInState, "GetSignInState" }, // 1545869464
+		{ &Z_Construct_UFunction_UTclSignInButton_GetSignInState, "GetSignInState" }, // 3625511885
 		{ &Z_Construct_UFunction_UTclSignInButton_HandleClicked, "HandleClicked" }, // 966797797
-		{ &Z_Construct_UFunction_UTclSignInButton_HandleStateChanged, "HandleStateChanged" }, // 729739887
+		{ &Z_Construct_UFunction_UTclSignInButton_HandleStateChanged, "HandleStateChanged" }, // 1778186930
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -269,7 +269,7 @@ struct Z_Construct_UClass_UTclSignInButton_Statics
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclSignInButton, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 161040531
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclSignInButton, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Platform_MetaData), NewProp_Platform_MetaData) }; // 3521323660
 void Z_Construct_UClass_UTclSignInButton_Statics::NewProp_bOpenBrowser_SetBit(void* Obj)
 {
 	((UTclSignInButton*)Obj)->bOpenBrowser = 1;
@@ -285,7 +285,7 @@ void Z_Construct_UClass_UTclSignInButton_Statics::NewProp_bDisableWhenUnavailabl
 	((UTclSignInButton*)Obj)->bDisableWhenUnavailable = 1;
 }
 const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_bDisableWhenUnavailable = { "bDisableWhenUnavailable", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(UTclSignInButton), &Z_Construct_UClass_UTclSignInButton_Statics::NewProp_bDisableWhenUnavailable_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bDisableWhenUnavailable_MetaData), NewProp_bDisableWhenUnavailable_MetaData) };
-const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_OnSignInStateChanged = { "OnSignInStateChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclSignInButton, OnSignInStateChanged), Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnSignInStateChanged_MetaData), NewProp_OnSignInStateChanged_MetaData) }; // 2879539060
+const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_OnSignInStateChanged = { "OnSignInStateChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclSignInButton, OnSignInStateChanged), Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OnSignInStateChanged_MetaData), NewProp_OnSignInStateChanged_MetaData) }; // 605121930
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclSignInButton_Statics::NewProp_Controller = { "Controller", nullptr, (EPropertyFlags)0x0144000000002000, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclSignInButton, Controller), Z_Construct_UClass_UTclSignInController_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Controller_MetaData), NewProp_Controller_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclSignInButton_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclSignInButton_Statics::NewProp_Platform_Underlying,
@@ -335,14 +335,14 @@ UTclSignInButton::~UTclSignInButton() {}
 // End Class UTclSignInButton
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UTclSignInButton, UTclSignInButton::StaticClass, TEXT("UTclSignInButton"), &Z_Registration_Info_UClass_UTclSignInButton, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInButton), 3027311968U) },
+		{ Z_Construct_UClass_UTclSignInButton, UTclSignInButton::StaticClass, TEXT("UTclSignInButton"), &Z_Registration_Info_UClass_UTclSignInButton, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInButton), 1890822807U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_2443425774(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_1955748718(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInButton_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration

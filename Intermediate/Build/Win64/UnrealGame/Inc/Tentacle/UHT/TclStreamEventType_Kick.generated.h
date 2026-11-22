@@ -16,7 +16,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define TENTACLE_TclStreamEventType_Kick_generated_h
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_5_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h
 
 
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE_KICK(op) \
@@ -28,7 +28,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType_Kick::ChatMessageSent) \
 	op(ETclStreamEventType_Kick::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType_Kick::LivestreamStatusUpdated) \
-	op(ETclStreamEventType_Kick::ModerationBanned) 
+	op(ETclStreamEventType_Kick::ModerationBanned) \
+	op(ETclStreamEventType_Kick::KicksGifted) 
 
 enum class ETclStreamEventType_Kick : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType_Kick> { enum { Value = true }; };

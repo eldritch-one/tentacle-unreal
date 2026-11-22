@@ -13,8 +13,8 @@ enum class ETclTentacleMode : uint8
 
 	/**
 	 * Tentacle running inside the game itself, with no app. The game signs the
-	 * player in to Twitch and Kick (see the Connections component), and ships
-	 * its config as files exported from the Tentacle app.
+	 * player in to Twitch, Kick, and YouTube (see the Connections component), and
+	 * ships its config as files exported from the Tentacle app.
 	 */
 	Embedded,
 };

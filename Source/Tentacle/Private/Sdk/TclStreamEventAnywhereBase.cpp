@@ -35,3 +35,8 @@ bool UTclStreamEventAnywhereBase::IsFromKick() const
 {
 	return Platform == ETclStreamPlatform::Kick;
 }
+
+bool UTclStreamEventAnywhereBase::IsFromYouTube() const
+{
+	return Platform == ETclStreamPlatform::YouTube;
+}

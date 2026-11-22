@@ -73,8 +73,9 @@ namespace TclEnumUtils
 	inline ETclStreamPlatform
 	StreamPlatformFromString(const FString& Str)
 	{
-		if (Str == TEXT("twitch")) return ETclStreamPlatform::Twitch;
-		if (Str == TEXT("kick"))   return ETclStreamPlatform::Kick;
+		if (Str == TEXT("twitch"))  return ETclStreamPlatform::Twitch;
+		if (Str == TEXT("kick"))    return ETclStreamPlatform::Kick;
+		if (Str == TEXT("youtube")) return ETclStreamPlatform::YouTube;
 
 		UE_LOG(LogTentacle, Error, TEXT("TclEnumUtils: Unknown StreamPlatform '%s'"), *Str);
 		return ETclStreamPlatform::Twitch;
@@ -85,8 +86,9 @@ namespace TclEnumUtils
 	{
 		switch (Value)
 		{
-		case ETclStreamPlatform::Twitch: return TEXT("twitch");
-		case ETclStreamPlatform::Kick:   return TEXT("kick");
+		case ETclStreamPlatform::Twitch:  return TEXT("twitch");
+		case ETclStreamPlatform::Kick:    return TEXT("kick");
+		case ETclStreamPlatform::YouTube: return TEXT("youtube");
 		default:
 			UE_LOG(LogTentacle, Error, TEXT("TclEnumUtils: Unknown StreamPlatform enum value %d"), static_cast<int>(Value));
 			return TEXT("twitch");

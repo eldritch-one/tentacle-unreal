@@ -55,6 +55,8 @@ bool FTclConnectionsWidgetRowTest::RunTest(const FString& Parameters)
 	TestEqual(TEXT("Kick's title"), None.Title, FString(TEXT("Kick")));
 	TestEqual(TEXT("not connected"), None.Status, FString(TEXT("Not connected")));
 	TestEqual(TEXT("offers to connect"), None.PrimaryLabel, FString(TEXT("Connect")));
+	TestEqual(TEXT("YouTube's title"), FTclConnectionsWidgetRow::PlatformName(ETclStreamPlatform::YouTube), FString(TEXT("YouTube")));
+	TestEqual(TEXT("Twitch's title"), FTclConnectionsWidgetRow::PlatformName(ETclStreamPlatform::Twitch), FString(TEXT("Twitch")));
 
 	const FTclConnectionsWidgetRow Connecting = FTclConnectionsWidgetRow::Describe(ETclStreamPlatform::Twitch,
 		TclTest::ParseConnection(TclTest::TwitchSignedInJson(TEXT("connecting"))), nullptr, 0.0, nullptr, true);
@@ -155,6 +157,8 @@ bool FTclConnectionsWidgetTest::RunTest(const FString& Parameters)
 
 	TestEqual(TEXT("Twitch's row waits"), TextOf(TEXT("TwitchStatus")), FString(TEXT("Waiting for Tentacle")));
 	TestEqual(TEXT("and so does Kick's"), TextOf(TEXT("KickStatus")), FString(TEXT("Waiting for Tentacle")));
+	TestEqual(TEXT("and YouTube's"), TextOf(TEXT("YouTubeStatus")), FString(TEXT("Waiting for Tentacle")));
+	TestEqual(TEXT("each named"), TextOf(TEXT("YouTubeTitle")), FString(TEXT("YouTube")));
 
 	Receive(TEXT("Connections_Status"), TEXT("{\"platform\":\"twitch\",\"status\":\"disconnected\",\"needsReconnect\":false,\"missingPermissions\":false}"));
 	TestEqual(TEXT("not connected"), TextOf(TEXT("TwitchStatus")), FString(TEXT("Not connected")));
@@ -187,6 +191,18 @@ bool FTclConnectionsWidgetTest::RunTest(const FString& Parameters)
 	Press(TEXT("TwitchPrimary"));
 	TestEqual(TEXT("Disconnect asks Tentacle"), Sent.Type(2), FString(TEXT("Connections_Disconnect")));
 
+	// YouTube's row signs in the same way, showing the code to enter on Google's page.
+	Sent.Reset();
+	Opened.Reset();
+	Receive(TEXT("Connections_Status"), TEXT("{\"platform\":\"youtube\",\"status\":\"disconnected\",\"needsReconnect\":false,\"missingPermissions\":false}"));
+	TestEqual(TEXT("YouTube is not connected"), TextOf(TEXT("YouTubeStatus")), FString(TEXT("Not connected")));
+	Press(TEXT("YouTubePrimary"));
+	TestEqual(TEXT("Connect names YouTube"), TclTest::StringField(Sent.Data(0), TEXT("platform")), FString(TEXT("youtube")));
+
+	Receive(TEXT("Connections_Prompt"), TclTest::YouTubeConnectionsPromptJson());
+	TestEqual(TEXT("Google's page opens by itself"), FString::Join(Opened, TEXT(" ")), FString(TEXT("https://www.google.com/device")));
+	TestEqual(TEXT("with the code to enter there"), TextOf(TEXT("YouTubeDetail")), FString(TEXT("Code WXYZ-ABCD · expires in 30:00")));
+
 	Widget->RemoveFromParent();
 	return true;
 }
@@ -211,7 +227,7 @@ bool FTclConnectionsWidgetAppModeTest::RunTest(const FString& Parameters)
 	const TSharedRef<SWidget> Slate = Widget->TakeWidget();
 
 	const UTextBlock* Note = Cast<UTextBlock>(Widget->GetWidgetFromName(TEXT("Note")));
-	TestEqual(TEXT("the note"), Note ? Note->GetText().ToString() : FString(), FString(TEXT("Twitch and Kick connect through the Tentacle app")));
+	TestEqual(TEXT("the note"), Note ? Note->GetText().ToString() : FString(), FString(TEXT("Twitch, Kick, and YouTube connect through the Tentacle app")));
 	TestTrue(TEXT("shown"), Note != nullptr && Note->GetVisibility() != ESlateVisibility::Collapsed);
 	return true;
 }

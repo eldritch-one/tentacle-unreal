@@ -260,6 +260,8 @@ FTclEngineConnection::HandleWelcome(const FString& Message)
 	}
 
 	SessionId = NewSessionId;
+	const TSharedPtr<FJsonObject>* DataStatusJson = nullptr;
+	DataStatus = FTclDataStatus::FromJson((*Data)->TryGetObjectField(TEXT("dataStatus"), DataStatusJson) ? *DataStatusJson : nullptr);
 	State = EState::Ready;
 	Attempt = 0;
 	bReportedUnreachable = false;
