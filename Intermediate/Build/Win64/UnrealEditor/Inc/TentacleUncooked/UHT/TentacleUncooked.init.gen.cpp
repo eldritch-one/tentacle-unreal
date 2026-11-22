@@ -17,7 +17,7 @@ void EmptyLinkFunctionForGeneratedCodeTentacleUncooked_init() {}
 				nullptr,
 				0,
 				PKG_CompiledIn | 0x00000100,
-				0xDF491069,
+				0x7A3D27C0,
 				0x5F1E0015,
 				METADATA_PARAMS(0, nullptr)
 			};
@@ -25,5 +25,5 @@ void EmptyLinkFunctionForGeneratedCodeTentacleUncooked_init() {}
 		}
 		return Z_Registration_Info_UPackage__Script_TentacleUncooked.OuterSingleton;
 	}
-	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_TentacleUncooked(Z_Construct_UPackage__Script_TentacleUncooked, TEXT("/Script/TentacleUncooked"), Z_Registration_Info_UPackage__Script_TentacleUncooked, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xDF491069, 0x5F1E0015));
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_TentacleUncooked(Z_Construct_UPackage__Script_TentacleUncooked, TEXT("/Script/TentacleUncooked"), Z_Registration_Info_UPackage__Script_TentacleUncooked, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0x7A3D27C0, 0x5F1E0015));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

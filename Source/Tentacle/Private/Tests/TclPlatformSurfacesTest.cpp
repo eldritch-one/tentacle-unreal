@@ -10,6 +10,7 @@
 #include "Base/Tentacle_Stream.h"
 #include "Base/Tentacle_Twitch.h"
 #include "Base/Tentacle_TwitchExtras.h"
+#include "Base/Tentacle_YouTube.h"
 #include "Base/TclViewer.h"
 #include "Enums/TclChatSendTarget.h"
 #include "Sdk/TclMsg_ServerToClient_StreamChatJoin.h"
@@ -19,8 +20,9 @@
 
 // The stream surface as it stands since the restructure: cross-platform members
 // on the Tentacle actor, each platform's own on its Twitch or Kick component
-// under the platform's own names, what Tentacle adds to Twitch on its Extras,
-// and the shipped Stream component deprecated but still firing, after them.
+// under the platform's own names, what Tentacle adds to Twitch on its Extras
+// (deprecated, removed in 1.4.0), and the shipped Stream component deprecated
+// but still firing, after them.
 
 namespace
 {
@@ -180,13 +182,15 @@ bool FTclSurfacesChatSplitTest::RunTest(const FString& Parameters)
 /**
  * The incoming raid window lives on the Twitch component's Extras, what
  * Tentacle adds to Twitch. The deprecated Stream component's copy follows it,
- * and ending the raid from either one ends it for both.
+ * and ending the raid from either one ends it for both. Extras is deprecated
+ * too (ELD-425), and this holds it working until it goes in 1.4.0 (ELD-426).
  */
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(
 	FTclSurfacesRaidWindowTest,
 	"Tentacle.Surfaces.IncomingRaidWindowLivesOnTwitchExtrasAndTheDeprecatedStreamFollows",
 	EAutomationTestFlags::EditorContext | EAutomationTestFlags::ProductFilter)
 
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
 bool FTclSurfacesRaidWindowTest::RunTest(const FString& Parameters)
 {
 	UObject* Outer = GetTransientPackage();
@@ -218,6 +222,7 @@ bool FTclSurfacesRaidWindowTest::RunTest(const FString& Parameters)
 
 	return true;
 }
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 /**
  * Each platform component carries only that platform's own events: the
@@ -230,7 +235,7 @@ IMPLEMENT_SIMPLE_AUTOMATION_TEST(
 
 bool FTclSurfacesPlatformsCarryOnlyTheirOwnEventsTest::RunTest(const FString& Parameters)
 {
-	for (const UClass* Surface : { UTentacle_Twitch::StaticClass(), UTentacle_Kick::StaticClass() })
+	for (const UClass* Surface : { UTentacle_Twitch::StaticClass(), UTentacle_Kick::StaticClass(), UTentacle_YouTube::StaticClass() })
 	{
 		for (const TCHAR* RootOnly : { TEXT("OnStreamEvent"), TEXT("OnChatCommand"), TEXT("OnChatMessageWithEmojis"), TEXT("OnChatMessageWithEmotes"), TEXT("OnChatJoin") })
 		{
@@ -239,6 +244,7 @@ bool FTclSurfacesPlatformsCarryOnlyTheirOwnEventsTest::RunTest(const FString& Pa
 	}
 	TestNotNull(TEXT("Twitch's own chat event"), UTentacle_Twitch::StaticClass()->FindPropertyByName(TEXT("OnChannelChatMessage")));
 	TestNotNull(TEXT("Kick's own chat event"), UTentacle_Kick::StaticClass()->FindPropertyByName(TEXT("OnChatMessage")));
+	TestNotNull(TEXT("YouTube's own chat event"), UTentacle_YouTube::StaticClass()->FindPropertyByName(TEXT("OnTextMessage")));
 	return true;
 }
 
@@ -330,6 +336,8 @@ bool FTclSurfacesPlatformSendNamesTest::RunTest(const FString& Parameters)
 	TestNotNull(TEXT("Kick's Post Chat Message"), UTentacle_Kick::StaticClass()->FindFunctionByName(TEXT("PostChatMessage")));
 	TestNull(TEXT("no Kick Send Chat Message"), UTentacle_Kick::StaticClass()->FindFunctionByName(TEXT("SendChatMessage")));
 	TestNull(TEXT("no Kick mention send"), UTentacle_Kick::StaticClass()->FindFunctionByName(TEXT("SendChatMessageToViewer")));
+	TestNotNull(TEXT("YouTube's Send Chat Message"), UTentacle_YouTube::StaticClass()->FindFunctionByName(TEXT("SendChatMessage")));
+	TestNull(TEXT("no YouTube mention send"), UTentacle_YouTube::StaticClass()->FindFunctionByName(TEXT("SendChatMessageToViewer")));
 	TestNotNull(TEXT("the entry point keeps its mention send"), ATentacle::StaticClass()->FindFunctionByName(TEXT("SendChatMessageToViewer")));
 	return true;
 }

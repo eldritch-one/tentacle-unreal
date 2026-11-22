@@ -499,16 +499,16 @@ UTclStreamEvent_Twitch_SubscriptionMessage::~UTclStreamEvent_Twitch_Subscription
 // ********** End Class UTclStreamEvent_Twitch_SubscriptionMessage *********************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_Message_Emotes_Item, UTclStreamEvent_Twitch_SubscriptionMessage_Message_Emotes_Item::StaticClass, TEXT("UTclStreamEvent_Twitch_SubscriptionMessage_Message_Emotes_Item"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_Message_Emotes_Item, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SubscriptionMessage_Message_Emotes_Item), 3457382479U) },
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_Message, UTclStreamEvent_Twitch_SubscriptionMessage_Message::StaticClass, TEXT("UTclStreamEvent_Twitch_SubscriptionMessage_Message"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SubscriptionMessage_Message, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SubscriptionMessage_Message), 2551922989U) },
-		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage, UTclStreamEvent_Twitch_SubscriptionMessage::StaticClass, TEXT("UTclStreamEvent_Twitch_SubscriptionMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SubscriptionMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SubscriptionMessage), 2619495339U) },
+		{ Z_Construct_UClass_UTclStreamEvent_Twitch_SubscriptionMessage, UTclStreamEvent_Twitch_SubscriptionMessage::StaticClass, TEXT("UTclStreamEvent_Twitch_SubscriptionMessage"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_SubscriptionMessage, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_SubscriptionMessage), 1450814013U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_2391922763(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_983885840(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_SubscriptionMessage_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

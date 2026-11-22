@@ -53,8 +53,11 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick_Statics
 		{ "ChatMessageSent.Comment", "/** \"chat.message.sent\" */" },
 		{ "ChatMessageSent.Name", "ETclStreamEventType_Kick::ChatMessageSent" },
 		{ "ChatMessageSent.ToolTip", "\"chat.message.sent\"" },
-		{ "Comment", "/** Kick event type, named as Kick names its webhook events.\n\nGifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed\ndoes not carry them. */" },
+		{ "Comment", "/** Kick event type, named as Kick names its webhook events. */" },
 		{ "DisplayName", "StreamEventType_Kick" },
+		{ "KicksGifted.Comment", "/** \"kicks.gifted\" */" },
+		{ "KicksGifted.Name", "ETclStreamEventType_Kick::KicksGifted" },
+		{ "KicksGifted.ToolTip", "\"kicks.gifted\"" },
 		{ "LivestreamMetadataUpdated.Comment", "/** \"livestream.metadata.updated\" */" },
 		{ "LivestreamMetadataUpdated.Name", "ETclStreamEventType_Kick::LivestreamMetadataUpdated" },
 		{ "LivestreamMetadataUpdated.ToolTip", "\"livestream.metadata.updated\"" },
@@ -65,7 +68,7 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick_Statics
 		{ "ModerationBanned.Name", "ETclStreamEventType_Kick::ModerationBanned" },
 		{ "ModerationBanned.ToolTip", "\"moderation.banned\"" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_Kick.h" },
-		{ "ToolTip", "Kick event type, named as Kick names its webhook events.\n\nGifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed\ndoes not carry them." },
+		{ "ToolTip", "Kick event type, named as Kick names its webhook events." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
@@ -78,6 +81,7 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick_Statics
 		{ "ETclStreamEventType_Kick::LivestreamMetadataUpdated", (int64)ETclStreamEventType_Kick::LivestreamMetadataUpdated },
 		{ "ETclStreamEventType_Kick::LivestreamStatusUpdated", (int64)ETclStreamEventType_Kick::LivestreamStatusUpdated },
 		{ "ETclStreamEventType_Kick::ModerationBanned", (int64)ETclStreamEventType_Kick::ModerationBanned },
+		{ "ETclStreamEventType_Kick::KicksGifted", (int64)ETclStreamEventType_Kick::KicksGifted },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -104,16 +108,16 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamEventType_Kick()
 // ********** End Enum ETclStreamEventType_Kick ****************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclStreamEventType_Kick_StaticEnum, TEXT("ETclStreamEventType_Kick"), &Z_Registration_Info_UEnum_ETclStreamEventType_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1988756596U) },
+		{ ETclStreamEventType_Kick_StaticEnum, TEXT("ETclStreamEventType_Kick"), &Z_Registration_Info_UEnum_ETclStreamEventType_Kick, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3585944843U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_3420518061(TEXT("/Script/Tentacle"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_2186580677(TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Kick_h__Script_Tentacle_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

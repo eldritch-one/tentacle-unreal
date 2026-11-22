@@ -2,6 +2,7 @@
 
 #pragma once
 #include "CoreMinimal.h"
+#include "Utilities/TclDataStatus.h"
 #include "Utilities/TclEngineIdentity.h"
 #include "Utilities/TclReconnectPolicy.h"
 
@@ -82,6 +83,13 @@ public:
 	GetSessionId() const { return SessionId; }
 
 	/**
+	 * Whether what Tentacle keeps outlasts this run, as the last welcome said
+	 * (ELD-451); NotReported before one, or from a Tentacle that doesn't say.
+	 */
+	const FTclDataStatus&
+	GetDataStatus() const { return DataStatus; }
+
+	/**
 	 * The reason Tentacle closes a session with when its user set a connection
 	 * password and the hello carried none, or a wrong one.
 	 */
@@ -148,6 +156,7 @@ private:
 	TSharedPtr<ITclEngineSocket> Socket;
 	EState State = EState::Idle;
 	FString SessionId;
+	FTclDataStatus DataStatus;
 
 	/** Reconnects since the last successful welcome. */
 	int32 Attempt = 0;

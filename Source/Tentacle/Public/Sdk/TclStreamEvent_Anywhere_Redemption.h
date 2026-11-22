@@ -8,7 +8,7 @@
 #include "TclStreamEventAnywhereBase.h"
 #include "TclStreamEvent_Anywhere_Redemption.generated.h"
 
-/** Cross-platform "Anywhere" view of Redemption events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */
+/** Cross-platform "Anywhere" view of Redemption events. Carries the $-prefixed normalized fields shared by every platform's variants. */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Anywhere_Redemption"))
 class TENTACLE_API UTclStreamEvent_Anywhere_Redemption : public UTclStreamEventAnywhereBase
 {

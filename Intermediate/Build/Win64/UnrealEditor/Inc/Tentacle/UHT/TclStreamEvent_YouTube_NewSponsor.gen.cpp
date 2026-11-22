@@ -1,0 +1,184 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "TclStreamEvent_YouTube_NewSponsor.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_YouTube_NewSponsor() {}
+
+// ********** Begin Cross Module References ********************************************************
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_Base();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor();
+TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_NoRegister();
+TENTACLE_API UClass* Z_Construct_UClass_UTclYouTubeNewSponsorSnippet_NoRegister();
+UPackage* Z_Construct_UPackage__Script_Tentacle();
+// ********** End Cross Module References **********************************************************
+
+// ********** Begin Class UTclStreamEvent_YouTube_NewSponsor Function GetAnywhereEvent *************
+struct Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics
+{
+	struct TclStreamEvent_YouTube_NewSponsor_eventGetAnywhereEvent_Parms
+	{
+		UTclStreamEvent_Anywhere_Subscription* ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Builds the cross-platform Anywhere view of this event from the retained Data payload. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_YouTube_NewSponsor.h" },
+		{ "ToolTip", "Builds the cross-platform Anywhere view of this event from the retained Data payload." },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TclStreamEvent_YouTube_NewSponsor_eventGetAnywhereEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_Anywhere_Subscription_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor, nullptr, "GetAnywhereEvent", Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::PropPointers), sizeof(Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::TclStreamEvent_YouTube_NewSponsor_eventGetAnywhereEvent_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::Function_MetaDataParams), Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::TclStreamEvent_YouTube_NewSponsor_eventGetAnywhereEvent_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UTclStreamEvent_YouTube_NewSponsor::execGetAnywhereEvent)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(UTclStreamEvent_Anywhere_Subscription**)Z_Param__Result=P_THIS->GetAnywhereEvent();
+	P_NATIVE_END;
+}
+// ********** End Class UTclStreamEvent_YouTube_NewSponsor Function GetAnywhereEvent ***************
+
+// ********** Begin Class UTclStreamEvent_YouTube_NewSponsor ***************************************
+void UTclStreamEvent_YouTube_NewSponsor::StaticRegisterNativesUTclStreamEvent_YouTube_NewSponsor()
+{
+	UClass* Class = UTclStreamEvent_YouTube_NewSponsor::StaticClass();
+	static const FNameNativePtrPair Funcs[] = {
+		{ "GetAnywhereEvent", &UTclStreamEvent_YouTube_NewSponsor::execGetAnywhereEvent },
+	};
+	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
+}
+FClassRegistrationInfo Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor;
+UClass* UTclStreamEvent_YouTube_NewSponsor::GetPrivateStaticClass()
+{
+	using TClass = UTclStreamEvent_YouTube_NewSponsor;
+	if (!Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.InnerSingleton)
+	{
+		GetPrivateStaticClassBody(
+			StaticPackage(),
+			TEXT("TclStreamEvent_YouTube_NewSponsor"),
+			Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.InnerSingleton,
+			StaticRegisterNativesUTclStreamEvent_YouTube_NewSponsor,
+			sizeof(TClass),
+			alignof(TClass),
+			TClass::StaticClassFlags,
+			TClass::StaticClassCastFlags(),
+			TClass::StaticConfigName(),
+			(UClass::ClassConstructorType)InternalConstructor<TClass>,
+			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+			&TClass::Super::StaticClass,
+			&TClass::WithinClass::StaticClass
+		);
+	}
+	return Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.InnerSingleton;
+}
+UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_NoRegister()
+{
+	return UTclStreamEvent_YouTube_NewSponsor::GetPrivateStaticClass();
+}
+struct Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "BlueprintType", "true" },
+		{ "Comment", "/** YouTube new member: a viewer became a member of the channel, or moved up a level. */" },
+		{ "DisplayName", "StreamEvent_YouTube_NewSponsor" },
+		{ "IncludePath", "Sdk/TclStreamEvent_YouTube_NewSponsor.h" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_YouTube_NewSponsor.h" },
+		{ "ToolTip", "YouTube new member: a viewer became a member of the channel, or moved up a level." },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Snippet_MetaData[] = {
+		{ "Category", "Tentacle" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_YouTube_NewSponsor.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_Snippet;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
+		{ &Z_Construct_UFunction_UTclStreamEvent_YouTube_NewSponsor_GetAnywhereEvent, "GetAnywhereEvent" }, // 2350507313
+	};
+	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UTclStreamEvent_YouTube_NewSponsor>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::NewProp_Snippet = { "Snippet", nullptr, (EPropertyFlags)0x0010000000000015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UTclStreamEvent_YouTube_NewSponsor, Snippet), Z_Construct_UClass_UTclYouTubeNewSponsorSnippet_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Snippet_MetaData), NewProp_Snippet_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::NewProp_Snippet,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_UTclStreamEvent_YouTube_Base,
+	(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::ClassParams = {
+	&UTclStreamEvent_YouTube_NewSponsor::StaticClass,
+	nullptr,
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	FuncInfo,
+	Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	UE_ARRAY_COUNT(FuncInfo),
+	UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::PropPointers),
+	0,
+	0x001000A0u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::Class_MetaDataParams), Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor()
+{
+	if (!Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.OuterSingleton, Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor.OuterSingleton;
+}
+UTclStreamEvent_YouTube_NewSponsor::UTclStreamEvent_YouTube_NewSponsor(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_YouTube_NewSponsor);
+UTclStreamEvent_YouTube_NewSponsor::~UTclStreamEvent_YouTube_NewSponsor() {}
+// ********** End Class UTclStreamEvent_YouTube_NewSponsor *****************************************
+
+// ********** Begin Registration *******************************************************************
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_YouTube_NewSponsor_h__Script_Tentacle_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_YouTube_NewSponsor, UTclStreamEvent_YouTube_NewSponsor::StaticClass, TEXT("UTclStreamEvent_YouTube_NewSponsor"), &Z_Registration_Info_UClass_UTclStreamEvent_YouTube_NewSponsor, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_YouTube_NewSponsor), 1908568870U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_YouTube_NewSponsor_h__Script_Tentacle_2890594585(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_YouTube_NewSponsor_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_YouTube_NewSponsor_h__Script_Tentacle_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// ********** End Registration *********************************************************************
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

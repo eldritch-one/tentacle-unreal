@@ -139,18 +139,24 @@ bool FTclEmbeddedOptionsTest::RunTest(const FString& Parameters)
 	TestFalse(TEXT("no client id"), Defaults->HasField(TEXT("twitchClientId")));
 	TestFalse(TEXT("no Kick client id"), Defaults->HasField(TEXT("kickClientId")));
 	TestFalse(TEXT("no Kick sign-in server"), Defaults->HasField(TEXT("kickSignInServerUrl")));
+	TestFalse(TEXT("no YouTube client id"), Defaults->HasField(TEXT("youtubeClientId")));
+	TestFalse(TEXT("no YouTube client secret"), Defaults->HasField(TEXT("youtubeClientSecret")));
 
 	FTclEmbeddedOptions Options;
 	Options.DataDirectory = TEXT("C:/Game/Saved/Tentacle");
 	Options.TwitchClientId = TEXT("abc123");
 	Options.KickClientId = TEXT("my-kick-app");
 	Options.KickSignInServerUrl = TEXT("https://kick-sign-in.example.dev");
+	Options.YouTubeClientId = TEXT("my-google-app");
+	Options.YouTubeClientSecret = TEXT("my-google-secret");
 	Options.ConfigFiles = { TEXT("{\"timers\":[]}"), TEXT("{\"customEvents\":[]}") };
 	const TSharedPtr<FJsonObject> Config = TclTest::ParseObject(Options.ToConfigJson());
 	TestEqual(TEXT("data directory"), TclTest::StringField(Config, TEXT("dataDirectory")), Options.DataDirectory);
 	TestEqual(TEXT("client id"), TclTest::StringField(Config, TEXT("twitchClientId")), Options.TwitchClientId);
 	TestEqual(TEXT("Kick client id"), TclTest::StringField(Config, TEXT("kickClientId")), Options.KickClientId);
 	TestEqual(TEXT("Kick sign-in server"), TclTest::StringField(Config, TEXT("kickSignInServerUrl")), Options.KickSignInServerUrl);
+	TestEqual(TEXT("YouTube client id"), TclTest::StringField(Config, TEXT("youtubeClientId")), Options.YouTubeClientId);
+	TestEqual(TEXT("YouTube client secret"), TclTest::StringField(Config, TEXT("youtubeClientSecret")), Options.YouTubeClientSecret);
 	const TArray<TSharedPtr<FJsonValue>>* Files = nullptr;
 	if (TestTrue(TEXT("config files"), Config.IsValid() && Config->TryGetArrayField(TEXT("configFiles"), Files) && Files))
 	{
@@ -165,6 +171,12 @@ bool FTclEmbeddedOptionsTest::RunTest(const FString& Parameters)
 	Other = Options;
 	Other.KickSignInServerUrl = TEXT("https://other.example.dev");
 	TestTrue(TEXT("a changed Kick sign-in server"), Other != Options);
+	Other = Options;
+	Other.YouTubeClientId = TEXT("other");
+	TestTrue(TEXT("a changed YouTube client id"), Other != Options);
+	Other = Options;
+	Other.YouTubeClientSecret = TEXT("other");
+	TestTrue(TEXT("a changed YouTube client secret"), Other != Options);
 	return true;
 }
 
@@ -383,6 +395,13 @@ bool FTclEmbeddedLiveTest::RunTest(const FString& Parameters)
 	ADD_LATENT_AUTOMATION_COMMAND(FFunctionLatentCommand([this, Live]()
 	{
 		TestEqual(TEXT("and goes out as it opens"), Live->Sent->Type(0), FString(TEXT("Connections_Disconnect")));
+
+		// The core's welcome says it saves what it keeps in the actor's folder.
+		const FTclDataStatus Status = Live->Tentacle->GetDataStatus();
+		TestEqual(TEXT("the core saves its data"), Status.State, ETclDataState::Saved);
+		TestFalse(TEXT("so it is not temporary"), Live->Tentacle->IsDataTemporary());
+		TestTrue(FString::Printf(TEXT("in the actor's data folder (%s)"), *Status.DataFolder),
+			FPaths::IsSamePath(Status.DataFolder, FPaths::ConvertRelativePathToFull(Live->DataDirectory)));
 		return true;
 	}));
 	Until([Live]()

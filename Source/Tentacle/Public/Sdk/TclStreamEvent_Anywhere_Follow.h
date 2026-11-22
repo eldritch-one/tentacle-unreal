@@ -8,7 +8,7 @@
 #include "TclStreamEventAnywhereBase.h"
 #include "TclStreamEvent_Anywhere_Follow.generated.h"
 
-/** Cross-platform "Anywhere" view of Follow events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */
+/** Cross-platform "Anywhere" view of Follow events. Carries the $-prefixed normalized fields shared by every platform's variants. */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Anywhere_Follow"))
 class TENTACLE_API UTclStreamEvent_Anywhere_Follow : public UTclStreamEventAnywhereBase
 {

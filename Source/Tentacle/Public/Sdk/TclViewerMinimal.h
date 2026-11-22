@@ -31,6 +31,9 @@ public:
 	UTclViewerTwitch* Twitch = nullptr;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
+	UTclViewerYouTube* YouTube = nullptr;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString UpdatedAt;
 
 };
