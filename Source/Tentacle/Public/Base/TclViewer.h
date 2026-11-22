@@ -7,6 +7,7 @@
 #include "Sdk/TclViewerData.h"
 #include "Sdk/TclViewerTwitch.h"
 #include "Sdk/TclViewerKick.h"
+#include "Sdk/TclViewerYouTube.h"
 #include "Sdk/TclKickBadge.h"
 #include "Sdk/TclTwitchChatBadge.h"
 #include "Sdk/TclTwitchViewerStanding.h"
@@ -126,8 +127,9 @@ public:
 
 	/**
 	 * The viewer's account/login name, resolved across platforms.
-	 * Precedence: Twitch name first, then Kick username. Falls back to
-	 * "Viewer <id>" when the viewer has data for neither platform.
+	 * Precedence: Twitch name first, then Kick username, then YouTube display
+	 * name, since YouTube has no login name. Falls back to "Viewer <id>" when
+	 * the viewer has data for none of them.
 	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	FString GetUserName() const;
@@ -135,7 +137,8 @@ public:
 	/**
 	 * The viewer's display name, resolved across platforms.
 	 * Precedence: Twitch display name first (when set); otherwise falls back to
-	 * GetUserName() — i.e. Twitch name, then Kick username, then "Viewer <id>".
+	 * GetUserName() — i.e. Twitch name, then Kick username, then YouTube display
+	 * name, then "Viewer <id>".
 	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	FString GetDisplayName() const;
@@ -153,9 +156,9 @@ public:
 	bool IsBroadcaster() const;
 
 	/**
-	 * Whether the viewer moderates the streamer's chat on any platform, by their
-	 * Twitch or Kick badges. The broadcaster is not a moderator; ask Is
-	 * Broadcaster as well.
+	 * Whether the viewer moderates the streamer's chat on any platform: by their
+	 * Twitch or Kick badges, or on YouTube as of their newest message there. The
+	 * broadcaster is not a moderator; ask Is Broadcaster as well.
 	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	bool IsModerator() const;
@@ -164,7 +167,11 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	bool IsVip() const;
 
-	/** Whether the viewer subscribes to the streamer on any platform, by their Twitch or Kick badges. */
+	/**
+	 * Whether the viewer subscribes to the streamer on any platform: by their
+	 * Twitch or Kick badges, or as a member of the streamer's YouTube channel,
+	 * as of their newest message there.
+	 */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
 	bool IsSubscriber() const;
 
@@ -330,6 +337,42 @@ public:
 	/** Whether the viewer wears Kick's subscriber or founder badge. */
 	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Subscriber (Kick)"))
 	bool IsSubscriber_Kick() const;
+
+	// --- YouTube ---
+
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer")
+	bool HasYouTubeData() const;
+
+	/** The viewer's YouTube channel id: YouTube names every user by their channel. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Id (YouTube)"))
+	FString GetId_YouTube() const;
+
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Channel Url (YouTube)"))
+	FString GetChannelUrl_YouTube() const;
+
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Display Name (YouTube)"))
+	FString GetDisplayName_YouTube() const;
+
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Get Profile Image Url (YouTube)"))
+	FString GetProfileImageUrl_YouTube() const;
+
+	/** Whether YouTube has verified the viewer's channel. */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Verified (YouTube)"))
+	bool IsVerified_YouTube() const;
+
+	/**
+	 * Whether the viewer moderates the streamer's YouTube chat, as their newest
+	 * message there showed. False until they chat.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Moderator (YouTube)"))
+	bool IsModerator_YouTube() const;
+
+	/**
+	 * Whether the viewer is a member of the streamer's YouTube channel, as their
+	 * newest message there showed. False until they chat.
+	 */
+	UFUNCTION(BlueprintPure, Category = "Tentacle|Viewer", meta=(DisplayName="Is Subscriber (YouTube)"))
+	bool IsSubscriber_YouTube() const;
 
 	// --- Properties ---
 

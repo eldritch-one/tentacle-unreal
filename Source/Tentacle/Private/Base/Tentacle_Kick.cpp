@@ -54,6 +54,11 @@ UTentacle_Kick::DispatchEvent(UTclStreamEvent_Kick_Base* Event, UTclViewer* View
 		// only. This matches the app's cross-platform event mapping.
 		Tentacle->OnSubscriptionRenewal.Broadcast(SubRenewal->GetAnywhereEvent(), Viewer);
 	}
+	else if (auto* KicksGifted = Cast<UTclStreamEvent_Kick_KicksGifted>(Event))
+	{
+		OnKicksGifted.Broadcast(KicksGifted, Viewer);
+		Tentacle->OnDonation.Broadcast(KicksGifted->GetAnywhereEvent(), Viewer);
+	}
 	else if (auto* MetadataUpdated = Cast<UTclStreamEvent_Kick_LivestreamMetadataUpdated>(Event))
 	{
 		OnLivestreamMetadataUpdated.Broadcast(MetadataUpdated);

@@ -18,4 +18,5 @@ enum class ETclChatSendTarget : uint8
 	AllConnected UMETA(DisplayName="All Connected"),
 	Twitch       UMETA(DisplayName="Twitch"),
 	Kick         UMETA(DisplayName="Kick"),
+	YouTube      UMETA(DisplayName="YouTube"),
 };

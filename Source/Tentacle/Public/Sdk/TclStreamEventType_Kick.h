@@ -7,10 +7,7 @@
 #include "CoreMinimal.h"
 #include "TclStreamEventType_Kick.generated.h"
 
-/** Kick event type, named as Kick names its webhook events.
-
-Gifted Kicks (`kicks.gifted`) are not reported, because Kick's live feed
-does not carry them. */
+/** Kick event type, named as Kick names its webhook events. */
 UENUM(BlueprintType, meta=(DisplayName="StreamEventType_Kick"))
 enum class ETclStreamEventType_Kick : uint8
 {
@@ -31,5 +28,7 @@ enum class ETclStreamEventType_Kick : uint8
 	/** "livestream.status.updated" */
 	LivestreamStatusUpdated,
 	/** "moderation.banned" */
-	ModerationBanned
+	ModerationBanned,
+	/** "kicks.gifted" */
+	KicksGifted
 };

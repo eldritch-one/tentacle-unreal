@@ -8,7 +8,7 @@
 #include "TclForwardDeclarations.h"
 #include "TclStreamEventBase.generated.h"
 
-/** Base fields shared by all stream events (Twitch and Kick). */
+/** Base fields shared by all stream events (every platform). */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEventBase"))
 class TENTACLE_API UTclStreamEventBase : public UObject
 {

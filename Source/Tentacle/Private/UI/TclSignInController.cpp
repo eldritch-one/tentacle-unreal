@@ -55,7 +55,7 @@ UTclSignInController::FollowMode()
 		StopFollowingConnections();
 		UnavailableNote = Followed == nullptr
 			? TEXT("Add a Tentacle actor to the level to sign in here")
-			: TEXT("Twitch and Kick connect through the Tentacle app");
+			: TEXT("Twitch, Kick, and YouTube connect through the Tentacle app");
 	}
 	else if (Connections == nullptr)
 	{

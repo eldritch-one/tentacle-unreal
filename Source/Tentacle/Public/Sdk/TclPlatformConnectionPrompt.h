@@ -24,11 +24,11 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	ETclStreamPlatform Platform;
 
-	/** The page to open: Twitch's activation page, or Kick's sign-in page. */
+	/** The page to open: Twitch's or Google's activation page, or Kick's sign-in page. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString Url;
 
-	/** The code to enter on that page, when the platform asks for one (Twitch). */
+	/** The code to enter on that page, when the platform asks for one (Twitch and YouTube). */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Tentacle")
 	FString UserCode;
 

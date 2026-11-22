@@ -8,7 +8,7 @@
 #include "TclStreamEventAnywhereBase.h"
 #include "TclStreamEvent_Anywhere_Donation.generated.h"
 
-/** Cross-platform "Anywhere" view of Donation events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */
+/** Cross-platform "Anywhere" view of Donation events. Carries the $-prefixed normalized fields shared by every platform's variants. */
 UCLASS(BlueprintType, meta=(DisplayName="StreamEvent_Anywhere_Donation"))
 class TENTACLE_API UTclStreamEvent_Anywhere_Donation : public UTclStreamEventAnywhereBase
 {
@@ -33,5 +33,13 @@ public:
 	/** Returns the Twitch variant of this event, or nullptr if Platform != Twitch or reconstruction fails. */
 	UFUNCTION(BlueprintCallable, Category = "Tentacle")
 	UTclStreamEvent_Twitch_Cheer* GetTwitchEvent(bool& bSuccess) const;
+
+	/** Returns the Kick variant of this event, or nullptr if Platform != Kick or reconstruction fails. */
+	UFUNCTION(BlueprintCallable, Category = "Tentacle")
+	UTclStreamEvent_Kick_KicksGifted* GetKickEvent(bool& bSuccess) const;
+
+	/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */
+	UFUNCTION(BlueprintCallable, Category = "Tentacle")
+	UTclStreamEvent_YouTube_Base* GetYouTubeEvent(bool& bSuccess) const;
 
 };

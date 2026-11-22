@@ -43,11 +43,15 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamPlatform_Statics
 		{ "Twitch.Comment", "/** \"twitch\" */" },
 		{ "Twitch.Name", "ETclStreamPlatform::Twitch" },
 		{ "Twitch.ToolTip", "\"twitch\"" },
+		{ "YouTube.Comment", "/** \"youtube\" */" },
+		{ "YouTube.Name", "ETclStreamPlatform::YouTube" },
+		{ "YouTube.ToolTip", "\"youtube\"" },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "ETclStreamPlatform::Twitch", (int64)ETclStreamPlatform::Twitch },
 		{ "ETclStreamPlatform::Kick", (int64)ETclStreamPlatform::Kick },
+		{ "ETclStreamPlatform::YouTube", (int64)ETclStreamPlatform::YouTube },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -74,15 +78,15 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamPlatform()
 // End Enum ETclStreamPlatform
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclStreamPlatform_StaticEnum, TEXT("ETclStreamPlatform"), &Z_Registration_Info_UEnum_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 161040531U) },
+		{ ETclStreamPlatform_StaticEnum, TEXT("ETclStreamPlatform"), &Z_Registration_Info_UEnum_ETclStreamPlatform, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3521323660U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_813490989(TEXT("/Script/Tentacle"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_4213033635(TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamPlatform_h_Statics::EnumInfo));
 // End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

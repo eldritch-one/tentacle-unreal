@@ -23,6 +23,10 @@ FTclEmbeddedOptions::ToConfigJson() const
 		Config->SetStringField(TEXT("kickClientId"), KickClientId);
 	if (!KickSignInServerUrl.IsEmpty())
 		Config->SetStringField(TEXT("kickSignInServerUrl"), KickSignInServerUrl);
+	if (!YouTubeClientId.IsEmpty())
+		Config->SetStringField(TEXT("youtubeClientId"), YouTubeClientId);
+	if (!YouTubeClientSecret.IsEmpty())
+		Config->SetStringField(TEXT("youtubeClientSecret"), YouTubeClientSecret);
 
 	TArray<TSharedPtr<FJsonValue>> Files;
 	for (const FString& File : ConfigFiles)
@@ -48,6 +52,7 @@ FTclEmbeddedOptions::ToConfigJson() const
 		const TSharedRef<FJsonObject> Permissions = MakeShared<FJsonObject>();
 		Permissions->SetObjectField(TEXT("twitch"), Policy(TwitchPermissions));
 		Permissions->SetObjectField(TEXT("kick"), Policy(KickPermissions));
+		Permissions->SetObjectField(TEXT("youtube"), Policy(YouTubePermissions));
 		Config->SetObjectField(TEXT("permissions"), Permissions);
 	}
 

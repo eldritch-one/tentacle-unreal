@@ -42,12 +42,16 @@ struct Z_Construct_UEnum_Tentacle_ETclStreamEventType_Chat_Statics
 		{ "Comment", "/** Chat-message stream event types (every platform). */" },
 		{ "DisplayName", "StreamEventType_Chat" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_Chat.h" },
+		{ "TextMessageEvent.Comment", "/** \"textMessageEvent\" */" },
+		{ "TextMessageEvent.Name", "ETclStreamEventType_Chat::TextMessageEvent" },
+		{ "TextMessageEvent.ToolTip", "\"textMessageEvent\"" },
 		{ "ToolTip", "Chat-message stream event types (every platform)." },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "ETclStreamEventType_Chat::ChannelChatMessage", (int64)ETclStreamEventType_Chat::ChannelChatMessage },
 		{ "ETclStreamEventType_Chat::ChatMessageSent", (int64)ETclStreamEventType_Chat::ChatMessageSent },
+		{ "ETclStreamEventType_Chat::TextMessageEvent", (int64)ETclStreamEventType_Chat::TextMessageEvent },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -74,15 +78,15 @@ UEnum* Z_Construct_UEnum_Tentacle_ETclStreamEventType_Chat()
 // End Enum ETclStreamEventType_Chat
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics
+struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3102139760U) },
+		{ ETclStreamEventType_Chat_StaticEnum, TEXT("ETclStreamEventType_Chat"), &Z_Registration_Info_UEnum_ETclStreamEventType_Chat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 978329623U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_681091428(TEXT("/Script/Tentacle"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_3683726934(TEXT("/Script/Tentacle"),
 	nullptr, 0,
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_4_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_Chat_h_Statics::EnumInfo));
 // End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
