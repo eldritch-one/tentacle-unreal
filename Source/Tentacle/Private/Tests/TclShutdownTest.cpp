@@ -16,9 +16,16 @@
 #include "UObject/UObjectGlobals.h"
 
 #if PLATFORM_WINDOWS
+// Windows' headers define GetUserName as GetUserNameW, and
+// HideWindowsPlatformTypes.h leaves that on. The tests are compiled as one
+// file, so on Unreal 5.1 to 5.3 every test after this one then called
+// UTclViewer::GetUserNameW(), which does not exist. The macro is put back as
+// it was, on or off, so the viewer's header and its callers agree either way.
+#pragma push_macro("GetUserName")
 #include "Windows/AllowWindowsPlatformTypes.h"
 #include <TlHelp32.h>
 #include "Windows/HideWindowsPlatformTypes.h"
+#pragma pop_macro("GetUserName")
 #endif
 
 namespace

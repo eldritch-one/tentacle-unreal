@@ -11,6 +11,7 @@
 #include "Sdk/TclStreamEvent_Kick_ChannelSubscriptionNew.h"
 #include "Sdk/TclStreamEvent_Kick_ChannelSubscriptionRenewal.h"
 #include "Sdk/TclStreamEvent_Kick_ChatMessage.h"
+#include "Sdk/TclStreamEvent_Kick_KicksGifted.h"
 #include "Sdk/TclStreamEvent_Kick_LivestreamMetadataUpdated.h"
 #include "Sdk/TclStreamEvent_Kick_LivestreamStatusUpdated.h"
 #include "Sdk/TclStreamEvent_Kick_ModerationBanned.h"
@@ -45,6 +46,7 @@ class TENTACLE_API UTentacle_Kick : public UActorComponent
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnChannelSubscriptionGifts, const UTclStreamEvent_Kick_ChannelSubscriptionGifts*, Event, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnChannelSubscriptionRenewal, const UTclStreamEvent_Kick_ChannelSubscriptionRenewal*, Event, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnChatMessage, const UTclStreamEvent_Kick_ChatMessage*, Event, UTclViewer*, Viewer);
+	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnKicksGifted, const UTclStreamEvent_Kick_KicksGifted*, Event, UTclViewer*, Viewer);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnLivestreamMetadataUpdated, const UTclStreamEvent_Kick_LivestreamMetadataUpdated*, Event);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnLivestreamStatusUpdated, const UTclStreamEvent_Kick_LivestreamStatusUpdated*, Event);
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnModerationBanned, const UTclStreamEvent_Kick_ModerationBanned*, Event, UTclViewer*, Viewer);
@@ -74,6 +76,13 @@ public:
 	 */
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Kick")
 	FOnChatMessage OnChatMessage;
+
+	/**
+	 * A viewer sending the streamer Kicks, Kick's own currency. The Tentacle
+	 * actor's On Donation fires right after this.
+	 */
+	UPROPERTY(BlueprintAssignable, Category="Tentacle|Kick")
+	FOnKicksGifted OnKicksGifted;
 
 	UPROPERTY(BlueprintAssignable, Category="Tentacle|Kick")
 	FOnLivestreamMetadataUpdated OnLivestreamMetadataUpdated;

@@ -6,6 +6,7 @@
 #include "TclViewerKick.h"
 #include "TclViewerPropertyValue.h"
 #include "TclViewerTwitch.h"
+#include "TclViewerYouTube.h"
 #include "TclViewerData_Properties.h"
 #include "TclJsonInternal.h"
 
@@ -33,6 +34,13 @@ UTclViewerData* UTclViewerData::Parse(UObject* Outer, const TSharedPtr<FJsonObje
 		if (SafeGetObject(JsonObject, TEXT("twitch"), SubObj, false, TEXT("UTclViewerData")))
 		{
 			Result->Twitch = UTclViewerTwitch::Parse(Outer, *SubObj);
+		}
+	}
+	{
+		const TSharedPtr<FJsonObject>* SubObj;
+		if (SafeGetObject(JsonObject, TEXT("youtube"), SubObj, false, TEXT("UTclViewerData")))
+		{
+			Result->YouTube = UTclViewerYouTube::Parse(Outer, *SubObj);
 		}
 	}
 	SafeGetString(JsonObject, TEXT("updatedAt"), Result->UpdatedAt, true, TEXT("UTclViewerData"));

@@ -37,6 +37,7 @@ void EmptyLinkFunctionForGeneratedCodeTclChatSendTarget() {}
 		{ "ETclChatSendTarget::AllConnected", (int64)ETclChatSendTarget::AllConnected },
 		{ "ETclChatSendTarget::Twitch", (int64)ETclChatSendTarget::Twitch },
 		{ "ETclChatSendTarget::Kick", (int64)ETclChatSendTarget::Kick },
+		{ "ETclChatSendTarget::YouTube", (int64)ETclChatSendTarget::YouTube },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclChatSendTarget_Statics::Enum_MetaDataParams[] = {
@@ -51,6 +52,8 @@ void EmptyLinkFunctionForGeneratedCodeTclChatSendTarget() {}
 		{ "ToolTip", "Which stream platform a chat message is sent to.\n\nDeliberately separate from ETclStreamPlatform, which mirrors the wire enum\nand therefore has no \"every platform\" member. AllConnected is the default the\nchat send nodes use, and omits the platform on the wire so the app fans the\nmessage out to every connected platform." },
 		{ "Twitch.DisplayName", "Twitch" },
 		{ "Twitch.Name", "ETclChatSendTarget::Twitch" },
+		{ "YouTube.DisplayName", "YouTube" },
+		{ "YouTube.Name", "ETclChatSendTarget::YouTube" },
 	};
 #endif
 	const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Tentacle_ETclChatSendTarget_Statics::EnumParams = {
@@ -73,15 +76,15 @@ void EmptyLinkFunctionForGeneratedCodeTclChatSendTarget() {}
 		}
 		return Z_Registration_Info_UEnum_ETclChatSendTarget.InnerSingleton;
 	}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics
 	{
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
-	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo[] = {
-		{ ETclChatSendTarget_StaticEnum, TEXT("ETclChatSendTarget"), &Z_Registration_Info_UEnum_ETclChatSendTarget, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1528353913U) },
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo[] = {
+		{ ETclChatSendTarget_StaticEnum, TEXT("ETclChatSendTarget"), &Z_Registration_Info_UEnum_ETclChatSendTarget, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 391461765U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_2205453896(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_3157675951(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo));
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Enums_TclChatSendTarget_h_Statics::EnumInfo));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

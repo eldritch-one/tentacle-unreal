@@ -31,6 +31,23 @@ class UTclStreamEvent_Anywhere_Follow;
 class UTclStreamEvent_Anywhere_ChatMessage;
 class UTclStreamEvent_Twitch_ChatMessage;
 class UTclStreamEvent_Twitch_Raid;
+class UTclStreamEvent_Anywhere_Ban;
+class UTclStreamEvent_Anywhere_Donation;
+class UTclStreamEvent_Anywhere_Subscription;
+class UTclStreamEvent_Anywhere_SubscriptionGift;
+class UTclStreamEvent_Anywhere_SubscriptionRenewal;
+class UTclStreamEvent_YouTube_ChatEnded;
+class UTclStreamEvent_YouTube_GiftMembershipReceived;
+class UTclStreamEvent_YouTube_MemberMilestoneChat;
+class UTclStreamEvent_YouTube_MembershipGifting;
+class UTclStreamEvent_YouTube_MessageDeleted;
+class UTclStreamEvent_YouTube_NewSponsor;
+class UTclStreamEvent_YouTube_SponsorOnlyModeEnded;
+class UTclStreamEvent_YouTube_SponsorOnlyModeStarted;
+class UTclStreamEvent_YouTube_SuperChat;
+class UTclStreamEvent_YouTube_SuperSticker;
+class UTclStreamEvent_YouTube_TextMessage;
+class UTclStreamEvent_YouTube_UserBanned;
 
 /**
  * One delegate call a UTclTestRecorder saw.
@@ -110,11 +127,28 @@ public:
 	UFUNCTION() void Root_OnChatJoin(UTclViewer* Viewer);
 	UFUNCTION() void Root_OnChatMessage(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer);
 	UFUNCTION() void Root_OnChatCommand(const UTclStreamEvent_Anywhere_ChatMessage* ChatMessage, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnBan(const UTclStreamEvent_Anywhere_Ban* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnDonation(const UTclStreamEvent_Anywhere_Donation* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnSubscription(const UTclStreamEvent_Anywhere_Subscription* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnSubscriptionGift(const UTclStreamEvent_Anywhere_SubscriptionGift* Event, UTclViewer* Viewer);
+	UFUNCTION() void Root_OnSubscriptionRenewal(const UTclStreamEvent_Anywhere_SubscriptionRenewal* Event, UTclViewer* Viewer);
 	UFUNCTION() void Twitch_OnChannelFollow(const UTclStreamEvent_Twitch_Follow* Event, UTclViewer* Viewer);
 	UFUNCTION() void Twitch_OnChannelChatMessage(const UTclStreamEvent_Twitch_ChatMessage* Event, UTclViewer* Viewer);
 	UFUNCTION() void Twitch_OnChannelRaid(const UTclStreamEvent_Twitch_Raid* Event, UTclViewer* Viewer);
 	UFUNCTION() void TwitchExtras_OnIncomingRaidEnded();
 	UFUNCTION() void Kick_OnChannelFollow(const UTclStreamEvent_Kick_ChannelFollowed* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnChatEnded(const UTclStreamEvent_YouTube_ChatEnded* Event);
+	UFUNCTION() void YouTube_OnGiftMembershipReceived(const UTclStreamEvent_YouTube_GiftMembershipReceived* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnMemberMilestoneChat(const UTclStreamEvent_YouTube_MemberMilestoneChat* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnMembershipGifting(const UTclStreamEvent_YouTube_MembershipGifting* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnMessageDeleted(const UTclStreamEvent_YouTube_MessageDeleted* Event);
+	UFUNCTION() void YouTube_OnNewSponsor(const UTclStreamEvent_YouTube_NewSponsor* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnSponsorOnlyModeEnded(const UTclStreamEvent_YouTube_SponsorOnlyModeEnded* Event);
+	UFUNCTION() void YouTube_OnSponsorOnlyModeStarted(const UTclStreamEvent_YouTube_SponsorOnlyModeStarted* Event);
+	UFUNCTION() void YouTube_OnSuperChat(const UTclStreamEvent_YouTube_SuperChat* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnSuperSticker(const UTclStreamEvent_YouTube_SuperSticker* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnTextMessage(const UTclStreamEvent_YouTube_TextMessage* Event, UTclViewer* Viewer);
+	UFUNCTION() void YouTube_OnUserBanned(const UTclStreamEvent_YouTube_UserBanned* Event, UTclViewer* Viewer);
 
 	UFUNCTION() void OnViewerAdded_Actor(const UTclViewer* Viewer);
 	UFUNCTION() void OnViewerAdded_Viewers(const UTclViewer* Viewer);
@@ -133,6 +167,7 @@ public:
 	UFUNCTION() void OnIntValueCommittedFromApp(int32 NewValue);
 	UFUNCTION() void OnDefinitionComplete(ETclDefinitionResult Result);
 	UFUNCTION() void OnConnectionStatusChanged(ETclConnectionStatus ConnectionStatus);
+	UFUNCTION() void OnDataStatusChanged(const FTclDataStatus& DataStatus);
 
 	// The Twitch and Kick API request nodes' pins. Get Streams records how many
 	// streams it read, the first one's login, the next page's cursor, and the

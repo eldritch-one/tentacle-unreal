@@ -103,6 +103,18 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		{ "ETclStreamEventType_NonChat::LivestreamStatusUpdated", (int64)ETclStreamEventType_NonChat::LivestreamStatusUpdated },
 		{ "ETclStreamEventType_NonChat::ModerationBanned", (int64)ETclStreamEventType_NonChat::ModerationBanned },
 		{ "ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd", (int64)ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd },
+		{ "ETclStreamEventType_NonChat::ChatEndedEvent", (int64)ETclStreamEventType_NonChat::ChatEndedEvent },
+		{ "ETclStreamEventType_NonChat::GiftMembershipReceivedEvent", (int64)ETclStreamEventType_NonChat::GiftMembershipReceivedEvent },
+		{ "ETclStreamEventType_NonChat::MemberMilestoneChatEvent", (int64)ETclStreamEventType_NonChat::MemberMilestoneChatEvent },
+		{ "ETclStreamEventType_NonChat::MembershipGiftingEvent", (int64)ETclStreamEventType_NonChat::MembershipGiftingEvent },
+		{ "ETclStreamEventType_NonChat::MessageDeletedEvent", (int64)ETclStreamEventType_NonChat::MessageDeletedEvent },
+		{ "ETclStreamEventType_NonChat::NewSponsorEvent", (int64)ETclStreamEventType_NonChat::NewSponsorEvent },
+		{ "ETclStreamEventType_NonChat::SponsorOnlyModeEndedEvent", (int64)ETclStreamEventType_NonChat::SponsorOnlyModeEndedEvent },
+		{ "ETclStreamEventType_NonChat::SponsorOnlyModeStartedEvent", (int64)ETclStreamEventType_NonChat::SponsorOnlyModeStartedEvent },
+		{ "ETclStreamEventType_NonChat::SuperChatEvent", (int64)ETclStreamEventType_NonChat::SuperChatEvent },
+		{ "ETclStreamEventType_NonChat::SuperStickerEvent", (int64)ETclStreamEventType_NonChat::SuperStickerEvent },
+		{ "ETclStreamEventType_NonChat::UserBannedEvent", (int64)ETclStreamEventType_NonChat::UserBannedEvent },
+		{ "ETclStreamEventType_NonChat::KicksGifted", (int64)ETclStreamEventType_NonChat::KicksGifted },
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UEnum_Tentacle_ETclStreamEventType_NonChat_Statics::Enum_MetaDataParams[] = {
@@ -293,25 +305,61 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		{ "ChannelWarningSend.Comment", "/** \"channel.warning.send\" */" },
 		{ "ChannelWarningSend.Name", "ETclStreamEventType_NonChat::ChannelWarningSend" },
 		{ "ChannelWarningSend.ToolTip", "\"channel.warning.send\"" },
+		{ "ChatEndedEvent.Comment", "/** \"chatEndedEvent\" */" },
+		{ "ChatEndedEvent.Name", "ETclStreamEventType_NonChat::ChatEndedEvent" },
+		{ "ChatEndedEvent.ToolTip", "\"chatEndedEvent\"" },
 		{ "Comment", "/** Stream event types that aren't chat messages. */" },
 		{ "DisplayName", "StreamEventType_NonChat" },
+		{ "GiftMembershipReceivedEvent.Comment", "/** \"giftMembershipReceivedEvent\" */" },
+		{ "GiftMembershipReceivedEvent.Name", "ETclStreamEventType_NonChat::GiftMembershipReceivedEvent" },
+		{ "GiftMembershipReceivedEvent.ToolTip", "\"giftMembershipReceivedEvent\"" },
+		{ "KicksGifted.Comment", "/** \"kicks.gifted\" */" },
+		{ "KicksGifted.Name", "ETclStreamEventType_NonChat::KicksGifted" },
+		{ "KicksGifted.ToolTip", "\"kicks.gifted\"" },
 		{ "LivestreamMetadataUpdated.Comment", "/** \"livestream.metadata.updated\" */" },
 		{ "LivestreamMetadataUpdated.Name", "ETclStreamEventType_NonChat::LivestreamMetadataUpdated" },
 		{ "LivestreamMetadataUpdated.ToolTip", "\"livestream.metadata.updated\"" },
 		{ "LivestreamStatusUpdated.Comment", "/** \"livestream.status.updated\" */" },
 		{ "LivestreamStatusUpdated.Name", "ETclStreamEventType_NonChat::LivestreamStatusUpdated" },
 		{ "LivestreamStatusUpdated.ToolTip", "\"livestream.status.updated\"" },
+		{ "MemberMilestoneChatEvent.Comment", "/** \"memberMilestoneChatEvent\" */" },
+		{ "MemberMilestoneChatEvent.Name", "ETclStreamEventType_NonChat::MemberMilestoneChatEvent" },
+		{ "MemberMilestoneChatEvent.ToolTip", "\"memberMilestoneChatEvent\"" },
+		{ "MembershipGiftingEvent.Comment", "/** \"membershipGiftingEvent\" */" },
+		{ "MembershipGiftingEvent.Name", "ETclStreamEventType_NonChat::MembershipGiftingEvent" },
+		{ "MembershipGiftingEvent.ToolTip", "\"membershipGiftingEvent\"" },
+		{ "MessageDeletedEvent.Comment", "/** \"messageDeletedEvent\" */" },
+		{ "MessageDeletedEvent.Name", "ETclStreamEventType_NonChat::MessageDeletedEvent" },
+		{ "MessageDeletedEvent.ToolTip", "\"messageDeletedEvent\"" },
 		{ "ModerationBanned.Comment", "/** \"moderation.banned\" */" },
 		{ "ModerationBanned.Name", "ETclStreamEventType_NonChat::ModerationBanned" },
 		{ "ModerationBanned.ToolTip", "\"moderation.banned\"" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEventType_NonChat.h" },
+		{ "NewSponsorEvent.Comment", "/** \"newSponsorEvent\" */" },
+		{ "NewSponsorEvent.Name", "ETclStreamEventType_NonChat::NewSponsorEvent" },
+		{ "NewSponsorEvent.ToolTip", "\"newSponsorEvent\"" },
+		{ "SponsorOnlyModeEndedEvent.Comment", "/** \"sponsorOnlyModeEndedEvent\" */" },
+		{ "SponsorOnlyModeEndedEvent.Name", "ETclStreamEventType_NonChat::SponsorOnlyModeEndedEvent" },
+		{ "SponsorOnlyModeEndedEvent.ToolTip", "\"sponsorOnlyModeEndedEvent\"" },
+		{ "SponsorOnlyModeStartedEvent.Comment", "/** \"sponsorOnlyModeStartedEvent\" */" },
+		{ "SponsorOnlyModeStartedEvent.Name", "ETclStreamEventType_NonChat::SponsorOnlyModeStartedEvent" },
+		{ "SponsorOnlyModeStartedEvent.ToolTip", "\"sponsorOnlyModeStartedEvent\"" },
 		{ "StreamOffline.Comment", "/** \"stream.offline\" */" },
 		{ "StreamOffline.Name", "ETclStreamEventType_NonChat::StreamOffline" },
 		{ "StreamOffline.ToolTip", "\"stream.offline\"" },
 		{ "StreamOnline.Comment", "/** \"stream.online\" */" },
 		{ "StreamOnline.Name", "ETclStreamEventType_NonChat::StreamOnline" },
 		{ "StreamOnline.ToolTip", "\"stream.online\"" },
+		{ "SuperChatEvent.Comment", "/** \"superChatEvent\" */" },
+		{ "SuperChatEvent.Name", "ETclStreamEventType_NonChat::SuperChatEvent" },
+		{ "SuperChatEvent.ToolTip", "\"superChatEvent\"" },
+		{ "SuperStickerEvent.Comment", "/** \"superStickerEvent\" */" },
+		{ "SuperStickerEvent.Name", "ETclStreamEventType_NonChat::SuperStickerEvent" },
+		{ "SuperStickerEvent.ToolTip", "\"superStickerEvent\"" },
 		{ "ToolTip", "Stream event types that aren't chat messages." },
+		{ "UserBannedEvent.Comment", "/** \"userBannedEvent\" */" },
+		{ "UserBannedEvent.Name", "ETclStreamEventType_NonChat::UserBannedEvent" },
+		{ "UserBannedEvent.ToolTip", "\"userBannedEvent\"" },
 		{ "UserUpdate.Comment", "/** \"user.update\" */" },
 		{ "UserUpdate.Name", "ETclStreamEventType_NonChat::UserUpdate" },
 		{ "UserUpdate.ToolTip", "\"user.update\"" },
@@ -340,15 +388,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEventType_NonChat() {}
 		}
 		return Z_Registration_Info_UEnum_ETclStreamEventType_NonChat.InnerSingleton;
 	}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics
 	{
 		static const FEnumRegisterCompiledInInfo EnumInfo[];
 	};
-	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo[] = {
-		{ ETclStreamEventType_NonChat_StaticEnum, TEXT("ETclStreamEventType_NonChat"), &Z_Registration_Info_UEnum_ETclStreamEventType_NonChat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3884031809U) },
+	const FEnumRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo[] = {
+		{ ETclStreamEventType_NonChat_StaticEnum, TEXT("ETclStreamEventType_NonChat"), &Z_Registration_Info_UEnum_ETclStreamEventType_NonChat, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3174015213U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_27458387(TEXT("/Script/Tentacle"),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_2929323490(TEXT("/Script/Tentacle"),
 		nullptr, 0,
 		nullptr, 0,
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo));
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_3_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_NonChat_h_Statics::EnumInfo));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

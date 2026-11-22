@@ -12,6 +12,7 @@
 #include "TclStreamEvent_Kick_LivestreamStatusUpdated.h"
 #include "TclStreamEvent_Kick_LivestreamMetadataUpdated.h"
 #include "TclStreamEvent_Kick_ModerationBanned.h"
+#include "TclStreamEvent_Kick_KicksGifted.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Kick_Base* UTclStreamEvent_Kick_Base::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -43,6 +44,8 @@ UTclStreamEvent_Kick_Base* UTclStreamEvent_Kick_Base::Parse(UObject* Outer, cons
 			return UTclStreamEvent_Kick_LivestreamMetadataUpdated::Parse(Outer, JsonObject);
 		else if (Discriminant == TEXT("moderation.banned"))
 			return UTclStreamEvent_Kick_ModerationBanned::Parse(Outer, JsonObject);
+		else if (Discriminant == TEXT("kicks.gifted"))
+			return UTclStreamEvent_Kick_KicksGifted::Parse(Outer, JsonObject);
 	}
 
 	UTclStreamEvent_Kick_Base* Result = NewObject<UTclStreamEvent_Kick_Base>(Outer);

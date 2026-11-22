@@ -8,6 +8,7 @@
 #include "TclStreamEventBase.h"
 #include "TclStreamEvent_Twitch_ChatMessage.h"
 #include "TclStreamEvent_Kick_ChatMessage.h"
+#include "TclStreamEvent_YouTube_TextMessage.h"
 #include "TclJsonInternal.h"
 
 UTclStreamEvent_Anywhere_ChatMessage* UTclStreamEvent_Anywhere_ChatMessage::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -109,6 +110,24 @@ UTclStreamEvent_Kick_ChatMessage* UTclStreamEvent_Anywhere_ChatMessage::GetKickE
 	}
 	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
 	UTclStreamEvent_Kick_ChatMessage* Typed = Cast<UTclStreamEvent_Kick_ChatMessage>(Event);
+	bSuccess = (Typed != nullptr);
+	return Typed;
+}
+
+UTclStreamEvent_YouTube_TextMessage* UTclStreamEvent_Anywhere_ChatMessage::GetYouTubeEvent(bool& bSuccess) const
+{
+	bSuccess = false;
+	if (Platform != ETclStreamPlatform::YouTube)
+	{
+		return nullptr;
+	}
+	if (!Data.IsValid())
+	{
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: UTclStreamEvent_Anywhere_ChatMessage::GetYouTubeEvent called with no retained Data"));
+		return nullptr;
+	}
+	UTclStreamEventBase* Event = UTclStreamEventBase::Parse(GetOuter(), Data);
+	UTclStreamEvent_YouTube_TextMessage* Typed = Cast<UTclStreamEvent_YouTube_TextMessage>(Event);
 	bSuccess = (Typed != nullptr);
 	return Typed;
 }
