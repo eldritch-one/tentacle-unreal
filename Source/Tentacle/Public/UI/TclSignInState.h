@@ -53,7 +53,7 @@ struct TENTACLE_API FTclSignInState
 	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Connections")
 	FString Label;
 
-	/** The platform's name: Twitch or Kick. */
+	/** The platform's name: Twitch, Kick, or YouTube. */
 	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Connections")
 	FString Title;
 
@@ -62,13 +62,14 @@ struct TENTACLE_API FTclSignInState
 	FString Status;
 
 	/**
-	 * A second line, or empty: Twitch's code and the time left while signing in,
-	 * why the last sign-in failed, or that signing in again allows newer features.
+	 * A second line, or empty: the code for Twitch or YouTube and the time left
+	 * while signing in, why the last sign-in failed, or that signing in again
+	 * allows newer features.
 	 */
 	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Connections")
 	FString Detail;
 
-	/** While signing in to Twitch, the code to show the player in case the page asks for it. Empty otherwise. */
+	/** While signing in to Twitch or YouTube, the code to show the player in case the page asks for it. Empty otherwise. */
 	UPROPERTY(BlueprintReadOnly, Category="Tentacle|Connections")
 	FString UserCode;
 

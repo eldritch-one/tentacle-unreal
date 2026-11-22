@@ -164,11 +164,11 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Follow() {}
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Anywhere_Follow_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of Follow events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of Follow events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_Follow" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_Follow.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_Follow.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of Follow events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of Follow events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 #endif
 #if WITH_METADATA
@@ -222,15 +222,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Follow() {}
 	UTclStreamEvent_Anywhere_Follow::UTclStreamEvent_Anywhere_Follow(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Anywhere_Follow);
 	UTclStreamEvent_Anywhere_Follow::~UTclStreamEvent_Anywhere_Follow() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Follow, UTclStreamEvent_Anywhere_Follow::StaticClass, TEXT("UTclStreamEvent_Anywhere_Follow"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Follow, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Follow), 3596484187U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Follow, UTclStreamEvent_Anywhere_Follow::StaticClass, TEXT("UTclStreamEvent_Anywhere_Follow"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Follow, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Follow), 2591799963U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_3764797018(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_1428164118(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Follow_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

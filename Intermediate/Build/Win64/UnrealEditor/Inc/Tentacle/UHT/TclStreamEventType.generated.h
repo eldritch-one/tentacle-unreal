@@ -15,7 +15,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #define TENTACLE_TclStreamEventType_generated_h
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h
+#define CURRENT_FILE_ID FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEventType_h
 
 
 #define FOREACH_ENUM_ETCLSTREAMEVENTTYPE(op) \
@@ -89,7 +89,20 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	op(ETclStreamEventType::LivestreamMetadataUpdated) \
 	op(ETclStreamEventType::LivestreamStatusUpdated) \
 	op(ETclStreamEventType::ModerationBanned) \
-	op(ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd) 
+	op(ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd) \
+	op(ETclStreamEventType::ChatEndedEvent) \
+	op(ETclStreamEventType::GiftMembershipReceivedEvent) \
+	op(ETclStreamEventType::MemberMilestoneChatEvent) \
+	op(ETclStreamEventType::MembershipGiftingEvent) \
+	op(ETclStreamEventType::MessageDeletedEvent) \
+	op(ETclStreamEventType::NewSponsorEvent) \
+	op(ETclStreamEventType::SponsorOnlyModeEndedEvent) \
+	op(ETclStreamEventType::SponsorOnlyModeStartedEvent) \
+	op(ETclStreamEventType::SuperChatEvent) \
+	op(ETclStreamEventType::SuperStickerEvent) \
+	op(ETclStreamEventType::TextMessageEvent) \
+	op(ETclStreamEventType::UserBannedEvent) \
+	op(ETclStreamEventType::KicksGifted) 
 
 enum class ETclStreamEventType : uint8;
 template<> struct TIsUEnumClass<ETclStreamEventType> { enum { Value = true }; };

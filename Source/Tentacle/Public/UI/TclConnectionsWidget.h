@@ -23,14 +23,15 @@ class UVerticalBox;
  * status and a button to connect, disconnect, or sign in again.
  *
  * Create it with Create Widget and add it to the viewport, or place it inside a
- * Widget Blueprint of your own, and the player can connect their Twitch or Kick
- * channel with no graph of yours. While signing in, it opens the sign-in page
- * in the player's browser, shows Twitch's code and how long it has left, and
- * offers to open the page again or cancel; afterwards it says why a sign-in
- * that did not connect failed. With the Tentacle actor in Paired mode it shows one
- * line saying the Tentacle app connects the platforms instead, and it moves
- * between the two when the game switches modes. For a sign-in screen of your
- * own, use Tentacle Sign In Buttons, or the Sign In node.
+ * Widget Blueprint of your own, and the player can connect their Twitch, Kick,
+ * or YouTube channel with no graph of yours. While signing in, it opens the
+ * sign-in page in the player's browser, shows the code to enter there for
+ * Twitch or YouTube and how long it has left, and offers to open the page again
+ * or cancel; afterwards it says why a sign-in that did not connect failed. With
+ * the Tentacle actor in Paired mode it shows one line saying the Tentacle app
+ * connects the platforms instead, and it moves between the two when the game
+ * switches modes. For a sign-in screen of your own, use Tentacle Sign In
+ * Buttons, or the Sign In node.
  */
 UCLASS(meta=(DisplayName="Tentacle Connections Widget"))
 class TENTACLE_API UTclConnectionsWidget : public UUserWidget

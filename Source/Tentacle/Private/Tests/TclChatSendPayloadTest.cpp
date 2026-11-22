@@ -84,6 +84,18 @@ bool FTclChatSendPayloadTest::RunTest(const FString& Parameters)
 		TestTrue(TEXT("Kick: isBot"), Data->GetBoolField(TEXT("isBot")));
 	}
 
+	// YouTube, which has no bot identity to send as.
+	{
+		FString Type;
+		const TSharedPtr<FJsonObject> Data = ParsePayloadData(
+			UTentacle_Stream::BuildChatMessagePayload(TEXT("Round starting!"), ETclChatSendTarget::YouTube, false, FString()),
+			Type);
+		if (!TestNotNull(TEXT("YouTube: data object"), Data.Get())) return false;
+
+		TestEqual(TEXT("YouTube: platform"), Data->GetStringField(TEXT("platform")), FString(TEXT("youtube")));
+		TestFalse(TEXT("YouTube: isBot"), Data->GetBoolField(TEXT("isBot")));
+	}
+
 	// A viewer-targeted send carries the viewer id; the app turns it into the
 	// "@name message" mention using the viewer's per-platform name.
 	{

@@ -3838,18 +3838,18 @@ void UTentacle_Twitch::FOnWhisperReceived_DelegateWrapper(const FMulticastScript
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/**\n * Twitch on its own: every Twitch event, one delegate per kind, and the calls\n * that address Twitch alone, each named as Twitch's own documentation names it\n * (EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\n * actor's Twitch component.\n *\n * The Tentacle actor itself carries the cross-platform side, in Tentacle's own\n * words - On Follow for a follow on any platform, the chat command split, the\n * catch-all, Send Chat Message to every connected platform - and those fire\n * around the Twitch delegates here. Listen here for what only Twitch has, or to\n * react to Twitch alone. What Tentacle adds to Twitch lives in Extras.\n */" },
+		{ "Comment", "/**\n * Twitch on its own: every Twitch event, one delegate per kind, and the calls\n * that address Twitch alone, each named as Twitch's own documentation names it\n * (EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\n * actor's Twitch component.\n *\n * The Tentacle actor itself carries the cross-platform side, in Tentacle's own\n * words - On Follow for a follow on any platform, the chat command split, the\n * catch-all, Send Chat Message to every connected platform - and those fire\n * around the Twitch delegates here. Listen here for what only Twitch has, or to\n * react to Twitch alone. What Tentacle adds to Twitch lives in Extras, which is\n * deprecated and removed in 1.4.0.\n */" },
 		{ "IncludePath", "Base/Tentacle_Twitch.h" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
-		{ "ToolTip", "Twitch on its own: every Twitch event, one delegate per kind, and the calls\nthat address Twitch alone, each named as Twitch's own documentation names it\n(EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\nactor's Twitch component.\n\nThe Tentacle actor itself carries the cross-platform side, in Tentacle's own\nwords - On Follow for a follow on any platform, the chat command split, the\ncatch-all, Send Chat Message to every connected platform - and those fire\naround the Twitch delegates here. Listen here for what only Twitch has, or to\nreact to Twitch alone. What Tentacle adds to Twitch lives in Extras." },
+		{ "ToolTip", "Twitch on its own: every Twitch event, one delegate per kind, and the calls\nthat address Twitch alone, each named as Twitch's own documentation names it\n(EventSub's Channel Cheer is On Channel Cheer here). Reached as the Tentacle\nactor's Twitch component.\n\nThe Tentacle actor itself carries the cross-platform side, in Tentacle's own\nwords - On Follow for a follow on any platform, the chat command split, the\ncatch-all, Send Chat Message to every connected platform - and those fire\naround the Twitch delegates here. Listen here for what only Twitch has, or to\nreact to Twitch alone. What Tentacle adds to Twitch lives in Extras, which is\ndeprecated and removed in 1.4.0." },
 	};
 #endif
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData[] = {
 		{ "Category", "Tentacle|Twitch" },
-		{ "Comment", "/** What Tentacle adds to Twitch: things Twitch itself does not have, such as the incoming raid window. */" },
+		{ "DeprecatedProperty", "" },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
-		{ "ToolTip", "What Tentacle adds to Twitch: things Twitch itself does not have, such as the incoming raid window." },
 	};
 #endif
 	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras = { "Extras", nullptr, (EPropertyFlags)0x0010000000020015, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, Extras), Z_Construct_UClass_UTentacle_TwitchExtras_NoRegister, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_Extras_MetaData)) };
@@ -4082,9 +4082,9 @@ void UTentacle_Twitch::FOnWhisperReceived_DelegateWrapper(const FMulticastScript
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData[] = {
 		{ "Category", "Tentacle|Twitch" },
-		{ "Comment", "/**\n\x09 * Fires when another channel raids this one. It opens Extras' incoming raid\n\x09 * window (Is Incoming Raid Ongoing) until End Incoming Raid.\n\x09 */" },
+		{ "Comment", "/**\n\x09 * Fires when another channel raids this one. Twitch sends no event when a raid\n\x09 * is over, so to know whether one is under way, keep a flag of your own: set it\n\x09 * here and clear it when your raid sequence ends. The raid also opens the\n\x09 * deprecated Extras' incoming raid window (Is Incoming Raid Ongoing), already\n\x09 * open when this fires.\n\x09 */" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Twitch.h" },
-		{ "ToolTip", "Fires when another channel raids this one. It opens Extras' incoming raid\nwindow (Is Incoming Raid Ongoing) until End Incoming Raid." },
+		{ "ToolTip", "Fires when another channel raids this one. Twitch sends no event when a raid\nis over, so to know whether one is under way, keep a flag of your own: set it\nhere and clear it when your raid sequence ends. The raid also opens the\ndeprecated Extras' incoming raid window (Is Incoming Raid Ongoing), already\nopen when this fires." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid = { "OnChannelRaid", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Twitch, OnChannelRaid), Z_Construct_UDelegateFunction_UTentacle_Twitch_OnChannelRaid__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Twitch_Statics::NewProp_OnChannelRaid_MetaData)) }; // 3109813261
@@ -4488,15 +4488,15 @@ void UTentacle_Twitch::FOnWhisperReceived_DelegateWrapper(const FMulticastScript
 	}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTentacle_Twitch);
 	UTentacle_Twitch::~UTentacle_Twitch() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Twitch, UTentacle_Twitch::StaticClass, TEXT("UTentacle_Twitch"), &Z_Registration_Info_UClass_UTentacle_Twitch, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Twitch), 1552234328U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTentacle_Twitch, UTentacle_Twitch::StaticClass, TEXT("UTentacle_Twitch"), &Z_Registration_Info_UClass_UTentacle_Twitch, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Twitch), 3638312126U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_1770149902(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_86728849(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Twitch_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

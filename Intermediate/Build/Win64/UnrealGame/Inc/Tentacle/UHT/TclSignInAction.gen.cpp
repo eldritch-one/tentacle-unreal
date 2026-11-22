@@ -71,9 +71,9 @@ void EmptyLinkFunctionForGeneratedCodeTclSignInAction() {}
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::Function_MetaDataParams[] = {
-		{ "Comment", "/**\n * Called as a Sign In node moves on. Url is the sign-in page and User Code the\n * code Twitch's page asks for, on On Prompt. Message says why signing in did\n * not connect, on On Failed.\n */" },
+		{ "Comment", "/**\n * Called as a Sign In node moves on. Url is the sign-in page and User Code the\n * code Twitch's or Google's page asks for, on On Prompt. Message says why\n * signing in did not connect, on On Failed.\n */" },
 		{ "ModuleRelativePath", "Public/Base/TclSignInAction.h" },
-		{ "ToolTip", "Called as a Sign In node moves on. Url is the sign-in page and User Code the\ncode Twitch's page asks for, on On Prompt. Message says why signing in did\nnot connect, on On Failed." },
+		{ "ToolTip", "Called as a Sign In node moves on. Url is the sign-in page and User Code the\ncode Twitch's or Google's page asks for, on On Prompt. Message says why\nsigning in did not connect, on On Failed." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::FuncParams = { (UObject*(*)())Z_Construct_UPackage__Script_Tentacle, nullptr, "TclSignInEvent__DelegateSignature", nullptr, nullptr, sizeof(Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::_Script_Tentacle_eventTclSignInEvent_Parms), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00130000, 0, 0, METADATA_PARAMS(Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature_Statics::Function_MetaDataParams)) };
@@ -247,7 +247,7 @@ void FTclSignInEvent_DelegateWrapper(const FMulticastScriptDelegate& TclSignInEv
 	};
 	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInAction_eventSignIn_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInAction_eventSignIn_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInAction_eventSignIn_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_Permissions_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclSignInAction_SignIn_Statics::NewProp_Permissions_Inner = { "Permissions", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclPlatformPermission, METADATA_PARAMS(nullptr, 0) }; // 4202803519
 #if WITH_METADATA
@@ -330,24 +330,24 @@ void FTclSignInEvent_DelegateWrapper(const FMulticastScriptDelegate& TclSignInEv
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTclSignInAction_Statics::FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclSignInAction_HandlePrompt, "HandlePrompt" }, // 2438255109
 		{ &Z_Construct_UFunction_UTclSignInAction_HandleResult, "HandleResult" }, // 2101757178
-		{ &Z_Construct_UFunction_UTclSignInAction_SignIn, "SignIn" }, // 1218023518
+		{ &Z_Construct_UFunction_UTclSignInAction_SignIn, "SignIn" }, // 2984765918
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclSignInAction_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * Signs the player in to Twitch or Kick in one node, as the Connections\n * widget's button does: it asks Tentacle to connect the platform, opens the\n * sign-in page in the player's browser, and ends at On Connected or On Failed.\n * On Prompt fires as the page opens, with the code to show for Twitch.\n *\n * Only Tentacle embedded in the game signs players in; with the Tentacle app,\n * the node fails at once. Signing in to the same platform again ends this node\n * as cancelled. For finer control, use the Tentacle Connections component's\n * Connect and its events, which this is built on.\n */" },
+		{ "Comment", "/**\n * Signs the player in to Twitch, Kick, or YouTube in one node, as the\n * Connections widget's button does: it asks Tentacle to connect the platform,\n * opens the sign-in page in the player's browser, and ends at On Connected or\n * On Failed. On Prompt fires as the page opens, with the code to show for\n * Twitch or YouTube.\n *\n * Only Tentacle embedded in the game signs players in; with the Tentacle app,\n * the node fails at once. Signing in to the same platform again ends this node\n * as cancelled. For finer control, use the Tentacle Connections component's\n * Connect and its events, which this is built on.\n */" },
 		{ "IncludePath", "Base/TclSignInAction.h" },
 		{ "ModuleRelativePath", "Public/Base/TclSignInAction.h" },
-		{ "ToolTip", "Signs the player in to Twitch or Kick in one node, as the Connections\nwidget's button does: it asks Tentacle to connect the platform, opens the\nsign-in page in the player's browser, and ends at On Connected or On Failed.\nOn Prompt fires as the page opens, with the code to show for Twitch.\n\nOnly Tentacle embedded in the game signs players in; with the Tentacle app,\nthe node fails at once. Signing in to the same platform again ends this node\nas cancelled. For finer control, use the Tentacle Connections component's\nConnect and its events, which this is built on." },
+		{ "ToolTip", "Signs the player in to Twitch, Kick, or YouTube in one node, as the\nConnections widget's button does: it asks Tentacle to connect the platform,\nopens the sign-in page in the player's browser, and ends at On Connected or\nOn Failed. On Prompt fires as the page opens, with the code to show for\nTwitch or YouTube.\n\nOnly Tentacle embedded in the game signs players in; with the Tentacle app,\nthe node fails at once. Signing in to the same platform again ends this node\nas cancelled. For finer control, use the Tentacle Connections component's\nConnect and its events, which this is built on." },
 	};
 #endif
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt_MetaData[] = {
-		{ "Comment", "/** Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch. */" },
+		{ "Comment", "/** Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch or YouTube. */" },
 		{ "ModuleRelativePath", "Public/Base/TclSignInAction.h" },
-		{ "ToolTip", "Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch." },
+		{ "ToolTip", "Fires when the sign-in page is ready, and opened unless Open Browser is off: show User Code for Twitch or YouTube." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt = { "OnPrompt", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnPrompt), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt_MetaData)) }; // 1531274457
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt = { "OnPrompt", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnPrompt), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt_MetaData)) }; // 1129915883
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected_MetaData[] = {
 		{ "Comment", "/** Fires when the player is signed in and the platform connects. */" },
@@ -355,7 +355,7 @@ void FTclSignInEvent_DelegateWrapper(const FMulticastScriptDelegate& TclSignInEv
 		{ "ToolTip", "Fires when the player is signed in and the platform connects." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected = { "OnConnected", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnConnected), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected_MetaData)) }; // 1531274457
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected = { "OnConnected", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnConnected), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected_MetaData)) }; // 1129915883
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed_MetaData[] = {
 		{ "Comment", "/** Fires when signing in ends without connecting, with a Message saying why. */" },
@@ -363,7 +363,7 @@ void FTclSignInEvent_DelegateWrapper(const FMulticastScriptDelegate& TclSignInEv
 		{ "ToolTip", "Fires when signing in ends without connecting, with a Message saying why." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed = { "OnFailed", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnFailed), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed_MetaData)) }; // 1531274457
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed = { "OnFailed", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInAction, OnFailed), Z_Construct_UDelegateFunction_Tentacle_TclSignInEvent__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnFailed_MetaData)) }; // 1129915883
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTclSignInAction_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnPrompt,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTclSignInAction_Statics::NewProp_OnConnected,
@@ -402,15 +402,15 @@ void FTclSignInEvent_DelegateWrapper(const FMulticastScriptDelegate& TclSignInEv
 	UTclSignInAction::UTclSignInAction(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclSignInAction);
 	UTclSignInAction::~UTclSignInAction() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclSignInAction, UTclSignInAction::StaticClass, TEXT("UTclSignInAction"), &Z_Registration_Info_UClass_UTclSignInAction, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInAction), 917308682U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclSignInAction, UTclSignInAction::StaticClass, TEXT("UTclSignInAction"), &Z_Registration_Info_UClass_UTclSignInAction, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInAction), 1731522046U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_521618600(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_1082416279(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_TclSignInAction_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

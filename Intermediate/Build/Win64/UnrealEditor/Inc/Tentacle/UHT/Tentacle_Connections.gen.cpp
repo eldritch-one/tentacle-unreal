@@ -304,7 +304,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventCancelConnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventCancelConnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::NewProp_Platform_Underlying,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Connections_CancelConnect_Statics::NewProp_Platform,
@@ -349,7 +349,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_Connect_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_Connect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventConnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_Connect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventConnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_Connect_Statics::NewProp_Permissions_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_Connect_Statics::NewProp_Permissions_Inner = { "Permissions", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclPlatformPermission, METADATA_PARAMS(nullptr, 0) }; // 4202803519
 #if WITH_METADATA
@@ -406,7 +406,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventDeclinePermissions_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventDeclinePermissions_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions_Statics::NewProp_Permissions_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions_Statics::NewProp_Permissions_Inner = { "Permissions", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclPlatformPermission, METADATA_PARAMS(nullptr, 0) }; // 4202803519
 #if WITH_METADATA
@@ -455,7 +455,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventDisconnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventDisconnect_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::NewProp_Platform_Underlying,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTentacle_Connections_Disconnect_Statics::NewProp_Platform,
@@ -498,7 +498,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_GetConnection_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_GetConnection_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventGetConnection_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_GetConnection_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventGetConnection_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	void Z_Construct_UFunction_UTentacle_Connections_GetConnection_Statics::NewProp_Found_SetBit(void* Obj)
 	{
 		((Tentacle_Connections_eventGetConnection_Parms*)Obj)->Found = 1;
@@ -550,7 +550,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventHasPermission_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventHasPermission_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_Permission_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_Permission = { "Permission", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Connections_eventHasPermission_Parms, Permission), Z_Construct_UEnum_Tentacle_ETclPlatformPermission, METADATA_PARAMS(nullptr, 0) }; // 4202803519
 	void Z_Construct_UFunction_UTentacle_Connections_HasPermission_Statics::NewProp_ReturnValue_SetBit(void* Obj)
@@ -627,12 +627,12 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
 	};
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTentacle_Connections_Statics::FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_Connections_CancelConnect, "CancelConnect" }, // 2935600638
-		{ &Z_Construct_UFunction_UTentacle_Connections_Connect, "Connect" }, // 274019991
-		{ &Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions, "DeclinePermissions" }, // 2106267330
-		{ &Z_Construct_UFunction_UTentacle_Connections_Disconnect, "Disconnect" }, // 1775068905
-		{ &Z_Construct_UFunction_UTentacle_Connections_GetConnection, "GetConnection" }, // 1498962385
-		{ &Z_Construct_UFunction_UTentacle_Connections_HasPermission, "HasPermission" }, // 235459995
+		{ &Z_Construct_UFunction_UTentacle_Connections_CancelConnect, "CancelConnect" }, // 2695222502
+		{ &Z_Construct_UFunction_UTentacle_Connections_Connect, "Connect" }, // 3029583440
+		{ &Z_Construct_UFunction_UTentacle_Connections_DeclinePermissions, "DeclinePermissions" }, // 875577430
+		{ &Z_Construct_UFunction_UTentacle_Connections_Disconnect, "Disconnect" }, // 651855016
+		{ &Z_Construct_UFunction_UTentacle_Connections_GetConnection, "GetConnection" }, // 131757869
+		{ &Z_Construct_UFunction_UTentacle_Connections_HasPermission, "HasPermission" }, // 702018640
 		{ &Z_Construct_UDelegateFunction_UTentacle_Connections_OnConnectionChanged__DelegateSignature, "OnConnectionChanged__DelegateSignature" }, // 3233802689
 		{ &Z_Construct_UDelegateFunction_UTentacle_Connections_OnConnectPrompt__DelegateSignature, "OnConnectPrompt__DelegateSignature" }, // 2802492728
 		{ &Z_Construct_UDelegateFunction_UTentacle_Connections_OnConnectResult__DelegateSignature, "OnConnectResult__DelegateSignature" }, // 1997553315
@@ -684,7 +684,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_OnPermissionNeeded = { "OnPermissionNeeded", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Connections, OnPermissionNeeded), Z_Construct_UDelegateFunction_UTentacle_Connections_OnPermissionNeeded__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_OnPermissionNeeded_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_OnPermissionNeeded_MetaData)) }; // 2842322966
 	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_ValueProp = { "Connections", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 1, Z_Construct_UClass_UTclPlatformConnection_NoRegister, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_Key_KeyProp_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_Key_KeyProp = { "Connections_Key", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_Key_KeyProp = { "Connections_Key", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_MetaData[] = {
 		{ "Comment", "/** Each platform's connection as last reported. */" },
@@ -692,7 +692,7 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 		{ "ToolTip", "Each platform's connection as last reported." },
 	};
 #endif
-	const UECodeGen_Private::FMapPropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections = { "Connections", nullptr, (EPropertyFlags)0x0040000000000000, UECodeGen_Private::EPropertyGenFlags::Map, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Connections, Connections), EMapPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_MetaData)) }; // 2249568314
+	const UECodeGen_Private::FMapPropertyParams Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections = { "Connections", nullptr, (EPropertyFlags)0x0040000000000000, UECodeGen_Private::EPropertyGenFlags::Map, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Connections, Connections), EMapPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_Connections_MetaData)) }; // 1427332255
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UTentacle_Connections_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_OnConnectionChanged,
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UTentacle_Connections_Statics::NewProp_OnConnectPrompt,
@@ -736,15 +736,15 @@ void UTentacle_Connections::FOnPermissionNeeded_DelegateWrapper(const FMulticast
 	UTentacle_Connections::UTentacle_Connections(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTentacle_Connections);
 	UTentacle_Connections::~UTentacle_Connections() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Connections, UTentacle_Connections::StaticClass, TEXT("UTentacle_Connections"), &Z_Registration_Info_UClass_UTentacle_Connections, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Connections), 2281300286U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTentacle_Connections, UTentacle_Connections::StaticClass, TEXT("UTentacle_Connections"), &Z_Registration_Info_UClass_UTentacle_Connections, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Connections), 1089067051U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_3829896047(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_1264273263(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Connections_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

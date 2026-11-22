@@ -5,6 +5,7 @@
 #include "TclViewerMinimal.h"
 #include "TclViewerKick.h"
 #include "TclViewerTwitch.h"
+#include "TclViewerYouTube.h"
 #include "TclJsonInternal.h"
 
 UTclViewerMinimal* UTclViewerMinimal::Parse(UObject* Outer, const TSharedPtr<FJsonObject>& JsonObject)
@@ -31,6 +32,13 @@ UTclViewerMinimal* UTclViewerMinimal::Parse(UObject* Outer, const TSharedPtr<FJs
 		if (SafeGetObject(JsonObject, TEXT("twitch"), SubObj, false, TEXT("UTclViewerMinimal")))
 		{
 			Result->Twitch = UTclViewerTwitch::Parse(Outer, *SubObj);
+		}
+	}
+	{
+		const TSharedPtr<FJsonObject>* SubObj;
+		if (SafeGetObject(JsonObject, TEXT("youtube"), SubObj, false, TEXT("UTclViewerMinimal")))
+		{
+			Result->YouTube = UTclViewerYouTube::Parse(Outer, *SubObj);
 		}
 	}
 	SafeGetString(JsonObject, TEXT("updatedAt"), Result->UpdatedAt, true, TEXT("UTclViewerMinimal"));

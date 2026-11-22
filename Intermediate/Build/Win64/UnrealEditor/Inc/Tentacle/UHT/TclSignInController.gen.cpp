@@ -44,7 +44,7 @@ void EmptyLinkFunctionForGeneratedCodeTclSignInController() {}
 		{ "NativeConst", "" },
 	};
 #endif
-	const UECodeGen_Private::FStructPropertyParams Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State = { "State", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(_Script_Tentacle_eventTclOnSignInStateChanged_Parms, State), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State_MetaData)) }; // 2414289979
+	const UECodeGen_Private::FStructPropertyParams Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State = { "State", nullptr, (EPropertyFlags)0x0010000008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(_Script_Tentacle_eventTclOnSignInStateChanged_Parms, State), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State_MetaData, UE_ARRAY_COUNT(Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State_MetaData)) }; // 1560821085
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature_Statics::NewProp_State,
 	};
@@ -214,7 +214,7 @@ void FTclOnSignInStateChanged_DelegateWrapper(const FMulticastScriptDelegate& Tc
 	};
 	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclSignInController_CreateSignInController_Statics::NewProp_WorldContextObject = { "WorldContextObject", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInController_eventCreateSignInController_Parms, WorldContextObject), Z_Construct_UClass_UObject_NoRegister, METADATA_PARAMS(nullptr, 0) };
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTclSignInController_CreateSignInController_Statics::NewProp_Platform_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclSignInController_CreateSignInController_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInController_eventCreateSignInController_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTclSignInController_CreateSignInController_Statics::NewProp_Platform = { "Platform", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInController_eventCreateSignInController_Parms, Platform), Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 	void Z_Construct_UFunction_UTclSignInController_CreateSignInController_Statics::NewProp_bOpenBrowser_SetBit(void* Obj)
 	{
 		((TclSignInController_eventCreateSignInController_Parms*)Obj)->bOpenBrowser = 1;
@@ -287,7 +287,7 @@ void FTclOnSignInStateChanged_DelegateWrapper(const FMulticastScriptDelegate& Tc
 #endif
 		static const UECodeGen_Private::FFunctionParams FuncParams;
 	};
-	const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInController_GetState_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInController_eventGetState_Parms, ReturnValue), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(nullptr, 0) }; // 2414289979
+	const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UTclSignInController_GetState_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclSignInController_eventGetState_Parms, ReturnValue), Z_Construct_UScriptStruct_FTclSignInState, METADATA_PARAMS(nullptr, 0) }; // 1560821085
 	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclSignInController_GetState_Statics::PropPointers[] = {
 		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclSignInController_GetState_Statics::NewProp_ReturnValue,
 	};
@@ -542,9 +542,9 @@ void FTclOnSignInStateChanged_DelegateWrapper(const FMulticastScriptDelegate& Tc
 	};
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTclSignInController_Statics::FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclSignInController_Cancel, "Cancel" }, // 6216641
-		{ &Z_Construct_UFunction_UTclSignInController_CreateSignInController, "CreateSignInController" }, // 21719637
+		{ &Z_Construct_UFunction_UTclSignInController_CreateSignInController, "CreateSignInController" }, // 2049142138
 		{ &Z_Construct_UFunction_UTclSignInController_Disconnect, "Disconnect" }, // 2855286367
-		{ &Z_Construct_UFunction_UTclSignInController_GetState, "GetState" }, // 1340702799
+		{ &Z_Construct_UFunction_UTclSignInController_GetState, "GetState" }, // 3827820580
 		{ &Z_Construct_UFunction_UTclSignInController_HandleConnectionChanged, "HandleConnectionChanged" }, // 768552621
 		{ &Z_Construct_UFunction_UTclSignInController_HandleConnectPrompt, "HandleConnectPrompt" }, // 1918236872
 		{ &Z_Construct_UFunction_UTclSignInController_HandleConnectResult, "HandleConnectResult" }, // 3015712103
@@ -569,7 +569,7 @@ void FTclOnSignInStateChanged_DelegateWrapper(const FMulticastScriptDelegate& Tc
 		{ "ToolTip", "Fires whenever what the button should show changes, the countdown while signing in included." },
 	};
 #endif
-	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged = { "OnStateChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInController, OnStateChanged), Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged_MetaData)) }; // 1418748580
+	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged = { "OnStateChanged", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclSignInController, OnStateChanged), Z_Construct_UDelegateFunction_Tentacle_TclOnSignInStateChanged__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclSignInController_Statics::NewProp_OnStateChanged_MetaData)) }; // 3727018187
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclSignInController_Statics::NewProp_Connections_MetaData[] = {
 		{ "EditInline", "true" },
@@ -631,15 +631,15 @@ void FTclOnSignInStateChanged_DelegateWrapper(const FMulticastScriptDelegate& Tc
 	}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclSignInController);
 	UTclSignInController::~UTclSignInController() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclSignInController, UTclSignInController::StaticClass, TEXT("UTclSignInController"), &Z_Registration_Info_UClass_UTclSignInController, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInController), 1831696092U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclSignInController, UTclSignInController::StaticClass, TEXT("UTclSignInController"), &Z_Registration_Info_UClass_UTclSignInController, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSignInController), 3634621725U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_3659034174(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_211644387(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclSignInController_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

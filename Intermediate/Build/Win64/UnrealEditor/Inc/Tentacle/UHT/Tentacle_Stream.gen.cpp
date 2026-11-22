@@ -5488,12 +5488,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too. */" },
+		{ "Comment", "/**\n\x09 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\n\x09 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it\n\x09 * when your raid sequence ends. Ends the raid on the Twitch component's Extras\n\x09 * too.\n\x09 */" },
 		{ "DeprecatedFunction", "" },
-		{ "DeprecationMessage", "Use End Incoming Raid on the Extras of Tentacle's Twitch component." },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "DisplayName", "End Raid (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated: use End Incoming Raid on the Extras of Tentacle's Twitch component. Ends the raid there too." },
+		{ "ToolTip", "Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\nflag, set it in On Channel Raid on Tentacle's Twitch component and clear it\nwhen your raid sequence ends. Ends the raid on the Twitch component's Extras\ntoo." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "EndRaid_Twitch", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch_Statics::Function_MetaDataParams)) };
@@ -5516,12 +5516,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedFunction", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Donations (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonDonations", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations_Statics::Function_MetaDataParams)) };
@@ -5544,12 +5544,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedFunction", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Gifted Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonGiftedSubscriptions", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions_Statics::Function_MetaDataParams)) };
@@ -5572,12 +5572,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedFunction", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "Fetch Subathon Subscriptions (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTentacle_Stream, nullptr, "FetchTwitchSubathonSubscriptions", nullptr, nullptr, 0, nullptr, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions_Statics::Function_MetaDataParams)) };
@@ -5656,7 +5656,7 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessage_Parms, Message), METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Message_MetaData)) };
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Target_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Target = { "Target", nullptr, (EPropertyFlags)0x0010040000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessage_Parms, Target), Z_Construct_UEnum_Tentacle_ETclChatSendTarget, METADATA_PARAMS(nullptr, 0) }; // 3198946830
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_Target = { "Target", nullptr, (EPropertyFlags)0x0010040000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessage_Parms, Target), Z_Construct_UEnum_Tentacle_ETclChatSendTarget, METADATA_PARAMS(nullptr, 0) }; // 1454434877
 	void Z_Construct_UFunction_UTentacle_Stream_SendChatMessage_Statics::NewProp_bIsBot_SetBit(void* Obj)
 	{
 		((Tentacle_Stream_eventSendChatMessage_Parms*)Obj)->bIsBot = 1;
@@ -5724,7 +5724,7 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #endif
 	const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessageToViewer_Parms, Message), METADATA_PARAMS(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Message_MetaData, UE_ARRAY_COUNT(Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Message_MetaData)) };
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Target_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Target = { "Target", nullptr, (EPropertyFlags)0x0010040000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessageToViewer_Parms, Target), Z_Construct_UEnum_Tentacle_ETclChatSendTarget, METADATA_PARAMS(nullptr, 0) }; // 3198946830
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_Target = { "Target", nullptr, (EPropertyFlags)0x0010040000000080, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(Tentacle_Stream_eventSendChatMessageToViewer_Parms, Target), Z_Construct_UEnum_Tentacle_ETclChatSendTarget, METADATA_PARAMS(nullptr, 0) }; // 1454434877
 	void Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer_Statics::NewProp_bIsBot_SetBit(void* Obj)
 	{
 		((Tentacle_Stream_eventSendChatMessageToViewer_Parms*)Obj)->bIsBot = 1;
@@ -6179,10 +6179,10 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		(UObject* (*)())Z_Construct_UPackage__Script_Tentacle,
 	};
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTentacle_Stream_Statics::FuncInfo[] = {
-		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // 3337640812
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 3654835247
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 2444122402
-		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 391351494
+		{ &Z_Construct_UFunction_UTentacle_Stream_EndRaid_Twitch, "EndRaid_Twitch" }, // 3863109953
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonDonations, "FetchTwitchSubathonDonations" }, // 3427565065
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonGiftedSubscriptions, "FetchTwitchSubathonGiftedSubscriptions" }, // 416384763
+		{ &Z_Construct_UFunction_UTentacle_Stream_FetchTwitchSubathonSubscriptions, "FetchTwitchSubathonSubscriptions" }, // 941739517
 		{ &Z_Construct_UFunction_UTentacle_Stream_GetChatMessageMaxLength, "GetChatMessageMaxLength" }, // 2904050772
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAdBreakBegin_Twitch__DelegateSignature, "OnAdBreakBegin_Twitch__DelegateSignature" }, // 3537935654
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature, "OnAutomaticRewardRedemptionAdd_Twitch__DelegateSignature" }, // 4106633728
@@ -6282,8 +6282,8 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningAcknowledge_Twitch__DelegateSignature, "OnWarningAcknowledge_Twitch__DelegateSignature" }, // 1793791079
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWarningSend_Twitch__DelegateSignature, "OnWarningSend_Twitch__DelegateSignature" }, // 1858635490
 		{ &Z_Construct_UDelegateFunction_UTentacle_Stream_OnWhisperMessage_Twitch__DelegateSignature, "OnWhisperMessage_Twitch__DelegateSignature" }, // 3077855635
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // 3075875225
-		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // 3158004835
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessage, "SendChatMessage" }, // 1411144458
+		{ &Z_Construct_UFunction_UTentacle_Stream_SendChatMessageToViewer, "SendChatMessageToViewer" }, // 862982077
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::Class_MetaDataParams[] = {
@@ -7077,12 +7077,12 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component. */" },
+		{ "Comment", "/**\n\x09 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\n\x09 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it\n\x09 * when your raid sequence ends.\n\x09 */" },
 		{ "DeprecatedProperty", "" },
-		{ "DeprecationMessage", "Use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "DisplayName", "On Raid Ended (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated: use On Incoming Raid Ended on the Extras of Tentacle's Twitch component." },
+		{ "ToolTip", "Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\nflag, set it in On Channel Raid on Tentacle's Twitch component and clear it\nwhen your raid sequence ends." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch = { "OnRaidEnded_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnRaidEnded_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnRaidEnded_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnRaidEnded_Twitch_MetaData)) }; // 2635334208
@@ -7437,47 +7437,47 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedProperty", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Donations Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch = { "OnFetchSubathonDonationsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonDonationsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonDonationsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonDonationsComplete_Twitch_MetaData)) }; // 4169296496
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedProperty", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Gifted Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch = { "OnFetchSubathonGiftedSubscriptionsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonGiftedSubscriptionsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonGiftedSubscriptionsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonGiftedSubscriptionsComplete_Twitch_MetaData)) }; // 2586671105
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated, and internal only: subathon stats do not work yet. */" },
+		{ "Comment", "/** Deprecated: internal only, as subathon stats do not work yet. */" },
 		{ "DeprecatedProperty", "" },
 		{ "DeprecationMessage", "Subathon stats are internal only and do not work yet." },
 		{ "DisplayName", "On Fetch Subathon Subscriptions Complete (Twitch)" },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated, and internal only: subathon stats do not work yet." },
+		{ "ToolTip", "Deprecated: internal only, as subathon stats do not work yet." },
 	};
 #endif
 	const UECodeGen_Private::FMulticastDelegatePropertyParams Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch = { "OnFetchSubathonSubscriptionsComplete_Twitch", nullptr, (EPropertyFlags)0x0010000010080000, UECodeGen_Private::EPropertyGenFlags::InlineMulticastDelegate, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTentacle_Stream, OnFetchSubathonSubscriptionsComplete_Twitch), Z_Construct_UDelegateFunction_UTentacle_Stream_OnFetchSubathonSubscriptionsComplete_Twitch__DelegateSignature, METADATA_PARAMS(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_OnFetchSubathonSubscriptionsComplete_Twitch_MetaData)) }; // 1576441724
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_bIsTwitchRaidOngoing_MetaData[] = {
 		{ "Category", "Tentacle|Deprecated" },
-		{ "Comment", "/** Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it. */" },
+		{ "Comment", "/**\n\x09 * Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\n\x09 * flag, set it in On Channel Raid on Tentacle's Twitch component and clear it\n\x09 * when your raid sequence ends. Kept in step with the Twitch component's\n\x09 * Extras.\n\x09 */" },
 		{ "DeprecatedProperty", "" },
-		{ "DeprecationMessage", "Use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component." },
+		{ "DeprecationMessage", "Removed in 1.4.0. Twitch sends no raid-over event: keep your own flag, set it in On Channel Raid on Tentacle's Twitch component and clear it when your raid sequence ends." },
 		{ "ModuleRelativePath", "Public/Base/Tentacle_Stream.h" },
-		{ "ToolTip", "Deprecated: use Is Incoming Raid Ongoing on the Extras of Tentacle's Twitch component. Kept in step with it." },
+		{ "ToolTip", "Deprecated: removed in 1.4.0. Twitch sends no raid-over event: keep your own\nflag, set it in On Channel Raid on Tentacle's Twitch component and clear it\nwhen your raid sequence ends. Kept in step with the Twitch component's\nExtras." },
 	};
 #endif
 	void Z_Construct_UClass_UTentacle_Stream_Statics::NewProp_bIsTwitchRaidOngoing_SetBit(void* Obj)
@@ -7619,15 +7619,15 @@ void UTentacle_Stream::FOnFetchSubathonSubscriptionsComplete_Twitch_DelegateWrap
 	UTentacle_Stream::UTentacle_Stream(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTentacle_Stream);
 	UTentacle_Stream::~UTentacle_Stream() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTentacle_Stream, UTentacle_Stream::StaticClass, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 3747403753U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTentacle_Stream, UTentacle_Stream::StaticClass, TEXT("UTentacle_Stream"), &Z_Registration_Info_UClass_UTentacle_Stream, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTentacle_Stream), 1865572909U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_1644402251(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_3767084706(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Base_Tentacle_Stream_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

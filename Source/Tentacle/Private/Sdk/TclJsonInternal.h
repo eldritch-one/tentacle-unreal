@@ -354,6 +354,7 @@ namespace
 	{
 		if (Str == TEXT("twitch")) { Out = ETclStreamPlatform::Twitch; return true; }
 		if (Str == TEXT("kick")) { Out = ETclStreamPlatform::Kick; return true; }
+		if (Str == TEXT("youtube")) { Out = ETclStreamPlatform::YouTube; return true; }
 		return false;
 	}
 
@@ -929,6 +930,7 @@ namespace
 		if (Str == TEXT("livestream.metadata.updated")) { Out = ETclStreamEventType_Kick::LivestreamMetadataUpdated; return true; }
 		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType_Kick::LivestreamStatusUpdated; return true; }
 		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType_Kick::ModerationBanned; return true; }
+		if (Str == TEXT("kicks.gifted")) { Out = ETclStreamEventType_Kick::KicksGifted; return true; }
 		return false;
 	}
 
@@ -978,6 +980,40 @@ namespace
 		if (TryStringToETclKickBadgeType(Str, Value)) return Value;
 		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclKickBadgeType value: \"%s\""), *Str);
 		return static_cast<ETclKickBadgeType>(0);
+	}
+}
+
+namespace
+{
+	/**
+	 * Convert a string to ETclStreamEventType_YouTube, if it is one of its values.
+	 */
+	bool TryStringToETclStreamEventType_YouTube(const FString& Str, ETclStreamEventType_YouTube& Out)
+	{
+		if (Str == TEXT("chatEndedEvent")) { Out = ETclStreamEventType_YouTube::ChatEndedEvent; return true; }
+		if (Str == TEXT("giftMembershipReceivedEvent")) { Out = ETclStreamEventType_YouTube::GiftMembershipReceivedEvent; return true; }
+		if (Str == TEXT("memberMilestoneChatEvent")) { Out = ETclStreamEventType_YouTube::MemberMilestoneChatEvent; return true; }
+		if (Str == TEXT("membershipGiftingEvent")) { Out = ETclStreamEventType_YouTube::MembershipGiftingEvent; return true; }
+		if (Str == TEXT("messageDeletedEvent")) { Out = ETclStreamEventType_YouTube::MessageDeletedEvent; return true; }
+		if (Str == TEXT("newSponsorEvent")) { Out = ETclStreamEventType_YouTube::NewSponsorEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeEndedEvent")) { Out = ETclStreamEventType_YouTube::SponsorOnlyModeEndedEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeStartedEvent")) { Out = ETclStreamEventType_YouTube::SponsorOnlyModeStartedEvent; return true; }
+		if (Str == TEXT("superChatEvent")) { Out = ETclStreamEventType_YouTube::SuperChatEvent; return true; }
+		if (Str == TEXT("superStickerEvent")) { Out = ETclStreamEventType_YouTube::SuperStickerEvent; return true; }
+		if (Str == TEXT("textMessageEvent")) { Out = ETclStreamEventType_YouTube::TextMessageEvent; return true; }
+		if (Str == TEXT("userBannedEvent")) { Out = ETclStreamEventType_YouTube::UserBannedEvent; return true; }
+		return false;
+	}
+
+	/**
+	 * Convert a string to ETclStreamEventType_YouTube.
+	 */
+	ETclStreamEventType_YouTube StringToETclStreamEventType_YouTube(const FString& Str)
+	{
+		ETclStreamEventType_YouTube Value;
+		if (TryStringToETclStreamEventType_YouTube(Str, Value)) return Value;
+		UE_LOG(LogTentacle, Warning, TEXT("TentacleSDK: Unknown ETclStreamEventType_YouTube value: \"%s\""), *Str);
+		return static_cast<ETclStreamEventType_YouTube>(0);
 	}
 }
 
@@ -1059,6 +1095,19 @@ namespace
 		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType::LivestreamStatusUpdated; return true; }
 		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType::ModerationBanned; return true; }
 		if (Str == TEXT("channel.custom_power_up_redemption.add")) { Out = ETclStreamEventType::ChannelCustomPowerUpRedemptionAdd; return true; }
+		if (Str == TEXT("chatEndedEvent")) { Out = ETclStreamEventType::ChatEndedEvent; return true; }
+		if (Str == TEXT("giftMembershipReceivedEvent")) { Out = ETclStreamEventType::GiftMembershipReceivedEvent; return true; }
+		if (Str == TEXT("memberMilestoneChatEvent")) { Out = ETclStreamEventType::MemberMilestoneChatEvent; return true; }
+		if (Str == TEXT("membershipGiftingEvent")) { Out = ETclStreamEventType::MembershipGiftingEvent; return true; }
+		if (Str == TEXT("messageDeletedEvent")) { Out = ETclStreamEventType::MessageDeletedEvent; return true; }
+		if (Str == TEXT("newSponsorEvent")) { Out = ETclStreamEventType::NewSponsorEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeEndedEvent")) { Out = ETclStreamEventType::SponsorOnlyModeEndedEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeStartedEvent")) { Out = ETclStreamEventType::SponsorOnlyModeStartedEvent; return true; }
+		if (Str == TEXT("superChatEvent")) { Out = ETclStreamEventType::SuperChatEvent; return true; }
+		if (Str == TEXT("superStickerEvent")) { Out = ETclStreamEventType::SuperStickerEvent; return true; }
+		if (Str == TEXT("textMessageEvent")) { Out = ETclStreamEventType::TextMessageEvent; return true; }
+		if (Str == TEXT("userBannedEvent")) { Out = ETclStreamEventType::UserBannedEvent; return true; }
+		if (Str == TEXT("kicks.gifted")) { Out = ETclStreamEventType::KicksGifted; return true; }
 		return false;
 	}
 
@@ -1083,6 +1132,7 @@ namespace
 	{
 		if (Str == TEXT("channel.chat.message")) { Out = ETclStreamEventType_Chat::ChannelChatMessage; return true; }
 		if (Str == TEXT("chat.message.sent")) { Out = ETclStreamEventType_Chat::ChatMessageSent; return true; }
+		if (Str == TEXT("textMessageEvent")) { Out = ETclStreamEventType_Chat::TextMessageEvent; return true; }
 		return false;
 	}
 
@@ -1174,6 +1224,18 @@ namespace
 		if (Str == TEXT("livestream.status.updated")) { Out = ETclStreamEventType_NonChat::LivestreamStatusUpdated; return true; }
 		if (Str == TEXT("moderation.banned")) { Out = ETclStreamEventType_NonChat::ModerationBanned; return true; }
 		if (Str == TEXT("channel.custom_power_up_redemption.add")) { Out = ETclStreamEventType_NonChat::ChannelCustomPowerUpRedemptionAdd; return true; }
+		if (Str == TEXT("chatEndedEvent")) { Out = ETclStreamEventType_NonChat::ChatEndedEvent; return true; }
+		if (Str == TEXT("giftMembershipReceivedEvent")) { Out = ETclStreamEventType_NonChat::GiftMembershipReceivedEvent; return true; }
+		if (Str == TEXT("memberMilestoneChatEvent")) { Out = ETclStreamEventType_NonChat::MemberMilestoneChatEvent; return true; }
+		if (Str == TEXT("membershipGiftingEvent")) { Out = ETclStreamEventType_NonChat::MembershipGiftingEvent; return true; }
+		if (Str == TEXT("messageDeletedEvent")) { Out = ETclStreamEventType_NonChat::MessageDeletedEvent; return true; }
+		if (Str == TEXT("newSponsorEvent")) { Out = ETclStreamEventType_NonChat::NewSponsorEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeEndedEvent")) { Out = ETclStreamEventType_NonChat::SponsorOnlyModeEndedEvent; return true; }
+		if (Str == TEXT("sponsorOnlyModeStartedEvent")) { Out = ETclStreamEventType_NonChat::SponsorOnlyModeStartedEvent; return true; }
+		if (Str == TEXT("superChatEvent")) { Out = ETclStreamEventType_NonChat::SuperChatEvent; return true; }
+		if (Str == TEXT("superStickerEvent")) { Out = ETclStreamEventType_NonChat::SuperStickerEvent; return true; }
+		if (Str == TEXT("userBannedEvent")) { Out = ETclStreamEventType_NonChat::UserBannedEvent; return true; }
+		if (Str == TEXT("kicks.gifted")) { Out = ETclStreamEventType_NonChat::KicksGifted; return true; }
 		return false;
 	}
 

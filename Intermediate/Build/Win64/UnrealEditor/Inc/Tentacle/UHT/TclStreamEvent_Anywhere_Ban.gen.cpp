@@ -13,9 +13,18 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Ban() {}
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Kick_ModerationBanned_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_Twitch_Ban_NoRegister();
+	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEvent_YouTube_UserBanned_NoRegister();
 	TENTACLE_API UClass* Z_Construct_UClass_UTclStreamEventAnywhereBase();
 	UPackage* Z_Construct_UPackage__Script_Tentacle();
 // End Cross Module References
+	DEFINE_FUNCTION(UTclStreamEvent_Anywhere_Ban::execGetYouTubeEvent)
+	{
+		P_GET_UBOOL_REF(Z_Param_Out_bSuccess);
+		P_FINISH;
+		P_NATIVE_BEGIN;
+		*(UTclStreamEvent_YouTube_UserBanned**)Z_Param__Result=P_THIS->GetYouTubeEvent(Z_Param_Out_bSuccess);
+		P_NATIVE_END;
+	}
 	DEFINE_FUNCTION(UTclStreamEvent_Anywhere_Ban::execGetKickEvent)
 	{
 		P_GET_UBOOL_REF(Z_Param_Out_bSuccess);
@@ -38,6 +47,7 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Ban() {}
 		static const FNameNativePtrPair Funcs[] = {
 			{ "GetKickEvent", &UTclStreamEvent_Anywhere_Ban::execGetKickEvent },
 			{ "GetTwitchEvent", &UTclStreamEvent_Anywhere_Ban::execGetTwitchEvent },
+			{ "GetYouTubeEvent", &UTclStreamEvent_Anywhere_Ban::execGetYouTubeEvent },
 		};
 		FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 	}
@@ -129,6 +139,50 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Ban() {}
 		}
 		return ReturnFunction;
 	}
+	struct Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics
+	{
+		struct TclStreamEvent_Anywhere_Ban_eventGetYouTubeEvent_Parms
+		{
+			bool bSuccess;
+			UTclStreamEvent_YouTube_UserBanned* ReturnValue;
+		};
+		static void NewProp_bSuccess_SetBit(void* Obj);
+		static const UECodeGen_Private::FBoolPropertyParams NewProp_bSuccess;
+		static const UECodeGen_Private::FObjectPropertyParams NewProp_ReturnValue;
+		static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[];
+#endif
+		static const UECodeGen_Private::FFunctionParams FuncParams;
+	};
+	void Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit(void* Obj)
+	{
+		((TclStreamEvent_Anywhere_Ban_eventGetYouTubeEvent_Parms*)Obj)->bSuccess = 1;
+	}
+	const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_bSuccess = { "bSuccess", nullptr, (EPropertyFlags)0x0010000000000180, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, sizeof(bool), sizeof(TclStreamEvent_Anywhere_Ban_eventGetYouTubeEvent_Parms), &Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_bSuccess_SetBit, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(TclStreamEvent_Anywhere_Ban_eventGetYouTubeEvent_Parms, ReturnValue), Z_Construct_UClass_UTclStreamEvent_YouTube_UserBanned_NoRegister, METADATA_PARAMS(nullptr, 0) };
+	const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::PropPointers[] = {
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_bSuccess,
+		(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::NewProp_ReturnValue,
+	};
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::Function_MetaDataParams[] = {
+		{ "Category", "Tentacle" },
+		{ "Comment", "/** Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails. */" },
+		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_Ban.h" },
+		{ "ToolTip", "Returns the YouTube variant of this event, or nullptr if Platform != YouTube or reconstruction fails." },
+	};
+#endif
+	const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban, nullptr, "GetYouTubeEvent", nullptr, nullptr, sizeof(Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::TclStreamEvent_Anywhere_Ban_eventGetYouTubeEvent_Parms), Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::PropPointers), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54420401, 0, 0, METADATA_PARAMS(Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::Function_MetaDataParams, UE_ARRAY_COUNT(Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::Function_MetaDataParams)) };
+	UFunction* Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent()
+	{
+		static UFunction* ReturnFunction = nullptr;
+		if (!ReturnFunction)
+		{
+			UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent_Statics::FuncParams);
+		}
+		return ReturnFunction;
+	}
 	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UTclStreamEvent_Anywhere_Ban);
 	UClass* Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban_NoRegister()
 	{
@@ -164,15 +218,16 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Ban() {}
 	const FClassFunctionLinkInfo Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban_Statics::FuncInfo[] = {
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetKickEvent, "GetKickEvent" }, // 3128922564
 		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetTwitchEvent, "GetTwitchEvent" }, // 625264264
+		{ &Z_Construct_UFunction_UTclStreamEvent_Anywhere_Ban_GetYouTubeEvent, "GetYouTubeEvent" }, // 101949690
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban_Statics::Class_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
-		{ "Comment", "/** Cross-platform \"Anywhere\" view of Ban events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants. */" },
+		{ "Comment", "/** Cross-platform \"Anywhere\" view of Ban events. Carries the $-prefixed normalized fields shared by every platform's variants. */" },
 		{ "DisplayName", "StreamEvent_Anywhere_Ban" },
 		{ "IncludePath", "Sdk/TclStreamEvent_Anywhere_Ban.h" },
 		{ "ModuleRelativePath", "Public/Sdk/TclStreamEvent_Anywhere_Ban.h" },
-		{ "ToolTip", "Cross-platform \"Anywhere\" view of Ban events. Carries the $-prefixed normalized fields shared between Twitch and Kick variants." },
+		{ "ToolTip", "Cross-platform \"Anywhere\" view of Ban events. Carries the $-prefixed normalized fields shared by every platform's variants." },
 	};
 #endif
 #if WITH_METADATA
@@ -234,15 +289,15 @@ void EmptyLinkFunctionForGeneratedCodeTclStreamEvent_Anywhere_Ban() {}
 	UTclStreamEvent_Anywhere_Ban::UTclStreamEvent_Anywhere_Ban(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclStreamEvent_Anywhere_Ban);
 	UTclStreamEvent_Anywhere_Ban::~UTclStreamEvent_Anywhere_Ban() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban, UTclStreamEvent_Anywhere_Ban::StaticClass, TEXT("UTclStreamEvent_Anywhere_Ban"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Ban, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Ban), 1266310865U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclStreamEvent_Anywhere_Ban, UTclStreamEvent_Anywhere_Ban::StaticClass, TEXT("UTclStreamEvent_Anywhere_Ban"), &Z_Registration_Info_UClass_UTclStreamEvent_Anywhere_Ban, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Anywhere_Ban), 2241417030U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_3539271029(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_2862632757(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Anywhere_Ban_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

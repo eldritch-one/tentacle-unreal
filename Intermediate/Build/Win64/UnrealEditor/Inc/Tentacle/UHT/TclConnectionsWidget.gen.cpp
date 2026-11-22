@@ -249,16 +249,16 @@ void EmptyLinkFunctionForGeneratedCodeTclConnectionsWidget() {}
 	};
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclConnectionsWidget_Statics::Class_MetaDataParams[] = {
-		{ "Comment", "/**\n * A ready-made sign-in screen for Embedded mode: one row per platform, with its\n * status and a button to connect, disconnect, or sign in again.\n *\n * Create it with Create Widget and add it to the viewport, or place it inside a\n * Widget Blueprint of your own, and the player can connect their Twitch or Kick\n * channel with no graph of yours. While signing in, it opens the sign-in page\n * in the player's browser, shows Twitch's code and how long it has left, and\n * offers to open the page again or cancel; afterwards it says why a sign-in\n * that did not connect failed. With the Tentacle actor in Paired mode it shows one\n * line saying the Tentacle app connects the platforms instead, and it moves\n * between the two when the game switches modes. For a sign-in screen of your\n * own, use Tentacle Sign In Buttons, or the Sign In node.\n */" },
+		{ "Comment", "/**\n * A ready-made sign-in screen for Embedded mode: one row per platform, with its\n * status and a button to connect, disconnect, or sign in again.\n *\n * Create it with Create Widget and add it to the viewport, or place it inside a\n * Widget Blueprint of your own, and the player can connect their Twitch, Kick,\n * or YouTube channel with no graph of yours. While signing in, it opens the\n * sign-in page in the player's browser, shows the code to enter there for\n * Twitch or YouTube and how long it has left, and offers to open the page again\n * or cancel; afterwards it says why a sign-in that did not connect failed. With\n * the Tentacle actor in Paired mode it shows one line saying the Tentacle app\n * connects the platforms instead, and it moves between the two when the game\n * switches modes. For a sign-in screen of your own, use Tentacle Sign In\n * Buttons, or the Sign In node.\n */" },
 		{ "DisplayName", "Tentacle Connections Widget" },
 		{ "IncludePath", "UI/TclConnectionsWidget.h" },
 		{ "ModuleRelativePath", "Public/UI/TclConnectionsWidget.h" },
 		{ "ObjectInitializerConstructorDeclared", "" },
-		{ "ToolTip", "A ready-made sign-in screen for Embedded mode: one row per platform, with its\nstatus and a button to connect, disconnect, or sign in again.\n\nCreate it with Create Widget and add it to the viewport, or place it inside a\nWidget Blueprint of your own, and the player can connect their Twitch or Kick\nchannel with no graph of yours. While signing in, it opens the sign-in page\nin the player's browser, shows Twitch's code and how long it has left, and\noffers to open the page again or cancel; afterwards it says why a sign-in\nthat did not connect failed. With the Tentacle actor in Paired mode it shows one\nline saying the Tentacle app connects the platforms instead, and it moves\nbetween the two when the game switches modes. For a sign-in screen of your\nown, use Tentacle Sign In Buttons, or the Sign In node." },
+		{ "ToolTip", "A ready-made sign-in screen for Embedded mode: one row per platform, with its\nstatus and a button to connect, disconnect, or sign in again.\n\nCreate it with Create Widget and add it to the viewport, or place it inside a\nWidget Blueprint of your own, and the player can connect their Twitch, Kick,\nor YouTube channel with no graph of yours. While signing in, it opens the\nsign-in page in the player's browser, shows the code to enter there for\nTwitch or YouTube and how long it has left, and offers to open the page again\nor cancel; afterwards it says why a sign-in that did not connect failed. With\nthe Tentacle actor in Paired mode it shows one line saying the Tentacle app\nconnects the platforms instead, and it moves between the two when the game\nswitches modes. For a sign-in screen of your own, use Tentacle Sign In\nButtons, or the Sign In node." },
 	};
 #endif
 	const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_Inner_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, nullptr, METADATA_PARAMS(nullptr, 0) };
-	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 2249568314
+	const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_Inner = { "Platforms", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, 0, Z_Construct_UEnum_Tentacle_ETclStreamPlatform, METADATA_PARAMS(nullptr, 0) }; // 1427332255
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -267,7 +267,7 @@ void EmptyLinkFunctionForGeneratedCodeTclConnectionsWidget() {}
 		{ "ToolTip", "The platforms to offer, in the order they are listed. Read when the widget is built." },
 	};
 #endif
-	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclConnectionsWidget, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_MetaData)) }; // 2249568314
+	const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms = { "Platforms", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, nullptr, nullptr, STRUCT_OFFSET(UTclConnectionsWidget, Platforms), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_Platforms_MetaData)) }; // 1427332255
 #if WITH_METADATA
 	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UTclConnectionsWidget_Statics::NewProp_bOpenBrowserAutomatically_MetaData[] = {
 		{ "Category", "Tentacle" },
@@ -394,15 +394,15 @@ void EmptyLinkFunctionForGeneratedCodeTclConnectionsWidget() {}
 	}
 	DEFINE_VTABLE_PTR_HELPER_CTOR(UTclConnectionsWidget);
 	UTclConnectionsWidget::~UTclConnectionsWidget() {}
-	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics
+	struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics
 	{
 		static const FClassRegisterCompiledInInfo ClassInfo[];
 	};
-	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo[] = {
-		{ Z_Construct_UClass_UTclConnectionsWidget, UTclConnectionsWidget::StaticClass, TEXT("UTclConnectionsWidget"), &Z_Registration_Info_UClass_UTclConnectionsWidget, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclConnectionsWidget), 464205224U) },
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UTclConnectionsWidget, UTclConnectionsWidget::StaticClass, TEXT("UTclConnectionsWidget"), &Z_Registration_Info_UClass_UTclConnectionsWidget, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclConnectionsWidget), 2578003214U) },
 	};
-	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_3828064969(TEXT("/Script/Tentacle"),
-		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_5m5_fg3b_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo),
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_4076000739(TEXT("/Script/Tentacle"),
+		Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_2_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_UI_TclConnectionsWidget_h_Statics::ClassInfo),
 		nullptr, 0,
 		nullptr, 0);
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
