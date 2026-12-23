@@ -392,7 +392,7 @@ UTclSubathonStats_GiftedSubscriptions::~UTclSubathonStats_GiftedSubscriptions() 
 // ********** End Class UTclSubathonStats_GiftedSubscriptions **************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_UTclSubathonStats_GiftedSubscriptions_Unlocks_Item, UTclSubathonStats_GiftedSubscriptions_Unlocks_Item::StaticClass, TEXT("UTclSubathonStats_GiftedSubscriptions_Unlocks_Item"), &Z_Registration_Info_UClass_UTclSubathonStats_GiftedSubscriptions_Unlocks_Item, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSubathonStats_GiftedSubscriptions_Unlocks_Item), 869773064U) },
@@ -400,8 +400,8 @@ struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Ten
 		{ Z_Construct_UClass_UTclSubathonStats_GiftedSubscriptions, UTclSubathonStats_GiftedSubscriptions::StaticClass, TEXT("UTclSubathonStats_GiftedSubscriptions"), &Z_Registration_Info_UClass_UTclSubathonStats_GiftedSubscriptions, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclSubathonStats_GiftedSubscriptions), 2700904218U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_3902651205(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_3902651205(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclSubathonStats_GiftedSubscriptions_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

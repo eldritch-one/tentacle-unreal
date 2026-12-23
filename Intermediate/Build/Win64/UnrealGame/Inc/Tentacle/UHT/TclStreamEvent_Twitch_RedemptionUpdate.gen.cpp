@@ -352,15 +352,15 @@ UTclStreamEvent_Twitch_RedemptionUpdate::~UTclStreamEvent_Twitch_RedemptionUpdat
 // ********** End Class UTclStreamEvent_Twitch_RedemptionUpdate ************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics
+struct Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionUpdate_Reward, UTclStreamEvent_Twitch_RedemptionUpdate_Reward::StaticClass, TEXT("UTclStreamEvent_Twitch_RedemptionUpdate_Reward"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_RedemptionUpdate_Reward, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_RedemptionUpdate_Reward), 1842866731U) },
 		{ Z_Construct_UClass_UTclStreamEvent_Twitch_RedemptionUpdate, UTclStreamEvent_Twitch_RedemptionUpdate::StaticClass, TEXT("UTclStreamEvent_Twitch_RedemptionUpdate"), &Z_Registration_Info_UClass_UTclStreamEvent_Twitch_RedemptionUpdate, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UTclStreamEvent_Twitch_RedemptionUpdate), 1923836510U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_4103820361(TEXT("/Script/Tentacle"),
-	Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_build_AppData_Local_Temp_tcl_xgbgs59x_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_4103820361(TEXT("/Script/Tentacle"),
+	Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_tclb_tcl_1whdn9lk_Tentacle_Unreal5_6_Win64_HostProject_Plugins_Tentacle_Source_Tentacle_Public_Sdk_TclStreamEvent_Twitch_RedemptionUpdate_h__Script_Tentacle_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************
